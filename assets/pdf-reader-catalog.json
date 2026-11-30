@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-11-30",
   "summary": {
-    "ready": 286,
+    "ready": 304,
     "pending": 4
   },
   "editions": [
@@ -2324,6 +2324,150 @@
       "title": "The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation",
       "status": "ready",
       "drive_id": "1_FhoETjG7Ekv3V-M3Ruvqa5HalVP3GK3"
+    },
+    {
+      "number": 146,
+      "book_id": "The_Architecture_of_Divine_Dominion",
+      "language": "ar",
+      "title": "هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني",
+      "status": "ready",
+      "drive_id": "1CPwpyyselR2I3ONvMOBghKXtrGhJ-oA0"
+    },
+    {
+      "number": 146,
+      "book_id": "The_Architecture_of_Divine_Dominion",
+      "language": "en",
+      "title": "The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid",
+      "status": "ready",
+      "drive_id": "1DHWVZ7UuWX23UAOEegq9EpsnidbbKtVl"
+    },
+    {
+      "number": 147,
+      "book_id": "Muhammad_in_Quran",
+      "language": "ar",
+      "title": "مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل",
+      "status": "ready",
+      "drive_id": "1KmFW40G-8SMTcHR--Wwr9YZnE_vAvcrk"
+    },
+    {
+      "number": 147,
+      "book_id": "Muhammad_in_Quran",
+      "language": "en",
+      "title": "Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position",
+      "status": "ready",
+      "drive_id": "1ianb6tM7eQCoTo4fc2Yalpyhp4ZVtz7o"
+    },
+    {
+      "number": 148,
+      "book_id": "Valley_of_the_Ants",
+      "language": "ar",
+      "title": "وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية",
+      "status": "ready",
+      "drive_id": "1U_3q3A9lNwQgrIiu5VirGSIRK3NBaq0e"
+    },
+    {
+      "number": 148,
+      "book_id": "Valley_of_the_Ants",
+      "language": "en",
+      "title": "The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning",
+      "status": "ready",
+      "drive_id": "1pWUsPn6FA_oyAbpmoLvD6JHs5HG3Xegx"
+    },
+    {
+      "number": 149,
+      "book_id": "The_Bee_Innate_Revelation_and_Stewardship",
+      "language": "ar",
+      "title": "هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر",
+      "status": "ready",
+      "drive_id": "14jM-O5dcDCr3ymX9wx875k74AR2OXRqV"
+    },
+    {
+      "number": 149,
+      "book_id": "The_Bee_Innate_Revelation_and_Stewardship",
+      "language": "en",
+      "title": "The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing",
+      "status": "ready",
+      "drive_id": "1HQ-EYwJhIb8CfauEqziWI6ydpz8CeHWC"
+    },
+    {
+      "number": 150,
+      "book_id": "The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS",
+      "language": "ar",
+      "title": "الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب»",
+      "status": "ready",
+      "drive_id": "13YGFk6jRzqpZguVIUo16WRMIdbEGwwb9"
+    },
+    {
+      "number": 150,
+      "book_id": "The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS",
+      "language": "en",
+      "title": "The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”",
+      "status": "ready",
+      "drive_id": "1BPko1kDx9em9Wn33n-tG7QpDQbRw9HDJ"
+    },
+    {
+      "number": 151,
+      "book_id": "THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an",
+      "language": "ar",
+      "title": "العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة",
+      "status": "ready",
+      "drive_id": "1VPkgjgi1U61NQ8YAsdJPhHfdP-m7MRR8"
+    },
+    {
+      "number": 151,
+      "book_id": "THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an",
+      "language": "en",
+      "title": "The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol",
+      "status": "ready",
+      "drive_id": "16cKUWjmfW6lf_mPFQe5oFy6BVXUT7N-l"
+    },
+    {
+      "number": 152,
+      "book_id": "The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS",
+      "language": "ar",
+      "title": "الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار",
+      "status": "ready",
+      "drive_id": "1PFQYLmRKDheTvw1T46hoavQAU_4clRqT"
+    },
+    {
+      "number": 152,
+      "book_id": "The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS",
+      "language": "en",
+      "title": "The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol",
+      "status": "ready",
+      "drive_id": "1kW0tGWpUyD9KrA5JP9thvGMxTShOMZ0u"
+    },
+    {
+      "number": 153,
+      "book_id": "From_Supposition_to_the_Truth_of_Certainty",
+      "language": "ar",
+      "title": "من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني",
+      "status": "ready",
+      "drive_id": "1_jS5Lzfct1Ch4WpY8v2gxJ5puRXtC5vQ"
+    },
+    {
+      "number": 153,
+      "book_id": "From_Supposition_to_the_Truth_of_Certainty",
+      "language": "en",
+      "title": "From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an",
+      "status": "ready",
+      "drive_id": "1Am64DM_Ktv5IWu_Vx7aQ2AUqV9NT946b"
+    },
+    {
+      "number": 154,
+      "book_id": "Renewal_of_Convictions",
+      "language": "ar",
+      "title": "تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني",
+      "status": "ready",
+      "drive_id": "137FWBArnH_8BcAjG2sjJFPQDE5niKuRh"
+    },
+    {
+      "number": 154,
+      "book_id": "Renewal_of_Convictions",
+      "language": "en",
+      "title": "Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue",
+      "status": "ready",
+      "drive_id": "1--vXTF7CWfqc7LwChODTXzQGQNoN-BuS"
     }
   ]
 }

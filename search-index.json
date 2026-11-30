@@ -10189,6 +10189,584 @@
           "cover": "books/Architecture_of_Quranic_Awareness/en/Architecture_of_Quranic_Awareness-en-cover.png"
         }
       }
+    },
+    {
+      "id": "The_Architecture_of_Divine_Dominion",
+      "book_number": 146,
+      "titles": {
+        "ar": "هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني",
+        "en": "The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid"
+      },
+      "description": {
+        "ar": "قراءة تأصيلية في فقه اللسان القرآني وشبكات التنزيل ومسارات الاستخلاف؛ تعالج أزمة «إله التاريخ الغائب» مقابل القيوم الحي الحاضر، وتكامل الكتاب المسطور والكتاب المنشور وفق بروتوكول (QCROS)، وتفكك ثنائية الخلق والأمر، وشبكة التوصيل الكوني (الملائكة والجنود والتنزيلات)، ومقامات النبيين والأنبياء والرسل، وتنقية السيرة، وتفعيل الصلاة على النبي ﷺ.",
+        "en": "A foundational study in Qur’anic linguistic jurisprudence examining divine governance through creation and command, the integration of the Inscribed Book and the Unfolded Book under QCROS, angelic and cosmic communication networks, functional distinctions among prophets and messengers, critical evaluation of biographical reports, and the living practice of blessings upon the Prophet."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "هندسة الملكوت",
+          "عرش الرحمن",
+          "الخلق والأمر",
+          "النبي والرسول",
+          "النبيون والأنبياء",
+          "شبكات التنزيل",
+          "الكتاب المسطور والكتاب المنشور",
+          "الصلاة على النبي",
+          "الاستخلاف",
+          "الحج المعرفي",
+          "فقه اللسان القرآني",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Architecture of Divine Dominion",
+          "Divine Governance",
+          "Creation and Command",
+          "Prophets and Messengers",
+          "Revelation and Aid",
+          "Inscribed Book and Unfolded Book",
+          "Blessings upon the Prophet",
+          "Human Stewardship",
+          "Intellectual Pilgrimage",
+          "Quranic linguistic jurisprudence",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للجداول والمخططات البصرية السبعة والتنسيق.",
+          "en": "Condensed conceptual adaptation; the Arabic work remains the primary source. Search text extracted from Word; consult the original for tables, seven visual diagrams, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/The_Architecture_of_Divine_Dominion/ar/146-The_Architecture_of_Divine_Dominion-ar.txt",
+          "cover": "books/The_Architecture_of_Divine_Dominion/ar/The_Architecture_of_Divine_Dominion-ar-cover.png"
+        },
+        "en": {
+          "text": "books/The_Architecture_of_Divine_Dominion/en/146-The_Architecture_of_Divine_Dominion-en.txt",
+          "cover": "books/The_Architecture_of_Divine_Dominion/en/The_Architecture_of_Divine_Dominion-en-cover.png"
+        }
+      }
+    },
+    {
+      "id": "Muhammad_in_Quran",
+      "book_number": 147,
+      "titles": {
+        "ar": "مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل",
+        "en": "Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position"
+      },
+      "description": {
+        "ar": "دراسة استقرائية وبنيوية في فقه اللسان القرآني وهندسة الوحي (QCROS)؛ تجرد مواضع اسم «محمد» الأربعة وبشارة «أحمد» وصيغ النداء بالمقام والوصف، وتحلل جذر الحمد والمقام المحمود، ومصفوفة وظائف الرسول وآية خاتم النبيين وعالمية الخطاب، والخُلُق العظيم والأسوة الحسنة وتفعيل الصلاة على النبي ﷺ واستمرار الرسالة وبناء الأمة.",
+        "en": "An inductive and structural study under the QCROS protocol examining the four occurrences of 'Muḥammad' and one of 'Aḥmad' in the Qur’ān, functional forms of prophetic address, the morphology of praise (ḥamd) and the Praiseworthy Station, prophetic functions and the Seal of the Prophets, moral exemplarity (uswah), ṣalāh upon the Prophet, and the continuity of the Message."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "محمد في القرآن",
+          "أحمد",
+          "المقام الوظيفي",
+          "خاتم النبيين",
+          "وظيفة الرسول",
+          "الحمد والمقام المحمود",
+          "الخلق العظيم",
+          "الأسوة الحسنة",
+          "الصلاة على النبي",
+          "عالمية الرسالة",
+          "فقه اللسان القرآني",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Muhammad in the Quran",
+          "Ahmad",
+          "Functional Position",
+          "Seal of the Prophets",
+          "Functions of the Messenger",
+          "Hamd and Praiseworthy Station",
+          "Great Moral Character",
+          "Uswah Hasanah",
+          "Salah upon the Prophet",
+          "Universality of the Message",
+          "Quranic linguistic jurisprudence",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للجداول واللوحات البصرية السبعة والتنسيق.",
+          "en": "Condensed conceptual adaptation; the Arabic work remains the primary source. Search text extracted from Word; consult the original for tables, seven visual schemas, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/Muhammad_in_Quran/ar/147-Muhammad_in_Quran-ar.txt",
+          "cover": "books/Muhammad_in_Quran/ar/Muhammad_in_Quran-ar-cover.png"
+        },
+        "en": {
+          "text": "books/Muhammad_in_Quran/en/147-Muhammad_in_Quran-en.txt",
+          "cover": "books/Muhammad_in_Quran/en/Muhammad_in_Quran-en-cover.png"
+        }
+      }
+    },
+    {
+      "id": "Valley_of_the_Ants",
+      "book_number": 148,
+      "titles": {
+        "ar": "وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية",
+        "en": "The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning"
+      },
+      "description": {
+        "ar": "دراسة بنيوية تدبّرية في مشهد وادي النمل (سورة النمل: 15–19) وامتداده إلى نبأ الهدهد وامتحان الشكر؛ تميّز بين سؤال الهوية وسؤال الوظيفة، وتفحص مادة (ن م ل) ونظام المثاني، وتحرر دلالة «القول» و«المنطق» و«الإشارة»، وتوازن بين سبع أطروحات متمايزة مع بروتوكول تطبيقي للإنذار المحلي والقيادة المستمعة وفق ميزان (QCROS v2.5).",
+        "en": "A structural and contemplative study of the Valley of the Ants narrative (Surah al-Naml 27:15–19) under QCROS v2.5. It separates speaker identity from civic and operational function, analyzes the root n-m-l and Mathānī letter-pairs under counter-evidence constraints, examines qawl, manṭiq, and ishārah, and evaluates seven interpretive theses alongside a testable institutional protocol for early warning and attentive leadership."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "وادي النمل",
+          "سورة النمل",
+          "مفهوم النملة",
+          "سليمان عليه السلام",
+          "هندسة الاستخلاف",
+          "هندسة الحماية",
+          "الإنذار المبكر",
+          "منطق الطير",
+          "القول والمنطق والإشارة",
+          "معجم الكائنات التشغيلية",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Valley of the Ants",
+          "Surah al-Naml",
+          "Concept of the Ant",
+          "Prophet Solomon",
+          "Engineering of Stewardship",
+          "Protective Foresight",
+          "Early Warning Protocol",
+          "Mantiq al-Tayr",
+          "Speech and Communication",
+          "Operational Creatures in the Quran",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للجداول والملاحق التوثيقية والتنسيق.",
+          "en": "Condensed conceptual adaptation; the Arabic work remains the primary source. Search text extracted from Word; consult the original for tables, appendices, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/Valley_of_the_Ants/ar/148-Valley_of_the_Ants-ar.txt",
+          "cover": "books/Valley_of_the_Ants/ar/Valley_of_the_Ants-ar-cover.png"
+        },
+        "en": {
+          "text": "books/Valley_of_the_Ants/en/148-Valley_of_the_Ants-en.txt",
+          "cover": "books/Valley_of_the_Ants/en/Valley_of_the_Ants-en-cover.png"
+        }
+      }
+    },
+    {
+      "id": "The_Bee_Innate_Revelation_and_Stewardship",
+      "book_number": 149,
+      "titles": {
+        "ar": "هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر",
+        "en": "The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing"
+      },
+      "description": {
+        "ar": "دراسة بنيوية تدبّرية في آيتي النحل (سورة النحل: 68–69) ضمن ثلاثية التحويل في السورة؛ تفصل بين سؤال الهوية وسؤال الآلية وسؤال الوظيفة وفق بروتوكول (QCROS v1.4)، وتستقرئ جذري (ن ح ل) و(ع س ل) مع اختبارات التنبؤ القبلي للمثاني، وتبني المصفوفة التشغيلية للإنتاج المعرفي التراكمي ونموذج خفض الوساطة.",
+        "en": "A structural study of the Bee verses (Surah al-Nahl 16:68–69) within the surah’s triad of transformation under QCROS v1.4. It distinguishes identity, biological mechanism, and operational function, audits roots n-ḥ-l and ʿ-s-l with independent Mathānī prior-prediction tests, and develops a four-stage knowledge-production protocol and mediation-reduction framework."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "سورة النحل",
+          "مفهوم النحل",
+          "الوحي الفطري",
+          "مسارات الاستخلاف",
+          "شراب مختلف ألوانه",
+          "مدرسة الشفاء",
+          "الإنتاج المعرفي",
+          "خفض الوساطة",
+          "نظام السريان الرباعي",
+          "معجم الكائنات التشغيلية",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Surah al-Nahl",
+          "The Bee",
+          "Innate Revelation",
+          "Pathways of Stewardship",
+          "Varied Healing Drink",
+          "Knowledge Production Networks",
+          "Mediation Reduction",
+          "Quad-Flow System",
+          "Operational Creatures in the Quran",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للجداول وبطاقات القرار والتنسيق.",
+          "en": "Condensed conceptual adaptation; the Arabic work remains the primary source. Search text extracted from Word; consult the original for tables, decision cards, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/The_Bee_Innate_Revelation_and_Stewardship/ar/149-The_Bee_Innate_Revelation_and_Stewardship-ar.txt",
+          "cover": "books/The_Bee_Innate_Revelation_and_Stewardship/ar/The_Bee_Innate_Revelation_and_Stewardship-ar-cover.png"
+        },
+        "en": {
+          "text": "books/The_Bee_Innate_Revelation_and_Stewardship/en/149-The_Bee_Innate_Revelation_and_Stewardship-en.txt",
+          "cover": "books/The_Bee_Innate_Revelation_and_Stewardship/en/The_Bee_Innate_Revelation_and_Stewardship-en-cover.png"
+        }
+      }
+    },
+    {
+      "id": "The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS",
+      "book_number": 150,
+      "titles": {
+        "ar": "الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب»",
+        "en": "The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”"
+      },
+      "description": {
+        "ar": "دراسة بنيوية وتشغيلية لمَثَل الذباب في سورة الحج (الآيتان 73–74) ضمن البناء المعماري للسورة؛ تفكك اجتماع التحدي الكلي بالإيجاد مع قانون الاستلاب السريع والعجز عن الاستنقاذ ومعادلة ﴿ضَعُفَ الطَّالِبُ وَالْمَطْلُوبُ﴾، وتفحص ثماني أطروحات متنافسة ومادة (ذ ب ب) ومرويات الذباب واقتصاد الانتباه وبروتوكول استرداد المسلوب وفق ميزان (QCROS v1.8).",
+        "en": "A structural and operational study of the parable of the fly in Surah al-Ḥajj (Q 22:73–74) under QCROS v1.8. It analyzes the dual test of creational incapacity and failure to rescue what is snatched, the verdict 'Weak are the seeker and the sought,' two unique Qur’anic lexical occurrences (salb and istinqādh), eight competing theses, cognitive attention-hijacking ('the Inner Fly'), and a testable Reclamation Protocol."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "سورة الحج",
+          "مثل الذباب",
+          "ضعف الطالب والمطلوب",
+          "هندسة العجز",
+          "استلاب الإرادة",
+          "السلب والاستنقاذ",
+          "اقتصاد الانتباه",
+          "بروتوكول استرداد المسلوب",
+          "معجم الكائنات التشغيلية",
+          "فقه اللسان القرآني",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Surah al-Hajj",
+          "Parable of the Fly",
+          "Weak Are the Seeker and the Sought",
+          "Architecture of Impotence",
+          "Dispossession of Will",
+          "Salb and Istinqadh",
+          "Attention Economy",
+          "Reclamation Protocol",
+          "Operational Creatures in the Quran",
+          "Quranic Semantics",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للجداول والملاحق الستة والتنسيق.",
+          "en": "Condensed conceptual adaptation; the Arabic work remains the primary source. Search text extracted from Word; consult the original for tables, scene diagrams, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS/ar/150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS-ar.txt",
+          "cover": "books/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS/ar/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS-ar-cover.png"
+        },
+        "en": {
+          "text": "books/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS/en/150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS-en.txt",
+          "cover": "books/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS/en/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS-en-cover.png"
+        }
+      }
+    },
+    {
+      "id": "THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an",
+      "book_number": 151,
+      "titles": {
+        "ar": "العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة",
+        "en": "The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol"
+      },
+      "description": {
+        "ar": "دراسة بنيوية وتشغيلية لمثل «بيت العنكبوت» في سورة العنكبوت (الآيات 41–43) موصولًا بالبناء المعماري للسورة من مطلع الفتنة إلى خاتمة الهداية إلى السبل، ومقارنًا بـ«شفا جرف هار» و«بيت النحل» و«مساكن النمل»؛ تفحص ثماني أطروحات متنافسة، والفرق الهندسي بين متانة الخيط ووهن البيت، والجذر (ع ن ك ب) وحجية المخطوط وبروتوكول تفكيك الشبكات الهشة وفق (QCROS).",
+        "en": "A structural and operational study of the parable of the spider’s house in Surah al-ʿAnkabūt (Q 29:41–43) within the surah’s full architectural arc and compared with the crumbling cliff-edge (Q 9:109), the bee’s house, and the ants’ dwellings. Under QCROS v2.0, it evaluates eight competing theses, thread strength versus architectural fragility, root ʿ-n-k-b and manuscript orthography, epistemic fog, and the 30-day De-Webbing Protocol."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "سورة العنكبوت",
+          "بيت العنكبوت",
+          "وهن البيوت",
+          "الأمان الزائف",
+          "المنظومات الضبابية",
+          "تفكيك الشبكات الهشة",
+          "الجرف الهار",
+          "معجم الكائنات التشغيلية",
+          "فقه اللسان القرآني",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Surah al-Ankabut",
+          "Spider's House",
+          "Structural Fragility",
+          "False Security",
+          "Epistemic Fog",
+          "De-Webbing Protocol",
+          "Crumbling Cliff-Edge",
+          "Operational Creatures in the Quran",
+          "Quranic Semantics",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للجداول والملاحق الستة والتنسيق.",
+          "en": "Condensed conceptual adaptation; the Arabic work remains the primary source. Search text extracted from Word; consult the original for tables, matrices, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an/ar/151-THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an-ar.txt",
+          "cover": "books/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an/ar/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an-ar-cover.png"
+        },
+        "en": {
+          "text": "books/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an/en/151-THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an-en.txt",
+          "cover": "books/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an/en/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an-en-cover.png"
+        }
+      }
+    },
+    {
+      "id": "The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS",
+      "book_number": 152,
+      "titles": {
+        "ar": "الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار",
+        "en": "The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol"
+      },
+      "description": {
+        "ar": "دراسة بنيوية وتشغيلية لمشهد الهدهد في سورة النمل (الآيات 20–28) ضمن سياق السورة الممتد (15–44)؛ تؤسس لهندسة الاستطلاع الخارجي وحوكمة تدفق المعلومة، وتوازن بين دعوى المبلّغ ﴿بِنَبَإٍ يَقِينٍ﴾ وحوكمة القائد ﴿سَنَنظُرُ أَصَدَقْتَ أَمْ كُنتَ مِنَ الْكَاذِبِينَ﴾، وتفحص ثماني أطروحات متنافسة وفقه المراسلة الدبلوماسية وبروتوكول التحقق الإعلامي وفق (QCROS).",
+        "en": "A structural and operational study of the hoopoe narrative in Surah al-Naml (Q 27:20–28) within its extended arc (27:15–44) under QCROS v1.7. It examines leadership inspection conditioned on clear proof (sulṭān mubīn), peripheral reconnaissance ('I have encompassed what you have not encompassed'), the four-step executive verification loop ('We shall see whether you have spoken truth'), eight competing theses, and an operational Information Governance Protocol."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "سورة النمل",
+          "مشهد الهدهد",
+          "هندسة الاستطلاع",
+          "حوكمة النبأ اليقين",
+          "أحطت بما لم تحط به",
+          "بروتوكول سننظر",
+          "السلطان المبين",
+          "فقه المراسلة والقرار",
+          "معجم الكائنات التشغيلية",
+          "فقه اللسان القرآني",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Surah al-Naml",
+          "The Hoopoe",
+          "Architecture of Reconnaissance",
+          "Governance of Sure Tidings",
+          "Executive Verification Protocol",
+          "Sultan Mubin",
+          "Information Governance",
+          "Diplomatic Governance",
+          "Operational Creatures in the Quran",
+          "Quranic Semantics",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للجداول والمصفوفات والتنسيق.",
+          "en": "Condensed conceptual adaptation; the Arabic work remains the primary source. Search text extracted from Word; consult the original for tables, governance diagrams, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS/ar/152-The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS-ar.txt",
+          "cover": "books/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS/ar/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS-ar-cover.png"
+        },
+        "en": {
+          "text": "books/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS/en/152-The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS-en.txt",
+          "cover": "books/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS/en/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS-en-cover.png"
+        }
+      }
+    },
+    {
+      "id": "From_Supposition_to_the_Truth_of_Certainty",
+      "book_number": 153,
+      "titles": {
+        "ar": "من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني",
+        "en": "From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an"
+      },
+      "description": {
+        "ar": "دراسة تأسيسية موسعة في هندسة الإدراك القرآني؛ تستقصي المدونة القرآنية الكاملة للظن (69 موضعًا) وتفكك أبعاده الستة بين الظن المحمود بلقاء الله والظن المذموم الذي لا يغني من الحق شيئًا، وتحلل أدوات المعرفة (السمع والأبصار والأفئدة)، ومفردات الاضطراب المعرفي (الشك، الريب، المرية)، ومراتب اليقين (علم اليقين، عين اليقين، حق اليقين) ومسؤولية الحقيقة والعمل.",
+        "en": "A comprehensive foundational study in the Qur’anic Architecture of Cognition. It analyzes the complete 69-occurrence corpus of ẓann across six dimensions, examines cognitive faculties (hearing, sight, heart/fuʾād), maps terms of epistemic disturbance (shakk, rayb, miryah), tests letter-level Mathānī hypotheses against counter-evidence, and traces the progression of certainty (ʿilm, ʿayn, and ḥaqq al-yaqīn) and moral responsibility."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "من الظن إلى حق اليقين",
+          "هندسة الإدراك القرآني",
+          "الظن في القرآن",
+          "علم اليقين وعين اليقين وحق اليقين",
+          "الشك والريب والمرية",
+          "السمع والأبصار والأفئدة",
+          "البصيرة",
+          "مسؤولية المعرفة",
+          "فقه اللسان القرآني",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "topics_en": [
+          "From Supposition to the Truth of Certainty",
+          "Architecture of Cognition",
+          "Zann (Supposition)",
+          "Ilm Ayn and Haqq al-Yaqin",
+          "Shakk Rayb and Miryah",
+          "Hearing Sight and Fuad",
+          "Basirah (Insight)",
+          "Epistemic Responsibility",
+          "Quranic linguistic jurisprudence",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للمخططات البصرية الثمانية والكشاف القرآني الموحد والتنسيق.",
+          "en": "Condensed conceptual adaptation; the Arabic work remains the primary source. Search text extracted from Word; consult the original for tables, glossary, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/From_Supposition_to_the_Truth_of_Certainty/ar/153-From_Supposition_to_the_Truth_of_Certainty-ar.txt",
+          "cover": "books/From_Supposition_to_the_Truth_of_Certainty/ar/From_Supposition_to_the_Truth_of_Certainty-ar-cover.png"
+        },
+        "en": {
+          "text": "books/From_Supposition_to_the_Truth_of_Certainty/en/153-From_Supposition_to_the_Truth_of_Certainty-en.txt",
+          "cover": "books/From_Supposition_to_the_Truth_of_Certainty/en/From_Supposition_to_the_Truth_of_Certainty-en-cover.png"
+        }
+      }
+    },
+    {
+      "id": "Renewal_of_Convictions",
+      "book_number": 154,
+      "titles": {
+        "ar": "تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني",
+        "en": "Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue"
+      },
+      "description": {
+        "ar": "الكتاب الثاني في مسار هندسة الإدراك (6 أبواب و40 فصلًا)؛ يعالج كيف تتكوّن القناعات وتتحول إلى حُجُب معرفية، ويؤصل مراتب الوعي الأربع (الموروث، الناقد، المتدبر، البصير)، والتدبر التوليدي المنضبط (CGT) وبروتوكول (QCROS)، وقانون المددين (مدد الهدى ومدد الضلال)، والصيام والحج المعرفيين، وتطبيقات تحرير المصطلح القرآني.",
+        "en": "Book Two in the Architecture of Cognition track (6 parts, 40 chapters). It examines how convictions form and ossify into cognitive veils, models four overlapping tiers of consciousness (inherited, critical, contemplative, insightful), establishes Controlled Generative Tadabbur (CGT) under QCROS, analyzes the Law of Two Supplies (madad of guidance and madad of prolonging in wandering), and presents applied laboratories for renewing convictions."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "تجديد القناعات",
+          "هندسة الوعي",
+          "قانون المددين",
+          "مراتب الوعي الأربع",
+          "التدبر التوليدي المنضبط",
+          "الحجب المعرفية",
+          "الصيام المعرفي",
+          "الحج المعرفي",
+          "تحرير المصطلح القرآني",
+          "فقه اللسان القرآني",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Renewal of Convictions",
+          "Architecture of Consciousness",
+          "Law of Two Supplies (Madad)",
+          "Four Tiers of Consciousness",
+          "Controlled Generative Tadabbur (CGT)",
+          "Cognitive Veils",
+          "Epistemic Fasting and Pilgrimage",
+          "Liberation of Quranic Terminology",
+          "Quranic linguistic jurisprudence",
+          "MATHANI-NET",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "النسخة الإنجليزية تكييف مفاهيمي مختصر؛ يبقى النص العربي (إصدار النشر v1.5) المرجع الأساسي. النص القابل للبحث مستخرج من ملف Word؛ راجع الأصل للجداول والمختبرات التطبيقية والملاحق الستة.",
+          "en": "Condensed conceptual adaptation; the Arabic Publication Edition (v1.5) remains the primary source. Search text extracted from Word; consult the original for tables, applied laboratories, and formatting."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/Renewal_of_Convictions/ar/154-Renewal_of_Convictions-ar.txt",
+          "cover": "books/Renewal_of_Convictions/ar/Renewal_of_Convictions-ar-cover.png"
+        },
+        "en": {
+          "text": "books/Renewal_of_Convictions/en/154-Renewal_of_Convictions-en.txt",
+          "cover": "books/Renewal_of_Convictions/en/Renewal_of_Convictions-en-cover.png"
+        }
+      }
     }
   ]
 }
