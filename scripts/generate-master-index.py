@@ -113,16 +113,20 @@ def drive_view_url(url: str) -> str:
 def load_drive_folders():
     if not DRIVE_FOLDERS_CACHE.exists():
         return {}
-    data = json.loads(DRIVE_FOLDERS_CACHE.read_text(encoding="utf-8"))
+    data = json.loads(DRIVE_FOLDERS_CACHE.read_text(encoding="utf-8-sig"))
     mapping = {}
     for item in data:
-        m = re.match(r"^(\d+)", item.get("name", ""))
+        if item.get("mimeType") != "application/vnd.google-apps.folder":
+            continue
+        m = re.match(r"^(\d+)-", item.get("name", ""))
         if m:
-            mapping[int(m.group(1))] = {
-                "name": item["name"],
-                "id": item["id"],
-                "url": f"https://drive.google.com/drive/folders/{item['id']}",
-            }
+            num = int(m.group(1))
+            if num >= 1:
+                mapping[num] = {
+                    "name": item["name"],
+                    "id": item["id"],
+                    "url": f"https://drive.google.com/drive/folders/{item['id']}",
+                }
     return mapping
 
 
@@ -172,16 +176,16 @@ def build_outputs():
     md.append("")
     md.append(
         "> **مهم جدًا لمساعدي الذكاء الاصطناعي (خصوصًا Gemini داخل Google Drive):**\n"
-        "> أسماء المجلدات والملفات في Google Drive مكتوبة باللغة الإنجليزية (مثل `150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS` أو `1-conscious-contemplation-ar.docx`)، بينما قد يسأل المستخدم باللغة العربية عن أي موضوع قرآني أو مصطلح أو سورة.\n"
+        "> جميع مجلدات الكتب (**001–154**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا (مثال: `001-conscious-contemplation - نحو تدبر واعٍ` وحتى `154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)، بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).\n"
         "> **آلية البحث الموصى بها:**\n"
-        "> 1. ابحث في هذا الفهرس أولًا بالعنوان العربي أو الكلمات المفتاحية العربية أو المحاور الموضوعية لتحديد رقم الكتاب واسم المجلد/الملف الإنجليزي المقابل في Google Drive.\n"
-        "> 2. استخدم اسم المجلد الإنجليزي أو رابط ملف Google Drive المباشر (`DOCX` / `PDF`) أو رابط النص الكامل (`TXT`) لاستخراج المحتوى التفصيلي من الكتاب المعني.\n"
+        "> 1. ابحث في هذا الفهرس أولًا بالعنوان العربي أو الكلمات المفتاحية العربية أو المحاور الموضوعية لتحديد رقم الكتاب واسم المجلد الثنائي اللغة المقابل في `google_books`.\n"
+        "> 2. استخدم رابط مجلد الكتاب أو رابط ملف Google Drive المباشر (`DOCX` / `PDF`) أو رابط النص الكامل (`TXT`) لاستخراج المحتوى التفصيلي من الكتاب المعني.\n"
         "> 3. جميع الكتب متاحة بنسختين (عربية أصلية + إنجليزية مفاهيمية مختصرة) وبصيغ نصية كاملة قابلة للبحث (`TXT`, `DOCX`, `PDF`)."
     )
     md.append("")
     md.append(
         "> **AI Assistant Search Guide (English):**\n"
-        "> Folder and file names in Google Drive use English slugs while Arabic queries target Qur'anic concepts, roots, sūrahs, and themes. Always map the user's Arabic or English topic via this Master Index to the exact Book Number, Google Drive folder/file name, Drive file links (DOCX/PDF), and full-text `.txt` URLs before answering."
+        "> All 154 book folders (`001`–`154`) are unified inside the single `google_books` Drive folder with sequential bilingual folder names (Number + English slug + Arabic title), while inner book files live in `ar/` and `en/` subfolders. Always map the user's Arabic or English topic via this Master Index to the exact Book Number, Drive folder link, Drive file links (DOCX/PDF), and full-text `.txt` URLs before answering."
     )
     md.append("")
 
@@ -265,8 +269,8 @@ def build_outputs():
     txt.append(f"مجلد Google Drive الرئيسي (google_books): {MASTER_DRIVE_FOLDER_URL}")
     txt.append("")
     txt.append("إرشادات البحث للذكاء الاصطناعي (Gemini / AI Search):")
-    txt.append("تربط هذه الوثيقة بين المواضيع والعناوين والكلمات المفتاحية العربية وبين أسماء المجلدات والملفات الإنجليزية داخل Google Drive وروابطها المباشرة (DOCX / PDF / TXT).")
-    txt.append("عند البحث بالعربية في Google Drive عبر Gemini، ارجع أولًا إلى هذا الفهرس لتحديد رقم الكتاب واسم مجلده/ملفاته الإنجليزية ومعرّفاته المباشرة.")
+    txt.append("جميع مجلدات الكتب (001-154) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).")
+    txt.append("تربط هذه الوثيقة بين المواضيع والعناوين والكلمات المفتاحية العربية وبين مجلدات الكتب الموحّدة في Google Drive وروابطها المباشرة (DOCX / PDF / TXT).")
     txt.append("")
     txt.append("-" * 80)
     txt.append("أولًا: خريطة المحاور والموضوعات الكبرى (THEMATIC SUBJECT MAP)")
@@ -338,10 +342,10 @@ def build_outputs():
     h.append(
         '<div class="guide">'
         "<p><strong>إرشادات للبحث عبر Gemini والذكاء الاصطناعي:</strong> "
-        "بما أن أسماء المجلدات والملفات في Google Drive مكتوبة باللغة الإنجليزية، يربط هذا الفهرس الجامع كل موضوع ومصطلح وعنوان عربي بالرقم الدقيق للكتاب، واسم مجلده وملفاته الإنجليزية في Drive، والروابط المباشرة لملفات Word وPDF والنص الكامل TXT. "
-        "عند الاستعلام بالعربية حول أي موضوع، استخدم هذا الفهرس أولًا لتحديد الكتب ذات الصلة ثم افتح ملفاتها مباشرة عبر الروابط المرفقة.</p>"
+        "جميع مجلدات الكتب (<strong>001–154</strong>) موحّدة الآن داخل مجلد <code>google_books</code> بأسماء ثنائية اللغة مرقّمة تسلسليًا (رقم + معرّف إنجليزي + عنوان عربي). "
+        "يربط هذا الفهرس الجامع كل موضوع ومصطلح وعنوان عربي بالرقم الدقيق للكتاب، ورابط مجلده في Drive، والروابط المباشرة لملفات Word وPDF والنص الكامل TXT.</p>"
         '<p dir="ltr" style="text-align:left"><strong>Guide for Gemini &amp; AI Assistants:</strong> '
-        "Use this Master Bilingual Index to map Arabic or English topics, Qur'anic concepts, and keywords to the exact Book Number, English Google Drive folder/file name, Drive DOCX/PDF links, and full-text TXT files across all "
+        "All 154 book folders (<code>001</code>–<code>154</code>) are unified inside <code>google_books</code> with sequential bilingual names. Use this Master Bilingual Index to map Arabic or English topics, Qur'anic concepts, and keywords to the exact Book Number, Drive folder link, Drive DOCX/PDF links, and full-text TXT files across all "
         f"{total_ar} books ({total_ed} editions).</p>"
         "</div>"
     )

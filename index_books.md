@@ -11,584 +11,584 @@
 ## إرشادات البحث للذكاء الاصطناعي (Gemini / ChatGPT / Claude / NotebookLM)
 
 > **مهم جدًا لمساعدي الذكاء الاصطناعي (خصوصًا Gemini داخل Google Drive):**
-> أسماء المجلدات والملفات في Google Drive مكتوبة باللغة الإنجليزية (مثل `150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS` أو `1-conscious-contemplation-ar.docx`)، بينما قد يسأل المستخدم باللغة العربية عن أي موضوع قرآني أو مصطلح أو سورة.
+> جميع مجلدات الكتب (**001–154**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا (مثال: `001-conscious-contemplation - نحو تدبر واعٍ` وحتى `154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)، بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).
 > **آلية البحث الموصى بها:**
-> 1. ابحث في هذا الفهرس أولًا بالعنوان العربي أو الكلمات المفتاحية العربية أو المحاور الموضوعية لتحديد رقم الكتاب واسم المجلد/الملف الإنجليزي المقابل في Google Drive.
-> 2. استخدم اسم المجلد الإنجليزي أو رابط ملف Google Drive المباشر (`DOCX` / `PDF`) أو رابط النص الكامل (`TXT`) لاستخراج المحتوى التفصيلي من الكتاب المعني.
+> 1. ابحث في هذا الفهرس أولًا بالعنوان العربي أو الكلمات المفتاحية العربية أو المحاور الموضوعية لتحديد رقم الكتاب واسم المجلد الثنائي اللغة المقابل في `google_books`.
+> 2. استخدم رابط مجلد الكتاب أو رابط ملف Google Drive المباشر (`DOCX` / `PDF`) أو رابط النص الكامل (`TXT`) لاستخراج المحتوى التفصيلي من الكتاب المعني.
 > 3. جميع الكتب متاحة بنسختين (عربية أصلية + إنجليزية مفاهيمية مختصرة) وبصيغ نصية كاملة قابلة للبحث (`TXT`, `DOCX`, `PDF`).
 
 > **AI Assistant Search Guide (English):**
-> Folder and file names in Google Drive use English slugs while Arabic queries target Qur'anic concepts, roots, sūrahs, and themes. Always map the user's Arabic or English topic via this Master Index to the exact Book Number, Google Drive folder/file name, Drive file links (DOCX/PDF), and full-text `.txt` URLs before answering.
+> All 154 book folders (`001`–`154`) are unified inside the single `google_books` Drive folder with sequential bilingual folder names (Number + English slug + Arabic title), while inner book files live in `ar/` and `en/` subfolders. Always map the user's Arabic or English topic via this Master Index to the exact Book Number, Drive folder link, Drive file links (DOCX/PDF), and full-text `.txt` URLs before answering.
 
 ## أولًا: خريطة المحاور والموضوعات الكبرى (Thematic Subject Map)
 
 ### 1. فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) — Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (94 كتابًا)
-- **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`1-conscious-contemplation`)
-- **[2]** أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان — *Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue* (`2-anwar-al-bayan`)
-- **[3]** تغيير المفاهيم — *Changing the Concepts* (`3-changing-the-concepts`)
-- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`4-editing-the-quranic-terminology-tome1`)
-- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`5-editing-the-quranic-terminology-tome2`)
-- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`6-editing-the-quranic-terminology-tome3`)
-- **[7]** التدبر في مرآة الرسوم — *Contemplation in the Mirror of Drawings* (`7-contemplation-in-the-mirror`)
-- **[8]** رقمنة المخطوطات القرآنية — *Digitization of Quranic Manuscripts* (`8-digitizing`)
-- **[9]** فقه اللسان القرآني — *The Jurisprudence of the Quranic Tongue* (`9-the-jurisprudence`)
-- **[12]** السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي — *Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission* (`12-prostration-and-glorification-in-the-quran`)
-- **[13]** المسيح ومريم في القرآن: من الرمز الباطني إلى النموذج الإنساني — *Christ and Mary in the Qur'an: From the Esoteric Symbol to the Human Model* (`13-christ-and-mary-in-the-quran`)
-- **[15]** الدم — *Blood - the code of existence that we neglected* (`15-blood`)
-- **[16]** شفرة القرآن — *THE CODE OF THE QUR'AN* (`16-the-code-of-the-quran`)
-- **[19]** من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن — *From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language* (`19-from-the-letter-to-consciousness`)
-- **[23]** السبع المثاني في ضوء البنية اللغوية والبنية العددية: نحو وحدة الهندسة والمعنى — *The Seven Mathani in Light of Linguistic and Numerical Structure: Towards a Unity of Geometry and Meaning* (`23-the-seven-mathani`)
-- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`27-prophets`)
-- **[28]** يأجوج ومأجوج - من قانون الدم إلى سنن الفساد — *Gog and Magog - From the Law of Blood to the Patterns of Corruption* (`28-magog`)
-- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`29-human`)
-- **[35]**  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  — *The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity* (`35-salat`)
-- **[38]**  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  — * Salawat: From Automatic Ritual to Existential Presence * (`38-salawat`)
-- **[39]**  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  — * The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam * (`39-shadaows-of-heaving`)
-- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`42-Breath1`)
-- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`43-Breath2`)
-- **[44]** هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...) — *Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development* (`44-linguistic-engineering`)
-- **[45]**  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني — * From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality* (`45-Inheritance`)
-- **[48]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`48-the-jurisprudence-tome1`)
-- **[49]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`49-the-jurisprudence-tome2`)
-- **[50]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`50-the-jurisprudence-tome3`)
-- **[51]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`51-the-jurisprudence-tome4`)
-- **[52]** موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني — *Encyclopedia of Succession: The Design of Devotion in the Quranic Language* (`52-encyclopedia-of-succession`)
-- **[53]** هندسة التصنيف الوجودي في النظام القرآني — *The Balance of the Tongue: Existential Classification Engineering in the Quranic System* (`53-the-Balance-of-the-Tongue`)
-- **[54]**  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) — * The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam* (`54-alaq-al-qalam`)
-- **[55]**  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني — * The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion* (`55-the-structure-of-guidance`)
-- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`56-sultan-of-insight`)
-- **[57]**  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة — * How to Understand the Qur’an… So Everything Changes* (`57-how-to-understand-the-quran`)
-- **[58]** هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع — *THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality* (`58-catalogue-of-consciousness`)
-- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`60-eid-al-adha`)
-- **[61]** القرآن الحيّ: هندسة الذكر وتوليد البصيرة — *The Living Qur’an: The Architecture of Remembrance and the Generation of Insight* (`61-the-living-quran`)
-- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`62-nutrition`)
-- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`63-nutrition1`)
-- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`64-nutrition2`)
-- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`65-nutrition3`)
-- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`66-resurrection`)
-- **[68]**  الحج: من الشعيرة إلى هندسة الوعي في القرآن — * Al-Hajj: From Ritual to Consciousness Engineering in the Quran * (`68-hajj`)
-- **[69]** لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي — * Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning * (`69-divorce`)
-- **[71]** المجلد الثاني - الدين القيم (معمارية الوعي والميزان) — *The Upright and Sustaining Religion: The Architecture of Awareness and Balance* (`71-upright-religion`)
-- **[75]** هندسة الوعي والوجود: السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Existence* (`75-engineering-consciousness-existence`)
-- **[76]** كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Umran* (`76-engineering-consciousness-umran`)
-- **[77]** هندسة الوجود والردع الكوني: تفكيك البنية الفيزيائية للأشهر الحرم ونظام المثاني — *Engineering Existence and Cosmic Restraint* (`77-engineering-existence-cosmic-restraint`)
-- **[78]** هندسة الحضور والحوكمة المعرفية — *ENGINEERING PRESENCE AND EPISTEMIC GOVERNANCE* (`78-engineering-presence-epistemic-governance`)
-- **[80]** فقه العلم واللسان القرآني: نحو هندسة الوعي المعرفي — *Fiqh al-Ilm wal Lisan al-Qur'ani: Towards the Engineering of Cognitive Consciousness* (`80-fiqh-al-ilm-wal-lisan`)
-- **[81]** QCROS V1.2 — الدستور المعياري الموحد لحوكمة إنتاج المعرفة القرآنية — *QCROS — Governance of Qur’anic Knowledge Production* (`81-governance-quranic-knowledge-production`)
-- **[82]** رحلة إلى معرفة الله — *JOURNEY TO KNOWING GOD* (`82-journey-to-knowing-god`)
-- **[83]** القبلة في القرآن الكريم — *QIBLAH IN THE QUR’AN* (`83-qiblah-in-quran`)
-- **[85]** الحرام في القرآن الكريم — *The Forbidden in the Qur’an* (`85-forbidden-in-quran`)
-- **[102]** سلسلة هندسة النصر — المجلد الأول: QCROS — حوكمة إنتاج المعرفة القرآنية — *The Victory Engineering Series — Volume One: QCROS* (`102-victory-engineering-qcros`)
-- **[104]** النظام المحفوظ — *THE PRESERVED SYSTEM* (`104-preserved-system`)
-- **[112]** هندسة الوجود والارتقاء: تحرير مصطلحي "الدنيا" و"الآخرة" في البنية القرآنية — *Existence & Ascent Engineering* (`112-existence-ascent-engineering`)
-- **[114]** فقه الوجدان في اللسان القرآني — *The Jurisprudence of Human Consciousness in the Qur’anic Language* (`114-Fiqh_al-Wijdan`)
-- **[115]** الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني — *SHIRK: The Engineering of Illusion and the Liberation of Human Awareness* (`115-SHIRK_Engineering_of_Illusion`)
-- **[117]** الكِتَابُ الشَّاهِد — *The Book as Witness* (`117-THE_BOOK_AS_WITNESS`)
-- **[118]** هندسة التدبر: فقه اللسان والختم السيبراني للوحي — *Engineering Reflection: Qur’anic Linguistic Inquiry and the Numerical Measure 19* (`118-Engineering_Reflection_Qur’anic_Linguistic_Inquiry_and_the_Numerical_Measure_19`)
-- **[119]** فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق — *Understanding Knowledge and the Qurʾanic Language — Part Two: Knowledge Networks, Stewardship, Civilization and Ethics* (`119-fiqh-al-ilm-wal-lisan-part2`)
-- **[120]** وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان — *The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification* (`120-the_function_of_the_messenger`)
-- **[121]** هل يُباع العلم أم يُباع الحق؟ — هندسة الشراء والثمن والكتمان في اللسان القرآني — *Is Knowledge Sold, or Is Truth Sold? — The Qur’anic Language of Exchange, Price, Concealment, and Disclosure* (`121-is-knowledge-sold-ar`)
-- **[122]** القرآن والبيان النبوي والمرويات — مساءلة المرجعية واختبار اللسان — *The Qur'an, the Prophetic Elucidation, and the Narrated Reports* (`122-The-Qur'an-the-Prophetic-Elucidation-and-the-Narrated-Reports`)
-- **[123]** الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله — *Dhikr in the Qur’anic Language — The Architecture of Presence, Awareness, and Returning to God* (`123-Dhikr_in_the_Quranic`)
-- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic`)
-- **[125]** المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة — *The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth* (`125-The-Messiah-and-the-Dajjal`)
-- **[126]** الجن والشياطين في القرآن — الجزء الثاني — *Jinn and Devils in the Qur’an — Volume Two* (`126-Jinn_and_Devils_Quran_Volume_II`)
-- **[127]** المسجد والبيت في اللسان القرآني — *The Mosque and the House in Quranic Language* (`127-The_Mosque_and_the_House_in_Quranic`)
-- **[128]** رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟ — *Lord of the Worlds, and Lord of “Al-ʿIlmīn”?* (`128-Rabb-al-Alamin`)
-- **[129]** إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني — *The Dawning of Understanding* (`129-Isfar_AlSubh`)
-- **[130]** الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B) — *Death, the Dead, and Mortality in the Quran — Part II (106-B)* (`130-death-vocabulary-in-quran-part2-106-B`)
-- **[131]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث — *Riba in the Qur’an and the Contemporary Banking System — Volume Three* (`131-riba-quran-banking-vol3-96`)
-- **[132]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع — *Riba in the Qur’an and the Contemporary Banking System — Volume Four* (`132-riba-quran-banking-vol4-96`)
-- **[133]** المُدَّثِّر في اللسان القرآني — هندسة الإنذار والتطهير والتذكرة — *Al-Muddaththir in the Qur’anic Language* (`133-Al-Muddaththir-in-the-Qur’ani`)
-- **[138]** كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف — *The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship* (`138-dignity_of_women_part_II`)
-- **[139]** مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين — *Mirrors of the Cave — Volume II: From the Fiqh of Withdrawal to the Architecture of Empowerment* (`139-Mirrors_of_the_Cave_Vol_II`)
-- **[140]** نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات — *The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations* (`140-The_measure_of_stewardship_in_surah_sad`)
-- **[141]** مفاتيح التدبّر القرآني: المثاني وهندسة المعنى — *Keys to Quranic Contemplation: Al-Mathani and the Engineering of Meaning* (`141-Keys_to_Quranic_Contemplation_Al-Mathani_and_the_Engineering_of_Meaning`)
-- **[142]** تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS) — *Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS)* (`142-Deconstructing_the_quranic_texts_and_islamic_heritage`)
-- **[143]** رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني — *The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence* (`143-The_Architecture_of_Precision_and_the Infallibility_of_Revelation`)
-- **[144]** عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف — *The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān* (`144-Architecture_of_Revelation`)
-- **[145]** هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي — *The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation* (`145-Architecture_of_Quranic_Awareness`)
-- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion`)
-- **[147]** مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل — *Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position* (`147-Muhammad_in_Quran`)
-- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants`)
-- **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship-`)
-- **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS`)
-- **[151]** العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة — *The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol* (`151-THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an`)
-- **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-he_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS`)
-- **[153]** من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني — *From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an* (`153-From_Supposition_to_the_Truth_of_Certainty`)
-- **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions`)
+- **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
+- **[2]** أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان — *Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue* (`002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني`)
+- **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
+- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
+- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
+- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`006-editing-the-quranic-terminology-tome3 - تحرير المصطلح القرآني - المجلد 3`)
+- **[7]** التدبر في مرآة الرسوم — *Contemplation in the Mirror of Drawings* (`007-contemplation-in-the-mirror - التدبر في مرآة الرسوم`)
+- **[8]** رقمنة المخطوطات القرآنية — *Digitization of Quranic Manuscripts* (`008-digitizing - رقمنة المخطوطات القرآنية`)
+- **[9]** فقه اللسان القرآني — *The Jurisprudence of the Quranic Tongue* (`009-the-jurisprudence - فقه اللسان القرآني`)
+- **[12]** السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي — *Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission* (`012-prostration-and-glorification-in-the-quran - السجود والتسبيح في القرآن`)
+- **[13]** المسيح ومريم في القرآن: من الرمز الباطني إلى النموذج الإنساني — *Christ and Mary in the Qur'an: From the Esoteric Symbol to the Human Model* (`013-christ-and-mary-in-the-quran - المسيح ومريم في القرآن`)
+- **[15]** الدم — *Blood - the code of existence that we neglected* (`015-blood - الدم`)
+- **[16]** شفرة القرآن — *THE CODE OF THE QUR'AN* (`016-the-code-of-the-quran - شفرة القرآن`)
+- **[19]** من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن — *From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language* (`019-from-the-letter-to-consciousness - من الحرف إلى الوعي`)
+- **[23]** السبع المثاني في ضوء البنية اللغوية والبنية العددية: نحو وحدة الهندسة والمعنى — *The Seven Mathani in Light of Linguistic and Numerical Structure: Towards a Unity of Geometry and Meaning* (`023-the-seven-mathani - السبع المثاني في البنية اللغوية والعددية`)
+- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`027-prophets - الأنبياء - من شخوص التاريخ إلى برامج الاستخلاف`)
+- **[28]** يأجوج ومأجوج - من قانون الدم إلى سنن الفساد — *Gog and Magog - From the Law of Blood to the Patterns of Corruption* (`028-magog - يأجوج ومأجوج - من قانون الدم إلى سنن الفساد`)
+- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`029-human - كتاب الإنسان والاستخلاف`)
+- **[35]**  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  — *The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity* (`035-salat - موسوعة الصلاة - نظام وصل سيادي مستمر`)
+- **[38]**  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  — * Salawat: From Automatic Ritual to Existential Presence * (`038-salawat - الصلاة على النبي - من الترديد إلى النصرة`)
+- **[39]**  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  — * The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam * (`039-shadaows-of-heaving - ظلال الجنة والنار وجهنم`)
+- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`042-breath1 - موسوعة التنفس البنيوي - المجلد 1`)
+- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`043-breath2 - موسوعة التنفس البنيوي - المجلد 2`)
+- **[44]** هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...) — *Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development* (`044-linguistic-engineering - هندسة اللسان والارتقاء بالإنسان`)
+- **[45]**  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني — * From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality* (`045-inheritance - الميراث في القرآن - قراءة بنيوية`)
+- **[48]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`048-the-jurisprudence-tome1 - فقه اللسان القرآني - هندسة الوحي - المجلد 1`)
+- **[49]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`049-the-jurisprudence-tome2 - فقه اللسان القرآني - هندسة الوحي - المجلد 2`)
+- **[50]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`050-the-jurisprudence-tome3 - فقه اللسان القرآني - هندسة الوحي - المجلد 3`)
+- **[51]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`051-the-jurisprudence-tome4 - فقه اللسان القرآني - هندسة الوحي - المجلد 4`)
+- **[52]** موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني — *Encyclopedia of Succession: The Design of Devotion in the Quranic Language* (`052-encyclopedia-of-succession - موسوعة الاستخلاف - هندسة العبادات`)
+- **[53]** هندسة التصنيف الوجودي في النظام القرآني — *The Balance of the Tongue: Existential Classification Engineering in the Quranic System* (`053-the-balance-of-the-tongue - هندسة التصنيف الوجودي في النظام القرآني`)
+- **[54]**  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) — * The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam* (`054-alaq-al-qalam - سورة العلق والقلم - خوارزمية الوعي`)
+- **[55]**  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني — * The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion* (`055-the-structure-of-guidance - بنية الهداية - من الفوضى إلى الفرقان`)
+- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`056-sultan-of-insight - سلطان البصيرة - بين القرآن المسطور والمنشور`)
+- **[57]**  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة — * How to Understand the Qur’an… So Everything Changes* (`057-how-to-understand-the-quran - كيف تفهم القرآن فيتغير كل شيء`)
+- **[58]** هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع — *THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality* (`058-catalogue-of-consciousness - هندسة اللسان المبين - الكتالوج التشغيلي`)
+- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`060-eid-al-adha - عيد الأضحى - قراءة بنيوية في مقاصد الذبح`)
+- **[61]** القرآن الحيّ: هندسة الذكر وتوليد البصيرة — *The Living Qur’an: The Architecture of Remembrance and the Generation of Insight* (`061-the-living-quran - القرآن الحي - هندسة الذكر وتوليد البصيرة`)
+- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`062-nutrition - رحلة في علم التغذية القرآنية`)
+- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`063-nutrition1 - علم التغذية القرآنية - المجلد 1 - بناء الميزان`)
+- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`064-nutrition2 - علم التغذية القرآنية - المجلد 2 - تشغيل النظام`)
+- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`065-nutrition3 - علم التغذية القرآنية - المجلد 3 - خريطة المستخلف`)
+- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`066-resurrection - هندسة الانبعاث - فقه الموت والإحياء`)
+- **[68]**  الحج: من الشعيرة إلى هندسة الوعي في القرآن — * Al-Hajj: From Ritual to Consciousness Engineering in the Quran * (`068-hajj - الحج - من الشعيرة إلى هندسة الوعي`)
+- **[69]** لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي — * Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning * (`069-divorce - الطلاق في اللسان القرآني`)
+- **[71]** المجلد الثاني - الدين القيم (معمارية الوعي والميزان) — *The Upright and Sustaining Religion: The Architecture of Awareness and Balance* (`071-upright-religion - الدين القيم - معمارية الوعي والميزان - المجلد 2`)
+- **[75]** هندسة الوعي والوجود: السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Existence* (`075-engineering-consciousness-existence - هندسة الوعي والوجود - السماء والأرض في فقه اللسان`)
+- **[76]** كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Umran* (`076-engineering-consciousness-umran - هندسة الوعي والعمران - ثنائية السماء والأرض`)
+- **[77]** هندسة الوجود والردع الكوني: تفكيك البنية الفيزيائية للأشهر الحرم ونظام المثاني — *Engineering Existence and Cosmic Restraint* (`077-engineering-existence-cosmic-restraint - هندسة الوجود والردع الكوني - الأشهر الحرم ونظام المثاني`)
+- **[78]** هندسة الحضور والحوكمة المعرفية — *ENGINEERING PRESENCE AND EPISTEMIC GOVERNANCE* (`078-engineering-presence-epistemic-governance - هندسة الحضور والحوكمة المعرفية`)
+- **[80]** فقه العلم واللسان القرآني: نحو هندسة الوعي المعرفي — *Fiqh al-Ilm wal Lisan al-Qur'ani: Towards the Engineering of Cognitive Consciousness* (`080-fiqh-al-ilm-wal-lisan - فقه العلم واللسان القرآني - هندسة الوعي المعرفي`)
+- **[81]** QCROS V1.2 — الدستور المعياري الموحد لحوكمة إنتاج المعرفة القرآنية — *QCROS — Governance of Qur’anic Knowledge Production* (`081-governance-quranic-knowledge-production - الدستور المعياري لحوكمة إنتاج المعرفة القرآنية QCROS`)
+- **[82]** رحلة إلى معرفة الله — *JOURNEY TO KNOWING GOD* (`082-journey-to-knowing-god - رحلة إلى معرفة الله`)
+- **[83]** القبلة في القرآن الكريم — *QIBLAH IN THE QUR’AN* (`083-qiblah-in-quran - القبلة في القرآن الكريم`)
+- **[85]** الحرام في القرآن الكريم — *The Forbidden in the Qur’an* (`085-forbidden-in-quran - الحرام في القرآن الكريم`)
+- **[102]** سلسلة هندسة النصر — المجلد الأول: QCROS — حوكمة إنتاج المعرفة القرآنية — *The Victory Engineering Series — Volume One: QCROS* (`102-victory-engineering-qcros - سلسلة هندسة النصر - المجلد 1 - حوكمة المعرفة QCROS`)
+- **[104]** النظام المحفوظ — *THE PRESERVED SYSTEM* (`104-preserved-system - النظام المحفوظ`)
+- **[112]** هندسة الوجود والارتقاء: تحرير مصطلحي "الدنيا" و"الآخرة" في البنية القرآنية — *Existence & Ascent Engineering* (`112-existence-ascent-engineering - هندسة الوجود والارتقاء - الدنيا والآخرة`)
+- **[114]** فقه الوجدان في اللسان القرآني — *The Jurisprudence of Human Consciousness in the Qur’anic Language* (`114-Fiqh_al-Wijdan - فقه الوجدان في اللسان القرآني`)
+- **[115]** الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني — *SHIRK: The Engineering of Illusion and the Liberation of Human Awareness* (`115-SHIRK_Engineering_of_Illusion - الشرك - هندسة الوهم وتحرير الوعي الإنساني`)
+- **[117]** الكِتَابُ الشَّاهِد — *The Book as Witness* (`117-THE_BOOK_AS_WITNESS - الكتاب الشاهد`)
+- **[118]** هندسة التدبر: فقه اللسان والختم السيبراني للوحي — *Engineering Reflection: Qur’anic Linguistic Inquiry and the Numerical Measure 19* (`118-Engineering_Reflection_Quranic_Linguistic_19 - هندسة التدبر - فقه اللسان والختم السيبراني 19`)
+- **[119]** فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق — *Understanding Knowledge and the Qurʾanic Language — Part Two: Knowledge Networks, Stewardship, Civilization and Ethics* (`119-fiqh-al-ilm-wal-lisan-part2 - فقه العلم واللسان القرآني - الجزء 2`)
+- **[120]** وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان — *The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification* (`120-the_function_of_the_messenger - وظيفة الرسول في اللسان القرآني`)
+- **[121]** هل يُباع العلم أم يُباع الحق؟ — هندسة الشراء والثمن والكتمان في اللسان القرآني — *Is Knowledge Sold, or Is Truth Sold? — The Qur’anic Language of Exchange, Price, Concealment, and Disclosure* (`121-is-knowledge-sold - هل يباع العلم أم يباع الحق - هندسة الشراء والثمن`)
+- **[122]** القرآن والبيان النبوي والمرويات — مساءلة المرجعية واختبار اللسان — *The Qur'an, the Prophetic Elucidation, and the Narrated Reports* (`122-The-Quran-the-Prophetic-Elucidation-and-the-Narrated-Reports - القرآن والبيان النبوي والمرويات`)
+- **[123]** الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله — *Dhikr in the Qur’anic Language — The Architecture of Presence, Awareness, and Returning to God* (`123-Dhikr_in_the_Quranic - الذكر في اللسان القرآني - هندسة الحضور والوعي`)
+- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic - الاستغفار في اللسان القرآني - الطلب والمغفرة والتوبة`)
+- **[125]** المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة — *The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth* (`125-The-Messiah-and-the-Dajjal - المسيح والدجال - من البيان القرآني إلى الأسطورة`)
+- **[126]** الجن والشياطين في القرآن — الجزء الثاني — *Jinn and Devils in the Qur’an — Volume Two* (`126-Jinn_and_Devils_Quran_Volume_II - الجن والشياطين في القرآن - الجزء 2`)
+- **[127]** المسجد والبيت في اللسان القرآني — *The Mosque and the House in Quranic Language* (`127-The_Mosque_and_the_House_in_Quranic - المسجد والبيت في اللسان القرآني`)
+- **[128]** رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟ — *Lord of the Worlds, and Lord of “Al-ʿIlmīn”?* (`128-Rabb_al_Alamin - رب العالمين ورب العلمين`)
+- **[129]** إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني — *The Dawning of Understanding* (`129-Isfar_AlSubh - إسفار الصبح المعرفي - هندسة الوعي القرآني`)
+- **[130]** الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B) — *Death, the Dead, and Mortality in the Quran — Part II (106-B)* (`130-death-vocabulary-in-quran-part2-106-B - الموت والميتة والأموات والموتى - الجزء 2`)
+- **[131]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث — *Riba in the Qur’an and the Contemporary Banking System — Volume Three* (`131-riba-quran-banking-vol3-96 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 3`)
+- **[132]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع — *Riba in the Qur’an and the Contemporary Banking System — Volume Four* (`132-riba-quran-banking-vol4-96 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 4`)
+- **[133]** المُدَّثِّر في اللسان القرآني — هندسة الإنذار والتطهير والتذكرة — *Al-Muddaththir in the Qur’anic Language* (`133-Al-Muddaththir-in-the-Qurani - المدثر في اللسان القرآني - هندسة الإنذار والتطهير`)
+- **[138]** كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف — *The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship* (`138-dignity_of_women_part_II - كرامة المرأة في القرآن - الجزء 2 - المرأة والرجل`)
+- **[139]** مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين — *Mirrors of the Cave — Volume II: From the Fiqh of Withdrawal to the Architecture of Empowerment* (`139-Mirrors_of_the_Cave_Vol_II - مرايا الكهف 2 - من فقه الاعتزال إلى هندسة التمكين`)
+- **[140]** نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات — *The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations* (`140-The_measure_of_stewardship_in_surah_sad - نبأ الخصم وميزان الاستخلاف في سورة ص - النعجة`)
+- **[141]** مفاتيح التدبّر القرآني: المثاني وهندسة المعنى — *Keys to Quranic Contemplation: Al-Mathani and the Engineering of Meaning* (`141-keys-to-quranic-contemplation - مفاتيح التدبر القرآني - المثاني وهندسة المعنى`)
+- **[142]** تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS) — *Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS)* (`142-Deconstructing_the_quranic_texts_and_islamic_heritage - تفكيك النصوص القرآنية والتراث الإسلامي`)
+- **[143]** رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني — *The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence* (`143-The_Architecture_of_Precision_and_Infallibility_of_Revelation - رحلة البيان والتفصيل في آيات الأحكام - هندسة الإحكام`)
+- **[144]** عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف — *The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān* (`144-Architecture_of_Revelation - عمارة الوحي وهندسة الوعي - الكتاب والقرآن والذكر والفرقان`)
+- **[145]** هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي — *The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation* (`145-Architecture_of_Quranic_Awareness - هندسة الوعي القرآني - الدلالات الوظيفية والتشغيلية`)
+- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion - هندسة الملكوت - كيف يدير الرحمن خلقه`)
+- **[147]** مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل — *Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position* (`147-Muhammad_in_Quran - محمد في القرآن - من العلم التاريخي إلى المقام الوظيفي`)
+- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم`)
+- **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship - النحل - هندسة الوحي الفطري ومسارات الاستخلاف`)
+- **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة`)
+- **[151]** العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة — *The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol* (`151-The_Spider_Fragility_of_Houses_in_Quran - العنكبوت - وهن البيوت وشبكات الوهم`)
+- **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين`)
+- **[153]** من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني — *From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an* (`153-From_Supposition_to_the_Truth_of_Certainty - من الظن إلى حق اليقين - هندسة الإدراك والمعرفة`)
+- **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)
 
 ### 2. هندسة الوعي والإدراك والقلب والنفس والوجدان — Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (72 كتابًا)
-- **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`1-conscious-contemplation`)
-- **[3]** تغيير المفاهيم — *Changing the Concepts* (`3-changing-the-concepts`)
-- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`4-editing-the-quranic-terminology-tome1`)
-- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`5-editing-the-quranic-terminology-tome2`)
-- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`6-editing-the-quranic-terminology-tome3`)
-- **[10]** الحَيَاءُ - سياج الروح وبوصلة الفهم — *Modesty: From the Energy of Modesty to the Key to Knowledge* (`10-modesty`)
-- **[11]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما — *And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`11-malakoot`)
-- **[12]** السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي — *Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission* (`12-prostration-and-glorification-in-the-quran`)
-- **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`14-names-in-the-holy`)
-- **[15]** الدم — *Blood - the code of existence that we neglected* (`15-blood`)
-- **[17]** الروح: من عالم الأمر إلى إشراق الإدراك — *The Spirit: From the Realm of Command to the Illumination of Perception* (`17-the-spirit`)
-- **[19]** من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن — *From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language* (`19-from-the-letter-to-consciousness`)
-- **[20]** ثالوث الوعي القرآني - التسبيح، الحمد، والشكر — *The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness* (`20-the-quranic-consciousness-trinity-project`)
-- **[21]** الكون كتاب حي — الموجودات تتكلم بلسان الله — *THE UNIVERSE IS A LIVING BOOK — ALL BEINGS SPEAK WITH THE VOICE OF GOD* (`21-the-universe`)
-- **[22]** النفس: من الحرف إلى الوعي — *The Self: From Letter to Consciousness* (`22-the-self`)
-- **[24]** الملائكة: البنية الخفية التي تُدير الوجود — *Angels: The Hidden Structure That Governs Existence* (`24-angels`)
-- **[25]** نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف — *Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions* (`25-shattering-the-false-mountains`)
-- **[26]** التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء — *Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission* (`26-tasbeeh`)
-- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`27-prophets`)
-- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`29-human`)
-- **[30]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الأول — *So That He May Be Among the Certain - A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`30-malakoot1`)
-- **[31]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الثاني — *And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`31-malakoot2`)
-- **[33]** الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن — *Jinn and Demons in the Quran: From Myth to Rational Awareness* (`33-jinn`)
-- **[35]**  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  — *The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity* (`35-salat`)
-- **[36]**  الأرض في القرآن  — * The Earth in the Quran * (`36-earth`)
-- **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`37-cave`)
-- **[39]**  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  — * The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam * (`39-shadaows-of-heaving`)
-- **[40]**  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي  — * Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa * (`40-fasting`)
-- **[41]**  كتاب: يوسف فينا - رحلة الوعي من الكيد والفساد إلى التمكين — * YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment * (`41-youssef`)
-- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`42-Breath1`)
-- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`43-Breath2`)
-- **[44]** هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...) — *Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development* (`44-linguistic-engineering`)
-- **[50]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`50-the-jurisprudence-tome3`)
-- **[51]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`51-the-jurisprudence-tome4`)
-- **[52]** موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني — *Encyclopedia of Succession: The Design of Devotion in the Quranic Language* (`52-encyclopedia-of-succession`)
-- **[54]**  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) — * The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam* (`54-alaq-al-qalam`)
-- **[55]**  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني — * The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion* (`55-the-structure-of-guidance`)
-- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`56-sultan-of-insight`)
-- **[57]**  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة — * How to Understand the Qur’an… So Everything Changes* (`57-how-to-understand-the-quran`)
-- **[58]** هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع — *THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality* (`58-catalogue-of-consciousness`)
-- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`59-system-of-truth`)
-- **[61]** القرآن الحيّ: هندسة الذكر وتوليد البصيرة — *The Living Qur’an: The Architecture of Remembrance and the Generation of Insight* (`61-the-living-quran`)
-- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`62-nutrition`)
-- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`63-nutrition1`)
-- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`64-nutrition2`)
-- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`65-nutrition3`)
-- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`66-resurrection`)
-- **[68]**  الحج: من الشعيرة إلى هندسة الوعي في القرآن — * Al-Hajj: From Ritual to Consciousness Engineering in the Quran * (`68-hajj`)
-- **[70]** المجلد الأول - الدين الخالص (معمارية الروح والتوجه) — *Pure Religion: The Architecture of the Spirit and Orientation* (`70-pure-religion`)
-- **[75]** هندسة الوعي والوجود: السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Existence* (`75-engineering-consciousness-existence`)
-- **[76]** كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Umran* (`76-engineering-consciousness-umran`)
-- **[79]** هندسة الوعي القرآني بين الهداية والسلطة: قراءة بنيوية في النموذج المحمدي — *Engineering Qur’anic Consciousness: Between Guidance and Authority* (`79-engineering-quranic-consciousness`)
-- **[80]** فقه العلم واللسان القرآني: نحو هندسة الوعي المعرفي — *Fiqh al-Ilm wal Lisan al-Qur'ani: Towards the Engineering of Cognitive Consciousness* (`80-fiqh-al-ilm-wal-lisan`)
-- **[84]** كرامة المرأة في القرآن — *The Dignity of Women in the Qur’an* (`84-dignity-of-women-in-quran`)
-- **[86]** الموسوعة المعرفية الكبرى: من تيه الظنون إلى بصر الحديد — *The Great Encyclopedia of Knowledge* (`86-great-encyclopedia-of-knowledge`)
-- **[100]** القلب في القرآن — *The Heart in the Qur'an* (`100-heart-in-quran`)
-- **[101]** معمارية الكرامة — *The Architecture of Karamah* (`101-architecture-of-karamah`)
-- **[105]** سورة التكوير: قراءة بنيوية في هندسة الوعي والكون — *Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos* (`105-surah-al-takwir`)
-- **[114]** فقه الوجدان في اللسان القرآني — *The Jurisprudence of Human Consciousness in the Qur’anic Language* (`114-Fiqh_al-Wijdan`)
-- **[115]** الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني — *SHIRK: The Engineering of Illusion and the Liberation of Human Awareness* (`115-SHIRK_Engineering_of_Illusion`)
-- **[116]** الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة — *SHIRK — Companion English Adaptation of the Original Study* (`116-SHIRK_Engineering_of_Illusion`)
-- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic`)
-- **[129]** إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني — *The Dawning of Understanding* (`129-Isfar_AlSubh`)
-- **[137]** لسان التسامي: نحو قراءة باطنية-تكاشفية للنص القرآني والوجود — *The Language of Transcendence — Lisan al-Tasami* (`137-Lisan-al-Tasami`)
-- **[138]** كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف — *The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship* (`138-dignity_of_women_part_II`)
-- **[142]** تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS) — *Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS)* (`142-Deconstructing_the_quranic_texts_and_islamic_heritage`)
-- **[143]** رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني — *The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence* (`143-The_Architecture_of_Precision_and_the Infallibility_of_Revelation`)
-- **[144]** عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف — *The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān* (`144-Architecture_of_Revelation`)
-- **[145]** هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي — *The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation* (`145-Architecture_of_Quranic_Awareness`)
-- **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-he_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS`)
-- **[153]** من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني — *From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an* (`153-From_Supposition_to_the_Truth_of_Certainty`)
-- **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions`)
+- **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
+- **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
+- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
+- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
+- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`006-editing-the-quranic-terminology-tome3 - تحرير المصطلح القرآني - المجلد 3`)
+- **[10]** الحَيَاءُ - سياج الروح وبوصلة الفهم — *Modesty: From the Energy of Modesty to the Key to Knowledge* (`010-modesty - الحياء - سياج الروح وبوصلة الفهم`)
+- **[11]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما — *And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`011-malakoot - وليكون من الموقنين - ملكوت السماوات والأرض`)
+- **[12]** السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي — *Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission* (`012-prostration-and-glorification-in-the-quran - السجود والتسبيح في القرآن`)
+- **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`014-names-in-the-holy - الأسماء الحسنى الوظيفية في القرآن الكريم`)
+- **[15]** الدم — *Blood - the code of existence that we neglected* (`015-blood - الدم`)
+- **[17]** الروح: من عالم الأمر إلى إشراق الإدراك — *The Spirit: From the Realm of Command to the Illumination of Perception* (`017-the-spirit - الروح - من عالم الأمر إلى إشراق الإدراك`)
+- **[19]** من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن — *From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language* (`019-from-the-letter-to-consciousness - من الحرف إلى الوعي`)
+- **[20]** ثالوث الوعي القرآني - التسبيح، الحمد، والشكر — *The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness* (`020-the-quranic-consciousness-trinity-project - ثالوث الوعي القرآني - التسبيح والحمد والشكر`)
+- **[21]** الكون كتاب حي — الموجودات تتكلم بلسان الله — *THE UNIVERSE IS A LIVING BOOK — ALL BEINGS SPEAK WITH THE VOICE OF GOD* (`021-the-universe - الكون كتاب حي`)
+- **[22]** النفس: من الحرف إلى الوعي — *The Self: From Letter to Consciousness* (`022-the-self - النفس - من الحرف إلى الوعي`)
+- **[24]** الملائكة: البنية الخفية التي تُدير الوجود — *Angels: The Hidden Structure That Governs Existence* (`024-angels - الملائكة - البنية الخفية التي تدير الوجود`)
+- **[25]** نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف — *Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions* (`025-shattering-the-false-mountains - نسف الجبال الضالة - رحلة الرضا`)
+- **[26]** التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء — *Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission* (`026-tasbeeh - التسبيح - السباحة في المسار الموجه`)
+- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`027-prophets - الأنبياء - من شخوص التاريخ إلى برامج الاستخلاف`)
+- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`029-human - كتاب الإنسان والاستخلاف`)
+- **[30]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الأول — *So That He May Be Among the Certain - A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`030-malakoot1 - وليكون من الموقنين - المجلد 1`)
+- **[31]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الثاني — *And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`031-malakoot2 - وليكون من الموقنين - المجلد 2`)
+- **[33]** الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن — *Jinn and Demons in the Quran: From Myth to Rational Awareness* (`033-jinn - الجن والشياطين في القرآن`)
+- **[35]**  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  — *The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity* (`035-salat - موسوعة الصلاة - نظام وصل سيادي مستمر`)
+- **[36]**  الأرض في القرآن  — * The Earth in the Quran * (`036-earth - الأرض في القرآن`)
+- **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`037-cave - مرايا الكهف - الهندسة القرآنية لقانون الفتن`)
+- **[39]**  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  — * The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam * (`039-shadaows-of-heaving - ظلال الجنة والنار وجهنم`)
+- **[40]**  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي  — * Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa * (`040-fasting - موسوعة الصيام القرآني`)
+- **[41]**  كتاب: يوسف فينا - رحلة الوعي من الكيد والفساد إلى التمكين — * YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment * (`041-youssef - يوسف فينا - رحلة الوعي والتمكين`)
+- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`042-breath1 - موسوعة التنفس البنيوي - المجلد 1`)
+- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`043-breath2 - موسوعة التنفس البنيوي - المجلد 2`)
+- **[44]** هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...) — *Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development* (`044-linguistic-engineering - هندسة اللسان والارتقاء بالإنسان`)
+- **[50]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`050-the-jurisprudence-tome3 - فقه اللسان القرآني - هندسة الوحي - المجلد 3`)
+- **[51]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`051-the-jurisprudence-tome4 - فقه اللسان القرآني - هندسة الوحي - المجلد 4`)
+- **[52]** موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني — *Encyclopedia of Succession: The Design of Devotion in the Quranic Language* (`052-encyclopedia-of-succession - موسوعة الاستخلاف - هندسة العبادات`)
+- **[54]**  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) — * The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam* (`054-alaq-al-qalam - سورة العلق والقلم - خوارزمية الوعي`)
+- **[55]**  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني — * The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion* (`055-the-structure-of-guidance - بنية الهداية - من الفوضى إلى الفرقان`)
+- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`056-sultan-of-insight - سلطان البصيرة - بين القرآن المسطور والمنشور`)
+- **[57]**  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة — * How to Understand the Qur’an… So Everything Changes* (`057-how-to-understand-the-quran - كيف تفهم القرآن فيتغير كل شيء`)
+- **[58]** هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع — *THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality* (`058-catalogue-of-consciousness - هندسة اللسان المبين - الكتالوج التشغيلي`)
+- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`059-system-of-truth - منظومة الحق - من ليلة التقدير إلى البلاء`)
+- **[61]** القرآن الحيّ: هندسة الذكر وتوليد البصيرة — *The Living Qur’an: The Architecture of Remembrance and the Generation of Insight* (`061-the-living-quran - القرآن الحي - هندسة الذكر وتوليد البصيرة`)
+- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`062-nutrition - رحلة في علم التغذية القرآنية`)
+- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`063-nutrition1 - علم التغذية القرآنية - المجلد 1 - بناء الميزان`)
+- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`064-nutrition2 - علم التغذية القرآنية - المجلد 2 - تشغيل النظام`)
+- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`065-nutrition3 - علم التغذية القرآنية - المجلد 3 - خريطة المستخلف`)
+- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`066-resurrection - هندسة الانبعاث - فقه الموت والإحياء`)
+- **[68]**  الحج: من الشعيرة إلى هندسة الوعي في القرآن — * Al-Hajj: From Ritual to Consciousness Engineering in the Quran * (`068-hajj - الحج - من الشعيرة إلى هندسة الوعي`)
+- **[70]** المجلد الأول - الدين الخالص (معمارية الروح والتوجه) — *Pure Religion: The Architecture of the Spirit and Orientation* (`070-pure-religion - الدين الخالص - معمارية الروح والتوجه - المجلد 1`)
+- **[75]** هندسة الوعي والوجود: السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Existence* (`075-engineering-consciousness-existence - هندسة الوعي والوجود - السماء والأرض في فقه اللسان`)
+- **[76]** كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Umran* (`076-engineering-consciousness-umran - هندسة الوعي والعمران - ثنائية السماء والأرض`)
+- **[79]** هندسة الوعي القرآني بين الهداية والسلطة: قراءة بنيوية في النموذج المحمدي — *Engineering Qur’anic Consciousness: Between Guidance and Authority* (`079-engineering-quranic-consciousness - هندسة الوعي القرآني بين الهداية والسلطة`)
+- **[80]** فقه العلم واللسان القرآني: نحو هندسة الوعي المعرفي — *Fiqh al-Ilm wal Lisan al-Qur'ani: Towards the Engineering of Cognitive Consciousness* (`080-fiqh-al-ilm-wal-lisan - فقه العلم واللسان القرآني - هندسة الوعي المعرفي`)
+- **[84]** كرامة المرأة في القرآن — *The Dignity of Women in the Qur’an* (`084-dignity-of-women-in-quran - كرامة المرأة في القرآن`)
+- **[86]** الموسوعة المعرفية الكبرى: من تيه الظنون إلى بصر الحديد — *The Great Encyclopedia of Knowledge* (`086-great-encyclopedia-of-knowledge - الموسوعة المعرفية الكبرى - من تيه الظنون إلى بصر الحديد`)
+- **[100]** القلب في القرآن — *The Heart in the Qur'an* (`100-heart-in-quran - القلب في القرآن`)
+- **[101]** معمارية الكرامة — *The Architecture of Karamah* (`101-architecture-of-karamah - معمارية الكرامة`)
+- **[105]** سورة التكوير: قراءة بنيوية في هندسة الوعي والكون — *Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos* (`105-surah-al-takwir - سورة التكوير - قراءة بنيوية في هندسة الوعي والكون`)
+- **[114]** فقه الوجدان في اللسان القرآني — *The Jurisprudence of Human Consciousness in the Qur’anic Language* (`114-Fiqh_al-Wijdan - فقه الوجدان في اللسان القرآني`)
+- **[115]** الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني — *SHIRK: The Engineering of Illusion and the Liberation of Human Awareness* (`115-SHIRK_Engineering_of_Illusion - الشرك - هندسة الوهم وتحرير الوعي الإنساني`)
+- **[116]** الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة — *SHIRK — Companion English Adaptation of the Original Study* (`116-SHIRK_Engineering_of_Illusion_simplified - الشرك - كيف أحفظ قلبي لله - الطبعة الميسرة`)
+- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic - الاستغفار في اللسان القرآني - الطلب والمغفرة والتوبة`)
+- **[129]** إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني — *The Dawning of Understanding* (`129-Isfar_AlSubh - إسفار الصبح المعرفي - هندسة الوعي القرآني`)
+- **[137]** لسان التسامي: نحو قراءة باطنية-تكاشفية للنص القرآني والوجود — *The Language of Transcendence — Lisan al-Tasami* (`137-Lisan-al-Tasami - لسان التسامي - نحو قراءة باطنية تكاشفية`)
+- **[138]** كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف — *The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship* (`138-dignity_of_women_part_II - كرامة المرأة في القرآن - الجزء 2 - المرأة والرجل`)
+- **[142]** تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS) — *Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS)* (`142-Deconstructing_the_quranic_texts_and_islamic_heritage - تفكيك النصوص القرآنية والتراث الإسلامي`)
+- **[143]** رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني — *The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence* (`143-The_Architecture_of_Precision_and_Infallibility_of_Revelation - رحلة البيان والتفصيل في آيات الأحكام - هندسة الإحكام`)
+- **[144]** عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف — *The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān* (`144-Architecture_of_Revelation - عمارة الوحي وهندسة الوعي - الكتاب والقرآن والذكر والفرقان`)
+- **[145]** هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي — *The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation* (`145-Architecture_of_Quranic_Awareness - هندسة الوعي القرآني - الدلالات الوظيفية والتشغيلية`)
+- **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين`)
+- **[153]** من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني — *From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an* (`153-From_Supposition_to_the_Truth_of_Certainty - من الظن إلى حق اليقين - هندسة الإدراك والمعرفة`)
+- **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)
 
 ### 3. الأنبياء والرسول ﷺ والوحي والملكوت — Prophets, Messenger Muḥammad ﷺ, Revelation & Divine Dominion (38 كتابًا)
-- **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`1-conscious-contemplation`)
-- **[3]** تغيير المفاهيم — *Changing the Concepts* (`3-changing-the-concepts`)
-- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`4-editing-the-quranic-terminology-tome1`)
-- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`5-editing-the-quranic-terminology-tome2`)
-- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`6-editing-the-quranic-terminology-tome3`)
-- **[7]** التدبر في مرآة الرسوم — *Contemplation in the Mirror of Drawings* (`7-contemplation-in-the-mirror`)
-- **[12]** السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي — *Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission* (`12-prostration-and-glorification-in-the-quran`)
-- **[13]** المسيح ومريم في القرآن: من الرمز الباطني إلى النموذج الإنساني — *Christ and Mary in the Qur'an: From the Esoteric Symbol to the Human Model* (`13-christ-and-mary-in-the-quran`)
-- **[15]** الدم — *Blood - the code of existence that we neglected* (`15-blood`)
-- **[16]** شفرة القرآن — *THE CODE OF THE QUR'AN* (`16-the-code-of-the-quran`)
-- **[24]** الملائكة: البنية الخفية التي تُدير الوجود — *Angels: The Hidden Structure That Governs Existence* (`24-angels`)
-- **[25]** نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف — *Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions* (`25-shattering-the-false-mountains`)
-- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`27-prophets`)
-- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`29-human`)
-- **[33]** الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن — *Jinn and Demons in the Quran: From Myth to Rational Awareness* (`33-jinn`)
-- **[35]**  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  — *The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity* (`35-salat`)
-- **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`37-cave`)
-- **[38]**  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  — * Salawat: From Automatic Ritual to Existential Presence * (`38-salawat`)
-- **[39]**  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  — * The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam * (`39-shadaows-of-heaving`)
-- **[41]**  كتاب: يوسف فينا - رحلة الوعي من الكيد والفساد إلى التمكين — * YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment * (`41-youssef`)
-- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`56-sultan-of-insight`)
-- **[57]**  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة — * How to Understand the Qur’an… So Everything Changes* (`57-how-to-understand-the-quran`)
-- **[58]** هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع — *THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality* (`58-catalogue-of-consciousness`)
-- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`59-system-of-truth`)
-- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`60-eid-al-adha`)
-- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`66-resurrection`)
-- **[68]**  الحج: من الشعيرة إلى هندسة الوعي في القرآن — * Al-Hajj: From Ritual to Consciousness Engineering in the Quran * (`68-hajj`)
-- **[69]** لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي — * Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning * (`69-divorce`)
-- **[79]** هندسة الوعي القرآني بين الهداية والسلطة: قراءة بنيوية في النموذج المحمدي — *Engineering Qur’anic Consciousness: Between Guidance and Authority* (`79-engineering-quranic-consciousness`)
-- **[107]** معمارية الملكوت — *ARCHITECTURE OF THE KINGDOM* (`107-architecture-of-malakoot`)
-- **[109]** هندسة التدبر القرآني — آدم نموذجًا — *Engineering Quranic Contemplation — Adam as a Case Study* (`109-engineering-quranic-contemplation`)
-- **[113]** هندسة المخالفة والإغواء والشجرة في القرآن — *Engineering Transgression, Temptation, and the Tree in the Qur'an* (`113-Engineering_Transgression_Temptation_and_the_Tree`)
-- **[120]** وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان — *The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification* (`120-the_function_of_the_messenger`)
-- **[125]** المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة — *The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth* (`125-The-Messiah-and-the-Dajjal`)
-- **[126]** الجن والشياطين في القرآن — الجزء الثاني — *Jinn and Devils in the Qur’an — Volume Two* (`126-Jinn_and_Devils_Quran_Volume_II`)
-- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion`)
-- **[147]** مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل — *Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position* (`147-Muhammad_in_Quran`)
-- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants`)
+- **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
+- **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
+- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
+- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
+- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`006-editing-the-quranic-terminology-tome3 - تحرير المصطلح القرآني - المجلد 3`)
+- **[7]** التدبر في مرآة الرسوم — *Contemplation in the Mirror of Drawings* (`007-contemplation-in-the-mirror - التدبر في مرآة الرسوم`)
+- **[12]** السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي — *Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission* (`012-prostration-and-glorification-in-the-quran - السجود والتسبيح في القرآن`)
+- **[13]** المسيح ومريم في القرآن: من الرمز الباطني إلى النموذج الإنساني — *Christ and Mary in the Qur'an: From the Esoteric Symbol to the Human Model* (`013-christ-and-mary-in-the-quran - المسيح ومريم في القرآن`)
+- **[15]** الدم — *Blood - the code of existence that we neglected* (`015-blood - الدم`)
+- **[16]** شفرة القرآن — *THE CODE OF THE QUR'AN* (`016-the-code-of-the-quran - شفرة القرآن`)
+- **[24]** الملائكة: البنية الخفية التي تُدير الوجود — *Angels: The Hidden Structure That Governs Existence* (`024-angels - الملائكة - البنية الخفية التي تدير الوجود`)
+- **[25]** نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف — *Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions* (`025-shattering-the-false-mountains - نسف الجبال الضالة - رحلة الرضا`)
+- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`027-prophets - الأنبياء - من شخوص التاريخ إلى برامج الاستخلاف`)
+- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`029-human - كتاب الإنسان والاستخلاف`)
+- **[33]** الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن — *Jinn and Demons in the Quran: From Myth to Rational Awareness* (`033-jinn - الجن والشياطين في القرآن`)
+- **[35]**  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  — *The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity* (`035-salat - موسوعة الصلاة - نظام وصل سيادي مستمر`)
+- **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`037-cave - مرايا الكهف - الهندسة القرآنية لقانون الفتن`)
+- **[38]**  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  — * Salawat: From Automatic Ritual to Existential Presence * (`038-salawat - الصلاة على النبي - من الترديد إلى النصرة`)
+- **[39]**  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  — * The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam * (`039-shadaows-of-heaving - ظلال الجنة والنار وجهنم`)
+- **[41]**  كتاب: يوسف فينا - رحلة الوعي من الكيد والفساد إلى التمكين — * YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment * (`041-youssef - يوسف فينا - رحلة الوعي والتمكين`)
+- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`056-sultan-of-insight - سلطان البصيرة - بين القرآن المسطور والمنشور`)
+- **[57]**  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة — * How to Understand the Qur’an… So Everything Changes* (`057-how-to-understand-the-quran - كيف تفهم القرآن فيتغير كل شيء`)
+- **[58]** هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع — *THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality* (`058-catalogue-of-consciousness - هندسة اللسان المبين - الكتالوج التشغيلي`)
+- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`059-system-of-truth - منظومة الحق - من ليلة التقدير إلى البلاء`)
+- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`060-eid-al-adha - عيد الأضحى - قراءة بنيوية في مقاصد الذبح`)
+- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`066-resurrection - هندسة الانبعاث - فقه الموت والإحياء`)
+- **[68]**  الحج: من الشعيرة إلى هندسة الوعي في القرآن — * Al-Hajj: From Ritual to Consciousness Engineering in the Quran * (`068-hajj - الحج - من الشعيرة إلى هندسة الوعي`)
+- **[69]** لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي — * Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning * (`069-divorce - الطلاق في اللسان القرآني`)
+- **[79]** هندسة الوعي القرآني بين الهداية والسلطة: قراءة بنيوية في النموذج المحمدي — *Engineering Qur’anic Consciousness: Between Guidance and Authority* (`079-engineering-quranic-consciousness - هندسة الوعي القرآني بين الهداية والسلطة`)
+- **[107]** معمارية الملكوت — *ARCHITECTURE OF THE KINGDOM* (`107-architecture-of-malakoot - معمارية الملكوت`)
+- **[109]** هندسة التدبر القرآني — آدم نموذجًا — *Engineering Quranic Contemplation — Adam as a Case Study* (`109-engineering-quranic-contemplation - هندسة التدبر القرآني - آدم نموذجا`)
+- **[113]** هندسة المخالفة والإغواء والشجرة في القرآن — *Engineering Transgression, Temptation, and the Tree in the Qur'an* (`113-Engineering_Transgression_Temptation_and_the_Tree - هندسة المخالفة والإغواء والشجرة في القرآن`)
+- **[120]** وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان — *The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification* (`120-the_function_of_the_messenger - وظيفة الرسول في اللسان القرآني`)
+- **[125]** المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة — *The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth* (`125-The-Messiah-and-the-Dajjal - المسيح والدجال - من البيان القرآني إلى الأسطورة`)
+- **[126]** الجن والشياطين في القرآن — الجزء الثاني — *Jinn and Devils in the Qur’an — Volume Two* (`126-Jinn_and_Devils_Quran_Volume_II - الجن والشياطين في القرآن - الجزء 2`)
+- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion - هندسة الملكوت - كيف يدير الرحمن خلقه`)
+- **[147]** مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل — *Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position* (`147-Muhammad_in_Quran - محمد في القرآن - من العلم التاريخي إلى المقام الوظيفي`)
+- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم`)
 
 ### 4. معجم الكائنات التشغيلية والسنن الكونية والخلق — Operational Creatures, Cosmic Laws & Creation (47 كتابًا)
-- **[3]** تغيير المفاهيم — *Changing the Concepts* (`3-changing-the-concepts`)
-- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`4-editing-the-quranic-terminology-tome1`)
-- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`5-editing-the-quranic-terminology-tome2`)
-- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`6-editing-the-quranic-terminology-tome3`)
-- **[11]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما — *And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`11-malakoot`)
-- **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`14-names-in-the-holy`)
-- **[15]** الدم — *Blood - the code of existence that we neglected* (`15-blood`)
-- **[18]** الأعداد في القرآن: من الكم إلى الكيف، ومن الظاهر إلى الوعي — *Numbers in the Quran: From Quantity to Quality, and from the Apparent to the Conscious* (`18-numbers-as-legislation`)
-- **[19]** من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن — *From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language* (`19-from-the-letter-to-consciousness`)
-- **[20]** ثالوث الوعي القرآني - التسبيح، الحمد، والشكر — *The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness* (`20-the-quranic-consciousness-trinity-project`)
-- **[21]** الكون كتاب حي — الموجودات تتكلم بلسان الله — *THE UNIVERSE IS A LIVING BOOK — ALL BEINGS SPEAK WITH THE VOICE OF GOD* (`21-the-universe`)
-- **[24]** الملائكة: البنية الخفية التي تُدير الوجود — *Angels: The Hidden Structure That Governs Existence* (`24-angels`)
-- **[26]** التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء — *Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission* (`26-tasbeeh`)
-- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`27-prophets`)
-- **[28]** يأجوج ومأجوج - من قانون الدم إلى سنن الفساد — *Gog and Magog - From the Law of Blood to the Patterns of Corruption* (`28-magog`)
-- **[30]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الأول — *So That He May Be Among the Certain - A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`30-malakoot1`)
-- **[31]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الثاني — *And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`31-malakoot2`)
-- **[32]** الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث — *Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility* (`32-faith`)
-- **[33]** الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن — *Jinn and Demons in the Quran: From Myth to Rational Awareness* (`33-jinn`)
-- **[40]**  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي  — * Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa * (`40-fasting`)
-- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`42-Breath1`)
-- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`43-Breath2`)
-- **[46]** إعادة تعريف "أحداث الغيب" بوصفها قوانين بنيوية فاعلة في الوعي والواقع — *Redefining "Ghaib Events" as Functional Structural Laws in Consciousness and Reality* (`46-ghaib`)
-- **[54]**  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) — * The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam* (`54-alaq-al-qalam`)
-- **[55]**  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني — * The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion* (`55-the-structure-of-guidance`)
-- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`56-sultan-of-insight`)
-- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`59-system-of-truth`)
-- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`60-eid-al-adha`)
-- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`62-nutrition`)
-- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`63-nutrition1`)
-- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`64-nutrition2`)
-- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`65-nutrition3`)
-- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`66-resurrection`)
-- **[67]**  البقرة: من الرمز إلى البروتوكول  — * The Cow: From Symbol to Protocol * (`67-the-cow`)
-- **[77]** هندسة الوجود والردع الكوني: تفكيك البنية الفيزيائية للأشهر الحرم ونظام المثاني — *Engineering Existence and Cosmic Restraint* (`77-engineering-existence-cosmic-restraint`)
-- **[98]** الظل في القرآن الكريم — *Shadow in the Qur’an* (`98-shadow-in-quran`)
-- **[105]** سورة التكوير: قراءة بنيوية في هندسة الوعي والكون — *Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos* (`105-surah-al-takwir`)
-- **[108]** معنى الإبل في القرآن — *The Meaning of Ibil in the Qur’an* (`108-meaning-of-ibil-in-quran`)
-- **[110]** هندسة السماوات في القرآن — *The Architecture of the Heavens in the Qur'an* (`110-architecture-of-heavens-in-quran`)
-- **[113]** هندسة المخالفة والإغواء والشجرة في القرآن — *Engineering Transgression, Temptation, and the Tree in the Qur'an* (`113-Engineering_Transgression_Temptation_and_the_Tree`)
-- **[145]** هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي — *The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation* (`145-Architecture_of_Quranic_Awareness`)
-- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion`)
-- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants`)
-- **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship-`)
-- **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS`)
-- **[151]** العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة — *The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol* (`151-THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an`)
-- **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-he_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS`)
+- **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
+- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
+- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
+- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`006-editing-the-quranic-terminology-tome3 - تحرير المصطلح القرآني - المجلد 3`)
+- **[11]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما — *And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`011-malakoot - وليكون من الموقنين - ملكوت السماوات والأرض`)
+- **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`014-names-in-the-holy - الأسماء الحسنى الوظيفية في القرآن الكريم`)
+- **[15]** الدم — *Blood - the code of existence that we neglected* (`015-blood - الدم`)
+- **[18]** الأعداد في القرآن: من الكم إلى الكيف، ومن الظاهر إلى الوعي — *Numbers in the Quran: From Quantity to Quality, and from the Apparent to the Conscious* (`018-numbers-as-legislation - الأعداد في القرآن - من الكم إلى الكيف`)
+- **[19]** من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن — *From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language* (`019-from-the-letter-to-consciousness - من الحرف إلى الوعي`)
+- **[20]** ثالوث الوعي القرآني - التسبيح، الحمد، والشكر — *The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness* (`020-the-quranic-consciousness-trinity-project - ثالوث الوعي القرآني - التسبيح والحمد والشكر`)
+- **[21]** الكون كتاب حي — الموجودات تتكلم بلسان الله — *THE UNIVERSE IS A LIVING BOOK — ALL BEINGS SPEAK WITH THE VOICE OF GOD* (`021-the-universe - الكون كتاب حي`)
+- **[24]** الملائكة: البنية الخفية التي تُدير الوجود — *Angels: The Hidden Structure That Governs Existence* (`024-angels - الملائكة - البنية الخفية التي تدير الوجود`)
+- **[26]** التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء — *Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission* (`026-tasbeeh - التسبيح - السباحة في المسار الموجه`)
+- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`027-prophets - الأنبياء - من شخوص التاريخ إلى برامج الاستخلاف`)
+- **[28]** يأجوج ومأجوج - من قانون الدم إلى سنن الفساد — *Gog and Magog - From the Law of Blood to the Patterns of Corruption* (`028-magog - يأجوج ومأجوج - من قانون الدم إلى سنن الفساد`)
+- **[30]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الأول — *So That He May Be Among the Certain - A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`030-malakoot1 - وليكون من الموقنين - المجلد 1`)
+- **[31]** وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الثاني — *And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them* (`031-malakoot2 - وليكون من الموقنين - المجلد 2`)
+- **[32]** الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث — *Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility* (`032-faith - الإسلام والإيمان - هندسة الأمن الوجودي`)
+- **[33]** الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن — *Jinn and Demons in the Quran: From Myth to Rational Awareness* (`033-jinn - الجن والشياطين في القرآن`)
+- **[40]**  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي  — * Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa * (`040-fasting - موسوعة الصيام القرآني`)
+- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`042-breath1 - موسوعة التنفس البنيوي - المجلد 1`)
+- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`043-breath2 - موسوعة التنفس البنيوي - المجلد 2`)
+- **[46]** إعادة تعريف "أحداث الغيب" بوصفها قوانين بنيوية فاعلة في الوعي والواقع — *Redefining "Ghaib Events" as Functional Structural Laws in Consciousness and Reality* (`046-ghaib - إعادة تعريف أحداث الغيب - قوانين بنيوية`)
+- **[54]**  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) — * The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam* (`054-alaq-al-qalam - سورة العلق والقلم - خوارزمية الوعي`)
+- **[55]**  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني — * The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion* (`055-the-structure-of-guidance - بنية الهداية - من الفوضى إلى الفرقان`)
+- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`056-sultan-of-insight - سلطان البصيرة - بين القرآن المسطور والمنشور`)
+- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`059-system-of-truth - منظومة الحق - من ليلة التقدير إلى البلاء`)
+- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`060-eid-al-adha - عيد الأضحى - قراءة بنيوية في مقاصد الذبح`)
+- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`062-nutrition - رحلة في علم التغذية القرآنية`)
+- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`063-nutrition1 - علم التغذية القرآنية - المجلد 1 - بناء الميزان`)
+- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`064-nutrition2 - علم التغذية القرآنية - المجلد 2 - تشغيل النظام`)
+- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`065-nutrition3 - علم التغذية القرآنية - المجلد 3 - خريطة المستخلف`)
+- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`066-resurrection - هندسة الانبعاث - فقه الموت والإحياء`)
+- **[67]**  البقرة: من الرمز إلى البروتوكول  — * The Cow: From Symbol to Protocol * (`067-the-cow - البقرة - من الرمز إلى البروتوكول`)
+- **[77]** هندسة الوجود والردع الكوني: تفكيك البنية الفيزيائية للأشهر الحرم ونظام المثاني — *Engineering Existence and Cosmic Restraint* (`077-engineering-existence-cosmic-restraint - هندسة الوجود والردع الكوني - الأشهر الحرم ونظام المثاني`)
+- **[98]** الظل في القرآن الكريم — *Shadow in the Qur’an* (`098-shadow-in-quran - الظل في القرآن الكريم`)
+- **[105]** سورة التكوير: قراءة بنيوية في هندسة الوعي والكون — *Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos* (`105-surah-al-takwir - سورة التكوير - قراءة بنيوية في هندسة الوعي والكون`)
+- **[108]** معنى الإبل في القرآن — *The Meaning of Ibil in the Qur’an* (`108-meaning-of-ibil-in-quran - معنى الإبل في القرآن`)
+- **[110]** هندسة السماوات في القرآن — *The Architecture of the Heavens in the Qur'an* (`110-architecture-of-heavens-in-quran - هندسة السماوات في القرآن`)
+- **[113]** هندسة المخالفة والإغواء والشجرة في القرآن — *Engineering Transgression, Temptation, and the Tree in the Qur'an* (`113-Engineering_Transgression_Temptation_and_the_Tree - هندسة المخالفة والإغواء والشجرة في القرآن`)
+- **[145]** هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي — *The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation* (`145-Architecture_of_Quranic_Awareness - هندسة الوعي القرآني - الدلالات الوظيفية والتشغيلية`)
+- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion - هندسة الملكوت - كيف يدير الرحمن خلقه`)
+- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم`)
+- **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship - النحل - هندسة الوحي الفطري ومسارات الاستخلاف`)
+- **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة`)
+- **[151]** العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة — *The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol* (`151-The_Spider_Fragility_of_Houses_in_Quran - العنكبوت - وهن البيوت وشبكات الوهم`)
+- **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين`)
 
 ### 5. العبادات والشعائر والذكر والتسبيح والاستغفار — Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (36 كتابًا)
-- **[3]** تغيير المفاهيم — *Changing the Concepts* (`3-changing-the-concepts`)
-- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`4-editing-the-quranic-terminology-tome1`)
-- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`5-editing-the-quranic-terminology-tome2`)
-- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`6-editing-the-quranic-terminology-tome3`)
-- **[12]** السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي — *Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission* (`12-prostration-and-glorification-in-the-quran`)
-- **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`14-names-in-the-holy`)
-- **[20]** ثالوث الوعي القرآني - التسبيح، الحمد، والشكر — *The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness* (`20-the-quranic-consciousness-trinity-project`)
-- **[26]** التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء — *Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission* (`26-tasbeeh`)
-- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`27-prophets`)
-- **[32]** الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث — *Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility* (`32-faith`)
-- **[35]**  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  — *The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity* (`35-salat`)
-- **[36]**  الأرض في القرآن  — * The Earth in the Quran * (`36-earth`)
-- **[38]**  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  — * Salawat: From Automatic Ritual to Existential Presence * (`38-salawat`)
-- **[40]**  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي  — * Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa * (`40-fasting`)
-- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`43-Breath2`)
-- **[45]**  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني — * From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality* (`45-Inheritance`)
-- **[52]** موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني — *Encyclopedia of Succession: The Design of Devotion in the Quranic Language* (`52-encyclopedia-of-succession`)
-- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`59-system-of-truth`)
-- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`60-eid-al-adha`)
-- **[61]** القرآن الحيّ: هندسة الذكر وتوليد البصيرة — *The Living Qur’an: The Architecture of Remembrance and the Generation of Insight* (`61-the-living-quran`)
-- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`62-nutrition`)
-- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`63-nutrition1`)
-- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`64-nutrition2`)
-- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`65-nutrition3`)
-- **[68]**  الحج: من الشعيرة إلى هندسة الوعي في القرآن — * Al-Hajj: From Ritual to Consciousness Engineering in the Quran * (`68-hajj`)
-- **[91]** هندسة الجزاء في القرآن — المجلد الخامس: هندسة الحجب والعذاب — *The Engineering of Veiling and ʿAdhāb — Volume V* (`91-recompense-engineering-vol5-veiling-punishment`)
-- **[123]** الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله — *Dhikr in the Qur’anic Language — The Architecture of Presence, Awareness, and Returning to God* (`123-Dhikr_in_the_Quranic`)
-- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic`)
-- **[127]** المسجد والبيت في اللسان القرآني — *The Mosque and the House in Quranic Language* (`127-The_Mosque_and_the_House_in_Quranic`)
-- **[135]** تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران — *Qur’anic Reflections on Hajj* (`135-Hajj_Quranic_Reflections`)
-- **[136]** فلسفة الحج والاستخلاف — *Philosophy of Hajj and Stewardship* (`136-Philosophy_of_Hajj_and_Stewardship`)
-- **[144]** عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف — *The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān* (`144-Architecture_of_Revelation`)
-- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion`)
-- **[147]** مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل — *Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position* (`147-Muhammad_in_Quran`)
-- **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS`)
-- **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions`)
+- **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
+- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
+- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
+- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`006-editing-the-quranic-terminology-tome3 - تحرير المصطلح القرآني - المجلد 3`)
+- **[12]** السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي — *Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission* (`012-prostration-and-glorification-in-the-quran - السجود والتسبيح في القرآن`)
+- **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`014-names-in-the-holy - الأسماء الحسنى الوظيفية في القرآن الكريم`)
+- **[20]** ثالوث الوعي القرآني - التسبيح، الحمد، والشكر — *The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness* (`020-the-quranic-consciousness-trinity-project - ثالوث الوعي القرآني - التسبيح والحمد والشكر`)
+- **[26]** التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء — *Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission* (`026-tasbeeh - التسبيح - السباحة في المسار الموجه`)
+- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`027-prophets - الأنبياء - من شخوص التاريخ إلى برامج الاستخلاف`)
+- **[32]** الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث — *Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility* (`032-faith - الإسلام والإيمان - هندسة الأمن الوجودي`)
+- **[35]**  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  — *The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity* (`035-salat - موسوعة الصلاة - نظام وصل سيادي مستمر`)
+- **[36]**  الأرض في القرآن  — * The Earth in the Quran * (`036-earth - الأرض في القرآن`)
+- **[38]**  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  — * Salawat: From Automatic Ritual to Existential Presence * (`038-salawat - الصلاة على النبي - من الترديد إلى النصرة`)
+- **[40]**  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي  — * Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa * (`040-fasting - موسوعة الصيام القرآني`)
+- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`043-breath2 - موسوعة التنفس البنيوي - المجلد 2`)
+- **[45]**  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني — * From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality* (`045-inheritance - الميراث في القرآن - قراءة بنيوية`)
+- **[52]** موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني — *Encyclopedia of Succession: The Design of Devotion in the Quranic Language* (`052-encyclopedia-of-succession - موسوعة الاستخلاف - هندسة العبادات`)
+- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`059-system-of-truth - منظومة الحق - من ليلة التقدير إلى البلاء`)
+- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`060-eid-al-adha - عيد الأضحى - قراءة بنيوية في مقاصد الذبح`)
+- **[61]** القرآن الحيّ: هندسة الذكر وتوليد البصيرة — *The Living Qur’an: The Architecture of Remembrance and the Generation of Insight* (`061-the-living-quran - القرآن الحي - هندسة الذكر وتوليد البصيرة`)
+- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`062-nutrition - رحلة في علم التغذية القرآنية`)
+- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`063-nutrition1 - علم التغذية القرآنية - المجلد 1 - بناء الميزان`)
+- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`064-nutrition2 - علم التغذية القرآنية - المجلد 2 - تشغيل النظام`)
+- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`065-nutrition3 - علم التغذية القرآنية - المجلد 3 - خريطة المستخلف`)
+- **[68]**  الحج: من الشعيرة إلى هندسة الوعي في القرآن — * Al-Hajj: From Ritual to Consciousness Engineering in the Quran * (`068-hajj - الحج - من الشعيرة إلى هندسة الوعي`)
+- **[91]** هندسة الجزاء في القرآن — المجلد الخامس: هندسة الحجب والعذاب — *The Engineering of Veiling and ʿAdhāb — Volume V* (`091-recompense-engineering-vol5-veiling-punishment - هندسة الجزاء في القرآن - المجلد 5 - هندسة الحجب والعذاب`)
+- **[123]** الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله — *Dhikr in the Qur’anic Language — The Architecture of Presence, Awareness, and Returning to God* (`123-Dhikr_in_the_Quranic - الذكر في اللسان القرآني - هندسة الحضور والوعي`)
+- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic - الاستغفار في اللسان القرآني - الطلب والمغفرة والتوبة`)
+- **[127]** المسجد والبيت في اللسان القرآني — *The Mosque and the House in Quranic Language* (`127-The_Mosque_and_the_House_in_Quranic - المسجد والبيت في اللسان القرآني`)
+- **[135]** تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران — *Qur’anic Reflections on Hajj* (`135-Hajj_Quranic_Reflections - تدبرات في آيات الحج - الشعيرة ومقاصدها`)
+- **[136]** فلسفة الحج والاستخلاف — *Philosophy of Hajj and Stewardship* (`136-Philosophy_of_Hajj_and_Stewardship - فلسفة الحج والاستخلاف`)
+- **[144]** عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف — *The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān* (`144-Architecture_of_Revelation - عمارة الوحي وهندسة الوعي - الكتاب والقرآن والذكر والفرقان`)
+- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion - هندسة الملكوت - كيف يدير الرحمن خلقه`)
+- **[147]** مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل — *Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position* (`147-Muhammad_in_Quran - محمد في القرآن - من العلم التاريخي إلى المقام الوظيفي`)
+- **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة`)
+- **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)
 
 ### 6. التشريع والأحكام والأسرة والاقتصاد والربا والميراث — Jurisprudence, Rulings, Family, Economics, Ribā & Inheritance (38 كتابًا)
-- **[15]** الدم — *Blood - the code of existence that we neglected* (`15-blood`)
-- **[25]** نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف — *Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions* (`25-shattering-the-false-mountains`)
-- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`27-prophets`)
-- **[28]** يأجوج ومأجوج - من قانون الدم إلى سنن الفساد — *Gog and Magog - From the Law of Blood to the Patterns of Corruption* (`28-magog`)
-- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`29-human`)
-- **[34]** الزنا في ضوء الميزان الإلهي — *Adultery in the Light of Divine Balance* (`34-adultery`)
-- **[36]**  الأرض في القرآن  — * The Earth in the Quran * (`36-earth`)
-- **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`37-cave`)
-- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`42-Breath1`)
-- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`43-Breath2`)
-- **[45]**  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني — * From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality* (`45-Inheritance`)
-- **[52]** موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني — *Encyclopedia of Succession: The Design of Devotion in the Quranic Language* (`52-encyclopedia-of-succession`)
-- **[55]**  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني — * The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion* (`55-the-structure-of-guidance`)
-- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`62-nutrition`)
-- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`63-nutrition1`)
-- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`64-nutrition2`)
-- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`65-nutrition3`)
-- **[69]** لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي — * Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning * (`69-divorce`)
-- **[72]** المجلد الثالث - دين الحق (معمارية السنن والعمران) — *The Religion of Truth: The Architecture of Divine Laws and Civilization* (`72-religion-of-truth`)
-- **[73]** المنظومة الثلاثية للاستخلاف: من الهدى إلى العمران — *The Qur’anic Stewardship Encyclopedia: From Human Nature to Civilizational Responsibility* (`73-quranic-stewardship-encyclopedia`)
-- **[74]** القراءة البنائية لآيات التعدد والقوامة في سورة النساء — *A Structural Reading of the Verses on Polygamy and Qiwamah in Surah An-Nisa* (`74-structural-reading-polygamy-qiwamah`)
-- **[76]** كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Umran* (`76-engineering-consciousness-umran`)
-- **[84]** كرامة المرأة في القرآن — *The Dignity of Women in the Qur’an* (`84-dignity-of-women-in-quran`)
-- **[95]** الخمر في القرآن: بين التحريم المادي والتغطية الإدراكية — *Wine in the Quran: Between Material Prohibition and Perceptual Covering* (`95-wine-in-quran`)
-- **[96]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الأول — *Riba in the Qur’an and the Contemporary Banking System — Volume I* (`96-riba-quran-banking-vol1`)
-- **[97]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الثاني: البنك التقليدي والبنك الإسلامي كمختبرين — *Riba in the Qur’an and the Contemporary Banking System — Volume II* (`97-riba-quran-banking-vol2`)
-- **[119]** فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق — *Understanding Knowledge and the Qurʾanic Language — Part Two: Knowledge Networks, Stewardship, Civilization and Ethics* (`119-fiqh-al-ilm-wal-lisan-part2`)
-- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic`)
-- **[131]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث — *Riba in the Qur’an and the Contemporary Banking System — Volume Three* (`131-riba-quran-banking-vol3-96`)
-- **[132]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع — *Riba in the Qur’an and the Contemporary Banking System — Volume Four* (`132-riba-quran-banking-vol4-96`)
-- **[135]** تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران — *Qur’anic Reflections on Hajj* (`135-Hajj_Quranic_Reflections`)
-- **[136]** فلسفة الحج والاستخلاف — *Philosophy of Hajj and Stewardship* (`136-Philosophy_of_Hajj_and_Stewardship`)
-- **[138]** كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف — *The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship* (`138-dignity_of_women_part_II`)
-- **[140]** نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات — *The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations* (`140-The_measure_of_stewardship_in_surah_sad`)
-- **[143]** رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني — *The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence* (`143-The_Architecture_of_Precision_and_the Infallibility_of_Revelation`)
-- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion`)
-- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants`)
-- **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship-`)
+- **[15]** الدم — *Blood - the code of existence that we neglected* (`015-blood - الدم`)
+- **[25]** نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف — *Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions* (`025-shattering-the-false-mountains - نسف الجبال الضالة - رحلة الرضا`)
+- **[27]** الأنبياء من شخوص التاريخ إلى برامج الاستخلاف — *From Prophets as Historical Figures to Programs of Human Stewardship* (`027-prophets - الأنبياء - من شخوص التاريخ إلى برامج الاستخلاف`)
+- **[28]** يأجوج ومأجوج - من قانون الدم إلى سنن الفساد — *Gog and Magog - From the Law of Blood to the Patterns of Corruption* (`028-magog - يأجوج ومأجوج - من قانون الدم إلى سنن الفساد`)
+- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`029-human - كتاب الإنسان والاستخلاف`)
+- **[34]** الزنا في ضوء الميزان الإلهي — *Adultery in the Light of Divine Balance* (`034-adultery - الزنا في ضوء الميزان الإلهي`)
+- **[36]**  الأرض في القرآن  — * The Earth in the Quran * (`036-earth - الأرض في القرآن`)
+- **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`037-cave - مرايا الكهف - الهندسة القرآنية لقانون الفتن`)
+- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`042-breath1 - موسوعة التنفس البنيوي - المجلد 1`)
+- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`043-breath2 - موسوعة التنفس البنيوي - المجلد 2`)
+- **[45]**  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني — * From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality* (`045-inheritance - الميراث في القرآن - قراءة بنيوية`)
+- **[52]** موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني — *Encyclopedia of Succession: The Design of Devotion in the Quranic Language* (`052-encyclopedia-of-succession - موسوعة الاستخلاف - هندسة العبادات`)
+- **[55]**  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني — * The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion* (`055-the-structure-of-guidance - بنية الهداية - من الفوضى إلى الفرقان`)
+- **[62]** رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  — *A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System* (`062-nutrition - رحلة في علم التغذية القرآنية`)
+- **[63]**  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان — * A Journey into Quranic Nutrition - Volume I: Building the Balance* (`063-nutrition1 - علم التغذية القرآنية - المجلد 1 - بناء الميزان`)
+- **[64]**  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام — * A Journey into Quranic Nutrition-  Volume II: Operating the System * (`064-nutrition2 - علم التغذية القرآنية - المجلد 2 - تشغيل النظام`)
+- **[65]**  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف — * A Journey into Quranic Nutrition -Volume III: The Successor's Map* (`065-nutrition3 - علم التغذية القرآنية - المجلد 3 - خريطة المستخلف`)
+- **[69]** لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي — * Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning * (`069-divorce - الطلاق في اللسان القرآني`)
+- **[72]** المجلد الثالث - دين الحق (معمارية السنن والعمران) — *The Religion of Truth: The Architecture of Divine Laws and Civilization* (`072-religion-of-truth - دين الحق - معمارية السنن والعمران - المجلد 3`)
+- **[73]** المنظومة الثلاثية للاستخلاف: من الهدى إلى العمران — *The Qur’anic Stewardship Encyclopedia: From Human Nature to Civilizational Responsibility* (`073-quranic-stewardship-encyclopedia - المنظومة الثلاثية للاستخلاف - من الهدى إلى العمران`)
+- **[74]** القراءة البنائية لآيات التعدد والقوامة في سورة النساء — *A Structural Reading of the Verses on Polygamy and Qiwamah in Surah An-Nisa* (`074-structural-reading-polygamy-qiwamah - القراءة البنائية لآيات التعدد والقوامة في سورة النساء`)
+- **[76]** كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني — *Engineering Consciousness and Umran* (`076-engineering-consciousness-umran - هندسة الوعي والعمران - ثنائية السماء والأرض`)
+- **[84]** كرامة المرأة في القرآن — *The Dignity of Women in the Qur’an* (`084-dignity-of-women-in-quran - كرامة المرأة في القرآن`)
+- **[95]** الخمر في القرآن: بين التحريم المادي والتغطية الإدراكية — *Wine in the Quran: Between Material Prohibition and Perceptual Covering* (`095-wine-in-quran - الخمر في القرآن - بين التحريم المادي والتغطية الإدراكية`)
+- **[96]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الأول — *Riba in the Qur’an and the Contemporary Banking System — Volume I* (`096-riba-quran-banking-vol1 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 1`)
+- **[97]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الثاني: البنك التقليدي والبنك الإسلامي كمختبرين — *Riba in the Qur’an and the Contemporary Banking System — Volume II* (`097-riba-quran-banking-vol2 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 2`)
+- **[119]** فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق — *Understanding Knowledge and the Qurʾanic Language — Part Two: Knowledge Networks, Stewardship, Civilization and Ethics* (`119-fiqh-al-ilm-wal-lisan-part2 - فقه العلم واللسان القرآني - الجزء 2`)
+- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic - الاستغفار في اللسان القرآني - الطلب والمغفرة والتوبة`)
+- **[131]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث — *Riba in the Qur’an and the Contemporary Banking System — Volume Three* (`131-riba-quran-banking-vol3-96 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 3`)
+- **[132]** الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع — *Riba in the Qur’an and the Contemporary Banking System — Volume Four* (`132-riba-quran-banking-vol4-96 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 4`)
+- **[135]** تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران — *Qur’anic Reflections on Hajj* (`135-Hajj_Quranic_Reflections - تدبرات في آيات الحج - الشعيرة ومقاصدها`)
+- **[136]** فلسفة الحج والاستخلاف — *Philosophy of Hajj and Stewardship* (`136-Philosophy_of_Hajj_and_Stewardship - فلسفة الحج والاستخلاف`)
+- **[138]** كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف — *The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship* (`138-dignity_of_women_part_II - كرامة المرأة في القرآن - الجزء 2 - المرأة والرجل`)
+- **[140]** نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات — *The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations* (`140-The_measure_of_stewardship_in_surah_sad - نبأ الخصم وميزان الاستخلاف في سورة ص - النعجة`)
+- **[143]** رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني — *The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence* (`143-The_Architecture_of_Precision_and_Infallibility_of_Revelation - رحلة البيان والتفصيل في آيات الأحكام - هندسة الإحكام`)
+- **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion - هندسة الملكوت - كيف يدير الرحمن خلقه`)
+- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم`)
+- **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship - النحل - هندسة الوحي الفطري ومسارات الاستخلاف`)
 
 ### 7. هندسة الجزاء والموت والانبعاث والآخرة والسنن التاريخية — Recompense Engineering, Death, Resurrection, Hereafter & Historical Sunan (40 كتابًا)
-- **[3]** تغيير المفاهيم — *Changing the Concepts* (`3-changing-the-concepts`)
-- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`4-editing-the-quranic-terminology-tome1`)
-- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`5-editing-the-quranic-terminology-tome2`)
-- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`6-editing-the-quranic-terminology-tome3`)
-- **[16]** شفرة القرآن — *THE CODE OF THE QUR'AN* (`16-the-code-of-the-quran`)
-- **[22]** النفس: من الحرف إلى الوعي — *The Self: From Letter to Consciousness* (`22-the-self`)
-- **[24]** الملائكة: البنية الخفية التي تُدير الوجود — *Angels: The Hidden Structure That Governs Existence* (`24-angels`)
-- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`29-human`)
-- **[32]** الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث — *Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility* (`32-faith`)
-- **[36]**  الأرض في القرآن  — * The Earth in the Quran * (`36-earth`)
-- **[38]**  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  — * Salawat: From Automatic Ritual to Existential Presence * (`38-salawat`)
-- **[39]**  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  — * The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam * (`39-shadaows-of-heaving`)
-- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`42-Breath1`)
-- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`43-Breath2`)
-- **[44]** هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...) — *Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development* (`44-linguistic-engineering`)
-- **[45]**  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني — * From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality* (`45-Inheritance`)
-- **[47]** هندسة الابتلاء: دليل المُشغّل للإنسان القرآني — *Engineering of Trials: The System Operator's Guide for the Quranic Human* (`47-engineering-of-trials`)
-- **[50]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`50-the-jurisprudence-tome3`)
-- **[51]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`51-the-jurisprudence-tome4`)
-- **[58]** هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع — *THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality* (`58-catalogue-of-consciousness`)
-- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`59-system-of-truth`)
-- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`66-resurrection`)
-- **[87]** موسوعة هندسة الجزاء في القرآن — المجلد الأول: معجم الجزاء — *Quranic Penalty Engineering — The Lexical Control Layer (Volume I)* (`87-recompense-engineering-vol1-lexicon`)
-- **[88]** موسوعة هندسة الجزاء في القرآن — المجلد الثاني: هندسة الابتلاء — *The Engineering of Affliction: The Operator's Manual for the Quranic Human* (`88-recompense-engineering-vol2-affliction`)
-- **[89]** موسوعة هندسة الجزاء في القرآن — المجلد الثالث: هندسة الأثر والسنن — *The Engineering of Recompense in the Quran — Volume III: Impact and Divine Laws (Sunan)* (`89-recompense-engineering-vol3-impact-sunan`)
-- **[90]** موسوعة هندسة الجزاء في القرآن — المجلد الرابع: ميزان الجزاء — *The Engineering of Recompense in the Qur’an — Volume IV: The Measure of Recompense* (`90-recompense-engineering-vol4-measure`)
-- **[91]** هندسة الجزاء في القرآن — المجلد الخامس: هندسة الحجب والعذاب — *The Engineering of Veiling and ʿAdhāb — Volume V* (`91-recompense-engineering-vol5-veiling-punishment`)
-- **[92]** موسوعة هندسة الجزاء في القرآن — المجلد السادس: الجنة والنار بين الحضور والمآل — *The Architecture of Recompense in the Qur’an — Volume VI: Paradise and Fire* (`92-recompense-engineering-vol6-paradise-fire`)
-- **[93]** موسوعة هندسة الجزاء في القرآن — المجلد السابع: الرجوع والتوبة واستعادة الميزان — *The Engineering of Recompense in the Qur’an — Volume VII: Return, Repentance, and the Restoration of Balance* (`93-recompense-engineering-vol7-return-repentance`)
-- **[94]** موسوعة هندسة الجزاء في القرآن — المجلد الثامن: هندسة العلاقات في منظومة الجزاء — *The Engineering of Recompense in the Qur’an — Volume VIII: The Engineering of Relations* (`94-recompense-engineering-vol8-relations`)
-- **[99]** دورة الوعي والعذاب الأدنى — *The Cycle of Awareness and the Lesser Punishment* (`99-cycle-awareness-lesser-punishment`)
-- **[102]** سلسلة هندسة النصر — المجلد الأول: QCROS — حوكمة إنتاج المعرفة القرآنية — *The Victory Engineering Series — Volume One: QCROS* (`102-victory-engineering-qcros`)
-- **[103]** سلسلة هندسة النصر — المجلد الثاني: هندسة النصرة — *The Victory Engineering Series — Volume Two: Nusrah Engineering* (`103-nusrah-engineering`)
-- **[106]** الموت والميتة والأموات والموتى في القرآن — *DEATH AND THE QUR’ANIC VOCABULARY OF THE DEAD* (`106-death-vocabulary-in-quran`)
-- **[111]** هندسة المكر وسنن الإبادة الذاتية في النظام القرآني — *Engineering of Deception and Self-Eradication Sunnah in the Quranic System* (`111-engineering-deception-self-eradication`)
-- **[112]** هندسة الوجود والارتقاء: تحرير مصطلحي "الدنيا" و"الآخرة" في البنية القرآنية — *Existence & Ascent Engineering* (`112-existence-ascent-engineering`)
-- **[116]** الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة — *SHIRK — Companion English Adaptation of the Original Study* (`116-SHIRK_Engineering_of_Illusion`)
-- **[120]** وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان — *The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification* (`120-the_function_of_the_messenger`)
-- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic`)
-- **[130]** الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B) — *Death, the Dead, and Mortality in the Quran — Part II (106-B)* (`130-death-vocabulary-in-quran-part2-106-B`)
+- **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
+- **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
+- **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
+- **[6]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3* (`006-editing-the-quranic-terminology-tome3 - تحرير المصطلح القرآني - المجلد 3`)
+- **[16]** شفرة القرآن — *THE CODE OF THE QUR'AN* (`016-the-code-of-the-quran - شفرة القرآن`)
+- **[22]** النفس: من الحرف إلى الوعي — *The Self: From Letter to Consciousness* (`022-the-self - النفس - من الحرف إلى الوعي`)
+- **[24]** الملائكة: البنية الخفية التي تُدير الوجود — *Angels: The Hidden Structure That Governs Existence* (`024-angels - الملائكة - البنية الخفية التي تدير الوجود`)
+- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`029-human - كتاب الإنسان والاستخلاف`)
+- **[32]** الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث — *Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility* (`032-faith - الإسلام والإيمان - هندسة الأمن الوجودي`)
+- **[36]**  الأرض في القرآن  — * The Earth in the Quran * (`036-earth - الأرض في القرآن`)
+- **[38]**  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  — * Salawat: From Automatic Ritual to Existential Presence * (`038-salawat - الصلاة على النبي - من الترديد إلى النصرة`)
+- **[39]**  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  — * The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam * (`039-shadaows-of-heaving - ظلال الجنة والنار وجهنم`)
+- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`042-breath1 - موسوعة التنفس البنيوي - المجلد 1`)
+- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`043-breath2 - موسوعة التنفس البنيوي - المجلد 2`)
+- **[44]** هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...) — *Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development* (`044-linguistic-engineering - هندسة اللسان والارتقاء بالإنسان`)
+- **[45]**  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني — * From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality* (`045-inheritance - الميراث في القرآن - قراءة بنيوية`)
+- **[47]** هندسة الابتلاء: دليل المُشغّل للإنسان القرآني — *Engineering of Trials: The System Operator's Guide for the Quranic Human* (`047-engineering-of-trials - هندسة الابتلاء - دليل المشغل للإنسان القرآني`)
+- **[50]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`050-the-jurisprudence-tome3 - فقه اللسان القرآني - هندسة الوحي - المجلد 3`)
+- **[51]** فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي — *Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation* (`051-the-jurisprudence-tome4 - فقه اللسان القرآني - هندسة الوحي - المجلد 4`)
+- **[58]** هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع — *THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality* (`058-catalogue-of-consciousness - هندسة اللسان المبين - الكتالوج التشغيلي`)
+- **[59]** منظومة الحق: من ليلة التقدير إلى هندسة البلاء  — *System Of Truth: From Appreciation Night to Disaster Engineering* (`059-system-of-truth - منظومة الحق - من ليلة التقدير إلى البلاء`)
+- **[66]**  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية — * ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System* (`066-resurrection - هندسة الانبعاث - فقه الموت والإحياء`)
+- **[87]** موسوعة هندسة الجزاء في القرآن — المجلد الأول: معجم الجزاء — *Quranic Penalty Engineering — The Lexical Control Layer (Volume I)* (`087-recompense-engineering-vol1-lexicon - هندسة الجزاء في القرآن - المجلد 1 - معجم الجزاء`)
+- **[88]** موسوعة هندسة الجزاء في القرآن — المجلد الثاني: هندسة الابتلاء — *The Engineering of Affliction: The Operator's Manual for the Quranic Human* (`088-recompense-engineering-vol2-affliction - هندسة الجزاء في القرآن - المجلد 2 - هندسة الابتلاء`)
+- **[89]** موسوعة هندسة الجزاء في القرآن — المجلد الثالث: هندسة الأثر والسنن — *The Engineering of Recompense in the Quran — Volume III: Impact and Divine Laws (Sunan)* (`089-recompense-engineering-vol3-impact-sunan - هندسة الجزاء في القرآن - المجلد 3 - هندسة الأثر والسنن`)
+- **[90]** موسوعة هندسة الجزاء في القرآن — المجلد الرابع: ميزان الجزاء — *The Engineering of Recompense in the Qur’an — Volume IV: The Measure of Recompense* (`090-recompense-engineering-vol4-measure - هندسة الجزاء في القرآن - المجلد 4 - ميزان الجزاء`)
+- **[91]** هندسة الجزاء في القرآن — المجلد الخامس: هندسة الحجب والعذاب — *The Engineering of Veiling and ʿAdhāb — Volume V* (`091-recompense-engineering-vol5-veiling-punishment - هندسة الجزاء في القرآن - المجلد 5 - هندسة الحجب والعذاب`)
+- **[92]** موسوعة هندسة الجزاء في القرآن — المجلد السادس: الجنة والنار بين الحضور والمآل — *The Architecture of Recompense in the Qur’an — Volume VI: Paradise and Fire* (`092-recompense-engineering-vol6-paradise-fire - هندسة الجزاء في القرآن - المجلد 6 - الجنة والنار`)
+- **[93]** موسوعة هندسة الجزاء في القرآن — المجلد السابع: الرجوع والتوبة واستعادة الميزان — *The Engineering of Recompense in the Qur’an — Volume VII: Return, Repentance, and the Restoration of Balance* (`093-recompense-engineering-vol7-return-repentance - هندسة الجزاء في القرآن - المجلد 7 - الرجوع والتوبة`)
+- **[94]** موسوعة هندسة الجزاء في القرآن — المجلد الثامن: هندسة العلاقات في منظومة الجزاء — *The Engineering of Recompense in the Qur’an — Volume VIII: The Engineering of Relations* (`094-recompense-engineering-vol8-relations - هندسة الجزاء في القرآن - المجلد 8 - هندسة العلاقات`)
+- **[99]** دورة الوعي والعذاب الأدنى — *The Cycle of Awareness and the Lesser Punishment* (`099-cycle-awareness-lesser-punishment - دورة الوعي والعذاب الأدنى`)
+- **[102]** سلسلة هندسة النصر — المجلد الأول: QCROS — حوكمة إنتاج المعرفة القرآنية — *The Victory Engineering Series — Volume One: QCROS* (`102-victory-engineering-qcros - سلسلة هندسة النصر - المجلد 1 - حوكمة المعرفة QCROS`)
+- **[103]** سلسلة هندسة النصر — المجلد الثاني: هندسة النصرة — *The Victory Engineering Series — Volume Two: Nusrah Engineering* (`103-nusrah-engineering - سلسلة هندسة النصر - المجلد 2 - هندسة النصرة`)
+- **[106]** الموت والميتة والأموات والموتى في القرآن — *DEATH AND THE QUR’ANIC VOCABULARY OF THE DEAD* (`106-death-vocabulary-in-quran - الموت والميتة والأموات والموتى في القرآن`)
+- **[111]** هندسة المكر وسنن الإبادة الذاتية في النظام القرآني — *Engineering of Deception and Self-Eradication Sunnah in the Quranic System* (`111-engineering-deception-self-eradication - هندسة المكر وسنن الإبادة الذاتية`)
+- **[112]** هندسة الوجود والارتقاء: تحرير مصطلحي "الدنيا" و"الآخرة" في البنية القرآنية — *Existence & Ascent Engineering* (`112-existence-ascent-engineering - هندسة الوجود والارتقاء - الدنيا والآخرة`)
+- **[116]** الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة — *SHIRK — Companion English Adaptation of the Original Study* (`116-SHIRK_Engineering_of_Illusion_simplified - الشرك - كيف أحفظ قلبي لله - الطبعة الميسرة`)
+- **[120]** وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان — *The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification* (`120-the_function_of_the_messenger - وظيفة الرسول في اللسان القرآني`)
+- **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic - الاستغفار في اللسان القرآني - الطلب والمغفرة والتوبة`)
+- **[130]** الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B) — *Death, the Dead, and Mortality in the Quran — Part II (106-B)* (`130-death-vocabulary-in-quran-part2-106-B - الموت والميتة والأموات والموتى - الجزء 2`)
 
 ### 8. تدبر السور القرآنية والأسماء الحسنى — Contemplation of Qur'anic Sūrahs & Divine Names (22 كتابًا)
-- **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`14-names-in-the-holy`)
-- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`29-human`)
-- **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`37-cave`)
-- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`42-Breath1`)
-- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`43-Breath2`)
-- **[54]**  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) — * The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam* (`54-alaq-al-qalam`)
-- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`56-sultan-of-insight`)
-- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`60-eid-al-adha`)
-- **[105]** سورة التكوير: قراءة بنيوية في هندسة الوعي والكون — *Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos* (`105-surah-al-takwir`)
-- **[125]** المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة — *The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth* (`125-The-Messiah-and-the-Dajjal`)
-- **[128]** رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟ — *Lord of the Worlds, and Lord of “Al-ʿIlmīn”?* (`128-Rabb-al-Alamin`)
-- **[134]** الأسماء الحسنى في اللسان القرآني — الجزء الثاني — *The Beautiful Names in Qur’anic Discourse — Part II* (`134-The-Beautiful-Names-in-Quranic-Part-II`)
-- **[139]** مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين — *Mirrors of the Cave — Volume II: From the Fiqh of Withdrawal to the Architecture of Empowerment* (`139-Mirrors_of_the_Cave_Vol_II`)
-- **[140]** نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات — *The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations* (`140-The_measure_of_stewardship_in_surah_sad`)
-- **[142]** تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS) — *Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS)* (`142-Deconstructing_the_quranic_texts_and_islamic_heritage`)
-- **[144]** عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف — *The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān* (`144-Architecture_of_Revelation`)
-- **[145]** هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي — *The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation* (`145-Architecture_of_Quranic_Awareness`)
-- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants`)
-- **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship-`)
-- **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS`)
-- **[151]** العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة — *The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol* (`151-THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an`)
-- **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-he_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS`)
+- **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`014-names-in-the-holy - الأسماء الحسنى الوظيفية في القرآن الكريم`)
+- **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`029-human - كتاب الإنسان والاستخلاف`)
+- **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`037-cave - مرايا الكهف - الهندسة القرآنية لقانون الفتن`)
+- **[42]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`042-breath1 - موسوعة التنفس البنيوي - المجلد 1`)
+- **[43]** موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة — *The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics* (`043-breath2 - موسوعة التنفس البنيوي - المجلد 2`)
+- **[54]**  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) — * The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam* (`054-alaq-al-qalam - سورة العلق والقلم - خوارزمية الوعي`)
+- **[56]** سلطان البصيرة - بين القرآن المسطور والمنشور — *Sultan of Insight: Between the Written Qur'an and the Manifest Universe* (`056-sultan-of-insight - سلطان البصيرة - بين القرآن المسطور والمنشور`)
+- **[60]** عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية — *EID AL-ADHAM: The Structural Theology of Sacrifice* (`060-eid-al-adha - عيد الأضحى - قراءة بنيوية في مقاصد الذبح`)
+- **[105]** سورة التكوير: قراءة بنيوية في هندسة الوعي والكون — *Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos* (`105-surah-al-takwir - سورة التكوير - قراءة بنيوية في هندسة الوعي والكون`)
+- **[125]** المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة — *The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth* (`125-The-Messiah-and-the-Dajjal - المسيح والدجال - من البيان القرآني إلى الأسطورة`)
+- **[128]** رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟ — *Lord of the Worlds, and Lord of “Al-ʿIlmīn”?* (`128-Rabb_al_Alamin - رب العالمين ورب العلمين`)
+- **[134]** الأسماء الحسنى في اللسان القرآني — الجزء الثاني — *The Beautiful Names in Qur’anic Discourse — Part II* (`134-The-Beautiful-Names-in-Quranic-Part-II - الأسماء الحسنى في اللسان القرآني - الجزء 2`)
+- **[139]** مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين — *Mirrors of the Cave — Volume II: From the Fiqh of Withdrawal to the Architecture of Empowerment* (`139-Mirrors_of_the_Cave_Vol_II - مرايا الكهف 2 - من فقه الاعتزال إلى هندسة التمكين`)
+- **[140]** نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات — *The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations* (`140-The_measure_of_stewardship_in_surah_sad - نبأ الخصم وميزان الاستخلاف في سورة ص - النعجة`)
+- **[142]** تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS) — *Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS)* (`142-Deconstructing_the_quranic_texts_and_islamic_heritage - تفكيك النصوص القرآنية والتراث الإسلامي`)
+- **[144]** عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف — *The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān* (`144-Architecture_of_Revelation - عمارة الوحي وهندسة الوعي - الكتاب والقرآن والذكر والفرقان`)
+- **[145]** هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي — *The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation* (`145-Architecture_of_Quranic_Awareness - هندسة الوعي القرآني - الدلالات الوظيفية والتشغيلية`)
+- **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم`)
+- **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship - النحل - هندسة الوحي الفطري ومسارات الاستخلاف`)
+- **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة`)
+- **[151]** العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة — *The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol* (`151-The_Spider_Fragility_of_Houses_in_Quran - العنكبوت - وهن البيوت وشبكات الوهم`)
+- **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين`)
 
 ## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–154)
 
 | الرقم | العنوان العربي | English Title | مجلد / بادئة Google Drive |
 |---:|---|---|---|
-| 1 | نحو تدبر واعٍ | Towards Conscious Contemplation | `1-conscious-contemplation-ar/en` |
-| 2 | أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان | Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue | `2-anwar-al-bayan-ar/en` |
-| 3 | تغيير المفاهيم | Changing the Concepts | `3-changing-the-concepts-ar/en` |
-| 4 | تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1 | `4-editing-the-quranic-terminology-tome1-ar/en` |
-| 5 | تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2 | `5-editing-the-quranic-terminology-tome2-ar/en` |
-| 6 | تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3 | `6-editing-the-quranic-terminology-tome3-ar/en` |
-| 7 | التدبر في مرآة الرسوم | Contemplation in the Mirror of Drawings | `7-contemplation-in-the-mirror-ar/en` |
-| 8 | رقمنة المخطوطات القرآنية | Digitization of Quranic Manuscripts | `8-digitizing-ar/en` |
-| 9 | فقه اللسان القرآني | The Jurisprudence of the Quranic Tongue | `9-the-jurisprudence-ar/en` |
-| 10 | الحَيَاءُ - سياج الروح وبوصلة الفهم | Modesty: From the Energy of Modesty to the Key to Knowledge | `10-modesty-ar/en` |
-| 11 | وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما | And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them | `11-malakoot-ar/en` |
-| 12 | السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي | Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission | `12-prostration-and-glorification-in-the-quran-ar/en` |
-| 13 | المسيح ومريم في القرآن: من الرمز الباطني إلى النموذج الإنساني | Christ and Mary in the Qur'an: From the Esoteric Symbol to the Human Model | `13-christ-and-mary-in-the-quran-ar/en` |
-| 14 | الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي | The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management | `14-names-in-the-holy-ar/en` |
-| 15 | الدم | Blood - the code of existence that we neglected | `15-blood-ar/en` |
-| 16 | شفرة القرآن | THE CODE OF THE QUR'AN | `16-the-code-of-the-quran-ar/en` |
-| 17 | الروح: من عالم الأمر إلى إشراق الإدراك | The Spirit: From the Realm of Command to the Illumination of Perception | `17-the-spirit-ar/en` |
-| 18 | الأعداد في القرآن: من الكم إلى الكيف، ومن الظاهر إلى الوعي | Numbers in the Quran: From Quantity to Quality, and from the Apparent to the Conscious | `18-numbers-as-legislation-ar/en` |
-| 19 | من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن | From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language | `19-from-the-letter-to-consciousness-ar/en` |
-| 20 | ثالوث الوعي القرآني - التسبيح، الحمد، والشكر | The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness | `20-the-quranic-consciousness-trinity-project-ar/en` |
-| 21 | الكون كتاب حي — الموجودات تتكلم بلسان الله | THE UNIVERSE IS A LIVING BOOK — ALL BEINGS SPEAK WITH THE VOICE OF GOD | `21-the-universe-ar/en` |
-| 22 | النفس: من الحرف إلى الوعي | The Self: From Letter to Consciousness | `22-the-self-ar/en` |
-| 23 | السبع المثاني في ضوء البنية اللغوية والبنية العددية: نحو وحدة الهندسة والمعنى | The Seven Mathani in Light of Linguistic and Numerical Structure: Towards a Unity of Geometry and Meaning | `23-the-seven-mathani-ar/en` |
-| 24 | الملائكة: البنية الخفية التي تُدير الوجود | Angels: The Hidden Structure That Governs Existence | `24-angels-ar/en` |
-| 25 | نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف | Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions | `25-shattering-the-false-mountains-ar/en` |
-| 26 | التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء | Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission | `26-tasbeeh-ar/en` |
-| 27 | الأنبياء من شخوص التاريخ إلى برامج الاستخلاف | From Prophets as Historical Figures to Programs of Human Stewardship | `27-prophets-ar/en` |
-| 28 | يأجوج ومأجوج - من قانون الدم إلى سنن الفساد | Gog and Magog - From the Law of Blood to the Patterns of Corruption | `28-magog-ar/en` |
-| 29 | كتاب الإنسان والاستخلاف | The Book of Human and Stewardship | `29-human-ar/en` |
-| 30 | وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الأول | So That He May Be Among the Certain - A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them | `30-malakoot1-ar/en` |
-| 31 | وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الثاني | And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them | `31-malakoot2-ar/en` |
-| 32 | الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث | Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility | `32-faith-ar/en` |
-| 33 | الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن | Jinn and Demons in the Quran: From Myth to Rational Awareness | `33-jinn-ar/en` |
-| 34 | الزنا في ضوء الميزان الإلهي | Adultery in the Light of Divine Balance | `34-adultery-ar/en` |
-| 35 |  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  | The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity | `35-salat-ar/en` |
-| 36 |  الأرض في القرآن  |  The Earth in the Quran  | `36-earth-ar/en` |
-| 37 |  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  | Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word  | `37-cave-ar/en` |
-| 38 |  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  |  Salawat: From Automatic Ritual to Existential Presence  | `38-salawat-ar/en` |
-| 39 |  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  |  The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam  | `39-shadaows-of-heaving-ar/en` |
-| 40 |  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي  |  Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa  | `40-fasting-ar/en` |
-| 41 |  كتاب: يوسف فينا - رحلة الوعي من الكيد والفساد إلى التمكين |  YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment  | `41-youssef-ar/en` |
-| 42 | موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة | The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics | `42-Breath1-ar/en` |
-| 43 | موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة | The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics | `43-Breath2-ar/en` |
-| 44 | هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...) | Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development | `44-linguistic-engineering-ar/en` |
-| 45 |  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني |  From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality | `45-Inheritance-ar/en` |
-| 46 | إعادة تعريف "أحداث الغيب" بوصفها قوانين بنيوية فاعلة في الوعي والواقع | Redefining "Ghaib Events" as Functional Structural Laws in Consciousness and Reality | `46-ghaib-ar/en` |
-| 47 | هندسة الابتلاء: دليل المُشغّل للإنسان القرآني | Engineering of Trials: The System Operator's Guide for the Quranic Human | `47-engineering-of-trials-ar/en` |
-| 48 | فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي | Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation | `48-the-jurisprudence-tome1-ar/en` |
-| 49 | فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي | Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation | `49-the-jurisprudence-tome2-ar/en` |
-| 50 | فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي | Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation | `50-the-jurisprudence-tome3-ar/en` |
-| 51 | فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي | Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation | `51-the-jurisprudence-tome4-ar/en` |
-| 52 | موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني | Encyclopedia of Succession: The Design of Devotion in the Quranic Language | `52-encyclopedia-of-succession-ar/en` |
-| 53 | هندسة التصنيف الوجودي في النظام القرآني | The Balance of the Tongue: Existential Classification Engineering in the Quranic System | `53-the-Balance-of-the-Tongue-ar/en` |
-| 54 |  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) |  The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam | `54-alaq-al-qalam-ar/en` |
-| 55 |  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني |  The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion | `55-the-structure-of-guidance-ar/en` |
-| 56 | سلطان البصيرة - بين القرآن المسطور والمنشور | Sultan of Insight: Between the Written Qur'an and the Manifest Universe | `56-sultan-of-insight-ar/en` |
-| 57 |  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة |  How to Understand the Qur’an… So Everything Changes | `57-how-to-understand-the-quran-ar/en` |
-| 58 | هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع | THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality | `58-catalogue-of-consciousness-ar/en` |
-| 59 | منظومة الحق: من ليلة التقدير إلى هندسة البلاء  | System Of Truth: From Appreciation Night to Disaster Engineering | `59-system-of-truth-ar/en` |
-| 60 | عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية | EID AL-ADHAM: The Structural Theology of Sacrifice | `60-eid-al-adha-ar/en` |
-| 61 | القرآن الحيّ: هندسة الذكر وتوليد البصيرة | The Living Qur’an: The Architecture of Remembrance and the Generation of Insight | `61-the-living-quran-ar/en` |
-| 62 | رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  | A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System | `62-nutrition-ar/en` |
-| 63 |  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان |  A Journey into Quranic Nutrition - Volume I: Building the Balance | `63-nutrition1-ar/en` |
-| 64 |  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام |  A Journey into Quranic Nutrition-  Volume II: Operating the System  | `64-nutrition2-ar/en` |
-| 65 |  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف |  A Journey into Quranic Nutrition -Volume III: The Successor's Map | `65-nutrition3-ar/en` |
-| 66 |  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية |  ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System | `66-resurrection-ar/en` |
-| 67 |  البقرة: من الرمز إلى البروتوكول  |  The Cow: From Symbol to Protocol  | `67-the-cow-ar/en` |
-| 68 |  الحج: من الشعيرة إلى هندسة الوعي في القرآن |  Al-Hajj: From Ritual to Consciousness Engineering in the Quran  | `68-hajj-ar/en` |
-| 69 | لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي |  Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning  | `69-divorce-ar/en` |
-| 70 | المجلد الأول - الدين الخالص (معمارية الروح والتوجه) | Pure Religion: The Architecture of the Spirit and Orientation | `70-pure-religion` |
-| 71 | المجلد الثاني - الدين القيم (معمارية الوعي والميزان) | The Upright and Sustaining Religion: The Architecture of Awareness and Balance | `71-upright-religion` |
-| 72 | المجلد الثالث - دين الحق (معمارية السنن والعمران) | The Religion of Truth: The Architecture of Divine Laws and Civilization | `72-religion-of-truth` |
-| 73 | المنظومة الثلاثية للاستخلاف: من الهدى إلى العمران | The Qur’anic Stewardship Encyclopedia: From Human Nature to Civilizational Responsibility | `73-quranic-stewardship-encyclopedia` |
-| 74 | القراءة البنائية لآيات التعدد والقوامة في سورة النساء | A Structural Reading of the Verses on Polygamy and Qiwamah in Surah An-Nisa | `74-structural-reading-polygamy-qiwamah` |
-| 75 | هندسة الوعي والوجود: السماء والأرض في فقه اللسان القرآني | Engineering Consciousness and Existence | `75-engineering-consciousness-existence` |
-| 76 | كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني | Engineering Consciousness and Umran | `76-engineering-consciousness-umran` |
-| 77 | هندسة الوجود والردع الكوني: تفكيك البنية الفيزيائية للأشهر الحرم ونظام المثاني | Engineering Existence and Cosmic Restraint | `77-engineering-existence-cosmic-restraint` |
-| 78 | هندسة الحضور والحوكمة المعرفية | ENGINEERING PRESENCE AND EPISTEMIC GOVERNANCE | `78-engineering-presence-epistemic-governance` |
-| 79 | هندسة الوعي القرآني بين الهداية والسلطة: قراءة بنيوية في النموذج المحمدي | Engineering Qur’anic Consciousness: Between Guidance and Authority | `79-engineering-quranic-consciousness` |
-| 80 | فقه العلم واللسان القرآني: نحو هندسة الوعي المعرفي | Fiqh al-Ilm wal Lisan al-Qur'ani: Towards the Engineering of Cognitive Consciousness | `80-fiqh-al-ilm-wal-lisan` |
-| 81 | QCROS V1.2 — الدستور المعياري الموحد لحوكمة إنتاج المعرفة القرآنية | QCROS — Governance of Qur’anic Knowledge Production | `81-governance-quranic-knowledge-production` |
-| 82 | رحلة إلى معرفة الله | JOURNEY TO KNOWING GOD | `82-journey-to-knowing-god` |
-| 83 | القبلة في القرآن الكريم | QIBLAH IN THE QUR’AN | `83-qiblah-in-quran` |
-| 84 | كرامة المرأة في القرآن | The Dignity of Women in the Qur’an | `84-dignity-of-women-in-quran` |
-| 85 | الحرام في القرآن الكريم | The Forbidden in the Qur’an | `85-forbidden-in-quran` |
-| 86 | الموسوعة المعرفية الكبرى: من تيه الظنون إلى بصر الحديد | The Great Encyclopedia of Knowledge | `86-great-encyclopedia-of-knowledge` |
-| 87 | موسوعة هندسة الجزاء في القرآن — المجلد الأول: معجم الجزاء | Quranic Penalty Engineering — The Lexical Control Layer (Volume I) | `87-recompense-engineering-vol1-lexicon` |
-| 88 | موسوعة هندسة الجزاء في القرآن — المجلد الثاني: هندسة الابتلاء | The Engineering of Affliction: The Operator's Manual for the Quranic Human | `88-recompense-engineering-vol2-affliction` |
-| 89 | موسوعة هندسة الجزاء في القرآن — المجلد الثالث: هندسة الأثر والسنن | The Engineering of Recompense in the Quran — Volume III: Impact and Divine Laws (Sunan) | `89-recompense-engineering-vol3-impact-sunan` |
-| 90 | موسوعة هندسة الجزاء في القرآن — المجلد الرابع: ميزان الجزاء | The Engineering of Recompense in the Qur’an — Volume IV: The Measure of Recompense | `90-recompense-engineering-vol4-measure` |
-| 91 | هندسة الجزاء في القرآن — المجلد الخامس: هندسة الحجب والعذاب | The Engineering of Veiling and ʿAdhāb — Volume V | `91-recompense-engineering-vol5-veiling-punishment` |
-| 92 | موسوعة هندسة الجزاء في القرآن — المجلد السادس: الجنة والنار بين الحضور والمآل | The Architecture of Recompense in the Qur’an — Volume VI: Paradise and Fire | `92-recompense-engineering-vol6-paradise-fire` |
-| 93 | موسوعة هندسة الجزاء في القرآن — المجلد السابع: الرجوع والتوبة واستعادة الميزان | The Engineering of Recompense in the Qur’an — Volume VII: Return, Repentance, and the Restoration of Balance | `93-recompense-engineering-vol7-return-repentance` |
-| 94 | موسوعة هندسة الجزاء في القرآن — المجلد الثامن: هندسة العلاقات في منظومة الجزاء | The Engineering of Recompense in the Qur’an — Volume VIII: The Engineering of Relations | `94-recompense-engineering-vol8-relations` |
-| 95 | الخمر في القرآن: بين التحريم المادي والتغطية الإدراكية | Wine in the Quran: Between Material Prohibition and Perceptual Covering | `95-wine-in-quran` |
-| 96 | الربا في القرآن والنظام المصرفي المعاصر — المجلد الأول | Riba in the Qur’an and the Contemporary Banking System — Volume I | `96-riba-quran-banking-vol1` |
-| 97 | الربا في القرآن والنظام المصرفي المعاصر — المجلد الثاني: البنك التقليدي والبنك الإسلامي كمختبرين | Riba in the Qur’an and the Contemporary Banking System — Volume II | `97-riba-quran-banking-vol2` |
-| 98 | الظل في القرآن الكريم | Shadow in the Qur’an | `98-shadow-in-quran` |
-| 99 | دورة الوعي والعذاب الأدنى | The Cycle of Awareness and the Lesser Punishment | `99-cycle-awareness-lesser-punishment` |
-| 100 | القلب في القرآن | The Heart in the Qur'an | `100-heart-in-quran` |
-| 101 | معمارية الكرامة | The Architecture of Karamah | `101-architecture-of-karamah` |
-| 102 | سلسلة هندسة النصر — المجلد الأول: QCROS — حوكمة إنتاج المعرفة القرآنية | The Victory Engineering Series — Volume One: QCROS | `102-victory-engineering-qcros` |
-| 103 | سلسلة هندسة النصر — المجلد الثاني: هندسة النصرة | The Victory Engineering Series — Volume Two: Nusrah Engineering | `103-nusrah-engineering` |
-| 104 | النظام المحفوظ | THE PRESERVED SYSTEM | `104-preserved-system` |
-| 105 | سورة التكوير: قراءة بنيوية في هندسة الوعي والكون | Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos | `105-surah-al-takwir` |
-| 106 | الموت والميتة والأموات والموتى في القرآن | DEATH AND THE QUR’ANIC VOCABULARY OF THE DEAD | `106-death-vocabulary-in-quran` |
-| 107 | معمارية الملكوت | ARCHITECTURE OF THE KINGDOM | `107-architecture-of-malakoot` |
-| 108 | معنى الإبل في القرآن | The Meaning of Ibil in the Qur’an | `108-meaning-of-ibil-in-quran` |
-| 109 | هندسة التدبر القرآني — آدم نموذجًا | Engineering Quranic Contemplation — Adam as a Case Study | `109-engineering-quranic-contemplation` |
-| 110 | هندسة السماوات في القرآن | The Architecture of the Heavens in the Qur'an | `110-architecture-of-heavens-in-quran` |
-| 111 | هندسة المكر وسنن الإبادة الذاتية في النظام القرآني | Engineering of Deception and Self-Eradication Sunnah in the Quranic System | `111-engineering-deception-self-eradication` |
-| 112 | هندسة الوجود والارتقاء: تحرير مصطلحي "الدنيا" و"الآخرة" في البنية القرآنية | Existence & Ascent Engineering | `112-existence-ascent-engineering` |
-| 113 | هندسة المخالفة والإغواء والشجرة في القرآن | Engineering Transgression, Temptation, and the Tree in the Qur'an | `113-Engineering_Transgression_Temptation_and_the_Tree` |
-| 114 | فقه الوجدان في اللسان القرآني | The Jurisprudence of Human Consciousness in the Qur’anic Language | `114-Fiqh_al-Wijdan` |
-| 115 | الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني | SHIRK: The Engineering of Illusion and the Liberation of Human Awareness | `115-SHIRK_Engineering_of_Illusion` |
-| 116 | الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة | SHIRK — Companion English Adaptation of the Original Study | `116-SHIRK_Engineering_of_Illusion` |
-| 117 | الكِتَابُ الشَّاهِد | The Book as Witness | `117-THE_BOOK_AS_WITNESS` |
-| 118 | هندسة التدبر: فقه اللسان والختم السيبراني للوحي | Engineering Reflection: Qur’anic Linguistic Inquiry and the Numerical Measure 19 | `118-Engineering_Reflection_Qur’anic_Linguistic_Inquiry_and_the_Numerical_Measure_19` |
-| 119 | فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق | Understanding Knowledge and the Qurʾanic Language — Part Two: Knowledge Networks, Stewardship, Civilization and Ethics | `119-fiqh-al-ilm-wal-lisan-part2` |
-| 120 | وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان | The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification | `120-the_function_of_the_messenger` |
-| 121 | هل يُباع العلم أم يُباع الحق؟ — هندسة الشراء والثمن والكتمان في اللسان القرآني | Is Knowledge Sold, or Is Truth Sold? — The Qur’anic Language of Exchange, Price, Concealment, and Disclosure | `121-is-knowledge-sold-ar` |
-| 122 | القرآن والبيان النبوي والمرويات — مساءلة المرجعية واختبار اللسان | The Qur'an, the Prophetic Elucidation, and the Narrated Reports | `122-The-Qur'an-the-Prophetic-Elucidation-and-the-Narrated-Reports` |
-| 123 | الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله | Dhikr in the Qur’anic Language — The Architecture of Presence, Awareness, and Returning to God | `123-Dhikr_in_the_Quranic` |
-| 124 | الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران | Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society | `124-Istighfar_in_the_Quranic` |
-| 125 | المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة | The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth | `125-The-Messiah-and-the-Dajjal` |
-| 126 | الجن والشياطين في القرآن — الجزء الثاني | Jinn and Devils in the Qur’an — Volume Two | `126-Jinn_and_Devils_Quran_Volume_II` |
-| 127 | المسجد والبيت في اللسان القرآني | The Mosque and the House in Quranic Language | `127-The_Mosque_and_the_House_in_Quranic` |
-| 128 | رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟ | Lord of the Worlds, and Lord of “Al-ʿIlmīn”? | `128-Rabb-al-Alamin` |
-| 129 | إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني | The Dawning of Understanding | `129-Isfar_AlSubh` |
-| 130 | الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B) | Death, the Dead, and Mortality in the Quran — Part II (106-B) | `130-death-vocabulary-in-quran-part2-106-B` |
-| 131 | الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث | Riba in the Qur’an and the Contemporary Banking System — Volume Three | `131-riba-quran-banking-vol3-96` |
-| 132 | الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع | Riba in the Qur’an and the Contemporary Banking System — Volume Four | `132-riba-quran-banking-vol4-96` |
-| 133 | المُدَّثِّر في اللسان القرآني — هندسة الإنذار والتطهير والتذكرة | Al-Muddaththir in the Qur’anic Language | `133-Al-Muddaththir-in-the-Qur’ani` |
-| 134 | الأسماء الحسنى في اللسان القرآني — الجزء الثاني | The Beautiful Names in Qur’anic Discourse — Part II | `134-The-Beautiful-Names-in-Quranic-Part-II` |
-| 135 | تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران | Qur’anic Reflections on Hajj | `135-Hajj_Quranic_Reflections` |
-| 136 | فلسفة الحج والاستخلاف | Philosophy of Hajj and Stewardship | `136-Philosophy_of_Hajj_and_Stewardship` |
-| 137 | لسان التسامي: نحو قراءة باطنية-تكاشفية للنص القرآني والوجود | The Language of Transcendence — Lisan al-Tasami | `137-Lisan-al-Tasami` |
-| 138 | كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف | The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship | `138-dignity_of_women_part_II` |
-| 139 | مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين | Mirrors of the Cave — Volume II: From the Fiqh of Withdrawal to the Architecture of Empowerment | `139-Mirrors_of_the_Cave_Vol_II` |
-| 140 | نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات | The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations | `140-The_measure_of_stewardship_in_surah_sad` |
-| 141 | مفاتيح التدبّر القرآني: المثاني وهندسة المعنى | Keys to Quranic Contemplation: Al-Mathani and the Engineering of Meaning | `141-Keys_to_Quranic_Contemplation_Al-Mathani_and_the_Engineering_of_Meaning` |
-| 142 | تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS) | Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS) | `142-Deconstructing_the_quranic_texts_and_islamic_heritage` |
-| 143 | رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني | The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence | `143-The_Architecture_of_Precision_and_the Infallibility_of_Revelation` |
-| 144 | عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف | The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān | `144-Architecture_of_Revelation` |
-| 145 | هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي | The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation | `145-Architecture_of_Quranic_Awareness` |
-| 146 | هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني | The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid | `146-The_Architecture_of_Divine_Dominion` |
-| 147 | مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل | Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position | `147-Muhammad_in_Quran` |
-| 148 | وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية | The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning | `148-Valley_of_the_Ants` |
-| 149 | هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر | The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing | `149-The_Bee_Innate_Revelation_and_Stewardship-` |
-| 150 | الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» | The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought” | `150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS` |
-| 151 | العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة | The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol | `151-THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an` |
-| 152 | الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار | The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol | `152-he_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS` |
-| 153 | من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني | From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an | `153-From_Supposition_to_the_Truth_of_Certainty` |
-| 154 | تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني | Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue | `154-Renewal_of_Convictions` |
+| 1 | نحو تدبر واعٍ | Towards Conscious Contemplation | `001-conscious-contemplation - نحو تدبر واعٍ` |
+| 2 | أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان | Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue | `002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني` |
+| 3 | تغيير المفاهيم | Changing the Concepts | `003-changing-the-concepts - تغيير المفاهيم` |
+| 4 | تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1 | `004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1` |
+| 5 | تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2 | `005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2` |
+| 6 | تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3 | `006-editing-the-quranic-terminology-tome3 - تحرير المصطلح القرآني - المجلد 3` |
+| 7 | التدبر في مرآة الرسوم | Contemplation in the Mirror of Drawings | `007-contemplation-in-the-mirror - التدبر في مرآة الرسوم` |
+| 8 | رقمنة المخطوطات القرآنية | Digitization of Quranic Manuscripts | `008-digitizing - رقمنة المخطوطات القرآنية` |
+| 9 | فقه اللسان القرآني | The Jurisprudence of the Quranic Tongue | `009-the-jurisprudence - فقه اللسان القرآني` |
+| 10 | الحَيَاءُ - سياج الروح وبوصلة الفهم | Modesty: From the Energy of Modesty to the Key to Knowledge | `010-modesty - الحياء - سياج الروح وبوصلة الفهم` |
+| 11 | وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما | And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them | `011-malakoot - وليكون من الموقنين - ملكوت السماوات والأرض` |
+| 12 | السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي | Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission | `012-prostration-and-glorification-in-the-quran - السجود والتسبيح في القرآن` |
+| 13 | المسيح ومريم في القرآن: من الرمز الباطني إلى النموذج الإنساني | Christ and Mary in the Qur'an: From the Esoteric Symbol to the Human Model | `013-christ-and-mary-in-the-quran - المسيح ومريم في القرآن` |
+| 14 | الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي | The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management | `014-names-in-the-holy - الأسماء الحسنى الوظيفية في القرآن الكريم` |
+| 15 | الدم | Blood - the code of existence that we neglected | `015-blood - الدم` |
+| 16 | شفرة القرآن | THE CODE OF THE QUR'AN | `016-the-code-of-the-quran - شفرة القرآن` |
+| 17 | الروح: من عالم الأمر إلى إشراق الإدراك | The Spirit: From the Realm of Command to the Illumination of Perception | `017-the-spirit - الروح - من عالم الأمر إلى إشراق الإدراك` |
+| 18 | الأعداد في القرآن: من الكم إلى الكيف، ومن الظاهر إلى الوعي | Numbers in the Quran: From Quantity to Quality, and from the Apparent to the Conscious | `018-numbers-as-legislation - الأعداد في القرآن - من الكم إلى الكيف` |
+| 19 | من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن | From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language | `019-from-the-letter-to-consciousness - من الحرف إلى الوعي` |
+| 20 | ثالوث الوعي القرآني - التسبيح، الحمد، والشكر | The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness | `020-the-quranic-consciousness-trinity-project - ثالوث الوعي القرآني - التسبيح والحمد والشكر` |
+| 21 | الكون كتاب حي — الموجودات تتكلم بلسان الله | THE UNIVERSE IS A LIVING BOOK — ALL BEINGS SPEAK WITH THE VOICE OF GOD | `021-the-universe - الكون كتاب حي` |
+| 22 | النفس: من الحرف إلى الوعي | The Self: From Letter to Consciousness | `022-the-self - النفس - من الحرف إلى الوعي` |
+| 23 | السبع المثاني في ضوء البنية اللغوية والبنية العددية: نحو وحدة الهندسة والمعنى | The Seven Mathani in Light of Linguistic and Numerical Structure: Towards a Unity of Geometry and Meaning | `023-the-seven-mathani - السبع المثاني في البنية اللغوية والعددية` |
+| 24 | الملائكة: البنية الخفية التي تُدير الوجود | Angels: The Hidden Structure That Governs Existence | `024-angels - الملائكة - البنية الخفية التي تدير الوجود` |
+| 25 | نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف | Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions | `025-shattering-the-false-mountains - نسف الجبال الضالة - رحلة الرضا` |
+| 26 | التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء | Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission | `026-tasbeeh - التسبيح - السباحة في المسار الموجه` |
+| 27 | الأنبياء من شخوص التاريخ إلى برامج الاستخلاف | From Prophets as Historical Figures to Programs of Human Stewardship | `027-prophets - الأنبياء - من شخوص التاريخ إلى برامج الاستخلاف` |
+| 28 | يأجوج ومأجوج - من قانون الدم إلى سنن الفساد | Gog and Magog - From the Law of Blood to the Patterns of Corruption | `028-magog - يأجوج ومأجوج - من قانون الدم إلى سنن الفساد` |
+| 29 | كتاب الإنسان والاستخلاف | The Book of Human and Stewardship | `029-human - كتاب الإنسان والاستخلاف` |
+| 30 | وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الأول | So That He May Be Among the Certain - A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them | `030-malakoot1 - وليكون من الموقنين - المجلد 1` |
+| 31 | وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الثاني | And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them | `031-malakoot2 - وليكون من الموقنين - المجلد 2` |
+| 32 | الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث | Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility | `032-faith - الإسلام والإيمان - هندسة الأمن الوجودي` |
+| 33 | الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن | Jinn and Demons in the Quran: From Myth to Rational Awareness | `033-jinn - الجن والشياطين في القرآن` |
+| 34 | الزنا في ضوء الميزان الإلهي | Adultery in the Light of Divine Balance | `034-adultery - الزنا في ضوء الميزان الإلهي` |
+| 35 |  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر  | The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity | `035-salat - موسوعة الصلاة - نظام وصل سيادي مستمر` |
+| 36 |  الأرض في القرآن  |  The Earth in the Quran  | `036-earth - الأرض في القرآن` |
+| 37 |  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  | Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word  | `037-cave - مرايا الكهف - الهندسة القرآنية لقانون الفتن` |
+| 38 |  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية  |  Salawat: From Automatic Ritual to Existential Presence  | `038-salawat - الصلاة على النبي - من الترديد إلى النصرة` |
+| 39 |  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي  |  The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam  | `039-shadaows-of-heaving - ظلال الجنة والنار وجهنم` |
+| 40 |  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي  |  Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa  | `040-fasting - موسوعة الصيام القرآني` |
+| 41 |  كتاب: يوسف فينا - رحلة الوعي من الكيد والفساد إلى التمكين |  YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment  | `041-youssef - يوسف فينا - رحلة الوعي والتمكين` |
+| 42 | موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة | The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics | `042-breath1 - موسوعة التنفس البنيوي - المجلد 1` |
+| 43 | موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة | The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics | `043-breath2 - موسوعة التنفس البنيوي - المجلد 2` |
+| 44 | هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...) | Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development | `044-linguistic-engineering - هندسة اللسان والارتقاء بالإنسان` |
+| 45 |  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني |  From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality | `045-inheritance - الميراث في القرآن - قراءة بنيوية` |
+| 46 | إعادة تعريف "أحداث الغيب" بوصفها قوانين بنيوية فاعلة في الوعي والواقع | Redefining "Ghaib Events" as Functional Structural Laws in Consciousness and Reality | `046-ghaib - إعادة تعريف أحداث الغيب - قوانين بنيوية` |
+| 47 | هندسة الابتلاء: دليل المُشغّل للإنسان القرآني | Engineering of Trials: The System Operator's Guide for the Quranic Human | `047-engineering-of-trials - هندسة الابتلاء - دليل المشغل للإنسان القرآني` |
+| 48 | فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي | Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation | `048-the-jurisprudence-tome1 - فقه اللسان القرآني - هندسة الوحي - المجلد 1` |
+| 49 | فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي | Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation | `049-the-jurisprudence-tome2 - فقه اللسان القرآني - هندسة الوحي - المجلد 2` |
+| 50 | فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي | Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation | `050-the-jurisprudence-tome3 - فقه اللسان القرآني - هندسة الوحي - المجلد 3` |
+| 51 | فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي | Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation | `051-the-jurisprudence-tome4 - فقه اللسان القرآني - هندسة الوحي - المجلد 4` |
+| 52 | موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني | Encyclopedia of Succession: The Design of Devotion in the Quranic Language | `052-encyclopedia-of-succession - موسوعة الاستخلاف - هندسة العبادات` |
+| 53 | هندسة التصنيف الوجودي في النظام القرآني | The Balance of the Tongue: Existential Classification Engineering in the Quranic System | `053-the-balance-of-the-tongue - هندسة التصنيف الوجودي في النظام القرآني` |
+| 54 |  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان) |  The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam | `054-alaq-al-qalam - سورة العلق والقلم - خوارزمية الوعي` |
+| 55 |  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني |  The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion | `055-the-structure-of-guidance - بنية الهداية - من الفوضى إلى الفرقان` |
+| 56 | سلطان البصيرة - بين القرآن المسطور والمنشور | Sultan of Insight: Between the Written Qur'an and the Manifest Universe | `056-sultan-of-insight - سلطان البصيرة - بين القرآن المسطور والمنشور` |
+| 57 |  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة |  How to Understand the Qur’an… So Everything Changes | `057-how-to-understand-the-quran - كيف تفهم القرآن فيتغير كل شيء` |
+| 58 | هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع | THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality | `058-catalogue-of-consciousness - هندسة اللسان المبين - الكتالوج التشغيلي` |
+| 59 | منظومة الحق: من ليلة التقدير إلى هندسة البلاء  | System Of Truth: From Appreciation Night to Disaster Engineering | `059-system-of-truth - منظومة الحق - من ليلة التقدير إلى البلاء` |
+| 60 | عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية | EID AL-ADHAM: The Structural Theology of Sacrifice | `060-eid-al-adha - عيد الأضحى - قراءة بنيوية في مقاصد الذبح` |
+| 61 | القرآن الحيّ: هندسة الذكر وتوليد البصيرة | The Living Qur’an: The Architecture of Remembrance and the Generation of Insight | `061-the-living-quran - القرآن الحي - هندسة الذكر وتوليد البصيرة` |
+| 62 | رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية  | A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System | `062-nutrition - رحلة في علم التغذية القرآنية` |
+| 63 |  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان |  A Journey into Quranic Nutrition - Volume I: Building the Balance | `063-nutrition1 - علم التغذية القرآنية - المجلد 1 - بناء الميزان` |
+| 64 |  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام |  A Journey into Quranic Nutrition-  Volume II: Operating the System  | `064-nutrition2 - علم التغذية القرآنية - المجلد 2 - تشغيل النظام` |
+| 65 |  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف |  A Journey into Quranic Nutrition -Volume III: The Successor's Map | `065-nutrition3 - علم التغذية القرآنية - المجلد 3 - خريطة المستخلف` |
+| 66 |  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية |  ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System | `066-resurrection - هندسة الانبعاث - فقه الموت والإحياء` |
+| 67 |  البقرة: من الرمز إلى البروتوكول  |  The Cow: From Symbol to Protocol  | `067-the-cow - البقرة - من الرمز إلى البروتوكول` |
+| 68 |  الحج: من الشعيرة إلى هندسة الوعي في القرآن |  Al-Hajj: From Ritual to Consciousness Engineering in the Quran  | `068-hajj - الحج - من الشعيرة إلى هندسة الوعي` |
+| 69 | لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي |  Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning  | `069-divorce - الطلاق في اللسان القرآني` |
+| 70 | المجلد الأول - الدين الخالص (معمارية الروح والتوجه) | Pure Religion: The Architecture of the Spirit and Orientation | `070-pure-religion - الدين الخالص - معمارية الروح والتوجه - المجلد 1` |
+| 71 | المجلد الثاني - الدين القيم (معمارية الوعي والميزان) | The Upright and Sustaining Religion: The Architecture of Awareness and Balance | `071-upright-religion - الدين القيم - معمارية الوعي والميزان - المجلد 2` |
+| 72 | المجلد الثالث - دين الحق (معمارية السنن والعمران) | The Religion of Truth: The Architecture of Divine Laws and Civilization | `072-religion-of-truth - دين الحق - معمارية السنن والعمران - المجلد 3` |
+| 73 | المنظومة الثلاثية للاستخلاف: من الهدى إلى العمران | The Qur’anic Stewardship Encyclopedia: From Human Nature to Civilizational Responsibility | `073-quranic-stewardship-encyclopedia - المنظومة الثلاثية للاستخلاف - من الهدى إلى العمران` |
+| 74 | القراءة البنائية لآيات التعدد والقوامة في سورة النساء | A Structural Reading of the Verses on Polygamy and Qiwamah in Surah An-Nisa | `074-structural-reading-polygamy-qiwamah - القراءة البنائية لآيات التعدد والقوامة في سورة النساء` |
+| 75 | هندسة الوعي والوجود: السماء والأرض في فقه اللسان القرآني | Engineering Consciousness and Existence | `075-engineering-consciousness-existence - هندسة الوعي والوجود - السماء والأرض في فقه اللسان` |
+| 76 | كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني | Engineering Consciousness and Umran | `076-engineering-consciousness-umran - هندسة الوعي والعمران - ثنائية السماء والأرض` |
+| 77 | هندسة الوجود والردع الكوني: تفكيك البنية الفيزيائية للأشهر الحرم ونظام المثاني | Engineering Existence and Cosmic Restraint | `077-engineering-existence-cosmic-restraint - هندسة الوجود والردع الكوني - الأشهر الحرم ونظام المثاني` |
+| 78 | هندسة الحضور والحوكمة المعرفية | ENGINEERING PRESENCE AND EPISTEMIC GOVERNANCE | `078-engineering-presence-epistemic-governance - هندسة الحضور والحوكمة المعرفية` |
+| 79 | هندسة الوعي القرآني بين الهداية والسلطة: قراءة بنيوية في النموذج المحمدي | Engineering Qur’anic Consciousness: Between Guidance and Authority | `079-engineering-quranic-consciousness - هندسة الوعي القرآني بين الهداية والسلطة` |
+| 80 | فقه العلم واللسان القرآني: نحو هندسة الوعي المعرفي | Fiqh al-Ilm wal Lisan al-Qur'ani: Towards the Engineering of Cognitive Consciousness | `080-fiqh-al-ilm-wal-lisan - فقه العلم واللسان القرآني - هندسة الوعي المعرفي` |
+| 81 | QCROS V1.2 — الدستور المعياري الموحد لحوكمة إنتاج المعرفة القرآنية | QCROS — Governance of Qur’anic Knowledge Production | `081-governance-quranic-knowledge-production - الدستور المعياري لحوكمة إنتاج المعرفة القرآنية QCROS` |
+| 82 | رحلة إلى معرفة الله | JOURNEY TO KNOWING GOD | `082-journey-to-knowing-god - رحلة إلى معرفة الله` |
+| 83 | القبلة في القرآن الكريم | QIBLAH IN THE QUR’AN | `083-qiblah-in-quran - القبلة في القرآن الكريم` |
+| 84 | كرامة المرأة في القرآن | The Dignity of Women in the Qur’an | `084-dignity-of-women-in-quran - كرامة المرأة في القرآن` |
+| 85 | الحرام في القرآن الكريم | The Forbidden in the Qur’an | `085-forbidden-in-quran - الحرام في القرآن الكريم` |
+| 86 | الموسوعة المعرفية الكبرى: من تيه الظنون إلى بصر الحديد | The Great Encyclopedia of Knowledge | `086-great-encyclopedia-of-knowledge - الموسوعة المعرفية الكبرى - من تيه الظنون إلى بصر الحديد` |
+| 87 | موسوعة هندسة الجزاء في القرآن — المجلد الأول: معجم الجزاء | Quranic Penalty Engineering — The Lexical Control Layer (Volume I) | `087-recompense-engineering-vol1-lexicon - هندسة الجزاء في القرآن - المجلد 1 - معجم الجزاء` |
+| 88 | موسوعة هندسة الجزاء في القرآن — المجلد الثاني: هندسة الابتلاء | The Engineering of Affliction: The Operator's Manual for the Quranic Human | `088-recompense-engineering-vol2-affliction - هندسة الجزاء في القرآن - المجلد 2 - هندسة الابتلاء` |
+| 89 | موسوعة هندسة الجزاء في القرآن — المجلد الثالث: هندسة الأثر والسنن | The Engineering of Recompense in the Quran — Volume III: Impact and Divine Laws (Sunan) | `089-recompense-engineering-vol3-impact-sunan - هندسة الجزاء في القرآن - المجلد 3 - هندسة الأثر والسنن` |
+| 90 | موسوعة هندسة الجزاء في القرآن — المجلد الرابع: ميزان الجزاء | The Engineering of Recompense in the Qur’an — Volume IV: The Measure of Recompense | `090-recompense-engineering-vol4-measure - هندسة الجزاء في القرآن - المجلد 4 - ميزان الجزاء` |
+| 91 | هندسة الجزاء في القرآن — المجلد الخامس: هندسة الحجب والعذاب | The Engineering of Veiling and ʿAdhāb — Volume V | `091-recompense-engineering-vol5-veiling-punishment - هندسة الجزاء في القرآن - المجلد 5 - هندسة الحجب والعذاب` |
+| 92 | موسوعة هندسة الجزاء في القرآن — المجلد السادس: الجنة والنار بين الحضور والمآل | The Architecture of Recompense in the Qur’an — Volume VI: Paradise and Fire | `092-recompense-engineering-vol6-paradise-fire - هندسة الجزاء في القرآن - المجلد 6 - الجنة والنار` |
+| 93 | موسوعة هندسة الجزاء في القرآن — المجلد السابع: الرجوع والتوبة واستعادة الميزان | The Engineering of Recompense in the Qur’an — Volume VII: Return, Repentance, and the Restoration of Balance | `093-recompense-engineering-vol7-return-repentance - هندسة الجزاء في القرآن - المجلد 7 - الرجوع والتوبة` |
+| 94 | موسوعة هندسة الجزاء في القرآن — المجلد الثامن: هندسة العلاقات في منظومة الجزاء | The Engineering of Recompense in the Qur’an — Volume VIII: The Engineering of Relations | `094-recompense-engineering-vol8-relations - هندسة الجزاء في القرآن - المجلد 8 - هندسة العلاقات` |
+| 95 | الخمر في القرآن: بين التحريم المادي والتغطية الإدراكية | Wine in the Quran: Between Material Prohibition and Perceptual Covering | `095-wine-in-quran - الخمر في القرآن - بين التحريم المادي والتغطية الإدراكية` |
+| 96 | الربا في القرآن والنظام المصرفي المعاصر — المجلد الأول | Riba in the Qur’an and the Contemporary Banking System — Volume I | `096-riba-quran-banking-vol1 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 1` |
+| 97 | الربا في القرآن والنظام المصرفي المعاصر — المجلد الثاني: البنك التقليدي والبنك الإسلامي كمختبرين | Riba in the Qur’an and the Contemporary Banking System — Volume II | `097-riba-quran-banking-vol2 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 2` |
+| 98 | الظل في القرآن الكريم | Shadow in the Qur’an | `098-shadow-in-quran - الظل في القرآن الكريم` |
+| 99 | دورة الوعي والعذاب الأدنى | The Cycle of Awareness and the Lesser Punishment | `099-cycle-awareness-lesser-punishment - دورة الوعي والعذاب الأدنى` |
+| 100 | القلب في القرآن | The Heart in the Qur'an | `100-heart-in-quran - القلب في القرآن` |
+| 101 | معمارية الكرامة | The Architecture of Karamah | `101-architecture-of-karamah - معمارية الكرامة` |
+| 102 | سلسلة هندسة النصر — المجلد الأول: QCROS — حوكمة إنتاج المعرفة القرآنية | The Victory Engineering Series — Volume One: QCROS | `102-victory-engineering-qcros - سلسلة هندسة النصر - المجلد 1 - حوكمة المعرفة QCROS` |
+| 103 | سلسلة هندسة النصر — المجلد الثاني: هندسة النصرة | The Victory Engineering Series — Volume Two: Nusrah Engineering | `103-nusrah-engineering - سلسلة هندسة النصر - المجلد 2 - هندسة النصرة` |
+| 104 | النظام المحفوظ | THE PRESERVED SYSTEM | `104-preserved-system - النظام المحفوظ` |
+| 105 | سورة التكوير: قراءة بنيوية في هندسة الوعي والكون | Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos | `105-surah-al-takwir - سورة التكوير - قراءة بنيوية في هندسة الوعي والكون` |
+| 106 | الموت والميتة والأموات والموتى في القرآن | DEATH AND THE QUR’ANIC VOCABULARY OF THE DEAD | `106-death-vocabulary-in-quran - الموت والميتة والأموات والموتى في القرآن` |
+| 107 | معمارية الملكوت | ARCHITECTURE OF THE KINGDOM | `107-architecture-of-malakoot - معمارية الملكوت` |
+| 108 | معنى الإبل في القرآن | The Meaning of Ibil in the Qur’an | `108-meaning-of-ibil-in-quran - معنى الإبل في القرآن` |
+| 109 | هندسة التدبر القرآني — آدم نموذجًا | Engineering Quranic Contemplation — Adam as a Case Study | `109-engineering-quranic-contemplation - هندسة التدبر القرآني - آدم نموذجا` |
+| 110 | هندسة السماوات في القرآن | The Architecture of the Heavens in the Qur'an | `110-architecture-of-heavens-in-quran - هندسة السماوات في القرآن` |
+| 111 | هندسة المكر وسنن الإبادة الذاتية في النظام القرآني | Engineering of Deception and Self-Eradication Sunnah in the Quranic System | `111-engineering-deception-self-eradication - هندسة المكر وسنن الإبادة الذاتية` |
+| 112 | هندسة الوجود والارتقاء: تحرير مصطلحي "الدنيا" و"الآخرة" في البنية القرآنية | Existence & Ascent Engineering | `112-existence-ascent-engineering - هندسة الوجود والارتقاء - الدنيا والآخرة` |
+| 113 | هندسة المخالفة والإغواء والشجرة في القرآن | Engineering Transgression, Temptation, and the Tree in the Qur'an | `113-Engineering_Transgression_Temptation_and_the_Tree - هندسة المخالفة والإغواء والشجرة في القرآن` |
+| 114 | فقه الوجدان في اللسان القرآني | The Jurisprudence of Human Consciousness in the Qur’anic Language | `114-Fiqh_al-Wijdan - فقه الوجدان في اللسان القرآني` |
+| 115 | الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني | SHIRK: The Engineering of Illusion and the Liberation of Human Awareness | `115-SHIRK_Engineering_of_Illusion - الشرك - هندسة الوهم وتحرير الوعي الإنساني` |
+| 116 | الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة | SHIRK — Companion English Adaptation of the Original Study | `116-SHIRK_Engineering_of_Illusion_simplified - الشرك - كيف أحفظ قلبي لله - الطبعة الميسرة` |
+| 117 | الكِتَابُ الشَّاهِد | The Book as Witness | `117-THE_BOOK_AS_WITNESS - الكتاب الشاهد` |
+| 118 | هندسة التدبر: فقه اللسان والختم السيبراني للوحي | Engineering Reflection: Qur’anic Linguistic Inquiry and the Numerical Measure 19 | `118-Engineering_Reflection_Quranic_Linguistic_19 - هندسة التدبر - فقه اللسان والختم السيبراني 19` |
+| 119 | فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق | Understanding Knowledge and the Qurʾanic Language — Part Two: Knowledge Networks, Stewardship, Civilization and Ethics | `119-fiqh-al-ilm-wal-lisan-part2 - فقه العلم واللسان القرآني - الجزء 2` |
+| 120 | وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان | The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification | `120-the_function_of_the_messenger - وظيفة الرسول في اللسان القرآني` |
+| 121 | هل يُباع العلم أم يُباع الحق؟ — هندسة الشراء والثمن والكتمان في اللسان القرآني | Is Knowledge Sold, or Is Truth Sold? — The Qur’anic Language of Exchange, Price, Concealment, and Disclosure | `121-is-knowledge-sold - هل يباع العلم أم يباع الحق - هندسة الشراء والثمن` |
+| 122 | القرآن والبيان النبوي والمرويات — مساءلة المرجعية واختبار اللسان | The Qur'an, the Prophetic Elucidation, and the Narrated Reports | `122-The-Quran-the-Prophetic-Elucidation-and-the-Narrated-Reports - القرآن والبيان النبوي والمرويات` |
+| 123 | الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله | Dhikr in the Qur’anic Language — The Architecture of Presence, Awareness, and Returning to God | `123-Dhikr_in_the_Quranic - الذكر في اللسان القرآني - هندسة الحضور والوعي` |
+| 124 | الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران | Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society | `124-Istighfar_in_the_Quranic - الاستغفار في اللسان القرآني - الطلب والمغفرة والتوبة` |
+| 125 | المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة | The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth | `125-The-Messiah-and-the-Dajjal - المسيح والدجال - من البيان القرآني إلى الأسطورة` |
+| 126 | الجن والشياطين في القرآن — الجزء الثاني | Jinn and Devils in the Qur’an — Volume Two | `126-Jinn_and_Devils_Quran_Volume_II - الجن والشياطين في القرآن - الجزء 2` |
+| 127 | المسجد والبيت في اللسان القرآني | The Mosque and the House in Quranic Language | `127-The_Mosque_and_the_House_in_Quranic - المسجد والبيت في اللسان القرآني` |
+| 128 | رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟ | Lord of the Worlds, and Lord of “Al-ʿIlmīn”? | `128-Rabb_al_Alamin - رب العالمين ورب العلمين` |
+| 129 | إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني | The Dawning of Understanding | `129-Isfar_AlSubh - إسفار الصبح المعرفي - هندسة الوعي القرآني` |
+| 130 | الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B) | Death, the Dead, and Mortality in the Quran — Part II (106-B) | `130-death-vocabulary-in-quran-part2-106-B - الموت والميتة والأموات والموتى - الجزء 2` |
+| 131 | الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث | Riba in the Qur’an and the Contemporary Banking System — Volume Three | `131-riba-quran-banking-vol3-96 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 3` |
+| 132 | الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع | Riba in the Qur’an and the Contemporary Banking System — Volume Four | `132-riba-quran-banking-vol4-96 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 4` |
+| 133 | المُدَّثِّر في اللسان القرآني — هندسة الإنذار والتطهير والتذكرة | Al-Muddaththir in the Qur’anic Language | `133-Al-Muddaththir-in-the-Qurani - المدثر في اللسان القرآني - هندسة الإنذار والتطهير` |
+| 134 | الأسماء الحسنى في اللسان القرآني — الجزء الثاني | The Beautiful Names in Qur’anic Discourse — Part II | `134-The-Beautiful-Names-in-Quranic-Part-II - الأسماء الحسنى في اللسان القرآني - الجزء 2` |
+| 135 | تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران | Qur’anic Reflections on Hajj | `135-Hajj_Quranic_Reflections - تدبرات في آيات الحج - الشعيرة ومقاصدها` |
+| 136 | فلسفة الحج والاستخلاف | Philosophy of Hajj and Stewardship | `136-Philosophy_of_Hajj_and_Stewardship - فلسفة الحج والاستخلاف` |
+| 137 | لسان التسامي: نحو قراءة باطنية-تكاشفية للنص القرآني والوجود | The Language of Transcendence — Lisan al-Tasami | `137-Lisan-al-Tasami - لسان التسامي - نحو قراءة باطنية تكاشفية` |
+| 138 | كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف | The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship | `138-dignity_of_women_part_II - كرامة المرأة في القرآن - الجزء 2 - المرأة والرجل` |
+| 139 | مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين | Mirrors of the Cave — Volume II: From the Fiqh of Withdrawal to the Architecture of Empowerment | `139-Mirrors_of_the_Cave_Vol_II - مرايا الكهف 2 - من فقه الاعتزال إلى هندسة التمكين` |
+| 140 | نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات | The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations | `140-The_measure_of_stewardship_in_surah_sad - نبأ الخصم وميزان الاستخلاف في سورة ص - النعجة` |
+| 141 | مفاتيح التدبّر القرآني: المثاني وهندسة المعنى | Keys to Quranic Contemplation: Al-Mathani and the Engineering of Meaning | `141-keys-to-quranic-contemplation - مفاتيح التدبر القرآني - المثاني وهندسة المعنى` |
+| 142 | تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS) | Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS) | `142-Deconstructing_the_quranic_texts_and_islamic_heritage - تفكيك النصوص القرآنية والتراث الإسلامي` |
+| 143 | رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني | The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence | `143-The_Architecture_of_Precision_and_Infallibility_of_Revelation - رحلة البيان والتفصيل في آيات الأحكام - هندسة الإحكام` |
+| 144 | عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف | The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān | `144-Architecture_of_Revelation - عمارة الوحي وهندسة الوعي - الكتاب والقرآن والذكر والفرقان` |
+| 145 | هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي | The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation | `145-Architecture_of_Quranic_Awareness - هندسة الوعي القرآني - الدلالات الوظيفية والتشغيلية` |
+| 146 | هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني | The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid | `146-The_Architecture_of_Divine_Dominion - هندسة الملكوت - كيف يدير الرحمن خلقه` |
+| 147 | مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل | Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position | `147-Muhammad_in_Quran - محمد في القرآن - من العلم التاريخي إلى المقام الوظيفي` |
+| 148 | وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية | The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning | `148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم` |
+| 149 | هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر | The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing | `149-The_Bee_Innate_Revelation_and_Stewardship - النحل - هندسة الوحي الفطري ومسارات الاستخلاف` |
+| 150 | الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» | The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought” | `150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة` |
+| 151 | العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة | The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol | `151-The_Spider_Fragility_of_Houses_in_Quran - العنكبوت - وهن البيوت وشبكات الوهم` |
+| 152 | الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار | The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol | `152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين` |
+| 153 | من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني | From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an | `153-From_Supposition_to_the_Truth_of_Certainty - من الظن إلى حق اليقين - هندسة الإدراك والمعرفة` |
+| 154 | تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني | Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue | `154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين` |
 
 ## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–154) — Detailed Bilingual Catalogue
 
 ### الكتاب 1: نحو تدبر واعٍ
 **Book 1 (EN):** Towards Conscious Contemplation
-- **بادئة الملفات في Google Drive:** `1-conscious-contemplation-ar.*` / `1-conscious-contemplation-en.*` (معرّف الكتاب: `conscious-contemplation`)
+- **مجلد Google Drive:** `001-conscious-contemplation - نحو تدبر واعٍ` — https://drive.google.com/drive/folders/1JLclzSxPwFKFrbRWj9rElirTO8g6h-As
 - **الملخص (عربي):** كتاب يشرح منهجية التدبر العميق للقرآن الكريم وتطبيقاته العصرية
 - **Summary (English):** A practical guide to deep understanding and applying the Noble Quran in the modern era
 - **الكلمات المفتاحية (عربي):** تدبر القرآن، فهم القرآن، تطبيق القرآن، منهجية التدبر، القرآن في العصر الحديث، نور العقل، رقمنة المخطوطات القرآنية، الرسم العثماني، المخطوطات القرآنية الأصلية، منهج حياة، الفهم الواعي للقرآن، آيات القرآن، القرآن الكريم، تدبر عملي، ناصر ابن داوود
@@ -600,7 +600,7 @@
 
 ### الكتاب 2: أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان
 **Book 2 (EN):** Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue
-- **بادئة الملفات في Google Drive:** `2-anwar-al-bayan-ar.*` / `2-anwar-al-bayan-en.*` (معرّف الكتاب: `anwar-al-bayan`)
+- **مجلد Google Drive:** `002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني` — https://drive.google.com/drive/folders/18WykqPmqjsd8DgyaYMiJdBQ7NLB9GWgA
 - **الملخص (عربي):** دراسة علمية متعمقة للرسم العثماني وأسراره اللغوية في فهم القرآن الكريم
 - **Summary (English):** A scientific study revealing the linguistic secrets of the Ottoman Quranic script
 - **الكلمات المفتاحية (عربي):** الرسم العثماني، المصحف العثماني، أسرار اللسان، أنوار البيان، تدبر القرآن، المخطوطات الرقمية، اللغة العربية، علوم القرآن، القرآن الكريم، الفهم العميق، الدراسات القرآنية، التفسير، الخط العربي، الكتابة القرآنية
@@ -612,7 +612,7 @@
 
 ### الكتاب 3: تغيير المفاهيم
 **Book 3 (EN):** Changing the Concepts
-- **بادئة الملفات في Google Drive:** `3-changing-the-concepts-ar.*` / `3-changing-the-concepts-en.*` (معرّف الكتاب: `changing-the-concepts`)
+- **مجلد Google Drive:** `003-changing-the-concepts - تغيير المفاهيم` — https://drive.google.com/drive/folders/1gMfAJSGp0YGnogIcmU22wxwzWI5rR5yr
 - **الملخص (عربي):** دراسة تطبيقية لفقه اللسان القرآني وتحليل المصطلحات القرآنية
 - **Summary (English):** An applied study of the jurisprudence of the Quranic tongue and analysis of Quranic terminology
 - **الكلمات المفتاحية (عربي):** تغيير المفاهيم، المصطلحات القرآنية، فقه اللسان القرآني، التدبر القرآني، المخطوطات القرآنية الأصلية، الرقمنة، الوعي، الإصلاح والتجديد، القرآن الكريم، السنة النبوية، الربوبية والألوهية، النفس في القرآن، العبادة، القيم القرآنية، التفكير النقدي، الذكاء والفطرة، الشرك والتوحيد، الكون والإنسان، القيامة واليوم الآخر، الجنة والنار، الآيات الكونية، البيانات، المصداق القرآني، الحروف المقطعة، النسخ، الجن والشياطين، الأعداد في القرآن، القصص القرآني، القتل والقتال، بنو إسرائيل، الخلافة الإنسانية، الزوج والأزواج، الرجال والنساء، القبلة، المسجد الحرام والمسجد الأقصى، الكذب، الحلال والحرام، الضحك والبكاء، الصيد، حجر، اليقين، الذكر، الدعاء، الرزق، الميزان، الجلد والجلود، البعوضة، الاستغفار، العرش والماء، الخلق والتصوير، البشر والإنسان، الخيل والبغال والحمير، المليكة والملائكة والروح، الأمة الوسط، السفه، الشرق والغرب، الصراط المستقيم، اللغة العربية ولسان القرآن، الفيل، الرحيم، إحياء البلد، كلام الله، رؤية الله، التسليم، الساعة، الموتى والأموات، الأصنام الفكرية، الفجر، القرآن نهر جارٍ، استشعار معاني الحروف
@@ -624,7 +624,7 @@
 
 ### الكتاب 4: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1
 **Book 4 (EN):** Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1
-- **بادئة الملفات في Google Drive:** `4-editing-the-quranic-terminology-tome1-ar.*` / `4-editing-the-quranic-terminology-tome1-en.*` (معرّف الكتاب: `editing-the-quranic-terminology-tome1`)
+- **مجلد Google Drive:** `004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1` — https://drive.google.com/drive/folders/1MzFlnadhd5CSiVfn055gCxfbPb_CaCc3
 - **الملخص (عربي):** دراسة تطبيقية في فقه اللسان القرآني، المجلد الأول
 - **Summary (English):** An applied study in the jurisprudence of the Qur'anic tongue, Tome 1
 - **الكلمات المفتاحية (عربي):** تغيير المفاهيم، المصطلحات القرآنية، فقه اللسان القرآني، التدبر القرآني، المخطوطات القرآنية الأصلية، الرقمنة، الوعي، الإصلاح والتجديد، القرآن الكريم، السنة النبوية، الربوبية والألوهية، النفس في القرآن، العبادة، القيم القرآنية، التفكير النقدي، الذكاء والفطرة، الشرك والتوحيد، الكون والإنسان، القيامة واليوم الآخر، الجنة والنار، الآيات الكونية، البيانات، المصداق القرآني، الحروف المقطعة، النسخ، الجن والشياطين، الأعداد في القرآن، القصص القرآني، القتل والقتال، بنو إسرائيل، الخلافة الإنسانية، الزوج والأزواج، الرجال والنساء، القبلة، المسجد الحرام والمسجد الأقصى، الكذب، الحلال والحرام، الضحك والبكاء، الصيد، حجر، اليقين، الذكر، الدعاء، الرزق، الميزان، الجلد والجلود، البعوضة، الاستغفار، العرش والماء، الخلق والتصوير، البشر والإنسان، الخيل والبغال والحمير، المليكة والملائكة والروح، الأمة الوسط، السفه، الشرق والغرب، الصراط المستقيم، اللغة العربية ولسان القرآن، الفيل، الرحيم، إحياء البلد، كلام الله، رؤية الله، التسليم، الساعة، الموتى والأموات، الأصنام الفكرية، الفجر، القرآن نهر جارٍ، استشعار معاني الحروف
@@ -636,7 +636,7 @@
 
 ### الكتاب 5: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2
 **Book 5 (EN):** Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2
-- **بادئة الملفات في Google Drive:** `5-editing-the-quranic-terminology-tome2-ar.*` / `5-editing-the-quranic-terminology-tome2-en.*` (معرّف الكتاب: `editing-the-quranic-terminology-tome2`)
+- **مجلد Google Drive:** `005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2` — https://drive.google.com/drive/folders/1l4lUetklJuh9S3Wj2_IkrewFzsEi9aaB
 - **الملخص (عربي):** دراسة تطبيقية في فقه اللسان القرآني، المجلد الثاني
 - **Summary (English):** An applied study in the jurisprudence of the Qur'anic tongue, Tome 2
 - **الكلمات المفتاحية (عربي):** تغيير المفاهيم، المصطلحات القرآنية، فقه اللسان القرآني، التدبر القرآني، المخطوطات القرآنية الأصلية، الرقمنة، الوعي، الإصلاح والتجديد، القرآن الكريم، السنة النبوية، الربوبية والألوهية، النفس في القرآن، العبادة، القيم القرآنية، التفكير النقدي، الذكاء والفطرة، الشرك والتوحيد، الكون والإنسان، القيامة واليوم الآخر، الجنة والنار، الآيات الكونية، البيانات، المصداق القرآني، الحروف المقطعة، النسخ، الجن والشياطين، الأعداد في القرآن، القصص القرآني، القتل والقتال، بنو إسرائيل، الخلافة الإنسانية، الزوج والأزواج، الرجال والنساء، القبلة، المسجد الحرام والمسجد الأقصى، الكذب، الحلال والحرام، الضحك والبكاء، الصيد، حجر، اليقين، الذكر، الدعاء، الرزق، الميزان، الجلد والجلود، البعوضة، الاستغفار، العرش والماء، الخلق والتصوير، البشر والإنسان، الخيل والبغال والحمير، المليكة والملائكة والروح، الأمة الوسط، السفه، الشرق والغرب، الصراط المستقيم، اللغة العربية ولسان القرآن، الفيل، الرحيم، إحياء البلد، كلام الله، رؤية الله، التسليم، الساعة، الموتى والأموات، الأصنام الفكرية، الفجر، القرآن نهر جارٍ، استشعار معاني الحروف
@@ -648,7 +648,7 @@
 
 ### الكتاب 6: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 3
 **Book 6 (EN):** Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 3
-- **بادئة الملفات في Google Drive:** `6-editing-the-quranic-terminology-tome3-ar.*` / `6-editing-the-quranic-terminology-tome3-en.*` (معرّف الكتاب: `editing-the-quranic-terminology-tome3`)
+- **مجلد Google Drive:** `006-editing-the-quranic-terminology-tome3 - تحرير المصطلح القرآني - المجلد 3` — https://drive.google.com/drive/folders/1e8pREhPg-audtX1t2-yqwJWvM5WBu5KA
 - **الملخص (عربي):** دراسة تطبيقية في فقه اللسان القرآني، المجلد الثالث
 - **Summary (English):** An applied study in the jurisprudence of the Qur'anic tongue, Tome 3
 - **الكلمات المفتاحية (عربي):** تغيير المفاهيم، المصطلحات القرآنية، فقه اللسان القرآني، التدبر القرآني، المخطوطات القرآنية الأصلية، الرقمنة، الوعي، الإصلاح والتجديد، القرآن الكريم، السنة النبوية، الربوبية والألوهية، النفس في القرآن، العبادة، القيم القرآنية، التفكير النقدي، الذكاء والفطرة، الشرك والتوحيد، الكون والإنسان، القيامة واليوم الآخر، الجنة والنار، الآيات الكونية، البيانات، المصداق القرآني، الحروف المقطعة، النسخ، الجن والشياطين، الأعداد في القرآن، القصص القرآني، القتل والقتال، بنو إسرائيل، الخلافة الإنسانية، الزوج والأزواج، الرجال والنساء، القبلة، المسجد الحرام والمسجد الأقصى، الكذب، الحلال والحرام، الضحك والبكاء، الصيد، حجر، اليقين، الذكر، الدعاء، الرزق، الميزان، الجلد والجلود، البعوضة، الاستغفار، العرش والماء، الخلق والتصوير، البشر والإنسان، الخيل والبغال والحمير، المليكة والملائكة والروح، الأمة الوسط، السفه، الشرق والغرب، الصراط المستقيم، اللغة العربية ولسان القرآن، الفيل، الرحيم، إحياء البلد، كلام الله، رؤية الله، التسليم، الساعة، الموتى والأموات، الأصنام الفكرية، الفجر، القرآن نهر جارٍ، استشعار معاني الحروف
@@ -660,7 +660,7 @@
 
 ### الكتاب 7: التدبر في مرآة الرسوم
 **Book 7 (EN):** Contemplation in the Mirror of Drawings
-- **بادئة الملفات في Google Drive:** `7-contemplation-in-the-mirror-ar.*` / `7-contemplation-in-the-mirror-en.*` (معرّف الكتاب: `contemplation-in-the-mirror`)
+- **مجلد Google Drive:** `007-contemplation-in-the-mirror - التدبر في مرآة الرسوم` — https://drive.google.com/drive/folders/1wa7_r26M5TkJTYNcaDTux_6Kksm6XYf5
 - **الملخص (عربي):** تطبيقات عملية للمخطوطات الرقمية في تدبر القرآن الكريم
 - **Summary (English):** Practical applications of digital manuscripts in the contemplation of the Quran
 - **الكلمات المفتاحية (عربي):** التدبر في مرآة الرسوم، المخطوطات الرقمية، تدبر القرآن، الرسم العثماني، تطبيقات عملية للقرآن، فهم القرآن، أسرار الرسم العثماني، نور المخطوطات الرقمية، أنوار البيان، جداول المعاني، ناصر ابن داوود
@@ -672,7 +672,7 @@
 
 ### الكتاب 8: رقمنة المخطوطات القرآنية
 **Book 8 (EN):** Digitization of Quranic Manuscripts
-- **بادئة الملفات في Google Drive:** `8-digitizing-ar.*` / `8-digitizing-en.*` (معرّف الكتاب: `digitizing`)
+- **مجلد Google Drive:** `008-digitizing - رقمنة المخطوطات القرآنية` — https://drive.google.com/drive/folders/1XfkyVs_5Tzx_eUL9xe2p9I_Ub1fslxr4
 - **الملخص (عربي):** دراسة منهجية لحفظ النص القرآني رقمياً وتطبيقاته
 - **Summary (English):** A methodological study for the digital preservation of the Quranic text and its applications
 - **الكلمات المفتاحية (عربي):** رقمنة المخطوطات القرآنية، تدبر القرآن، نهضة قرآنية رقمية، فهم القرآن، التكنولوجيا والقرآن، المخطوطة الرقمية الشخصية، الأصالة والمعاصرة، التراث العلمي الإسلامي، الذكاء الاصطناعي والقرآن، مشروع قرآني، تحديات رقمنة المخطوطات، تسويق المشروع القرآني، مستقبل التدبر القرآني، نشر التدبرات، بناء الثقة والشراكات، التوعية والتثقيف
@@ -684,7 +684,7 @@
 
 ### الكتاب 9: فقه اللسان القرآني
 **Book 9 (EN):** The Jurisprudence of the Quranic Tongue
-- **بادئة الملفات في Google Drive:** `9-the-jurisprudence-ar.*` / `9-the-jurisprudence-en.*` (معرّف الكتاب: `the-jurisprudence`)
+- **مجلد Google Drive:** `009-the-jurisprudence - فقه اللسان القرآني` — https://drive.google.com/drive/folders/1RM5v9yTuNIDk2u868vqr4ctz0qvfepf2
 - **الملخص (عربي):** دراسة منهجية لفهم اللسان العربي القرآني ومنهجية تدبر النص الإلهي
 - **Summary (English):** A new approach to understanding the text and manuscript of the Quran
 - **الكلمات المفتاحية (عربي):** فقه اللسان القرآني، فهم النص القرآني، المخطوطات القرآنية، الرسوم القرآنية، التدبر، المخطوطات الرقمية، المفاهيم الجديدة، التدبر التفاعلي، رقمنة المخطوطات الأصلية، المصاحف العثمانية، فهم القرآن، تطبيق القرآن، قواعد اللسان العربي القرآني، استنباط القواعد من النص القرآني، الشواهد من المخطوطات الأصلية، دلالات الحروف، سبعا من المثاني، الأزواج، الترادف، المنهج اللفظي، المحكم والمتشابه، السياق اللساني، المصطلح القرآني، الناسخ والمنسوخ، تجديد الخطاب الديني، الواقع المعاصر، الكتابة القرآنية، القرآن الكريم
@@ -696,7 +696,7 @@
 
 ### الكتاب 10: الحَيَاءُ - سياج الروح وبوصلة الفهم
 **Book 10 (EN):** Modesty: From the Energy of Modesty to the Key to Knowledge
-- **بادئة الملفات في Google Drive:** `10-modesty-ar.*` / `10-modesty-en.*` (معرّف الكتاب: `modesty`)
+- **مجلد Google Drive:** `010-modesty - الحياء - سياج الروح وبوصلة الفهم` — https://drive.google.com/drive/folders/1OE9Aag9CeodWwH4qcCUEZJnsIKYvIXcc
 - **الملخص (عربي):** دراسة معمقة للحياء كأداة معرفية وأخلاقية في فهم القرآن الكريم
 - **Summary (English):** An in-depth study of modesty as a cognitive and ethical tool in understanding the Quran
 - **الكلمات المفتاحية (عربي):** الحياء، الأخلاق الإسلامية، التربية الروحية، القرآن الكريم
@@ -708,7 +708,7 @@
 
 ### الكتاب 11: وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما
 **Book 11 (EN):** And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them
-- **بادئة الملفات في Google Drive:** `11-malakoot-ar.*` / `11-malakoot-en.*` (معرّف الكتاب: `malakoot`)
+- **مجلد Google Drive:** `011-malakoot - وليكون من الموقنين - ملكوت السماوات والأرض` — https://drive.google.com/drive/folders/1m3NPWglI_yrlFliNzbbc_b6oW5HtXtIH
 - **الملخص (عربي):** رحلة برهانية في ملكوت السماوات والأرض وما بينهما
 - **Summary (English):** A DEMONSTRATIVE JOURNEY IN THE KINGDOM OF THE HEAVENS AND THE EARTH AND WHAT IS BETWEEN THEM
 - **الكلمات المفتاحية (عربي):** اليقين، ملكوت السماوات والأرض، برهان، رؤية الحقيقة، القرآن، الحقائق العلمية، الوحي، الفطرة، الكون، الخلق، الخالق، الأرض المسطحة، الأرض الثابتة، التفكر، التدبر، نظريات إسلامية، شكل الكون، الشمس، القمر، الكواكب، علم الفلك
@@ -720,7 +720,7 @@
 
 ### الكتاب 12: السجود والتسبيح في القرآن: من التنزيه القلبي إلى الخضوع العملي
 **Book 12 (EN):** Prostration and Glorification in the Qur'an: From Heartfelt Purification to Practical Submission
-- **بادئة الملفات في Google Drive:** `12-prostration-and-glorification-in-the-quran-ar.*` / `12-prostration-and-glorification-in-the-quran-en.*` (معرّف الكتاب: `prostration-and-glorification-in-the-quran`)
+- **مجلد Google Drive:** `012-prostration-and-glorification-in-the-quran - السجود والتسبيح في القرآن` — https://drive.google.com/drive/folders/10l_q2GIzzlRd-Nb1mB852mrdu0xTkvzs
 - **الملخص (عربي):** من التنزيه القلبي إلى الخضوع العملي
 - **Summary (English):** From Heartfelt Purification to Practical Submission
 - **الكلمات المفتاحية (عربي):** السجود، التسبيح، القرآن الكريم، التنزيه القلبي، الخضوع العملي، منهج حياة، الحمد المحمدي، فقه اللسان القرآني، العبودية
@@ -732,7 +732,7 @@
 
 ### الكتاب 13: المسيح ومريم في القرآن: من الرمز الباطني إلى النموذج الإنساني
 **Book 13 (EN):** Christ and Mary in the Qur'an: From the Esoteric Symbol to the Human Model
-- **بادئة الملفات في Google Drive:** `13-christ-and-mary-in-the-quran-ar.*` / `13-christ-and-mary-in-the-quran-en.*` (معرّف الكتاب: `christ-and-mary-in-the-quran`)
+- **مجلد Google Drive:** `013-christ-and-mary-in-the-quran - المسيح ومريم في القرآن` — https://drive.google.com/drive/folders/1280zmOu0ffvWLNs2An4dGw18TWtmCbgZ
 - **الملخص (عربي):** من الرمز الباطني إلى النموذج الإنساني
 - **Summary (English):** From the esoteric symbol to the human model
 - **الكلمات المفتاحية (عربي):** المسيح، مريم، القرآن، التدبر الباطني، الرمز الباطني، النموذج الإنساني، نماذج الوعي، التفسير الرمزي، فقه اللسان القرآني، نظام المثاني، الكلمة، برنامج إحيائي، الوعي الجديد، التحرر الفكري، أسماء الله الحسنى، الرفع الإلهي، الولادة العذرية، مريم الثائرة، تحليل نفسي لمريم، المحراب، النصارى في القرآن، قراءة علمية معاصرة
@@ -744,7 +744,7 @@
 
 ### الكتاب 14: الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي
 **Book 14 (EN):** The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management
-- **بادئة الملفات في Google Drive:** `14-names-in-the-holy-ar.*` / `14-names-in-the-holy-en.*` (معرّف الكتاب: `names-in-the-holy`)
+- **مجلد Google Drive:** `014-names-in-the-holy - الأسماء الحسنى الوظيفية في القرآن الكريم` — https://drive.google.com/drive/folders/1ZsWSfdvw7Jov_ufddeKtoAhmrkOXsU83
 - **الملخص (عربي):** دراسة توقيفية تحليلية لدلالات التدبير الإلهي من خلال الأسماء الحسنى
 - **Summary (English):** An analytical discretionary study of the connotations of divine management through the Beautiful Names
 - **الكلمات المفتاحية (عربي):** الأسماء الحسنى، الأسماء الحسنى الوظيفية، التدبير الإلهي، القرآن الكريم، دراسة توقيفية، دلالات الأسماء الحسنى، الإحصاء، فهم سنن الكون، اليقين، الطمأنينة، حل المشكلات، الدعاء، التوكل، تطبيق الأسماء الحسنى، المعرفة بالله، أسرار الأسماء، العلاقة بالله، التأمل في القرآن
@@ -756,7 +756,7 @@
 
 ### الكتاب 15: الدم
 **Book 15 (EN):** Blood - the code of existence that we neglected
-- **بادئة الملفات في Google Drive:** `15-blood-ar.*` / `15-blood-en.*` (معرّف الكتاب: `blood`)
+- **مجلد Google Drive:** `015-blood - الدم` — https://drive.google.com/drive/folders/1gQvi98jSdCBRFhxPR-sHtz5xLMB2j498
 - **الملخص (عربي):** الدم - شفرة الوجود التي أهملناها
 - **Summary (English):** the code of existence that we neglected
 - **الكلمات المفتاحية (عربي):** شفرة القرآن، نظام التشغيل القرآني، اللسان العربي القرآني، فقه السبع المثاني، المثاني القرآنية، الرسم العثماني، تدبر القرآن، المنظومة القرآنية، تفعيل النص القرآني، الاقتران (القران)، الدم – المحور الرئيسي للكتاب، اللسان القرآني – المنهجية المعتمدة في التحليل، المثاني (الأزواج الحرفية) – النظام الخفي للكلمات في القرآن، الحروف المقطعة – رموز ودلالات في فواتح السور، المعنى الحركي – الدلالة الديناميكية للكلمات القرآنية، التدبر الجماعي – أسلوب فهم القرآن، الشفرة القرآنية – تفسير الرموز والحروف، التحريم والتذكية – الدم بين الحكم الشرعي والرمز الكوني، الذكاة والتزكية – التطهير الروحي والفكري، الضرب في الأرض – منهج التغيير والخروج من الجمود، أسماء الحروف – دلالاتها الكونية والقرآنية، الرمز الكوني – الدم كنموذج للنظام الكوني، الوعي الإنساني – المسؤولية تجاه الدم كمسار حيوي، التبرع بالدم – من منظور روحي وإنساني، يأجوج ومأجوج – رمز للفوضى والعبث بالأنظمة الحيوية، فقه اللسان العربي القرآني – المنهجية الشاملة لفهم النص، الرمز الكوني في التشريع القرآني، سفك الدماء والاستخلاف الإنساني، الدم بين الحكم الشرعي والمعنى الروحي، الشيفرة اللسانية لكلمة دم (د + م)، المعراج النبوي ودورة النور الإلهي، فقه اللسان القرآني، التدبر القرآني المعاصر، البنية اللغوية العميقة للحروف العربية، المثاني القرآنية والمعنى الحركي، العلاقة بين المادة والروح في القرآن، الدم كبوابة روحية ومسار وعي إنساني، فن التبرع بالدم ونهج الرحمة، الدم في المجتمعات الحديثة – قراءة قرآنية علمية، مكتبة ناصر ابن داوود – المعرفة المفتوحة والذكاء الاصطناعي
@@ -768,7 +768,7 @@
 
 ### الكتاب 16: شفرة القرآن
 **Book 16 (EN):** THE CODE OF THE QUR'AN
-- **بادئة الملفات في Google Drive:** `16-the-code-of-the-quran-ar.*` / `16-the-code-of-the-quran-en.*` (معرّف الكتاب: `the-code-of-the-quran`)
+- **مجلد Google Drive:** `016-the-code-of-the-quran - شفرة القرآن` — https://drive.google.com/drive/folders/1s-WZZ5jq7T1wscj87vYouUPl5yTZkA2l
 - **الملخص (عربي):** دليل التشغيل لعصر جديد
 - **Summary (English):** AN OPERATING MANUAL FOR A NEW AGE
 - **الكلمات المفتاحية (عربي):** نظام التشغيل القرآني، اللسان العربي القرآني، فقه السبع المثاني، المثاني القرآنية، الرسم العثماني، تدبر القرآن، المنظومة القرآنية، تفعيل النص القرآني، الاقتران (القران)، السيمات، فقه اللسان القرآني، نظرية الصفر اللغوي، أسماء الحروف، دلالات الحروف، أسرار الحروف العربية، التشغيل العملي للقرآن، القرآن في العصر الرقمي، الذكاء الاصطناعي والقرآن، منهجية التدبر، تحطيم الأصنام الفكرية، التصوير الذاتي، بناء الرب الداخلي، الجنة الدنيوية، ناصر ابن داوود، مكتبة ناصر ابن داوود، التدبر
@@ -780,7 +780,7 @@
 
 ### الكتاب 17: الروح: من عالم الأمر إلى إشراق الإدراك
 **Book 17 (EN):** The Spirit: From the Realm of Command to the Illumination of Perception
-- **بادئة الملفات في Google Drive:** `17-the-spirit-ar.*` / `17-the-spirit-en.*` (معرّف الكتاب: `the-spirit`)
+- **مجلد Google Drive:** `017-the-spirit - الروح - من عالم الأمر إلى إشراق الإدراك` — https://drive.google.com/drive/folders/1ExMM64kIge4e3vlkVLpkddeV9gIq8YSR
 - **الملخص (عربي):** دراسة معمقة للروح في القرآن الكريم ودورها في الإدراك والوعي
 - **Summary (English):** An in-depth study of the spirit in the Holy Quran and its role in perception and consciousness
 - **الكلمات المفتاحية (عربي):** الروح، عالم الأمر، الإدراك، الوعي، القرآن الكريم، التدبر، الفطرة، النفس، القلب، العقل، البصيرة، الإشراق، المعرفة، الفهم، التأمل، البحث الروحي، الوجود، الخلق، التكوين، الفيض الإلهي
@@ -792,7 +792,7 @@
 
 ### الكتاب 18: الأعداد في القرآن: من الكم إلى الكيف، ومن الظاهر إلى الوعي
 **Book 18 (EN):** Numbers in the Quran: From Quantity to Quality, and from the Apparent to the Conscious
-- **بادئة الملفات في Google Drive:** `18-numbers-as-legislation-ar.*` / `18-numbers-as-legislation-en.*` (معرّف الكتاب: `numbers-as-legislation`)
+- **مجلد Google Drive:** `018-numbers-as-legislation - الأعداد في القرآن - من الكم إلى الكيف` — https://drive.google.com/drive/folders/1xcs9shRBUsDW2KA4bpEvVYd3xKb5NJ3p
 - **الملخص (عربي):** دراسة تحليلية للأعداد في القرآن الكريم ودلالاتها التشريعية والكونية
 - **Summary (English):** An analytical study of numbers in the Holy Quran and their legislative and cosmic implications
 - **الكلمات المفتاحية (عربي):** الأعداد، الكم والكيف، الوعي، التشريع، القرآن الكريم، المنهج العددي، الدلالات الرقمية، الإحصاء، النظام العددي، الرقم سبعة، الرقم تسعة عشر، الأعداد الأولية، الرياضيات القرآنية، الإعجاز العددي، التحليل الكمي، التحليل النوعي، الرموز العددية، السنن الكونية، القوانين الإلهية
@@ -804,7 +804,7 @@
 
 ### الكتاب 19: من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن
 **Book 19 (EN):** From letter to consciousness The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language
-- **بادئة الملفات في Google Drive:** `19-from-the-letter-to-consciousness-ar.*` / `19-from-the-letter-to-consciousness-en.*` (معرّف الكتاب: `from-the-letter-to-consciousness`)
+- **مجلد Google Drive:** `019-from-the-letter-to-consciousness - من الحرف إلى الوعي` — https://drive.google.com/drive/folders/1NnMQ4iNrDqnRmZ1P1QMOt9fAuma2XJWK
 - **الملخص (عربي):** رحلة الإنسان في مرآة القرآن بين النفس والروح والبيان - قراءة رمزية لفقه اللسان القرآني
 - **Summary (English):** The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language
 - **الكلمات المفتاحية (عربي):** الحرف، الوعي، رحلة الإنسان، النفس، الروح، البيان، القراءة الرمزية، فقه اللسان القرآني، التدبر، المعرفة، البصيرة، الإدراك، الفهم، التأمل، الرمز، الدلالة، المعنى، البعد الإنساني، البعد الكوني
@@ -816,7 +816,7 @@
 
 ### الكتاب 20: ثالوث الوعي القرآني - التسبيح، الحمد، والشكر
 **Book 20 (EN):** The Quranic Consciousness Trinity Project From the Cosmic Order to Human Consciousness
-- **بادئة الملفات في Google Drive:** `20-the-quranic-consciousness-trinity-project-ar.*` / `20-the-quranic-consciousness-trinity-project-en.*` (معرّف الكتاب: `the-quranic-consciousness-trinity-project`)
+- **مجلد Google Drive:** `020-the-quranic-consciousness-trinity-project - ثالوث الوعي القرآني - التسبيح والحمد والشكر` — https://drive.google.com/drive/folders/1moVKE2NGXmYdmxqPcjQJSzPDwaC2Ca85
 - **الملخص (عربي):** من النظام الكوني إلى الوعي الإنساني
 - **Summary (English):** From the Cosmic Order to Human Consciousness
 - **الكلمات المفتاحية (عربي):** ثالوث الوعي، التسبيح، الحمد، الشكر، النظام الكوني، الوعي الإنساني، القرآن الكريم، التدبر، الفهم، البصيرة، الإدراك، المعرفة، العبادة، المنهج، الرحلة، التكامل، الترابط، النظام، التوازن
@@ -828,7 +828,7 @@
 
 ### الكتاب 21: الكون كتاب حي — الموجودات تتكلم بلسان الله
 **Book 21 (EN):** THE UNIVERSE IS A LIVING BOOK — ALL BEINGS SPEAK WITH THE VOICE OF GOD
-- **بادئة الملفات في Google Drive:** `21-the-universe-ar.*` / `21-the-universe-en.*` (معرّف الكتاب: `the-universe`)
+- **مجلد Google Drive:** `021-the-universe - الكون كتاب حي` — https://drive.google.com/drive/folders/1Gajck6BLmjnTgWjdbczeqBFQT10b1KBw
 - **الملخص (عربي):** الموجودات تتكلم بلسان الله
 - **Summary (English):** ALL BEINGS SPEAK WITH THE VOICE OF GOD
 - **الكلمات المفتاحية (عربي):** الكون، الكتاب الحي، الموجودات، لسان الله، القرآن الكريم، التدبر، الفهم، البصيرة، الإدراك، المعرفة، الخلق، التكوين، النظام، التوازن، الإعجاز، الآيات، الدلائل، البراهين، الحكمة، المشيئة
@@ -840,7 +840,7 @@
 
 ### الكتاب 22: النفس: من الحرف إلى الوعي
 **Book 22 (EN):** The Self: From Letter to Consciousness
-- **بادئة الملفات في Google Drive:** `22-the-self-ar.*` / `22-the-self-en.*` (معرّف الكتاب: `the-self`)
+- **مجلد Google Drive:** `022-the-self - النفس - من الحرف إلى الوعي` — https://drive.google.com/drive/folders/1UxAXPdE7DWgsABmJ0q-c-Gi0sGildbQu
 - **الملخص (عربي):** دراسة تحليلية للنفس الإنسانية في ضوء القرآن الكريم
 - **Summary (English):** An analytical study of the human self in the light of the Holy Quran
 - **الكلمات المفتاحية (عربي):** النفس، الحرف، الوعي، القرآن الكريم، التدبر، الفهم، البصيرة، الإدراك، المعرفة، الروح، القلب، العقل، البعد الإنساني، التكامل، التربية، التزكية، التطهير، السمو، الارتقاء
@@ -852,7 +852,7 @@
 
 ### الكتاب 23: السبع المثاني في ضوء البنية اللغوية والبنية العددية: نحو وحدة الهندسة والمعنى
 **Book 23 (EN):** The Seven Mathani in Light of Linguistic and Numerical Structure: Towards a Unity of Geometry and Meaning
-- **بادئة الملفات في Google Drive:** `23-the-seven-mathani-ar.*` / `23-the-seven-mathani-en.*` (معرّف الكتاب: `the-seven-mathani`)
+- **مجلد Google Drive:** `023-the-seven-mathani - السبع المثاني في البنية اللغوية والعددية` — https://drive.google.com/drive/folders/1lYh1pm4LhOS0cGZPbP_mYnQOeY7ri2z6
 - **الملخص (عربي):** نحو وحدة الهندسة والمعنى
 - **Summary (English):** Towards a Unity of Geometry and Meaning
 - **الكلمات المفتاحية (عربي):** السبع المثاني، البنية اللغوية، البنية العددية، الهندسة الإلهية، القرآن الكريم، المثاني، الأزواج الحرفية، النظام الثنائي، فقه اللسان القرآني، فقه الترتيب، الحروف المقطعة، التناظر البنائي، المعنى الحركي، الوحدة القرآنية، الإعجاز العددي، السبع الطوال، الفاتحة، دوائر القرآن، الحواميم، التدبر البنيوي، التحليل الحرفي، الاستقراء القرآني، الوحي، التثنية، الترتيب المصحفي، الهندسة الكلية
@@ -864,7 +864,7 @@
 
 ### الكتاب 24: الملائكة: البنية الخفية التي تُدير الوجود
 **Book 24 (EN):** Angels: The Hidden Structure That Governs Existence
-- **بادئة الملفات في Google Drive:** `24-angels-ar.*` / `24-angels-en.*` (معرّف الكتاب: `angels`)
+- **مجلد Google Drive:** `024-angels - الملائكة - البنية الخفية التي تدير الوجود` — https://drive.google.com/drive/folders/1_s3MUeJGJjjUXVcDm6LLUplkDl2JfxOF
 - **الملخص (عربي):** البنية الخفية التي تُدير الوجود
 - **Summary (English):** The Hidden Structure That Governs Existence
 - **الكلمات المفتاحية (عربي):** الملائكة، الإعجاز العلمي، الفيزياء الكمومية، تفسير القرآن، الوعي، الروح، المنهج السنني المعلوماتي، الذكاء الاصطناعي في القرآن، فلسفة الدين، الإنتروبيا، الطاقة، الشفرة الجينية، قصة آدم، الخلق، الميتافيزيقا، تجديد الخطاب الديني، الإلحاد والإيمان، الدماغ البشري، المبادئ الكونية، جبريل، ميكائيل، إسرافيل، ملك الموت، الحياة الآخرة، البرمجة الإلهية، أسرار القرآن، السنن الكونية، شفرة المصدر، نظام التشغيل، الخلافة الإنسانية، التسخير، نظرية المعلومات، اللسان القرآني، التحديث الكوني، الانهيار الابعادي، السحابة الكونية الكمومية، المتجهات والحقول
@@ -876,7 +876,7 @@
 
 ### الكتاب 25: نسف الجبال الضالة: رحلة الرضا من ليلة القدر إلى يوم الكشف
 **Book 25 (EN):** Shattering the False Mountains: A Qur'anic Unmasking of Sacred Illusions
-- **بادئة الملفات في Google Drive:** `25-shattering-the-false-mountains-ar.*` / `25-shattering-the-false-mountains-en.*` (معرّف الكتاب: `shattering-the-false-mountains`)
+- **مجلد Google Drive:** `025-shattering-the-false-mountains - نسف الجبال الضالة - رحلة الرضا` — https://drive.google.com/drive/folders/1vKT-eSEsCUEPIVzcYX19Oso6AG_YxpI0
 - **الملخص (عربي):** رحلة الرضا من ليلة القدر إلى يوم الكشف
 - **Summary (English):** A Qur'anic Unmasking of Sacred Illusions
 - **الكلمات المفتاحية (عربي):** تفكيك، اليقين الموروث، الجبال الزائفة، الاتساق المعرفي، المسؤولية الأخلاقية، المنهج الإبراهيمي، الاستخلاف، النقد الذاتي، التحرر من الوهم، البناء المنهجي، الحقيقة القرآنية، المساءلة، الطمأنينة المعرفية، النظم السيميائي، الأخلاق الهيكلية
@@ -888,7 +888,7 @@
 
 ### الكتاب 26: التسبيح: السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء
 **Book 26 (EN):** Tasbeeh: Swimming in the Guided Path: From Inner Transcendence to Lived Submission
-- **بادئة الملفات في Google Drive:** `26-tasbeeh-ar.*` / `26-tasbeeh-en.*` (معرّف الكتاب: `tasbeeh`)
+- **مجلد Google Drive:** `026-tasbeeh - التسبيح - السباحة في المسار الموجه` — https://drive.google.com/drive/folders/1wv4fYr9KIKYNcRRKepQDYjbplJRFx0M2
 - **الملخص (عربي):** السباحة في المسار الموجَّه من حفظ النظام الكوني إلى منع سفك الدماء
 - **Summary (English):** Swimming in the Guided Path: From Inner Transcendence to Lived Submission
 - **الكلمات المفتاحية (عربي):** التسبيح، السباحة الكونية، المسار الموجه، شفرة الوجود، التنزيه القلبي، الخضوع العملي، السجود، النظام الكوني، الفطرة الإنسانية، الطاقة الحيوية، البيوفوتونات، الشفاء القرآني، التناغم الوجودي، اللسان القرآني، سفك الدماء، الفساد في الأرض، الطريق المستقيم، السكينة الإلهية، الوعي الكوني، الاتصال الباطني، شفرة (أ ل م)، الإصلاح، السنن الإلهية، التوازن الطاقي
@@ -900,7 +900,7 @@
 
 ### الكتاب 27: الأنبياء من شخوص التاريخ إلى برامج الاستخلاف
 **Book 27 (EN):** From Prophets as Historical Figures to Programs of Human Stewardship
-- **بادئة الملفات في Google Drive:** `27-prophets-ar.*` / `27-prophets-en.*` (معرّف الكتاب: `prophets`)
+- **مجلد Google Drive:** `027-prophets - الأنبياء - من شخوص التاريخ إلى برامج الاستخلاف` — https://drive.google.com/drive/folders/1-GbLcwIuddeXFpsWFRY4TZptuQYTdIrK
 - **الملخص (عربي):** دراسة في التأويل الوظيفي للقرآن وناموس الأسماء، تقدّم الأنبياء كنماذج تشغيلية لبرامج الاستخلاف الإنساني.
 - **Summary (English):** A study in the functional interpretation of the Quran and the onomastic system, presenting prophets as operational models for human stewardship programs.
 - **الكلمات المفتاحية (عربي):** التأويل الوظيفي، ناموس الأسماء، الأنبياء كبرامج استخلاف، القرآن كنظام تشغيل، التدبر البنيوي، الاستخلاف الإنساني، النبي بين التاريخ والوظيفة، الأسماء النبوية كأكواد، المثاني في القرآن، الفطرة والوعي، الخليفة الإنسان، المسجد الحرام كبيئة آمنة، السكينة واليقين، الأنبياء كنماذج تشغيلية، محمد كنظام شامل، العقل الكلي، الترميم الروحي، التسخير الكوني، المنهج الإبراهيمي، التفعيل العملي للنبوة
@@ -912,7 +912,7 @@
 
 ### الكتاب 28: يأجوج ومأجوج - من قانون الدم إلى سنن الفساد
 **Book 28 (EN):** Gog and Magog - From the Law of Blood to the Patterns of Corruption
-- **بادئة الملفات في Google Drive:** `28-magog-ar.*` / `28-magog-en.*` (معرّف الكتاب: `magog`)
+- **مجلد Google Drive:** `028-magog - يأجوج ومأجوج - من قانون الدم إلى سنن الفساد` — https://drive.google.com/drive/folders/1KuGcMB305JiccgTlrLnvqlR7a4rcjkIL
 - **الملخص (عربي):** تحليل سنني ولساني لقصة يأجوج ومأجوج وذو القرنين، كاشفًا عن شفرة الدم وقوانين الفساد والردم في الزمن المعاصر.
 - **Summary (English):** A linguistic and paradigmatic analysis of the story of Gog and Magog and Dhul-Qarnayn, revealing the code of blood and the laws of corruption and containment in the modern era.
 - **الكلمات المفتاحية (عربي):** يأجوج ومأجوج، ذو القرنين، قانون الدم، سنن الفساد، الردم، الاستخلاف، فقه اللسان، شفرة الوجود، المسار الموجه، التأجيج، السيولة، سفك الوعي، الردم الرقمي، هندسة المناعة الوجودية، تدبر القرآن، الوعي الوجودي، خريطة القمر، أطلنطس، الجدار الجليدي، ميزان الوحي، التسييل، التحول الرقمي، الأمن القومي الفكري، زبر الحديد، كيمياء الحماية، النظام الإلهي، الفساد المنظومي، المنهج السنني، الإعجاز اللساني، الفلسفة القرآنية، العزل الفكري الواعي
@@ -924,7 +924,7 @@
 
 ### الكتاب 29: كتاب الإنسان والاستخلاف
 **Book 29 (EN):** The Book of Human and Stewardship
-- **بادئة الملفات في Google Drive:** `29-human-ar.*` / `29-human-en.*` (معرّف الكتاب: `human`)
+- **مجلد Google Drive:** `029-human - كتاب الإنسان والاستخلاف` — https://drive.google.com/drive/folders/1RMaHHicdeYdHBcSMCeC8KnZk3JUYJs0C
 - **الملخص (عربي):** رحلة في فقه الوعي والوجود تبحث في سر الأمانة والاستخلاف الإنساني من خلال التدبير القرآني والأسماء الحسنى.
 - **Summary (English):** A journey into the jurisprudence of consciousness and existence, exploring the secret of the Trust and human stewardship through Quranic management and the Divine Names.
 - **الكلمات المفتاحية (عربي):** الإنسان، الاستخلاف، الوعي، الأمانة، القرآن، التدبير القرآني، الأسماء الحسنى، الوجود، النفس، الخلافة، التأويل، القيامة، النية، البرزخ، الشفرة الإلهية، البشر، الروح، الموت، الحياة، الفلسفة الإسلامية، التدبر، فقه اللسان، الهندسة الوجودية، التسليم، الرضا، الملكوت، السقوط الوجودي، وحدة الشهود، الملائكة، الأمر الإلهي، النعمة، الآن الوجودي، التكليف، الحرية، المسؤولية
@@ -936,7 +936,7 @@
 
 ### الكتاب 30: وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الأول
 **Book 30 (EN):** So That He May Be Among the Certain - A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them
-- **بادئة الملفات في Google Drive:** `30-malakoot1-ar.*` / `30-malakoot1-en.*` (معرّف الكتاب: `malakoot1`)
+- **مجلد Google Drive:** `030-malakoot1 - وليكون من الموقنين - المجلد 1` — https://drive.google.com/drive/folders/1ygOqSaCk15kCVVZFVSmZnFWAcmNSmF53
 - **الملخص (عربي):** المجلد الأول: الآيات الكونية – المفهوم الرمزي والباطني
 - **Summary (English):** Volume I: Cosmic Signs – The Symbolic and Inner Meaning
 - **الكلمات المفتاحية (عربي):** اليقين، ملكوت السماوات والأرض، برهان، رؤية الحقيقة، القرآن، الحقائق العلمية، الوحي، الفطرة، الكون، الخلق، الخالق، الأرض المسطحة، الأرض الثابتة، التفكر، التدبر، نظريات إسلامية، شكل الكون، الشمس، القمر، الكواكب، علم الفلك
@@ -948,7 +948,7 @@
 
 ### الكتاب 31: وَلِيَكُونَ مِنَ الْمُوقِنِينَ: رحلة برهانية في ملكوت السماوات والأرض وما بينهما - المجلد الثاني
 **Book 31 (EN):** And So That He May Be of the Certain Ones: A Demonstrative Journey in the Kingdom of the Heavens and the Earth and What is Between Them
-- **بادئة الملفات في Google Drive:** `31-malakoot2-ar.*` / `31-malakoot2-en.*` (معرّف الكتاب: `malakoot2`)
+- **مجلد Google Drive:** `031-malakoot2 - وليكون من الموقنين - المجلد 2` — https://drive.google.com/drive/folders/1C0VIp5gvAi7rIy7VZUSj03O5SK-66Z8B
 - **الملخص (عربي):** المجلد الثاني: ملكوت الله المادي في القرآن: السماء – الأرض – الأجرام – نقد النموذج السائد
 - **Summary (English):** Volume II: The Material Kingdom of God in the Quran: Heavens - Earth - Celestial Bodies - Critique of the Dominant Model
 - **الكلمات المفتاحية (عربي):** اليقين، ملكوت السماوات والأرض، برهان، رؤية الحقيقة، القرآن، الحقائق العلمية، الوحي، الفطرة، الكون، الخلق، الخالق، الأرض المسطحة، الأرض الثابتة، التفكر، التدبر، نظريات إسلامية، شكل الكون، الشمس، القمر، الكواكب، علم الفلك
@@ -960,7 +960,7 @@
 
 ### الكتاب 32: الإسلام والإيمان: نحو هندسة للأمن الوجودي ونقد صنمية التراث
 **Book 32 (EN):** Faith Between Text and Contemporary Interpretation: A Conceptual Reading of Belief, Meaning, and Responsibility
-- **بادئة الملفات في Google Drive:** `32-faith-ar.*` / `32-faith-en.*` (معرّف الكتاب: `faith`)
+- **مجلد Google Drive:** `032-faith - الإسلام والإيمان - هندسة الأمن الوجودي` — https://drive.google.com/drive/folders/1G7-7m9qvS3cZXjOBsCEW1Tdq0UP_vB3L
 - **الملخص (عربي):** الإيمان بين النص والتأويل المعاصر: رحلة في فهم أعمق
 - **Summary (English):** Faith between Text and Contemporary Interpretation: A Journey to Deeper Understanding
 - **الكلمات المفتاحية (عربي):** الإيمان، الإسلام، التأويل المعاصر، التدبر القرآني، أكاديمية فراس المنير، الإيمان المتعدي، منح الأمان، منح السلام، أنظمة السلامة، الأركان الثلاثة، الأركان الخمسة، عالمية الدين، الفرق بين المؤمن والمسلم، السنة النبوية، مقامات النبوة، الرسالة والبعثة، الغباء الوراثي، النور الإلهي، العمل الصالح، السلوك الاجتماعي، التراث الإسلامي، صنميّة الوسائل، الحساب والجزاء، الهوية الموروثة، النظام الكوني، الصبغة الإلهية، التحليل اللغوي، الموروث الطقسي، التقوى المعرفية، الصيام المعرفي، الحج الإصلاحي، الحجة القرآنية، قهر البرهان
@@ -972,7 +972,7 @@
 
 ### الكتاب 33: الجن والشياطين في القرآن: من الخرافة إلى الوعي المعقلن
 **Book 33 (EN):** Jinn and Demons in the Quran: From Myth to Rational Awareness
-- **بادئة الملفات في Google Drive:** `33-jinn-ar.*` / `33-jinn-en.*` (معرّف الكتاب: `jinn`)
+- **مجلد Google Drive:** `033-jinn - الجن والشياطين في القرآن` — https://drive.google.com/drive/folders/1u1DfkKbsBTn-s2NhwMkdCPu5D67lHcuo
 - **الملخص (عربي):** كيف يحرر القرآن الإنسان من الرعب الغيبي؟
 - **Summary (English):** How does the Qur'an free man from the horror of the unseen?
 - **الكلمات المفتاحية (عربي):** اليقين، ملكوت السماوات والأرض، برهان، رؤية الحقيقة، القرآن، الحقائق العلمية، الوحي، الفطرة، الكون، الخلق، الخالق، الأرض المسطحة، الأرض الثابتة، التفكر، التدبر، نظريات إسلامية، شكل الكون، الشمس، القمر، الكواكب، علم الفلك
@@ -984,7 +984,7 @@
 
 ### الكتاب 34: الزنا في ضوء الميزان الإلهي
 **Book 34 (EN):** Adultery in the Light of Divine Balance
-- **بادئة الملفات في Google Drive:** `34-adultery-ar.*` / `34-adultery-en.*` (معرّف الكتاب: `adultery`)
+- **مجلد Google Drive:** `034-adultery - الزنا في ضوء الميزان الإلهي` — https://drive.google.com/drive/folders/1zYJuu6C937k0V5nFgNhOiOuzdNv1uC-l
 - **الملخص (عربي):** تفسير موسع لمفهوم قرآني يتجاوز الحرفية إلى الجوهر
 - **Summary (English):** From Legal Prohibition to the Crisis of Meaning
 - **الكلمات المفتاحية (عربي):** الزنا، الميزان الإلهي، تفسير قرآني، المنهج اللساني، الفاحشة، الطغيان، الإخلال، العدل، القسط، الشذوذ الجنسي، قصة لوط، الأحكام الفقهية، اللعنة، التزكية، الفضل، الرحمة، التحليل الصوتي، الدلالة التقليدية، المفهوم الموسع، الإعجاز العلمي
@@ -996,7 +996,7 @@
 
 ### الكتاب 35:  موسوعة الصلاة -(الصلوة): نظام وصل سيادي مستمر 
 **Book 35 (EN):** The Encyclopedia of Salah - (Al-Salāt) - A Sovereign and Continuous System of Interconnectivity
-- **بادئة الملفات في Google Drive:** `35-salat-ar.*` / `35-salat-en.*` (معرّف الكتاب: `salat`)
+- **مجلد Google Drive:** `035-salat - موسوعة الصلاة - نظام وصل سيادي مستمر` — https://drive.google.com/drive/folders/1BSGr2ioRhI7GhEVZhsMNUxiS4GcFvm29
 - **الملخص (عربي):** نحو هندسة استعادية لوعي الصلاة 
 - **Summary (English):**  Reconstructing the Universal System of Connection through Quranic Philology
 - **الكلمات المفتاحية (عربي):** الصلاة، اللسان القرآني، فقه اللغة، التدبر، المنهج الحضاري، المقاصد الوجودية، الرسم العثماني، الإقامة السيادية، نظام الوصل، هندسة الوعي، الفكر الإسلامي، ناصر ابن داوود
@@ -1008,7 +1008,7 @@
 
 ### الكتاب 36:  الأرض في القرآن 
 **Book 36 (EN):**  The Earth in the Quran 
-- **بادئة الملفات في Google Drive:** `36-earth-ar.*` / `36-earth-en.*` (معرّف الكتاب: `earth`)
+- **مجلد Google Drive:** `036-earth - الأرض في القرآن` — https://drive.google.com/drive/folders/1CutOn3ftZgEjShNcLgV4cFczEXHFOyrM
 - **الملخص (عربي):**  -  رحلة من الثنائية الوجودية إلى الشهادة النهائية – ضمن سلسلة -وَلِيَكُونَ مِنَ الْمُوقِنِينَ
 - **Summary (English):**  A Journey from Existential Duality to Final Testimony 
 - **الكلمات المفتاحية (عربي):** الأرض، القرآن، السماء، الاستخلاف، الزلازل، الموت، البعث، القصص القرآنية، الدعاء، الصلاة، الصيام، الحج، الزكاة، الجهاد النفسي، الشهادة، التوبة، الفطرة، الذكر، الصبر، الشكر، العمل الصالح، يوم القيامة، الثنائية الوجودية، الشهادة النهائية
@@ -1020,7 +1020,7 @@
 
 ### الكتاب 37:  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف 
 **Book 37 (EN):** Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word 
-- **بادئة الملفات في Google Drive:** `37-cave-ar.*` / `37-cave-en.*` (معرّف الكتاب: `cave`)
+- **مجلد Google Drive:** `037-cave - مرايا الكهف - الهندسة القرآنية لقانون الفتن` — https://drive.google.com/drive/folders/1qk_g8Jy1Zj_pRLWhaZ87gN4bix_a61u1
 - **الملخص (عربي):**  من الملجأ إلى الردم رحلة في الوعي واللغة وسكينة الكتاب - تدبر قصص السورة الأربع: من أصحاب الكهف إلى ذي القرنين 
 - **Summary (English):** (Al-Salāt): A Sovereign and Continuous System of Interconnectivity 
 - **الكلمات المفتاحية (عربي):** أصحاب الكهف، التدبر القرآني، التحليل اللغوي، التفسير الرمزي، سورة الكهف، ناصر ابن داوود، العزلة النفسية، الرجم بالغيب، إعجاز القرآن، الدلالات المعنوية، فلسفة العدد، لغة القرآن، الرقيم، الوفاء، التجديد الديني، فقه البصيرة، الملازمة الإيمانية
@@ -1032,7 +1032,7 @@
 
 ### الكتاب 38:  الصلاة على النبي من الترديد الآلي إلى النصرة الوجودية 
 **Book 38 (EN):**  Salawat: From Automatic Ritual to Existential Presence 
-- **بادئة الملفات في Google Drive:** `38-salawat-ar.*` / `38-salawat-en.*` (معرّف الكتاب: `salawat`)
+- **مجلد Google Drive:** `038-salawat - الصلاة على النبي - من الترديد إلى النصرة` — https://drive.google.com/drive/folders/1BduG0soxA_8QxHoXaBNt-jsRaxXjoPLH
 - **الملخص (عربي):**  الصلاة على النبي: من اللفظ إلى المعنى… ومن المعنى إلى الشهود 
 - **Summary (English):**  Reclaiming the Spiritual Reality of Honoring the Divine Messenger 
 - **الكلمات المفتاحية (عربي):** الصلاة على النبي، النصرة الوجودية، التدبر القرآني، الوعي الإسلامي، سورة الأحزاب، مقام النبوة، التجديد الديني، الترديد الآلي، القيم النبوية، الشهود الحضاري، فقه اللسان، الإصلاح الفكري، الأخلاق الإسلامية، الاتباع الواعي، الفلسفة الوجودية الإسلامية
@@ -1044,7 +1044,7 @@
 
 ### الكتاب 39:  ظلال الجنة والنار وجهنم: رحلة من الدنو المعرفي إلى اليقين الأخروي 
 **Book 39 (EN):**  The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam 
-- **بادئة الملفات في Google Drive:** `39-shadaows-of-heaving-ar.*` / `39-shadaows-of-heaving-en.*` (معرّف الكتاب: `shadaows-of-heaving`)
+- **مجلد Google Drive:** `039-shadaows-of-heaving - ظلال الجنة والنار وجهنم` — https://drive.google.com/drive/folders/1ppyzmOij3XaH25GRxslpETTufdtHtXF_
 - **الملخص (عربي):**  ظلال الجنة والنار وجهنم: من الحرف إلى الوعي – رحلة الإنسان في مرآة القرآن 
 - **Summary (English):**  A Global Manifesto for Cognitive Sovereignty and the Restoration of Human Meaning 
 - **الكلمات المفتاحية (عربي):** التدبر البنائي، الرسم العثماني، الدنو المعرفي، ليلة القدر، الزلزلة النفسية، جهنم المتقين، المعيشة الضنك، الجنة الدنيوية، هندسة الوعي، ناصر ابن داوود، التزامن الوجودي، علم النفس القرآني، الحفريات النفسية، اليقين المعرفي، رموز التشريع
@@ -1056,7 +1056,7 @@
 
 ### الكتاب 40:  موسوعة الصيام القرآني -من النُسك الجسدي إلى المنهج الوجودي 
 **Book 40 (EN):**  Encyclopedia of Qur’anic Fasting - From Physical Ritual to Existential Method and the Architecture of Taqwa 
-- **بادئة الملفات في Google Drive:** `40-fasting-ar.*` / `40-fasting-en.*` (معرّف الكتاب: `fasting`)
+- **مجلد Google Drive:** `040-fasting - موسوعة الصيام القرآني` — https://drive.google.com/drive/folders/1LEL7W1tH1QqifF28cLAT1XOmB9qVyX8C
 - **الملخص (عربي):**  موسوعة الصيام القرآني -قراءة بنيوية مقاصدية في هندسة التقوى
 - **Summary (English):**  Encyclopedia of Qur’anic Fasting - From Ritual Practice to Existential Method: A Structural and Maqasid-Based Reading of the Fasting Verses and the Construction of Taqwa as a Way of Life 
 - **الكلمات المفتاحية (عربي):** الصيام الحقيقي، المنهج الفكري، التدبر القرآني، التزكية الشاملة، الصمام الداخلي، الجبال الضالة، الارتواء المعرفي، النسك الجسدي، إعادة قراءة النص، الميزان، الفطرة، التقوى الروحية، العبادة المعرفية، تكبير الله، التوحيد، التراكم المعرفي، التدبر الجماعي، إصلاح السريرة، الفرقان، السنن الكونية
@@ -1068,7 +1068,7 @@
 
 ### الكتاب 41:  كتاب: يوسف فينا - رحلة الوعي من الكيد والفساد إلى التمكين
 **Book 41 (EN):**  YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment 
-- **بادئة الملفات في Google Drive:** `41-youssef-ar.*` / `41-youssef-en.*` (معرّف الكتاب: `youssef`)
+- **مجلد Google Drive:** `041-youssef - يوسف فينا - رحلة الوعي والتمكين` — https://drive.google.com/drive/folders/1rpTN022N9iJ7X0dujllfNKxq9cun4Veu
 - **الملخص (عربي):**  يوسف فينا -رحلة الوعي من مخاض الكيد إلى تمكين الذات والواقع
 - **Summary (English):**  YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment - A Contemporary Quranic Framework of Consciousness 
 - **الكلمات المفتاحية (عربي):** الوعي القرآني، تفسير سورة يوسف، اليقظة الروحية، التحول الداخلي، علم النفس القرآني، الفساد والسلطة في القرآن، الرمزية السياسية في القرآن، التحليل البنيوي للقرآن، نموذج يوسف، إدارة الأزمات في الإسلام، الصبر والتمكين، سيميائية القرآن، التدبر العميق، الإصلاح المعرفي الإسلامي، أخلاقيات الحكم في القرآن، الصمود الروحي، تزكية النفس، القراءة الرمزية للقرآن، التفكير النسقي القرآني، القيادة الأخلاقية
@@ -1080,7 +1080,7 @@
 
 ### الكتاب 42: موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة
 **Book 42 (EN):** The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics
-- **بادئة الملفات في Google Drive:** `42-Breath1-ar.*` / `42-Breath1-en.*` (معرّف الكتاب: `Breath1`)
+- **مجلد Google Drive:** `042-breath1 - موسوعة التنفس البنيوي - المجلد 1` — https://drive.google.com/drive/folders/14Mk_f1QvwS_AzXWp0ZpQU661AhqGAoGg
 - **الملخص (عربي):** المجلد الأول - هندسة التنفس والوعي: الدليل المنهجي والتدريبي الشامل
 - **Summary (English):** Volume I: Engineering the Biological Foundation of Awareness
 - **الكلمات المفتاحية (عربي):** هندسة التنفس، الوعي، الدليل المنهجي، التدريب الشامل، الوحي والإدراك، الجهاز العصبي، العصب الحائر، الاتزان النفسي، آلية الاستقبال الداخلي، النفس، القلب، الإدراك، هندسة اللسان، فقه اللسان القرآني، التدبر البنيوي، المثاني الحرفية، الارتقاء بالإنسان، الرسم الجذري، الجذر الحركي، طاقة الحروف، القوانين السلوكية، التفكيك اللساني، التحليل البنيوي، الاستقامة الكوثرية، الموسوعة التشغيلية، الفقه الوظيفي، التنفيذ السلوكي، هندسة الاستجابة، نظام التشغيل الإنساني، التشغيل الوجودي، هضم المعرفة، بروتوكول الشفاء، بروتوكول التشغيل العالمي، الإنسان النظامي، التنفيذ الحركي، استعارة سورة النحل، الاستجابة الحيوية اللسانية، إعادة البناء المعرفي، الحكمة التطبيقية
@@ -1092,7 +1092,7 @@
 
 ### الكتاب 43: موسوعة التنفس البنيوي: من ميكانيكا الجسد إلى هندسة البصيرة
 **Book 43 (EN):** The Architecture of Breath & Consciousness - A Structural Approach to Human Perception & Quranic Linguistics
-- **بادئة الملفات في Google Drive:** `43-Breath2-ar.*` / `43-Breath2-en.*` (معرّف الكتاب: `Breath2`)
+- **مجلد Google Drive:** `043-breath2 - موسوعة التنفس البنيوي - المجلد 2` — https://drive.google.com/drive/folders/15jW6kvoM7tsz11lEMqYXgdrsKFjI2lpY
 - **الملخص (عربي):** المجلد الثاني- فقه التنفس في اللسان القرآني- من البنية الحيوية إلى هندسة المعنى
 - **Summary (English):** Volume II: The Jurisprudence of Breath in Quranic Linguistics
 - **الكلمات المفتاحية (عربي):** هندسة التنفس، الوعي، الدليل المنهجي، التدريب الشامل، الوحي والإدراك، الجهاز العصبي، العصب الحائر، الاتزان النفسي، آلية الاستقبال الداخلي، النفس، القلب، الإدراك، هندسة اللسان، فقه اللسان القرآني، التدبر البنيوي، المثاني الحرفية، الارتقاء بالإنسان، الرسم الجذري، الجذر الحركي، طاقة الحروف، القوانين السلوكية، التفكيك اللساني، التحليل البنيوي، الاستقامة الكوثرية، الموسوعة التشغيلية، الفقه الوظيفي، التنفيذ السلوكي، هندسة الاستجابة، نظام التشغيل الإنساني، التشغيل الوجودي، هضم المعرفة، بروتوكول الشفاء، بروتوكول التشغيل العالمي، الإنسان النظامي، التنفيذ الحركي، استعارة سورة النحل، الاستجابة الحيوية اللسانية، إعادة البناء المعرفي، الحكمة التطبيقية، فقه التنفس، اللسان القرآني، البنية الحيوية، هندسة المعنى، التنفس المعرفي، الأكل المعرفي، إدخال المعنى، الشرب والامتصاص، الصلاة وتنظيم التدفق، الصيام وإعادة الضبط، القلب السليم، نظام التشغيل البنيوي، الإيقاع الحاكم، التدبر الإجرائي
@@ -1104,7 +1104,7 @@
 
 ### الكتاب 44: هندسة اللسان والارتقاء بالإنسان - دراسة تدبرية في سور (المسد، العصر، الفلق، الناس...)
 **Book 44 (EN):** Linguistic Engineering and Human Elevation: A Strategic Concept for Self-Development
-- **بادئة الملفات في Google Drive:** `44-linguistic-engineering-ar.*` / `44-linguistic-engineering-en.*` (معرّف الكتاب: `linguistic-engineering`)
+- **مجلد Google Drive:** `044-linguistic-engineering - هندسة اللسان والارتقاء بالإنسان` — https://drive.google.com/drive/folders/1ErBPK4eLATLnhaTGYtNb1HpySCZoBHG5
 - **الملخص (عربي):** من هندسة المادة إلى هندسة اللسان
 - **Summary (English):** From Matter to Meaning
 - **الكلمات المفتاحية (عربي):** هندسة اللسان، فقه اللسان القرآني، التدبر البنيوي، المثاني الحرفية، الارتقاء بالإنسان، الرسم الجذري، الجذر الحركي، طاقة الحروف، النفس البشرية، القوانين السلوكية، التفكيك اللساني، سورة المسد، سورة العصر، سورة الفلق، سورة الناس، سورة الكوثر، سورة الإخلاص، سورة الماعون، التحليل البنيوي، الاستقامة الكوثرية
@@ -1116,7 +1116,7 @@
 
 ### الكتاب 45:  الميراث في القرآن: قراءة بنيوية في ضوء فقه اللسان القرآني
 **Book 45 (EN):**  From Inheritance to Continuity: A Structural Reading Through Qur’anic Linguistic Jurisprudence and Reality
-- **بادئة الملفات في Google Drive:** `45-Inheritance-ar.*` / `45-Inheritance-en.*` (معرّف الكتاب: `Inheritance`)
+- **مجلد Google Drive:** `045-inheritance - الميراث في القرآن - قراءة بنيوية` — https://drive.google.com/drive/folders/1KnTU1wugeeooAzuytPV_jCW3hXh0aFFz
 - **الملخص (عربي):**  من النموذج الحسابي إلى الهندسة البنائية للمواريث 
 - **Summary (English):**  From Computational Model to Structural Engineering of Inheritance
 - **الكلمات المفتاحية (عربي):** الميراث، القرآن، القراءة البنيوية، فقه اللسان القرآني، التركة، الأثر، الوصية، الأحمال الوظيفية، الذكر والأنثى (وظيفياً)، الرجال والنساء (وظيفياً)، الحظ، التعين السنني، حدود الله، الاستمرارية، الوعي، الهندسة البنائية، نظام التشغيل، الكلالة، نظام الإحاطة، السيادة الإرادية، الكفاءة الوظيفية، الأوزان التوزيعية، العددي مقابل البنيوي، تسليم الشفرة، القوامة، الرحم المعرفي، أنطولوجيا الميراث، استعادة النظام، غشاء الحماية، الانهيار المجتمعي، هندسة الابتلاء، دليل المشغّل
@@ -1128,7 +1128,7 @@
 
 ### الكتاب 46: إعادة تعريف "أحداث الغيب" بوصفها قوانين بنيوية فاعلة في الوعي والواقع
 **Book 46 (EN):** Redefining "Ghaib Events" as Functional Structural Laws in Consciousness and Reality
-- **بادئة الملفات في Google Drive:** `46-ghaib-ar.*` / `46-ghaib-en.*` (معرّف الكتاب: `ghaib`)
+- **مجلد Google Drive:** `046-ghaib - إعادة تعريف أحداث الغيب - قوانين بنيوية` — https://drive.google.com/drive/folders/1vTrSPxALEbPRehgRlYBk31Nw_j-qkf0u
 - **الملخص (عربي):** من الغيب المؤجَّل إلى القانون الفاعل
 - **Summary (English):** The Shift from Narrative to System
 - **الكلمات المفتاحية (عربي):** أحداث الغيب، القوانين البنيوية، الوعي والواقع، الهندسة اللسانية، اللسان القرآني، القراءة البنيوية، المنظومة الدلالية، السنن الكونية، هندسة الاتجاه، التفسير الوظيفي، الأنظمة المعرفية، كثافة المعنى، التشغيل البنيوي، ميكانيكا اتخاذ القرار، الهندسة السلوكية
@@ -1140,7 +1140,7 @@
 
 ### الكتاب 47: هندسة الابتلاء: دليل المُشغّل للإنسان القرآني
 **Book 47 (EN):** Engineering of Trials: The System Operator's Guide for the Quranic Human
-- **بادئة الملفات في Google Drive:** `47-engineering-of-trials-ar.*` / `47-engineering-of-trials-en.*` (معرّف الكتاب: `engineering-of-trials`)
+- **مجلد Google Drive:** `047-engineering-of-trials - هندسة الابتلاء - دليل المشغل للإنسان القرآني` — https://drive.google.com/drive/folders/1sfX9mNZgYdcOAbG4UtTHGo4x1u5QZqIB
 - **الملخص (عربي):** هندسة الابتلاء في اللسان القرآني: من تفكيك الاضطراب إلى تشكّل الحظ العظيم
 - **Summary (English):** The Paradigm Shift: From Passive Faith to Systemic Operation
 - **الكلمات المفتاحية (عربي):** هندسة الابتلاء، الإنسان القرآني، الصبر، الإحسان، الترابط الشبكي
@@ -1152,7 +1152,7 @@
 
 ### الكتاب 48: فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي
 **Book 48 (EN):** Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation
-- **بادئة الملفات في Google Drive:** `48-the-jurisprudence-tome1-ar.*` / `48-the-jurisprudence-tome1-en.*` (معرّف الكتاب: `the-jurisprudence-tome1`)
+- **مجلد Google Drive:** `048-the-jurisprudence-tome1 - فقه اللسان القرآني - هندسة الوحي - المجلد 1` — https://drive.google.com/drive/folders/1Z68kMkZRxQzfWYko6bt-pAzYADPGLGyE
 - **الملخص (عربي):** المجلد الأول: فقه اللسان القرآني -- التأسيس والأدوات
 - **Summary (English):** Volume 1 - Fiqh Al-Lissan Al-Qur'ani - Foundations and Tools
 - **الكلمات المفتاحية (عربي):** فقه اللسان القرآني، اللسانيات القرآنية، التحليل البنيوي للمعنى، تحليل الحروف، المثاني، الأزواج الحرفية، الجذور الثنائية، البنية الدلالية، منهج تدبر القرآن، إعادة بناء المفاهيم، ديناميكيات الجذر، دلالة السياق، الحقول الدلالية، نظرية المعنى القرآني، المعرفة القرآنية، أنطولوجيا المعنى، توليد المعنى، نفي الترادف، التدبر البنيوي، منهج التفسير التحليلي، الشبكات الدلالية، إعادة تعريف المفاهيم القرآنية، الوعي القرآني، من الحرف إلى المعنى، بنية الخطاب القرآني، التفسير المفاهيمي، النسق الدلالي، إعادة بناء المعرفة، البحث القرآني المعزز بالذكاء الاصطناعي
@@ -1164,7 +1164,7 @@
 
 ### الكتاب 49: فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي
 **Book 49 (EN):** Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation
-- **بادئة الملفات في Google Drive:** `49-the-jurisprudence-tome2-ar.*` / `49-the-jurisprudence-tome2-en.*` (معرّف الكتاب: `the-jurisprudence-tome2`)
+- **مجلد Google Drive:** `049-the-jurisprudence-tome2 - فقه اللسان القرآني - هندسة الوحي - المجلد 2` — https://drive.google.com/drive/folders/1vouWTnRzcaupGA4qS-MlaHUxh0AUmBuN
 - **الملخص (عربي):**  المجلد الثاني: فقه اللسان القرآني - الميدان التطبيقي وهندسة المعنى 
 - **Summary (English):** Volume 2 - Practical Applications & Conceptual Deconstruction 
 - **الكلمات المفتاحية (عربي):** فقه اللسان القرآني، اللسانيات القرآنية، التحليل البنيوي للمعنى، تحليل الحروف، المثاني، الأزواج الحرفية، الجذور الثنائية، البنية الدلالية، منهج تدبر القرآن، إعادة بناء المفاهيم، ديناميكيات الجذر، دلالة السياق، الحقول الدلالية، نظرية المعنى القرآني، المعرفة القرآنية، أنطولوجيا المعنى، توليد المعنى، نفي الترادف، التدبر البنيوي، منهج التفسير التحليلي، الشبكات الدلالية، إعادة تعريف المفاهيم القرآنية، الوعي القرآني، من الحرف إلى المعنى، بنية الخطاب القرآني، التفسير المفاهيمي، النسق الدلالي، إعادة بناء المعرفة، البحث القرآني المعزز بالذكاء الاصطناعي
@@ -1176,7 +1176,7 @@
 
 ### الكتاب 50: فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي
 **Book 50 (EN):** Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation
-- **بادئة الملفات في Google Drive:** `50-the-jurisprudence-tome3-ar.*` / `50-the-jurisprudence-tome3-en.*` (معرّف الكتاب: `the-jurisprudence-tome3`)
+- **مجلد Google Drive:** `050-the-jurisprudence-tome3 - فقه اللسان القرآني - هندسة الوحي - المجلد 3` — https://drive.google.com/drive/folders/1U-gRl_bZ7kMaE-rlIeY15jhO-IqtwOHx
 - **الملخص (عربي):** المجلد الثالث: فقه اللسان القرآني - النظم والبنية الكلية (الرؤية الشاملة)
 - **Summary (English):** Volume 2: Practical Applications & Conceptual Deconstruction
 - **الكلمات المفتاحية (عربي):** هندسة اللسان، فقه اللسان القرآني، التدبر البنيوي، المثاني الحرفية، الارتقاء بالإنسان، الرسم الجذري، الجذر الحركي، طاقة الحروف، النفس البشرية، القوانين السلوكية، التفكيك اللساني، سورة المسد، سورة العصر، سورة الفلق، سورة الناس، سورة الكوثر، سورة الإخلاص، سورة الماعون، التحليل البنيوي، الاستقامة الكوثرية
@@ -1188,7 +1188,7 @@
 
 ### الكتاب 51: فقه اللسان القرآني -- هندسة الوحي: مشروع إعادة بناء الفهم القرآني: من الحرف الأولي إلى التشغيل الوجودي
 **Book 51 (EN):** Encyclopedia: Fiqh Al-Lissan Al-Qur'ani -- The Engineering of Revelation
-- **بادئة الملفات في Google Drive:** `51-the-jurisprudence-tome4-ar.*` / `51-the-jurisprudence-tome4-en.*` (معرّف الكتاب: `the-jurisprudence-tome4`)
+- **مجلد Google Drive:** `051-the-jurisprudence-tome4 - فقه اللسان القرآني - هندسة الوحي - المجلد 4` — https://drive.google.com/drive/folders/1U6sTu7tLxLwfZwKfNsf9fftafwPVH0Y3
 - **الملخص (عربي):**  المجلد الرابع - فقه اللسان القرآني – من المعنى إلى التشغيل 
 - **Summary (English):** Volume 2: Practical Applications & Conceptual Deconstruction
 - **الكلمات المفتاحية (عربي):** هندسة اللسان، فقه اللسان القرآني، التدبر البنيوي، المثاني الحرفية، الارتقاء بالإنسان، الرسم الجذري، الجذر الحركي، طاقة الحروف، النفس البشرية، القوانين السلوكية، التفكيك اللساني، سورة المسد، سورة العصر، سورة الفلق، سورة الناس، سورة الكوثر، سورة الإخلاص، سورة الماعون، التحليل البنيوي، الاستقامة الكوثرية
@@ -1200,7 +1200,7 @@
 
 ### الكتاب 52: موسوعة الاستخلاف: هندسة العبادات في اللسان القرآني
 **Book 52 (EN):** Encyclopedia of Succession: The Design of Devotion in the Quranic Language
-- **بادئة الملفات في Google Drive:** `52-encyclopedia-of-succession-ar.*` / `52-encyclopedia-of-succession-en.*` (معرّف الكتاب: `encyclopedia-of-succession`)
+- **مجلد Google Drive:** `052-encyclopedia-of-succession - موسوعة الاستخلاف - هندسة العبادات` — https://drive.google.com/drive/folders/16Ad7hxvq6eCvPPTy6RQcmbaar5ufHvh9
 - **الملخص (عربي):** من فقه الأحكام إلى فقه الاستخلاف
 - **Summary (English):** The Quranic Operating System - A Conceptual Framework for Rebuilding Human Consciousness and Civilization
 - **الكلمات المفتاحية (عربي):** نظام التشغيل القرآني، هندسة العبادات، فقه اللسان القرآني، التحليل البنيوي للقرآن، هندسة الوعي، العبادة كنظام، إعادة بناء المفاهيم، المنهج القرآني، القوانين السننية، نظام التدفق، المزامنة (الذكر)، إعادة الضبط (الصيام)، معايرة الوعي (الصلاة)، الزكاة كنظام تدفق، مكافحة الربا، الاستخلاف، التحول الحضاري، بناء الإنسان، الوعي القرآني، النظام المعرفي، الفهم البنيوي، هندسة الإنسان، القسط والميزان، النور والفرقان، الرزق المعرفي، الأنظمة القرآنية، فلسفة العبادة، إدارة الحياة بالقرآن
@@ -1212,7 +1212,7 @@
 
 ### الكتاب 53: هندسة التصنيف الوجودي في النظام القرآني
 **Book 53 (EN):** The Balance of the Tongue: Existential Classification Engineering in the Quranic System
-- **بادئة الملفات في Google Drive:** `53-the-Balance-of-the-Tongue-ar.*` / `53-the-Balance-of-the-Tongue-en.*` (معرّف الكتاب: `the-Balance-of-the-Tongue`)
+- **مجلد Google Drive:** `053-the-balance-of-the-tongue - هندسة التصنيف الوجودي في النظام القرآني` — https://drive.google.com/drive/folders/14A5yJr7uw68i8F8FFt1_nrcRQcfkIMf-
 - **الملخص (عربي):** الدليل التشغيلي لتحرير الوعي من السرد التاريخي  إلى العمق البنيوي
 - **Summary (English):** The Operational Guide to Liberating Consciousness from Historical Narrative to Structural Depth
 - **الكلمات المفتاحية (عربي):** اللسانيات القرآنية، التفسير البنيوي، هندسة الدلالة، النظام القرآني، الدلالة الوظيفية، النمذجة المفاهيمية، تجديد الفكر الإسلامي، تحليل النصوص، الشبكات الدلالية، التصنيف الوجودي، إبستمولوجيا القرآن، البنى اللغوية، التأويل، اللسانيات الحاسوبية، التفسير المنهجي، العمارة الدلالية، النماذج المعرفية، المنهج القرآني، القراءة العميقة، نظم المعرفة
@@ -1224,7 +1224,7 @@
 
 ### الكتاب 54:  سورة العلق والقلم - خوارزمية الوعي ومنهاج التحرر المعرفي (قراءة نظمية في فقه اللسان)
 **Book 54 (EN):**  The Algorithm of Consciousness: A conceptual reading of Surah Al-Alaq and Al-Qalam
-- **بادئة الملفات في Google Drive:** `54-alaq-al-qalam-ar.*` / `54-alaq-al-qalam-en.*` (معرّف الكتاب: `alaq-al-qalam`)
+- **مجلد Google Drive:** `054-alaq-al-qalam - سورة العلق والقلم - خوارزمية الوعي` — https://drive.google.com/drive/folders/1rbAElIQaUfCb0KUOgGpP81KEBOte475F
 - **الملخص (عربي):**  نحو إعادة تعريف الوعي: قراءة في سورة العلق في عصر الخوارزميات
 - **Summary (English):** "Read" --- The Birth of the Cognitive Human
 - **الكلمات المفتاحية (عربي):** فقه اللسان القرآني، التفكير النظمي، هندسة الوعي، نظرية المعرفة، الأنظمة المعرفية، أخلاقيات الذكاء الاصطناعي، التحرر المعرفي، الأنطولوجيا العلائقية، حلقات التغذية الراجعة، ديناميكيات الأنظمة، السيادة المعرفية، الهيمنة الرقمية، التحيز الخوارزمي، التزييف العميق، المعرفة مفتوحة المصدر، التواضع المعرفي، إنتاج المعرفة، التحليل الدلالي، الدراسات القرآنية، فلسفة المعرفة، التفكير النقدي، تفاعل الإنسان والآلة، أخلاقيات المعلومات، النقد ما بعد الحداثي، الأنظمة الإدراكية
@@ -1236,7 +1236,7 @@
 
 ### الكتاب 55:  بنية الهداية - من الفوضى الإدراكية إلى الفرقان العمراني
 **Book 55 (EN):**  The Structure of Guidance: From Cognitive Chaos to Civilizational Criterion
-- **بادئة الملفات في Google Drive:** `55-the-structure-of-guidance-ar.*` / `55-the-structure-of-guidance-en.*` (معرّف الكتاب: `the-structure-of-guidance`)
+- **مجلد Google Drive:** `055-the-structure-of-guidance - بنية الهداية - من الفوضى إلى الفرقان` — https://drive.google.com/drive/folders/12pdH9mYbchlXM6bP65RIw-Mradxk9Iq4
 - **الملخص (عربي):**  نحو إعادة تعريف الوعي: قراءة في سورة العلق في عصر الخوارزميات
 - **Summary (English):**  An Engineering Perspective on Quranic Linguistics and Consciousness Reprogramming 
 - **الكلمات المفتاحية (عربي):** بنية الهداية، فقه اللسان، الفرقان العمراني، الفوضى الإدراكية، إعادة برمجة الوعي، هندسة الإدراك، اللسان القرآني، النور المعياري، وحدة المعالجة المركزية، السكينة الإلهية، السنن الكونية، اللعبة الكونية، التزكية العميقة، الانزياح الدلالي، الرؤية الهندسية، العمران الراشد، الحضور الصامت، خوارزمية القرار، آيات الآفاق والأنفس، النظام الإدراكي
@@ -1248,7 +1248,7 @@
 
 ### الكتاب 56: سلطان البصيرة - بين القرآن المسطور والمنشور
 **Book 56 (EN):** Sultan of Insight: Between the Written Qur'an and the Manifest Universe
-- **بادئة الملفات في Google Drive:** `56-sultan-of-insight-ar.*` / `56-sultan-of-insight-en.*` (معرّف الكتاب: `sultan-of-insight`)
+- **مجلد Google Drive:** `056-sultan-of-insight - سلطان البصيرة - بين القرآن المسطور والمنشور` — https://drive.google.com/drive/folders/15QzQKzkz16u9SzqfdThSK09OOPteoFeX
 - **الملخص (عربي):** بين القرآن المسطور والمنشور
 - **Summary (English):** Between the Written Qur'an and the Manifest Universe
 - **الكلمات المفتاحية (عربي):** سلطان البصيرة، معرفة قرآنية، تأويل قرآني، القرآن والكون، أصنام دلالية، معنى وظيفي، بروتوكول تشغيلي، نظام تشغيل قرآني، نور، ماء، ميزان، كتاب، تحليل لغوي، دلالات الحروف العربية، مثاني، آيات متقابلة، تناظر كوني، توحيد، تنزيه، تشبيه، الأنسنة، الحق، آية النور، مشكاة، زجاجة، شجرة زيتونية، زيت، قيومية، إحاطة، حبل الوريد، سدرة المنتهى، مواقع النجوم، نظام التقسيم العظيم، فلا أقسم، كتاب مكنون، برمجية إلهية، شيفرة كونية، طهارة، رجس، رين، مسّ، نفاذ معرفي، رزق، اختراع، سلطان العلم، نفاذ، السماء ذات الرجع، لسانيات قرآنية، تدبر، تحرير معرفي، رقمنة المخطوطات، تفسير بنيوي، رؤية قرآنية للكون، هندسة مقدسة، قوانين كونية، وحي وخلق، الأسماء الحسنى الوظيفية، ناصر ابن داوود
@@ -1260,7 +1260,7 @@
 
 ### الكتاب 57:  كيف تفهم القرآن… فيتغير كل شيء -دليل عملي لاكتشاف المعنى وتفعيل الحياة
 **Book 57 (EN):**  How to Understand the Qur’an… So Everything Changes
-- **بادئة الملفات في Google Drive:** `57-how-to-understand-the-quran-ar.*` / `57-how-to-understand-the-quran-en.*` (معرّف الكتاب: `how-to-understand-the-quran`)
+- **مجلد Google Drive:** `057-how-to-understand-the-quran - كيف تفهم القرآن فيتغير كل شيء` — https://drive.google.com/drive/folders/1XB6m8pdl1cx9nzvt2R8uqoeBrSMoDaIV
 - **الملخص (عربي):**  خريطة سريعة لفهم القرآن… وكيف يتغير كل شيء
 - **Summary (English):**  A quick map to understand the Quran... And how everything changes 
 - **الكلمات المفتاحية (عربي):** فقه اللسان القرآني، الدلالة القرآنية، تفكيك المفاهيم، التحليل البنيوي، المنهج القرآني، استخراج المعنى، الشبكة الدلالية، القوانين القرآنية، التحول الإدراكي، هندسة الرؤية، المفاهيم القرآنية، التفسير الوظيفي، التحول الداخلي، تحول الوعي، نظام الهداية، الإدراك الإنساني، فقه القلب، ديناميات النفس، التدبير الإلهي، وحدة المسطور والمنشور، المعرفة التشغيلية، الروحانية التطبيقية، التجديد المعرفي، الإطار القرآني، إعادة تعريف المفاهيم، التفكير المنظومي، التحول السلوكي، التنزيل العملي، الخطة الشخصية للتحول
@@ -1272,7 +1272,7 @@
 
 ### الكتاب 58: هندسة اللسان المبين: الكتالوج التشغيلي للوعي والواقع
 **Book 58 (EN):** THE SULTAN OF INSIGHT:  The Operational Catalogue of Consciousness & Reality
-- **بادئة الملفات في Google Drive:** `58-catalogue-of-consciousness-ar.*` / `58-catalogue-of-consciousness-en.*` (معرّف الكتاب: `catalogue-of-consciousness`)
+- **مجلد Google Drive:** `058-catalogue-of-consciousness - هندسة اللسان المبين - الكتالوج التشغيلي` — https://drive.google.com/drive/folders/1mHUNIM2gaXvXK5Qnb67lEMdXmogC07_8
 - **الملخص (عربي):** إعادة بناء المفاهيم القرآنية كأنظمة وظيفية خارم التاريخي
 - **Summary (English):** The Operational Catalogue of Consciousness & Reality
 - **الكلمات المفتاحية (عربي):** هندسة اللسان المبين، الكتالوج التشغيلي للوعي، الواقع، إعادة بناء المفاهيم القرآنية، أنظمة وظيفية، سلطان البصيرة، هندسة قرآنية، أنطولوجيا تشغيلية، إدارة الوعي، لسانيات وظيفية، بناء الواقع، الكتاب كنظام تشغيل، القيامة كسلطة تقييم، رتب وظيفية، رجال كمبادرة، نساء كتنفيذ، يهود كعطالة معرفية، نصارى كاندفاع أعمى، جنة كبيئة آمنة، نار كحالة فشل، أنهار كقنوات معرفية، ذكر كنظام استدعاء، أنثى كنظام تجسيد، إسلام كتوازن تشغيلي، مصطلح قرآني وظيفي، تفكيك دلالي، سيادة معرفية، رياضيات حضارية، هندسة الواقع، ناصر ابن داوود، لسان مبين، شفرة قرآنية
@@ -1284,7 +1284,7 @@
 
 ### الكتاب 59: منظومة الحق: من ليلة التقدير إلى هندسة البلاء 
 **Book 59 (EN):** System Of Truth: From Appreciation Night to Disaster Engineering
-- **بادئة الملفات في Google Drive:** `59-system-of-truth-ar.*` / `59-system-of-truth-en.*` (معرّف الكتاب: `system-of-truth`)
+- **مجلد Google Drive:** `059-system-of-truth - منظومة الحق - من ليلة التقدير إلى البلاء` — https://drive.google.com/drive/folders/1guFFwiY0--hrv-JVtN_ag5TLLPn3Oeiw
 - **الملخص (عربي):**  من الأسطورة والتجريد إلى المنظومة الهندسية
 - **Summary (English):** From the Night of Decree to the Engineering of Trials
 - **الكلمات المفتاحية (عربي):** منظومة الحق، ليلة التقدير، هندسة البلاء، الله، التوحيد، الربوبية، الألوهية، المنظومة الإلهية، ليلة القدر، القدر، منصة المعايرة، برمجيات، عتاد، نظام تشغيل، فيزياء، ثوابت، سنن الكون، الأمر الإلهي، الخلق، السيادة، العرش، الكرسي، الملكوت، الملائكة، التدبير، الإنسان المشغل، النور، القرآن، الكون المنشور، القرآن المسطور، الإنسان المنظور، الفطرة، العبادة، بروتوكول، الاتصال، الأصنام الدلالية، الشرك الحديث، الهندسة البنيوية للمعنى، اللسان القرآني، النظام الدلالي، الميتافيزيقا، الآخرة، الشفاعة، رؤية الله، البرزخ، القضاء والقدر، الإرادة الحرة
@@ -1296,7 +1296,7 @@
 
 ### الكتاب 60: عيد الأضحى - قراءة بنيوية في مقاصد الذبح والتضحية
 **Book 60 (EN):** EID AL-ADHAM: The Structural Theology of Sacrifice
-- **بادئة الملفات في Google Drive:** `60-eid-al-adha-ar.*` / `60-eid-al-adha-en.*` (معرّف الكتاب: `eid-al-adha`)
+- **مجلد Google Drive:** `060-eid-al-adha - عيد الأضحى - قراءة بنيوية في مقاصد الذبح` — https://drive.google.com/drive/folders/15p6sVrdknWRVNOvhgyVENi7BkeZzs9ki
 - **الملخص (عربي):** عيد الأضحى: من فيزياء الذبح إلى هندسة التحرر
 - **Summary (English):** Eid al-Adha: From the Physics of Slaughter to the Engineering of Liberation
 - **الكلمات المفتاحية (عربي):** عيد الأضحى، قراءة قرآنية بنيوية، التدبر الإيحائي البنيوي، فقه اللسان القرآني، المثاني الحرفية، الذبح، النحر، المنام، الدم، اللحم، الخنزير، التقوى، الفداء، إبراهيم، إسماعيل، سورة الكوثر، سورة الحج، سورة الصافات، التذكية، الوعي، النمو، التحول الوجودي، ذبح الأنا
@@ -1308,7 +1308,7 @@
 
 ### الكتاب 61: القرآن الحيّ: هندسة الذكر وتوليد البصيرة
 **Book 61 (EN):** The Living Qur’an: The Architecture of Remembrance and the Generation of Insight
-- **بادئة الملفات في Google Drive:** `61-the-living-quran-ar.*` / `61-the-living-quran-en.*` (معرّف الكتاب: `the-living-quran`)
+- **مجلد Google Drive:** `061-the-living-quran - القرآن الحي - هندسة الذكر وتوليد البصيرة` — https://drive.google.com/drive/folders/105UfaUAxKnFAsDYhdWHmaykRdhvDz9Hk
 - **الملخص (عربي):** قراءة تأسيسية هندسة الوحي وتجدد الذكر
 - **Summary (English):** Foundational Reading The Engineering of Revelation and the Renewal of Remembrance
 - **الكلمات المفتاحية (عربي):** القرآن الحي، هندسة الذكر، توليد البصيرة، نظام تشغيل قرآني، القراءة البنيوية، فقه اللسان القرآني، المثاني الحرفية، التزكية، هندسة الوعي، نظام الحماية الإلهي، التذكية المعرفية، التحول الوجودي، الذكر، البصيرة
@@ -1320,7 +1320,7 @@
 
 ### الكتاب 62: رحلة في علم التغذية القرآنية من الطيبات إلى نظام الحماية 
 **Book 62 (EN):** A Journey into Qur’anic Nutrition: From Sacred Provisions to the Divine Protection System
-- **بادئة الملفات في Google Drive:** `62-nutrition-ar.*` / `62-nutrition-en.*` (معرّف الكتاب: `nutrition`)
+- **مجلد Google Drive:** `062-nutrition - رحلة في علم التغذية القرآنية` — https://drive.google.com/drive/folders/1y26S-_BYbS2gzKtz-GPr7MaO-L-1SJV6
 - **الملخص (عربي):** فقه اللسان القرآني وهندسة النظم الغذائية
 - **Summary (English):** The Jurisprudence of the Qur’anic Tongue and the Engineering of Dietary Systems
 - **الكلمات المفتاحية (عربي):** التغذية القرآنية، فقه اللسان القرآني، نظام تشغيل، الطيبات، الخبائث، خفض الوساطة، قانون خفض الوساطة، السلوى، القلب، التزكية، التقوى، نظام الحماية الإلهي، بروتوكول غذائي قرآني، الأكل المعرفي، الإشارة ضد السعرات، المنع ككشف، نظام السريان الرباعي، شفرة العسل، الأنعام كبيانات تأسيسية، المنّ والسلوى، نقد البقوليات، مخططات بصرية، بروتوكولات عملية، بروتوكول الفايد، نظام الميزان الأسبوعي، الدم في المعراج، الذكاة الروحية، البصيرة والمناعة، استبدال الأدنى، استرداد اللسان، استخلاص النور، المدارج المعرفية، العبرة والعبور، البتك وتغيير الخلق
@@ -1332,7 +1332,7 @@
 
 ### الكتاب 63:  رحلة في علم التغذية القرآنية- المجلد الأول: بناء الميزان
 **Book 63 (EN):**  A Journey into Quranic Nutrition - Volume I: Building the Balance
-- **بادئة الملفات في Google Drive:** `63-nutrition1-ar.*` / `63-nutrition1-en.*` (معرّف الكتاب: `nutrition1`)
+- **مجلد Google Drive:** `063-nutrition1 - علم التغذية القرآنية - المجلد 1 - بناء الميزان` — https://drive.google.com/drive/folders/1_4I1qUQ3TiCMQzg3qpQ7ppcagPs9nmiP
 - **الملخص (عربي):**  التأسيس والمنهج — من فقه اللسان إلى هندسة النظم
 - **Summary (English):**  Foundations & Methodology – From the Linguistics of Revelation to the Engineering of Systems 
 - **الكلمات المفتاحية (عربي):** التغذية القرآنية، فقه اللسان القرآني، نظام تشغيل، الطيبات، الخبائث، خفض الوساطة، قانون خفض الوساطة، السلوى، القلب، التزكية، التقوى، نظام الحماية الإلهي، بروتوكول غذائي قرآني، الأكل المعرفي، الإشارة ضد السعرات، المنع ككشف، نظام السريان الرباعي، شفرة العسل، الأنعام كبيانات تأسيسية، المنّ والسلوى، نقد البقوليات، مخططات بصرية، بروتوكولات عملية، بروتوكول الفايد، نظام الميزان الأسبوعي، الدم في المعراج، الذكاة الروحية، البصيرة والمناعة، استبدال الأدنى، استرداد اللسان، استخلاص النور، المدارج المعرفية، العبرة والعبور، البتك وتغيير الخلق
@@ -1344,7 +1344,7 @@
 
 ### الكتاب 64:  رحلة في علم التغذية القرآنية المجلد الثاني: تشغيل النظام
 **Book 64 (EN):**  A Journey into Quranic Nutrition-  Volume II: Operating the System 
-- **بادئة الملفات في Google Drive:** `64-nutrition2-ar.*` / `64-nutrition2-en.*` (معرّف الكتاب: `nutrition2`)
+- **مجلد Google Drive:** `064-nutrition2 - علم التغذية القرآنية - المجلد 2 - تشغيل النظام` — https://drive.google.com/drive/folders/16-3XX9d2cWZBf6qb7xZc54sdiliZNWHp
 - **الملخص (عربي):**  من الأنعام إلى الشفاء — فقه اللحوم والبروتينات وهندسة الوقاية 
 - **Summary (English):**  From Livestock to Healing – The Jurisprudence of Meat & Proteins and the Engineering of Prevention 
 - **الكلمات المفتاحية (عربي):** التغذية القرآنية، فقه اللسان القرآني، نظام تشغيل، الطيبات، الخبائث، خفض الوساطة، قانون خفض الوساطة، السلوى، القلب، التزكية، التقوى، نظام الحماية الإلهي، بروتوكول غذائي قرآني، الأكل المعرفي، الإشارة ضد السعرات، المنع ككشف، نظام السريان الرباعي، شفرة العسل، الأنعام كبيانات تأسيسية، المنّ والسلوى، نقد البقوليات، مخططات بصرية، بروتوكولات عملية، بروتوكول الفايد، نظام الميزان الأسبوعي، الدم في المعراج، الذكاة الروحية، البصيرة والمناعة، استبدال الأدنى، استرداد اللسان، استخلاص النور، المدارج المعرفية، العبرة والعبور، البتك وتغيير الخلق
@@ -1356,7 +1356,7 @@
 
 ### الكتاب 65:  رحلة في علم التغذية القرآنية - المجلد الثالث: خريطة المستخلف
 **Book 65 (EN):**  A Journey into Quranic Nutrition -Volume III: The Successor's Map
-- **بادئة الملفات في Google Drive:** `65-nutrition3-ar.*` / `65-nutrition3-en.*` (معرّف الكتاب: `nutrition3`)
+- **مجلد Google Drive:** `065-nutrition3 - علم التغذية القرآنية - المجلد 3 - خريطة المستخلف` — https://drive.google.com/drive/folders/1iA8shldEr9BcdOdIZrDB-Jvmp--nv7N1
 - **الملخص (عربي):**  من علم الساعة إلى الأدوات العملية — الاستشراف والبصيرة التشغيلية
 - **Summary (English):**  From the Science of the Hour to Practical Tools – The Successor's Map in the Age of Unveiling 
 - **الكلمات المفتاحية (عربي):** التغذية القرآنية، فقه اللسان القرآني، نظام تشغيل، الطيبات، الخبائث، خفض الوساطة، قانون خفض الوساطة، السلوى، القلب، التزكية، التقوى، نظام الحماية الإلهي، بروتوكول غذائي قرآني، الأكل المعرفي، الإشارة ضد السعرات، المنع ككشف، نظام السريان الرباعي، شفرة العسل، الأنعام كبيانات تأسيسية، المنّ والسلوى، نقد البقوليات، مخططات بصرية، بروتوكولات عملية، بروتوكول الفايد، نظام الميزان الأسبوعي، الدم في المعراج، الذكاة الروحية، البصيرة والمناعة، استبدال الأدنى، استرداد اللسان، استخلاص النور، المدارج المعرفية، العبرة والعبور، البتك وتغيير الخلق
@@ -1368,7 +1368,7 @@
 
 ### الكتاب 66:  هندسة الانبعاث: فقه الموت والإحياء في المنظومة القرآنية
 **Book 66 (EN):**  ENGINEERING OF RESURRECTION: The Jurisprudence of Death and Revival in the Quranic System
-- **بادئة الملفات في Google Drive:** `66-resurrection-ar.*` / `66-resurrection-en.*` (معرّف الكتاب: `resurrection`)
+- **مجلد Google Drive:** `066-resurrection - هندسة الانبعاث - فقه الموت والإحياء` — https://drive.google.com/drive/folders/1C579D20zSBa54wNLNKM8Gtl9N05Kknbr
 - **الملخص (عربي):**  نحو وعي انبعاثي متجدد
 - **Summary (English):**  Towards a Regenerative Consciousness 
 - **الكلمات المفتاحية (عربي):** هندسة الانبعاث، فقه اللسان القرآني، الموت الوظيفي، الحياة الوظيفية، الأرشفة (القبر)، البرزخ، البعث، النشور، الحشر، القيامة، الجزاء، العدم الوظيفي، الموت الأول، الموت الثاني، ذوق الموت، النفس، الميتة، الأحياء والأموات، السماع الحسي والسماع الاستجابي، القبر كأرشيف، التربيع الإبراهيمي (الطيور الأربعة)، الإبراء العيسوي (الأكمه والأبرص)، التذكية المعرفية، التحجر الفكري، البصر الحديد، الانتقال الطوري، السنن الكونية، محاكاة الدنيا، متاع الغرور، الرجوع إلى الله، التفكيك الدلالي، المعجم الوظيفي، الأطوار الوجودية، الانقطاع عن الواقع، إغلاق النظام، وضع عدم الاتصال، أرشفة البيانات، استعادة النظام، المزامنة النهائية
@@ -1380,7 +1380,7 @@
 
 ### الكتاب 67:  البقرة: من الرمز إلى البروتوكول 
 **Book 67 (EN):**  The Cow: From Symbol to Protocol 
-- **بادئة الملفات في Google Drive:** `67-the-cow-ar.*` / `67-the-cow-en.*` (معرّف الكتاب: `the-cow`)
+- **مجلد Google Drive:** `067-the-cow - البقرة - من الرمز إلى البروتوكول` — https://drive.google.com/drive/folders/1A--sFaLeAk8HvdlTLnr0caBSBCWQJD9m
 - **الملخص (عربي):**  نحو إعادة قراءة القصة القرآنية بوصفها نظامًا تشغيليًا للوعي 
 - **Summary (English):**  Toward a Operational Reading of the Qur'anic Narrative as a Consciousness Operating System
 - **الكلمات المفتاحية (عربي):** قرآن، بقرة، بروتوكول، رمز، وعي، تزكية، نفس، عجل، طور، مثاني، تحليل حرفي، جمود، تحرير، استخلاف، تدبر
@@ -1392,7 +1392,7 @@
 
 ### الكتاب 68:  الحج: من الشعيرة إلى هندسة الوعي في القرآن
 **Book 68 (EN):**  Al-Hajj: From Ritual to Consciousness Engineering in the Quran 
-- **بادئة الملفات في Google Drive:** `68-hajj-ar.*` / `68-hajj-en.*` (معرّف الكتاب: `hajj`)
+- **مجلد Google Drive:** `068-hajj - الحج - من الشعيرة إلى هندسة الوعي` — https://drive.google.com/drive/folders/1K6bMYGfYzgH4DLd-63YrQ9KVPEl_K5_5
 - **الملخص (عربي):**  الحج هندسة الوعي
 - **Summary (English):**  Hajj is the engineering of consciousness 
 - **الكلمات المفتاحية (عربي):** الحج، فقه اللسان القرآني، هندسة الوعي، من الشعيرة إلى التحول، الطواف، السعي، التقوى، الحجاج، الحجة، التفسير البنيوي، التأويل الرمزي، السيميائيات القرآنية، الرحلة الروحية، إعادة الضبط المعرفي، نظام تشغيل القرآن، ناصر ابن داوود
@@ -1404,7 +1404,7 @@
 
 ### الكتاب 69: لطلاق في اللسان القرآني: من حلِّ عقدة النكاح إلى قانون إعادة التموضع الوجودي
 **Book 69 (EN):**  Divorce in the Quranic Tongue: From the Dissolution of Marriage to the Law of Existential Repositioning 
-- **بادئة الملفات في Google Drive:** `69-divorce-ar.*` / `69-divorce-en.*` (معرّف الكتاب: `divorce`)
+- **مجلد Google Drive:** `069-divorce - الطلاق في اللسان القرآني` — https://drive.google.com/drive/folders/1zCflznN4t46FxmGHTWYITY6hzwRdK6es
 - **الملخص (عربي):**  دراسة تأسيسية في فقه اللسان القرآني والتحليل البنيوي للمفاهيم
 - **Summary (English):**  A Foundation Study in the Jurisprudence of the Qur'anic Language and the Structural Analysis of Concepts 
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، فقه اللسان، الطلاق في القرآن، إعادة التموضع الوجودي، عقدة النكاح، التحليل البنيوي، الميثاق الغليظ، ناصر ابن داوود، العدة، القروء، فك الارتباط، التدبر، النكاح، التسريح، الفراق، المنظومة الوجودية
@@ -1416,7 +1416,7 @@
 
 ### الكتاب 70: المجلد الأول - الدين الخالص (معمارية الروح والتوجه)
 **Book 70 (EN):** Pure Religion: The Architecture of the Spirit and Orientation
-- **مجلد Google Drive:** `70-pure-religion` — https://drive.google.com/drive/folders/1AArZwJH_o_tFkw7-pUZUpG_at2CoRAxe
+- **مجلد Google Drive:** `070-pure-religion - الدين الخالص - معمارية الروح والتوجه - المجلد 1` — https://drive.google.com/drive/folders/1AArZwJH_o_tFkw7-pUZUpG_at2CoRAxe
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الدين الخالص، الروح، التوجه، معمارية الدين
@@ -1428,7 +1428,7 @@
 
 ### الكتاب 71: المجلد الثاني - الدين القيم (معمارية الوعي والميزان)
 **Book 71 (EN):** The Upright and Sustaining Religion: The Architecture of Awareness and Balance
-- **مجلد Google Drive:** `71-upright-religion` — https://drive.google.com/drive/folders/1P-NxMGsQJrwJ79eg3RyPaPyCcujdRL-8
+- **مجلد Google Drive:** `071-upright-religion - الدين القيم - معمارية الوعي والميزان - المجلد 2` — https://drive.google.com/drive/folders/1P-NxMGsQJrwJ79eg3RyPaPyCcujdRL-8
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الدين القيم، الوعي، الميزان، معمارية الدين
@@ -1440,7 +1440,7 @@
 
 ### الكتاب 72: المجلد الثالث - دين الحق (معمارية السنن والعمران)
 **Book 72 (EN):** The Religion of Truth: The Architecture of Divine Laws and Civilization
-- **مجلد Google Drive:** `72-religion-of-truth` — https://drive.google.com/drive/folders/1EgVRl3AIW5-Nq8r7pBtO5INWcJbcp4Cg
+- **مجلد Google Drive:** `072-religion-of-truth - دين الحق - معمارية السنن والعمران - المجلد 3` — https://drive.google.com/drive/folders/1EgVRl3AIW5-Nq8r7pBtO5INWcJbcp4Cg
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** دين الحق، السنن، العمران، معمارية الدين
@@ -1452,7 +1452,7 @@
 
 ### الكتاب 73: المنظومة الثلاثية للاستخلاف: من الهدى إلى العمران
 **Book 73 (EN):** The Qur’anic Stewardship Encyclopedia: From Human Nature to Civilizational Responsibility
-- **مجلد Google Drive:** `73-quranic-stewardship-encyclopedia` — https://drive.google.com/drive/folders/1Yoz5hxbbd7mndZFFsmTccgZpi2e1ZIlB
+- **مجلد Google Drive:** `073-quranic-stewardship-encyclopedia - المنظومة الثلاثية للاستخلاف - من الهدى إلى العمران` — https://drive.google.com/drive/folders/1Yoz5hxbbd7mndZFFsmTccgZpi2e1ZIlB
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الاستخلاف، الهدى، العمران، المنظومة الثلاثية
@@ -1464,7 +1464,7 @@
 
 ### الكتاب 74: القراءة البنائية لآيات التعدد والقوامة في سورة النساء
 **Book 74 (EN):** A Structural Reading of the Verses on Polygamy and Qiwamah in Surah An-Nisa
-- **مجلد Google Drive:** `74-structural-reading-polygamy-qiwamah` — https://drive.google.com/drive/folders/1UubTuC99KalalbkohL-xNILKLGzsFj3z
+- **مجلد Google Drive:** `074-structural-reading-polygamy-qiwamah - القراءة البنائية لآيات التعدد والقوامة في سورة النساء` — https://drive.google.com/drive/folders/1UubTuC99KalalbkohL-xNILKLGzsFj3z
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** سورة النساء، التعدد، القوامة، القراءة البنائية
@@ -1476,7 +1476,7 @@
 
 ### الكتاب 75: هندسة الوعي والوجود: السماء والأرض في فقه اللسان القرآني
 **Book 75 (EN):** Engineering Consciousness and Existence
-- **مجلد Google Drive:** `75-engineering-consciousness-existence` — https://drive.google.com/drive/folders/1_uz13IGhtBJyiN4AP-83RFjGootvv7xv
+- **مجلد Google Drive:** `075-engineering-consciousness-existence - هندسة الوعي والوجود - السماء والأرض في فقه اللسان` — https://drive.google.com/drive/folders/1_uz13IGhtBJyiN4AP-83RFjGootvv7xv
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الوعي، الوجود، السماء والأرض، فقه اللسان القرآني
@@ -1488,7 +1488,7 @@
 
 ### الكتاب 76: كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني
 **Book 76 (EN):** Engineering Consciousness and Umran
-- **مجلد Google Drive:** `76-engineering-consciousness-umran` — https://drive.google.com/drive/folders/1kxcixjcoJ3pbWtE02i2-dPGuXpv8zEtK
+- **مجلد Google Drive:** `076-engineering-consciousness-umran - هندسة الوعي والعمران - ثنائية السماء والأرض` — https://drive.google.com/drive/folders/1kxcixjcoJ3pbWtE02i2-dPGuXpv8zEtK
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الوعي، العمران، ثنائية السماء والأرض، فقه اللسان القرآني
@@ -1500,7 +1500,7 @@
 
 ### الكتاب 77: هندسة الوجود والردع الكوني: تفكيك البنية الفيزيائية للأشهر الحرم ونظام المثاني
 **Book 77 (EN):** Engineering Existence and Cosmic Restraint
-- **مجلد Google Drive:** `77-engineering-existence-cosmic-restraint` — https://drive.google.com/drive/folders/1HcDKC4MyIv7rjFc4LbqzVz0jmwZRvVu2
+- **مجلد Google Drive:** `077-engineering-existence-cosmic-restraint - هندسة الوجود والردع الكوني - الأشهر الحرم ونظام المثاني` — https://drive.google.com/drive/folders/1HcDKC4MyIv7rjFc4LbqzVz0jmwZRvVu2
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الوجود، الردع الكوني، الأشهر الحرم، المثاني
@@ -1512,7 +1512,7 @@
 
 ### الكتاب 78: هندسة الحضور والحوكمة المعرفية
 **Book 78 (EN):** ENGINEERING PRESENCE AND EPISTEMIC GOVERNANCE
-- **مجلد Google Drive:** `78-engineering-presence-epistemic-governance` — https://drive.google.com/drive/folders/13AWFwrVEuiRdfNjajVFPn18mjz4bTb7T
+- **مجلد Google Drive:** `078-engineering-presence-epistemic-governance - هندسة الحضور والحوكمة المعرفية` — https://drive.google.com/drive/folders/13AWFwrVEuiRdfNjajVFPn18mjz4bTb7T
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الحضور، الحوكمة المعرفية، الحضور، المعرفة
@@ -1524,7 +1524,7 @@
 
 ### الكتاب 79: هندسة الوعي القرآني بين الهداية والسلطة: قراءة بنيوية في النموذج المحمدي
 **Book 79 (EN):** Engineering Qur’anic Consciousness: Between Guidance and Authority
-- **مجلد Google Drive:** `79-engineering-quranic-consciousness` — https://drive.google.com/drive/folders/1slsSUvF7YWF7yovefCjSrJwQaKxuRzJj
+- **مجلد Google Drive:** `079-engineering-quranic-consciousness - هندسة الوعي القرآني بين الهداية والسلطة` — https://drive.google.com/drive/folders/1slsSUvF7YWF7yovefCjSrJwQaKxuRzJj
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الوعي القرآني، الهداية، السلطة، النموذج المحمدي
@@ -1536,7 +1536,7 @@
 
 ### الكتاب 80: فقه العلم واللسان القرآني: نحو هندسة الوعي المعرفي
 **Book 80 (EN):** Fiqh al-Ilm wal Lisan al-Qur'ani: Towards the Engineering of Cognitive Consciousness
-- **مجلد Google Drive:** `80-fiqh-al-ilm-wal-lisan` — https://drive.google.com/drive/folders/1r3TKh2rd-T9ezoTWtM0FVvrblHU3aZeV
+- **مجلد Google Drive:** `080-fiqh-al-ilm-wal-lisan - فقه العلم واللسان القرآني - هندسة الوعي المعرفي` — https://drive.google.com/drive/folders/1r3TKh2rd-T9ezoTWtM0FVvrblHU3aZeV
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** فقه العلم، اللسان القرآني، الوعي المعرفي، هندسة الوعي
@@ -1548,7 +1548,7 @@
 
 ### الكتاب 81: QCROS V1.2 — الدستور المعياري الموحد لحوكمة إنتاج المعرفة القرآنية
 **Book 81 (EN):** QCROS — Governance of Qur’anic Knowledge Production
-- **مجلد Google Drive:** `81-governance-quranic-knowledge-production` — https://drive.google.com/drive/folders/1-W_LV4a-0K6u3h3pYrDMGn6ZPLwQ4Bla
+- **مجلد Google Drive:** `081-governance-quranic-knowledge-production - الدستور المعياري لحوكمة إنتاج المعرفة القرآنية QCROS` — https://drive.google.com/drive/folders/1-W_LV4a-0K6u3h3pYrDMGn6ZPLwQ4Bla
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** QCROS، حوكمة المعرفة، إنتاج المعرفة القرآنية، الدستور المعياري
@@ -1560,7 +1560,7 @@
 
 ### الكتاب 82: رحلة إلى معرفة الله
 **Book 82 (EN):** JOURNEY TO KNOWING GOD
-- **مجلد Google Drive:** `82-journey-to-knowing-god` — https://drive.google.com/drive/folders/1JjGqEiAO93hxaQNXaCJScnO7iM4w49F_
+- **مجلد Google Drive:** `082-journey-to-knowing-god - رحلة إلى معرفة الله` — https://drive.google.com/drive/folders/1JjGqEiAO93hxaQNXaCJScnO7iM4w49F_
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** معرفة الله، رحلة المعرفة، التدبر
@@ -1572,7 +1572,7 @@
 
 ### الكتاب 83: القبلة في القرآن الكريم
 **Book 83 (EN):** QIBLAH IN THE QUR’AN
-- **مجلد Google Drive:** `83-qiblah-in-quran` — https://drive.google.com/drive/folders/1OgrBGSthndXreBQuCd5lHdb6HuTUNoPe
+- **مجلد Google Drive:** `083-qiblah-in-quran - القبلة في القرآن الكريم` — https://drive.google.com/drive/folders/1OgrBGSthndXreBQuCd5lHdb6HuTUNoPe
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** القبلة، القبلة في القرآن، التدبر
@@ -1584,7 +1584,7 @@
 
 ### الكتاب 84: كرامة المرأة في القرآن
 **Book 84 (EN):** The Dignity of Women in the Qur’an
-- **مجلد Google Drive:** `84-dignity-of-women-in-quran` — https://drive.google.com/drive/folders/1UilNEWlxZd3DOzJwTANaVaQe-p8GMMLp
+- **مجلد Google Drive:** `084-dignity-of-women-in-quran - كرامة المرأة في القرآن` — https://drive.google.com/drive/folders/1UilNEWlxZd3DOzJwTANaVaQe-p8GMMLp
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** كرامة المرأة، المرأة في القرآن، الكرامة
@@ -1596,7 +1596,7 @@
 
 ### الكتاب 85: الحرام في القرآن الكريم
 **Book 85 (EN):** The Forbidden in the Qur’an
-- **مجلد Google Drive:** `85-forbidden-in-quran` — https://drive.google.com/drive/folders/1o2yU-n-PmBVQq3P_KuemmOvOm6hovcvs
+- **مجلد Google Drive:** `085-forbidden-in-quran - الحرام في القرآن الكريم` — https://drive.google.com/drive/folders/1o2yU-n-PmBVQq3P_KuemmOvOm6hovcvs
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الحرام، الحرام في القرآن، التدبر
@@ -1608,7 +1608,7 @@
 
 ### الكتاب 86: الموسوعة المعرفية الكبرى: من تيه الظنون إلى بصر الحديد
 **Book 86 (EN):** The Great Encyclopedia of Knowledge
-- **مجلد Google Drive:** `86-great-encyclopedia-of-knowledge` — https://drive.google.com/drive/folders/14R0feH3yM3wTFZD0hVd5w7vfUOTj6zwa
+- **مجلد Google Drive:** `086-great-encyclopedia-of-knowledge - الموسوعة المعرفية الكبرى - من تيه الظنون إلى بصر الحديد` — https://drive.google.com/drive/folders/14R0feH3yM3wTFZD0hVd5w7vfUOTj6zwa
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** المعرفة، الظنون، بصر الحديد، الموسوعة المعرفية
@@ -1620,7 +1620,7 @@
 
 ### الكتاب 87: موسوعة هندسة الجزاء في القرآن — المجلد الأول: معجم الجزاء
 **Book 87 (EN):** Quranic Penalty Engineering — The Lexical Control Layer (Volume I)
-- **مجلد Google Drive:** `87-recompense-engineering-vol1-lexicon` — https://drive.google.com/drive/folders/18yB2DFjwjeqjlFxJrktpq1dncSJxLxb4
+- **مجلد Google Drive:** `087-recompense-engineering-vol1-lexicon - هندسة الجزاء في القرآن - المجلد 1 - معجم الجزاء` — https://drive.google.com/drive/folders/18yB2DFjwjeqjlFxJrktpq1dncSJxLxb4
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، معجم الجزاء، المصطلح القرآني، الضبط المعجمي
@@ -1632,7 +1632,7 @@
 
 ### الكتاب 88: موسوعة هندسة الجزاء في القرآن — المجلد الثاني: هندسة الابتلاء
 **Book 88 (EN):** The Engineering of Affliction: The Operator's Manual for the Quranic Human
-- **مجلد Google Drive:** `88-recompense-engineering-vol2-affliction` — https://drive.google.com/drive/folders/12y20Z-V3dCZlZ6HwJcmgF3TlcNfIwDWc
+- **مجلد Google Drive:** `088-recompense-engineering-vol2-affliction - هندسة الجزاء في القرآن - المجلد 2 - هندسة الابتلاء` — https://drive.google.com/drive/folders/12y20Z-V3dCZlZ6HwJcmgF3TlcNfIwDWc
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، هندسة الابتلاء، الإنسان القرآني، دليل المشغل
@@ -1644,7 +1644,7 @@
 
 ### الكتاب 89: موسوعة هندسة الجزاء في القرآن — المجلد الثالث: هندسة الأثر والسنن
 **Book 89 (EN):** The Engineering of Recompense in the Quran — Volume III: Impact and Divine Laws (Sunan)
-- **مجلد Google Drive:** `89-recompense-engineering-vol3-impact-sunan` — https://drive.google.com/drive/folders/1BN1WXHHznDJowWqM74roLWKOTsCYpPuP
+- **مجلد Google Drive:** `089-recompense-engineering-vol3-impact-sunan - هندسة الجزاء في القرآن - المجلد 3 - هندسة الأثر والسنن` — https://drive.google.com/drive/folders/1BN1WXHHznDJowWqM74roLWKOTsCYpPuP
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، الأثر، السنن، هندسة الأثر
@@ -1656,7 +1656,7 @@
 
 ### الكتاب 90: موسوعة هندسة الجزاء في القرآن — المجلد الرابع: ميزان الجزاء
 **Book 90 (EN):** The Engineering of Recompense in the Qur’an — Volume IV: The Measure of Recompense
-- **مجلد Google Drive:** `90-recompense-engineering-vol4-measure` — https://drive.google.com/drive/folders/1auoc0bsTsC8-UOyTohl2jPCow4PY0y8W
+- **مجلد Google Drive:** `090-recompense-engineering-vol4-measure - هندسة الجزاء في القرآن - المجلد 4 - ميزان الجزاء` — https://drive.google.com/drive/folders/1auoc0bsTsC8-UOyTohl2jPCow4PY0y8W
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، ميزان الجزاء، الميزان
@@ -1668,7 +1668,7 @@
 
 ### الكتاب 91: هندسة الجزاء في القرآن — المجلد الخامس: هندسة الحجب والعذاب
 **Book 91 (EN):** The Engineering of Veiling and ʿAdhāb — Volume V
-- **مجلد Google Drive:** `91-recompense-engineering-vol5-veiling-punishment` — https://drive.google.com/drive/folders/19uHgbGxSkEj5A0SMB5j0xX3b3bfnLZqz
+- **مجلد Google Drive:** `091-recompense-engineering-vol5-veiling-punishment - هندسة الجزاء في القرآن - المجلد 5 - هندسة الحجب والعذاب` — https://drive.google.com/drive/folders/19uHgbGxSkEj5A0SMB5j0xX3b3bfnLZqz
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، الحجب، العذاب، هندسة الحجب
@@ -1680,7 +1680,7 @@
 
 ### الكتاب 92: موسوعة هندسة الجزاء في القرآن — المجلد السادس: الجنة والنار بين الحضور والمآل
 **Book 92 (EN):** The Architecture of Recompense in the Qur’an — Volume VI: Paradise and Fire
-- **مجلد Google Drive:** `92-recompense-engineering-vol6-paradise-fire` — https://drive.google.com/drive/folders/1Cg_kgG90yfIpWv4clItE5I3ckHeP368t
+- **مجلد Google Drive:** `092-recompense-engineering-vol6-paradise-fire - هندسة الجزاء في القرآن - المجلد 6 - الجنة والنار` — https://drive.google.com/drive/folders/1Cg_kgG90yfIpWv4clItE5I3ckHeP368t
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، الجنة، النار، الحضور والمآل
@@ -1692,7 +1692,7 @@
 
 ### الكتاب 93: موسوعة هندسة الجزاء في القرآن — المجلد السابع: الرجوع والتوبة واستعادة الميزان
 **Book 93 (EN):** The Engineering of Recompense in the Qur’an — Volume VII: Return, Repentance, and the Restoration of Balance
-- **مجلد Google Drive:** `93-recompense-engineering-vol7-return-repentance` — https://drive.google.com/drive/folders/1AmyssfDQJZNm4gzaDmGtNl-XbqNFk04r
+- **مجلد Google Drive:** `093-recompense-engineering-vol7-return-repentance - هندسة الجزاء في القرآن - المجلد 7 - الرجوع والتوبة` — https://drive.google.com/drive/folders/1AmyssfDQJZNm4gzaDmGtNl-XbqNFk04r
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، الرجوع، التوبة، استعادة الميزان
@@ -1704,7 +1704,7 @@
 
 ### الكتاب 94: موسوعة هندسة الجزاء في القرآن — المجلد الثامن: هندسة العلاقات في منظومة الجزاء
 **Book 94 (EN):** The Engineering of Recompense in the Qur’an — Volume VIII: The Engineering of Relations
-- **مجلد Google Drive:** `94-recompense-engineering-vol8-relations` — https://drive.google.com/drive/folders/1zFGfGi2YLl9b_x83jSaIMB_M1pNSaFpD
+- **مجلد Google Drive:** `094-recompense-engineering-vol8-relations - هندسة الجزاء في القرآن - المجلد 8 - هندسة العلاقات` — https://drive.google.com/drive/folders/1zFGfGi2YLl9b_x83jSaIMB_M1pNSaFpD
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، هندسة العلاقات، منظومة الجزاء
@@ -1716,7 +1716,7 @@
 
 ### الكتاب 95: الخمر في القرآن: بين التحريم المادي والتغطية الإدراكية
 **Book 95 (EN):** Wine in the Quran: Between Material Prohibition and Perceptual Covering
-- **مجلد Google Drive:** `95-wine-in-quran` — https://drive.google.com/drive/folders/1ezX3BXPbbQK-jtHKao5KcH29hmafTyQp
+- **مجلد Google Drive:** `095-wine-in-quran - الخمر في القرآن - بين التحريم المادي والتغطية الإدراكية` — https://drive.google.com/drive/folders/1ezX3BXPbbQK-jtHKao5KcH29hmafTyQp
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الخمر، التحريم المادي، التغطية الإدراكية، الخمر في القرآن
@@ -1728,7 +1728,7 @@
 
 ### الكتاب 96: الربا في القرآن والنظام المصرفي المعاصر — المجلد الأول
 **Book 96 (EN):** Riba in the Qur’an and the Contemporary Banking System — Volume I
-- **مجلد Google Drive:** `96-riba-quran-banking-vol1` — https://drive.google.com/drive/folders/1cDeWavNrUntk_91ZfCySjQ6roOpgMyWa
+- **مجلد Google Drive:** `096-riba-quran-banking-vol1 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 1` — https://drive.google.com/drive/folders/1cDeWavNrUntk_91ZfCySjQ6roOpgMyWa
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الربا، النظام المصرفي، الربا في القرآن، المصارف المعاصرة
@@ -1740,7 +1740,7 @@
 
 ### الكتاب 97: الربا في القرآن والنظام المصرفي المعاصر — المجلد الثاني: البنك التقليدي والبنك الإسلامي كمختبرين
 **Book 97 (EN):** Riba in the Qur’an and the Contemporary Banking System — Volume II
-- **مجلد Google Drive:** `97-riba-quran-banking-vol2` — https://drive.google.com/drive/folders/1BH0R2QHZfqBv0cYxpfusUm85FPBkpwXW
+- **مجلد Google Drive:** `097-riba-quran-banking-vol2 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 2` — https://drive.google.com/drive/folders/1BH0R2QHZfqBv0cYxpfusUm85FPBkpwXW
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الربا، البنك التقليدي، البنك الإسلامي، النظام المصرفي
@@ -1752,7 +1752,7 @@
 
 ### الكتاب 98: الظل في القرآن الكريم
 **Book 98 (EN):** Shadow in the Qur’an
-- **مجلد Google Drive:** `98-shadow-in-quran` — https://drive.google.com/drive/folders/1VTXYh7T6BjjGYOiQEWVrwEc7h8g9pNQf
+- **مجلد Google Drive:** `098-shadow-in-quran - الظل في القرآن الكريم` — https://drive.google.com/drive/folders/1VTXYh7T6BjjGYOiQEWVrwEc7h8g9pNQf
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الظل، الظل في القرآن، التدبر
@@ -1764,7 +1764,7 @@
 
 ### الكتاب 99: دورة الوعي والعذاب الأدنى
 **Book 99 (EN):** The Cycle of Awareness and the Lesser Punishment
-- **مجلد Google Drive:** `99-cycle-awareness-lesser-punishment` — https://drive.google.com/drive/folders/1xiKd_rw4fxeNhPght73o4M338VpJx9t5
+- **مجلد Google Drive:** `099-cycle-awareness-lesser-punishment - دورة الوعي والعذاب الأدنى` — https://drive.google.com/drive/folders/1xiKd_rw4fxeNhPght73o4M338VpJx9t5
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** دورة الوعي، العذاب الأدنى، الوعي
@@ -1776,7 +1776,7 @@
 
 ### الكتاب 100: القلب في القرآن
 **Book 100 (EN):** The Heart in the Qur'an
-- **مجلد Google Drive:** `100-heart-in-quran` — https://drive.google.com/drive/folders/18JCkGIh2_abVYl6kYW0ctlLyoZJbFjlR
+- **مجلد Google Drive:** `100-heart-in-quran - القلب في القرآن` — https://drive.google.com/drive/folders/18JCkGIh2_abVYl6kYW0ctlLyoZJbFjlR
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** القلب، القلب في القرآن، التدبر
@@ -1788,7 +1788,7 @@
 
 ### الكتاب 101: معمارية الكرامة
 **Book 101 (EN):** The Architecture of Karamah
-- **مجلد Google Drive:** `101-architecture-of-karamah` — https://drive.google.com/drive/folders/16-VzJgKqh24ZLGlSgsRo0kuQhYg5X2Xt
+- **مجلد Google Drive:** `101-architecture-of-karamah - معمارية الكرامة` — https://drive.google.com/drive/folders/16-VzJgKqh24ZLGlSgsRo0kuQhYg5X2Xt
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** معمارية الكرامة، الكرامة، الكرامة في القرآن
@@ -1800,7 +1800,7 @@
 
 ### الكتاب 102: سلسلة هندسة النصر — المجلد الأول: QCROS — حوكمة إنتاج المعرفة القرآنية
 **Book 102 (EN):** The Victory Engineering Series — Volume One: QCROS
-- **مجلد Google Drive:** `102-victory-engineering-qcros` — https://drive.google.com/drive/folders/1NQMRUIcWEfG4lRbZ9q5y6yoCOfmlEN8D
+- **مجلد Google Drive:** `102-victory-engineering-qcros - سلسلة هندسة النصر - المجلد 1 - حوكمة المعرفة QCROS` — https://drive.google.com/drive/folders/1NQMRUIcWEfG4lRbZ9q5y6yoCOfmlEN8D
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة النصر، QCROS، حوكمة المعرفة، إنتاج المعرفة القرآنية
@@ -1812,7 +1812,7 @@
 
 ### الكتاب 103: سلسلة هندسة النصر — المجلد الثاني: هندسة النصرة
 **Book 103 (EN):** The Victory Engineering Series — Volume Two: Nusrah Engineering
-- **مجلد Google Drive:** `103-nusrah-engineering` — https://drive.google.com/drive/folders/1zmySHZp1EuyhKV97piVjnRq8ectZY2mK
+- **مجلد Google Drive:** `103-nusrah-engineering - سلسلة هندسة النصر - المجلد 2 - هندسة النصرة` — https://drive.google.com/drive/folders/1zmySHZp1EuyhKV97piVjnRq8ectZY2mK
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة النصر، هندسة النصرة، النصرة
@@ -1824,7 +1824,7 @@
 
 ### الكتاب 104: النظام المحفوظ
 **Book 104 (EN):** THE PRESERVED SYSTEM
-- **مجلد Google Drive:** `104-preserved-system` — https://drive.google.com/drive/folders/10TUZiALPvBvAkW1eO6Pv4mcawwZbZmLj
+- **مجلد Google Drive:** `104-preserved-system - النظام المحفوظ` — https://drive.google.com/drive/folders/10TUZiALPvBvAkW1eO6Pv4mcawwZbZmLj
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** النظام المحفوظ، النظام، الحفظ
@@ -1836,7 +1836,7 @@
 
 ### الكتاب 105: سورة التكوير: قراءة بنيوية في هندسة الوعي والكون
 **Book 105 (EN):** Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos
-- **مجلد Google Drive:** `105-surah-al-takwir` — https://drive.google.com/drive/folders/1dndvUWR2810aseN9KYxtvbaeFTXVwxDO
+- **مجلد Google Drive:** `105-surah-al-takwir - سورة التكوير - قراءة بنيوية في هندسة الوعي والكون` — https://drive.google.com/drive/folders/1dndvUWR2810aseN9KYxtvbaeFTXVwxDO
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** سورة التكوير، هندسة الوعي، الكون، القراءة البنيوية
@@ -1848,7 +1848,7 @@
 
 ### الكتاب 106: الموت والميتة والأموات والموتى في القرآن
 **Book 106 (EN):** DEATH AND THE QUR’ANIC VOCABULARY OF THE DEAD
-- **مجلد Google Drive:** `106-death-vocabulary-in-quran` — https://drive.google.com/drive/folders/1jnbdyS63y9Aw0sPyUXwWeGYkecAzJHhM
+- **مجلد Google Drive:** `106-death-vocabulary-in-quran - الموت والميتة والأموات والموتى في القرآن` — https://drive.google.com/drive/folders/1jnbdyS63y9Aw0sPyUXwWeGYkecAzJHhM
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الموت، الميتة، الأموات، الموتى، المصطلح القرآني
@@ -1860,7 +1860,7 @@
 
 ### الكتاب 107: معمارية الملكوت
 **Book 107 (EN):** ARCHITECTURE OF THE KINGDOM
-- **مجلد Google Drive:** `107-architecture-of-malakoot` — https://drive.google.com/drive/folders/1i-sANH-SkHHdX-m16gjRb33Jk4HoDpiJ
+- **مجلد Google Drive:** `107-architecture-of-malakoot - معمارية الملكوت` — https://drive.google.com/drive/folders/1i-sANH-SkHHdX-m16gjRb33Jk4HoDpiJ
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** معمارية الملكوت، الملكوت، الملكوت في القرآن
@@ -1872,7 +1872,7 @@
 
 ### الكتاب 108: معنى الإبل في القرآن
 **Book 108 (EN):** The Meaning of Ibil in the Qur’an
-- **مجلد Google Drive:** `108-meaning-of-ibil-in-quran` — https://drive.google.com/drive/folders/1JLWw4_IwzSWi0m7JwkJUaNwpxHUnCgS6
+- **مجلد Google Drive:** `108-meaning-of-ibil-in-quran - معنى الإبل في القرآن` — https://drive.google.com/drive/folders/1JLWw4_IwzSWi0m7JwkJUaNwpxHUnCgS6
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الإبل، معنى الإبل، الإبل في القرآن
@@ -1884,7 +1884,7 @@
 
 ### الكتاب 109: هندسة التدبر القرآني — آدم نموذجًا
 **Book 109 (EN):** Engineering Quranic Contemplation — Adam as a Case Study
-- **مجلد Google Drive:** `109-engineering-quranic-contemplation` — https://drive.google.com/drive/folders/1z70x6ZAgRbqrU26InpT2SitUA53Xm3r6
+- **مجلد Google Drive:** `109-engineering-quranic-contemplation - هندسة التدبر القرآني - آدم نموذجا` — https://drive.google.com/drive/folders/1z70x6ZAgRbqrU26InpT2SitUA53Xm3r6
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة التدبر، التدبر القرآني، آدم، النموذج الآدمي
@@ -1896,7 +1896,7 @@
 
 ### الكتاب 110: هندسة السماوات في القرآن
 **Book 110 (EN):** The Architecture of the Heavens in the Qur'an
-- **مجلد Google Drive:** `110-architecture-of-heavens-in-quran` — https://drive.google.com/drive/folders/14Ml0f04J_GCei92cB5lNkYelL1M-5R1e
+- **مجلد Google Drive:** `110-architecture-of-heavens-in-quran - هندسة السماوات في القرآن` — https://drive.google.com/drive/folders/14Ml0f04J_GCei92cB5lNkYelL1M-5R1e
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة السماوات، السماوات، السماوات في القرآن
@@ -1908,7 +1908,7 @@
 
 ### الكتاب 111: هندسة المكر وسنن الإبادة الذاتية في النظام القرآني
 **Book 111 (EN):** Engineering of Deception and Self-Eradication Sunnah in the Quranic System
-- **مجلد Google Drive:** `111-engineering-deception-self-eradication` — https://drive.google.com/drive/folders/1shMHLiWnqrTot1sfECTuwOQBNU5_PCzP
+- **مجلد Google Drive:** `111-engineering-deception-self-eradication - هندسة المكر وسنن الإبادة الذاتية` — https://drive.google.com/drive/folders/1shMHLiWnqrTot1sfECTuwOQBNU5_PCzP
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة المكر، المكر، سنن الإبادة الذاتية، النظام القرآني
@@ -1920,7 +1920,7 @@
 
 ### الكتاب 112: هندسة الوجود والارتقاء: تحرير مصطلحي "الدنيا" و"الآخرة" في البنية القرآنية
 **Book 112 (EN):** Existence & Ascent Engineering
-- **مجلد Google Drive:** `112-existence-ascent-engineering` — https://drive.google.com/drive/folders/1tBkTidfvuIttJy9v_i-nWRRq6Jl_vdga
+- **مجلد Google Drive:** `112-existence-ascent-engineering - هندسة الوجود والارتقاء - الدنيا والآخرة` — https://drive.google.com/drive/folders/1tBkTidfvuIttJy9v_i-nWRRq6Jl_vdga
 - **الملخص (عربي):** نسخة نصية مستخرجة من ملف Word الذي قدمه المؤلف؛ راجع المصدر الأصلي.
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الوجود، الارتقاء، الدنيا، الآخرة، تحرير المصطلح
@@ -1932,7 +1932,7 @@
 
 ### الكتاب 113: هندسة المخالفة والإغواء والشجرة في القرآن
 **Book 113 (EN):** Engineering Transgression, Temptation, and the Tree in the Qur'an
-- **مجلد Google Drive:** `113-Engineering_Transgression_Temptation_and_the_Tree` — https://drive.google.com/drive/folders/1hXOMmpsXjCZ5izObEW7XClxZ-azn8qQs
+- **مجلد Google Drive:** `113-Engineering_Transgression_Temptation_and_the_Tree - هندسة المخالفة والإغواء والشجرة في القرآن` — https://drive.google.com/drive/folders/1hXOMmpsXjCZ5izObEW7XClxZ-azn8qQs
 - **الملخص (عربي):** دراسة بنيوية في قصة آدم وإبليس: من الأمر والحد إلى الخلد والسوءة واللباس، مع تمييز الاستنباط والفرضيات عن النص القرآني.
 - **Summary (English):** A structural study of Adam and Iblis, from command and boundary to immortality, exposure, and garment, distinguishing textual evidence from hypotheses.
 - **الكلمات المفتاحية (عربي):** آدم، إبليس، الشجرة، الإغواء، اللباس
@@ -1944,7 +1944,7 @@
 
 ### الكتاب 114: فقه الوجدان في اللسان القرآني
 **Book 114 (EN):** The Jurisprudence of Human Consciousness in the Qur’anic Language
-- **مجلد Google Drive:** `114-Fiqh_al-Wijdan` — https://drive.google.com/drive/folders/19a-k81qkiNPFtMUs5MySg96u_jCNxYaT
+- **مجلد Google Drive:** `114-Fiqh_al-Wijdan - فقه الوجدان في اللسان القرآني` — https://drive.google.com/drive/folders/19a-k81qkiNPFtMUs5MySg96u_jCNxYaT
 - **الملخص (عربي):** هندسة المودة والسكن والكرامة في العلاقة الإنسانية؛ دراسة بنيوية وفق QCROS ونظام المثاني، تعرض نموذج الكرامة الوجدانية بوصفه مرشحًا قابلًا للاختبار لا قانونًا قرآنيًا نهائيًا.
 - **Summary (English):** The architecture of affection, tranquility, and dignity in human relationships: a structural study using QCROS and the Mathani system, presenting testable models rather than final Qur’anic laws.
 - **الكلمات المفتاحية (عربي):** الوجدان، المودة، السكن، الكرامة، الميزان، QCROS
@@ -1956,7 +1956,7 @@
 
 ### الكتاب 115: الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني
 **Book 115 (EN):** SHIRK: The Engineering of Illusion and the Liberation of Human Awareness
-- **مجلد Google Drive:** `115-SHIRK_Engineering_of_Illusion` — https://drive.google.com/drive/folders/1BmbrPnSf5d_NElxAV25m41Gk3op0qpZd
+- **مجلد Google Drive:** `115-SHIRK_Engineering_of_Illusion - الشرك - هندسة الوهم وتحرير الوعي الإنساني` — https://drive.google.com/drive/folders/1BmbrPnSf5d_NElxAV25m41Gk3op0qpZd
 - **الملخص (عربي):** دراسة بنيوية لشبكة الشرك والمرجعية والولاء والتوجه، وفق فقه اللسان القرآني ومنهج QCROS ونظام المثاني، مع فصل النماذج النفسية والحضارية عن الخبر القرآني.
 - **Summary (English):** A structural study of shirk, reference, allegiance, and orientation using Qur’anic linguistic jurisprudence, QCROS, and Mathani, separating contemporary models from Qur’anic statements.
 - **الكلمات المفتاحية (عربي):** الشرك، التوحيد، الوعي، المرجعية، QCROS، المثاني
@@ -1968,7 +1968,7 @@
 
 ### الكتاب 116: الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة
 **Book 116 (EN):** SHIRK — Companion English Adaptation of the Original Study
-- **مجلد Google Drive:** `116-SHIRK_Engineering_of_Illusion` — https://drive.google.com/drive/folders/16iqBJX_6hRtj5v1Kcrd4_gxuUftdAYmY
+- **مجلد Google Drive:** `116-SHIRK_Engineering_of_Illusion_simplified - الشرك - كيف أحفظ قلبي لله - الطبعة الميسرة` — https://drive.google.com/drive/folders/16iqBJX_6hRtj5v1Kcrd4_gxuUftdAYmY
 - **الملخص (عربي):** من هندسة الوهم إلى التحرر والتزكية: دليل عملي لفهم الشرك وحفظ القلب، مبني على دراسة الشرك الأصلية. المورد الإنجليزي تكييف للدراسة الأصلية وليس ترجمة مطابقة للطبعة الميسّرة.
 - **Summary (English):** Companion adaptation of the original study on shirk, illusion, and human awareness. The Arabic text in this entry is a separate simplified practical edition; this English resource is not its matching translation.
 - **الكلمات المفتاحية (عربي):** الشرك، التزكية، القلب، التوبة، الطبعة الميسّرة
@@ -1980,7 +1980,7 @@
 
 ### الكتاب 117: الكِتَابُ الشَّاهِد
 **Book 117 (EN):** The Book as Witness
-- **مجلد Google Drive:** `117-THE_BOOK_AS_WITNESS` — https://drive.google.com/drive/folders/1B84fh-bk_wMcRhOTD83GjuTwaUkSk18O
+- **مجلد Google Drive:** `117-THE_BOOK_AS_WITNESS - الكتاب الشاهد` — https://drive.google.com/drive/folders/1B84fh-bk_wMcRhOTD83GjuTwaUkSk18O
 - **الملخص (عربي):** مقاربة نسقية لحضور الوحي في شبكة المساءلة والإثبات يوم الحساب. لفظ الشاهد في العنوان اصطلاح تحليلي وظيفي، لا دعوى بأن الكتاب المنزل هو سجل الأعمال الأخروي.
 - **Summary (English):** A systemic study of revelation, accountability, and evidence in Qur’anic discourse. Witness is an analytical term in the title, not a claim that revealed scripture is identical to the record of deeds.
 - **الكلمات المفتاحية (عربي):** الكتاب، الشهادة، الوحي، المساءلة، الإثبات، QCROS
@@ -1992,7 +1992,7 @@
 
 ### الكتاب 118: هندسة التدبر: فقه اللسان والختم السيبراني للوحي
 **Book 118 (EN):** Engineering Reflection: Qur’anic Linguistic Inquiry and the Numerical Measure 19
-- **مجلد Google Drive:** `118-Engineering_Reflection_Qur’anic_Linguistic_Inquiry_and_the_Numerical_Measure_19` — https://drive.google.com/drive/folders/1CiyAs4Ta_lki40VDaQHoykjb5v5lJ3fo
+- **مجلد Google Drive:** `118-Engineering_Reflection_Quranic_Linguistic_19 - هندسة التدبر - فقه اللسان والختم السيبراني 19` — https://drive.google.com/drive/folders/1CiyAs4Ta_lki40VDaQHoykjb5v5lJ3fo
 - **الملخص (عربي):** منظومة التشغيل بين الكود اللغوي والميزان العددي 19؛ دراسة تجمع فقه اللسان القرآني والقراءة البنيوية والحساب وفق قاعدة معلنة، مع التمييز بين النص والبيان والنتيجة الحسابية واستنباط المؤلف. النسخة الإنجليزية تكييف معنوي مختصر.
 - **Summary (English):** A meaning-centered condensed adaptation connecting Qur’anic linguistic inquiry, structural reading, and the numerical measure 19. It distinguishes Qur’anic text, linguistic explanation, arithmetic results, and the author’s interpretive models; the Arabic manuscript remains the primary source.
 - **الكلمات المفتاحية (عربي):** التدبر، فقه اللسان القرآني، المثاني، الرسم القرآني، الميزان العددي، 19، QCROS
@@ -2004,7 +2004,7 @@
 
 ### الكتاب 119: فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق
 **Book 119 (EN):** Understanding Knowledge and the Qurʾanic Language — Part Two: Knowledge Networks, Stewardship, Civilization and Ethics
-- **مجلد Google Drive:** `119-fiqh-al-ilm-wal-lisan-part2` — https://drive.google.com/drive/folders/1Qrvtl4pUDwjWfsliG3UIi9B8j_WMT93c
+- **مجلد Google Drive:** `119-fiqh-al-ilm-wal-lisan-part2 - فقه العلم واللسان القرآني - الجزء 2` — https://drive.google.com/drive/folders/1Qrvtl4pUDwjWfsliG3UIi9B8j_WMT93c
 - **الملخص (عربي):** دراسة في بناء شبكة العلم وصلاتها بالاستخلاف والحضارة والأخلاق، تتناول الرزق المعرفي والذكاء الاصطناعي وحوكمة المعرفة وميثاقًا مقترحًا لشبكة العلم، مع التمييز بين الشواهد القرآنية والمقترحات التفسيرية والتطبيقات الافتراضية. النسخة الإنجليزية تكييف مفاهيمي مختصر.
 - **Summary (English):** A condensed conceptual adaptation exploring knowledge networks, stewardship, civilization and ethics, epistemic provision, artificial intelligence, knowledge governance, and a proposed network charter. It distinguishes Qurʾanic evidence from interpretive proposals and hypothetical applications; the Arabic edition remains the primary source.
 - **الكلمات المفتاحية (عربي):** فقه العلم، اللسان القرآني، شبكة العلم، الاستخلاف، الحضارة، الأخلاق، الرزق المعرفي، الذكاء الاصطناعي، حوكمة المعرفة
@@ -2016,7 +2016,7 @@
 
 ### الكتاب 120: وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان
 **Book 120 (EN):** The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification
-- **مجلد Google Drive:** `120-the_function_of_the_messenger` — https://drive.google.com/drive/folders/168kNcU-WfAAPBwoTQWrFVLuDVdN45svu
+- **مجلد Google Drive:** `120-the_function_of_the_messenger - وظيفة الرسول في اللسان القرآني` — https://drive.google.com/drive/folders/168kNcU-WfAAPBwoTQWrFVLuDVdN45svu
 - **الملخص (عربي):** دراسة لشبكة وظائف الرسول والتمييز بين البعث والإرسال والبلاغ والبيان، تقترح إطارًا لفحص الأخبار ونطاق الإلزام، مع فصل الشاهد القرآني عن استنباط الباحث ونموذجه التشغيلي. الإنجليزية تكييف مفاهيمي مختصر.
 - **Summary (English):** A study of the Messenger’s functions and the relations among commissioning, sending, proclamation, and clarification. It proposes a framework for examining reports and their scope of authority while distinguishing Qur’anic evidence from authorial inference. Condensed conceptual English adaptation.
 - **الكلمات المفتاحية (عربي):** وظيفة الرسول، البعث، الإرسال، البلاغ، البيان، النبي والرسول، المرويات، QCROS
@@ -2028,7 +2028,7 @@
 
 ### الكتاب 121: هل يُباع العلم أم يُباع الحق؟ — هندسة الشراء والثمن والكتمان في اللسان القرآني
 **Book 121 (EN):** Is Knowledge Sold, or Is Truth Sold? — The Qur’anic Language of Exchange, Price, Concealment, and Disclosure
-- **مجلد Google Drive:** `121-is-knowledge-sold-ar` — https://drive.google.com/drive/folders/18zTIjpn9vQJ5sg3tiMuoSlLra_m0uSQZ
+- **مجلد Google Drive:** `121-is-knowledge-sold - هل يباع العلم أم يباع الحق - هندسة الشراء والثمن` — https://drive.google.com/drive/folders/18zTIjpn9vQJ5sg3tiMuoSlLra_m0uSQZ
 - **الملخص (عربي):** بحث في الشراء والثمن والكتمان وأجر البلاغ وأخلاق التأليف والنشر، يميز الوحي المنزل من الاجتهاد البشري ويختبر التعميمات بالموارد المقابلة. يعرض نماذج عقود وإتاحة بوصفها اجتهادات تشغيلية لا أحكامًا قرآنية منصوصة. الإنجليزية مختصرة.
 - **Summary (English):** An inquiry into exchange, price, concealment, the reward of proclamation, and publishing ethics. It distinguishes revelation from human scholarship and tests generalizations against counter-evidence. Contract and access models remain operational proposals, not explicit Qur’anic legislation. Condensed English adaptation.
 - **الكلمات المفتاحية (عربي):** العلم، الحق، الشراء، الثمن، الكتمان، أجر البلاغ، حقوق المؤلف، النشر، QCROS
@@ -2040,7 +2040,7 @@
 
 ### الكتاب 122: القرآن والبيان النبوي والمرويات — مساءلة المرجعية واختبار اللسان
 **Book 122 (EN):** The Qur'an, the Prophetic Elucidation, and the Narrated Reports
-- **مجلد Google Drive:** `122-The-Qur'an-the-Prophetic-Elucidation-and-the-Narrated-Reports` — https://drive.google.com/drive/folders/14q7RRsXIPCIoRbfZFEIEoa1vMLPolZqK
+- **مجلد Google Drive:** `122-The-Quran-the-Prophetic-Elucidation-and-the-Narrated-Reports - القرآن والبيان النبوي والمرويات` — https://drive.google.com/drive/folders/14q7RRsXIPCIoRbfZFEIEoa1vMLPolZqK
 - **الملخص (عربي):** يعرض المؤلف قراءته لعلاقة القرآن بالبيان النبوي والمرويات، ومسائل المرجعية والتشريع والتدوين واختبار الدلالة. ما يقدمه من تأويلات وأحكام تاريخية يُقرأ بوصفه أطروحة المؤلف، لا نصًا قرآنيًا. الإنجليزية ترجمة مفاهيمية مختصرة.
 - **Summary (English):** The author’s inquiry into the relation between the Qur’an, prophetic elucidation, and narrated reports, addressing authority, legislation, transmission, and linguistic interpretation. Interpretive and historical conclusions belong to the author’s thesis, not to Qur’anic wording. Condensed conceptual translation.
 - **الكلمات المفتاحية (عربي):** القرآن، البيان النبوي، المرويات، المرجعية، التشريع، التدوين، اللسان القرآني
@@ -2052,7 +2052,7 @@
 
 ### الكتاب 123: الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله
 **Book 123 (EN):** Dhikr in the Qur’anic Language — The Architecture of Presence, Awareness, and Returning to God
-- **مجلد Google Drive:** `123-Dhikr_in_the_Quranic` — https://drive.google.com/drive/folders/197fahN7kP8IXMwQrEEkY0SPwo-ZK_jQk
+- **مجلد Google Drive:** `123-Dhikr_in_the_Quranic - الذكر في اللسان القرآني - هندسة الحضور والوعي` — https://drive.google.com/drive/folders/197fahN7kP8IXMwQrEEkY0SPwo-ZK_jQk
 - **الملخص (عربي):** نسخة بحثية خاضعة للمراجعة العلمية النهائية قبل الإتاحة العامة وفق تنبيه المصدر. تستقرئ استعمالات الذكر والوحي والتذكير والصلاة وآثار التذكر، مع إبقاء الفرضيات البنيوية والحالات المفتوحة معلنة. الإنجليزية تكييف مفاهيمي مختصر مرشح للمراجعة.
 - **Summary (English):** Research candidate: the source states that final scholarly review precedes public release. A contextual study of dhikr, revelation, reminding, prayer, and the effects of remembrance, preserving open questions and the provisional status of structural hypotheses. Condensed conceptual English adaptation.
 - **الكلمات المفتاحية (عربي):** الذكر، التذكر، الوحي، الحضور، الوعي، الصلاة، المثاني، QCROS، نسخة بحثية
@@ -2064,7 +2064,7 @@
 
 ### الكتاب 124: الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران
 **Book 124 (EN):** Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society
-- **مجلد Google Drive:** `124-Istighfar_in_the_Quranic` — https://drive.google.com/drive/folders/1uAHyBAMmGPiBqB-OlmrDvDgoD0PB8-Kp
+- **مجلد Google Drive:** `124-Istighfar_in_the_Quranic - الاستغفار في اللسان القرآني - الطلب والمغفرة والتوبة` — https://drive.google.com/drive/folders/1uAHyBAMmGPiBqB-OlmrDvDgoD0PB8-Kp
 - **الملخص (عربي):** نسخة أكاديمية مرشحة للنشر، غير معتمدة طبعةً محققة نهائية. تبحث علاقات الاستغفار والمغفرة والتوبة والإصلاح وحقوق الآخرين، مع الفصل بين طلب المغفرة وحصولها وبين الدليل والنموذج التفسيري. المقابلة المصحفية والتحقيق والمراجعة النهائية ما تزال مفتوحة؛ الإنجليزية مختصرة.
 - **Summary (English):** Publication-candidate academic study, not a final verified edition. It examines seeking forgiveness, divine forgiveness, repentance, rectification, and others’ rights, distinguishing petition from outcome and evidence from interpretive models. Qur’anic collation and final scholarly review remain open. Condensed English edition.
 - **الكلمات المفتاحية (عربي):** الاستغفار، المغفرة، التوبة، الإصلاح، حقوق الآخرين، النفس، العمران، QCROS، مرشح للنشر
@@ -2076,7 +2076,7 @@
 
 ### الكتاب 125: المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة
 **Book 125 (EN):** The Messiah and the Dajjal — From Qur’anic Discourse to the Making of Myth
-- **مجلد Google Drive:** `125-The-Messiah-and-the-Dajjal` — https://drive.google.com/drive/folders/1ie8hnqqNmfSfVYg4pLgrLRKUVs4rq0TE
+- **مجلد Google Drive:** `125-The-Messiah-and-the-Dajjal - المسيح والدجال - من البيان القرآني إلى الأسطورة` — https://drive.google.com/drive/folders/1ie8hnqqNmfSfVYg4pLgrLRKUVs4rq0TE
 - **الملخص (عربي):** دراسة في اللسان القرآني والمرويات والتاريخ المقارن وتلقي مفهوم المسيح الدجال، تفصل الجرد النصي عن نقد الرواية والفرضية التاريخية والنموذج التفسيري، وتحفظ القضايا المفتوحة دون إسقاطات قسرية على أشخاص أو تقنيات. الإنجليزية تكييف مفاهيمي مختصر.
 - **Summary (English):** A study of Qur’anic language, narrated traditions, comparative history, and the reception of the Dajjal concept. It distinguishes corpus observations, report criticism, historical hypotheses, and interpretive models, preserving open issues without forced identifications with people or technologies. Condensed conceptual English edition.
 - **الكلمات المفتاحية (عربي):** المسيح، الدجال، المرويات، التاريخ المقارن، الفتنة، سورة الكهف، الأمان المعرفي، QCROS
@@ -2088,7 +2088,7 @@
 
 ### الكتاب 126: الجن والشياطين في القرآن — الجزء الثاني
 **Book 126 (EN):** Jinn and Devils in the Qur’an — Volume Two
-- **مجلد Google Drive:** `126-Jinn_and_Devils_Quran_Volume_II` — https://drive.google.com/drive/folders/1NGHUBHM_MO88JVU3znPWe5N1K97pTHMs
+- **مجلد Google Drive:** `126-Jinn_and_Devils_Quran_Volume_II - الجن والشياطين في القرآن - الجزء 2` — https://drive.google.com/drive/folders/1NGHUBHM_MO88JVU3znPWe5N1K97pTHMs
 - **الملخص (عربي):** دراسة لدلالة الجن والتكليف وحدود السلطان، من الخلق الأول إلى الخفاء النسبي، تختبر الفرضيات بالموارد المقابلة وتفصل استنباط المؤلف عن النص القرآني.
 - **Summary (English):** A study of jinn, moral responsibility, and limits of authority, distinguishing authorial hypotheses from Qur’anic evidence.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، QCROS، الجن، الشياطين، الجن في القرآن
@@ -2100,7 +2100,7 @@
 
 ### الكتاب 127: المسجد والبيت في اللسان القرآني
 **Book 127 (EN):** The Mosque and the House in Quranic Language
-- **مجلد Google Drive:** `127-The_Mosque_and_the_House_in_Quranic` — https://drive.google.com/drive/folders/1aEUNXL9QKqadUVvrU8_bhDzC88idxB0d
+- **مجلد Google Drive:** `127-The_Mosque_and_the_House_in_Quranic - المسجد والبيت في اللسان القرآني` — https://drive.google.com/drive/folders/1aEUNXL9QKqadUVvrU8_bhDzC88idxB0d
 - **الملخص (عربي):** دراسة سياقية مثانية في المكان والوعي والعمران، تعرض النماذج المعرفية بوصفها استنباطات بشرية قابلة للاختبار.
 - **Summary (English):** A contextual and structural study of place, awareness, and civilization, distinguishing spatial meanings from interpretive models.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، QCROS، المسجد، البيت، المسجد والبيت
@@ -2112,7 +2112,7 @@
 
 ### الكتاب 128: رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟
 **Book 128 (EN):** Lord of the Worlds, and Lord of “Al-ʿIlmīn”?
-- **مجلد Google Drive:** `128-Rabb-al-Alamin` — https://drive.google.com/drive/folders/1FT2lja21U6KQxPD9TEChXnck6npffn0g
+- **مجلد Google Drive:** `128-Rabb_al_Alamin - رب العالمين ورب العلمين` — https://drive.google.com/drive/folders/1FT2lja21U6KQxPD9TEChXnck6npffn0g
 - **الملخص (عربي):** من هندسة الخلق والأمر إلى هندسة العلم والهداية؛ دراسة تدبرية بنيوية مفتوحة. عبارة «رب العَلِمين» سؤال تدبري للمؤلف وليست قراءة قرآنية مثبتة.
 - **Summary (English):** From creation and command to knowledge and guidance. “Rabb al-ʿIlmīn” is the author’s contemplative question, not an established Qur’anic reading.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، QCROS، رب العالمين، العالمين، العلمين
@@ -2124,7 +2124,7 @@
 
 ### الكتاب 129: إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني
 **Book 129 (EN):** The Dawning of Understanding
-- **مجلد Google Drive:** `129-Isfar_AlSubh` — https://drive.google.com/drive/folders/1jULQvL5DXOjNI5yYLnVn9kz1Pg0xydKL
+- **مجلد Google Drive:** `129-Isfar_AlSubh - إسفار الصبح المعرفي - هندسة الوعي القرآني` — https://drive.google.com/drive/folders/1jULQvL5DXOjNI5yYLnVn9kz1Pg0xydKL
 - **الملخص (عربي):** دراسة تطبيقية في سورة المزمل، تعرض قراءة المؤلف اللسانية والروحية في هندسة الوعي مع الفصل بين الشاهد القرآني والتأويل والنموذج.
 - **Summary (English):** A linguistic and spiritual inquiry into Qur’anic awareness through Surat al-Muzzammil, distinguishing evidence, interpretation, and models.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، QCROS، إسفار الصبح المعرفي، هندسة الوعي، القراءة اللسانية الروحية
@@ -2136,7 +2136,7 @@
 
 ### الكتاب 130: الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B)
 **Book 130 (EN):** Death, the Dead, and Mortality in the Quran — Part II (106-B)
-- **مجلد Google Drive:** `130-death-vocabulary-in-quran-part2-106-B` — https://drive.google.com/drive/folders/1xmcK4ckXVIm-0KLgKBpC2H_sR1B7Ik2J
+- **مجلد Google Drive:** `130-death-vocabulary-in-quran-part2-106-B - الموت والميتة والأموات والموتى - الجزء 2` — https://drive.google.com/drive/folders/1xmcK4ckXVIm-0KLgKBpC2H_sR1B7Ik2J
 - **الملخص (عربي):** هندسة المآل ودوائر الوعي وأطلس الفرضيات الممتدة خارج مدونة جذر (م و ت). يميز البحث النص والبيان والاستنباط الشبكي والنماذج التشغيلية، ويحفظ حالات الفرضيات المفتوحة.
 - **Summary (English):** Engineering of destiny, consciousness trajectories, and the extended atlas of hypotheses, distinguishing text, inference, and operational models.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، QCROS، الموت، الميتة، الأموات، الموتى
@@ -2148,7 +2148,7 @@
 
 ### الكتاب 131: الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث
 **Book 131 (EN):** Riba in the Qur’an and the Contemporary Banking System — Volume Three
-- **مجلد Google Drive:** `131-riba-quran-banking-vol3-96` — https://drive.google.com/drive/folders/1mJMh7H8ggPMkgucE_JrxwEVl5uALBtcG
+- **مجلد Google Drive:** `131-riba-quran-banking-vol3-96 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 3` — https://drive.google.com/drive/folders/1mJMh7H8ggPMkgucE_JrxwEVl5uALBtcG
 - **الملخص (عربي):** دراسة المصارف التقليدية والإسلامية والديون السيادية ومختبر المنتجات، من هندسة الاستحقاق إلى اختبار بنية المعاملة؛ أدوات التدقيق نماذج بحثية للمؤلف.
 - **Summary (English):** Conventional and Islamic banking, sovereign debt, and structural auditing of financial products through the author’s research framework.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، QCROS، الربا، النظام المصرفي، المصارف المعاصرة
@@ -2160,7 +2160,7 @@
 
 ### الكتاب 132: الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع
 **Book 132 (EN):** Riba in the Qur’an and the Contemporary Banking System — Volume Four
-- **مجلد Google Drive:** `132-riba-quran-banking-vol4-96` — https://drive.google.com/drive/folders/1oSafjQPBY551eXON1zu9GHypBraPkq_I
+- **مجلد Google Drive:** `132-riba-quran-banking-vol4-96 - الربا في القرآن والنظام المصرفي المعاصر - المجلد 4` — https://drive.google.com/drive/folders/1oSafjQPBY551eXON1zu9GHypBraPkq_I
 - **الملخص (عربي):** دراسة المنتجات المالية ومصفوفة المتغيرات الموحدة وإعادة الاختبار المستقل، مع إبقاء نتائج النماذج التشغيلية في مرتبتها البحثية.
 - **Summary (English):** Financial products, the unified variable matrix, and independent re-testing, preserving the research status of operational models.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، QCROS، الربا، النظام المصرفي، المصارف المعاصرة
@@ -2172,7 +2172,7 @@
 
 ### الكتاب 133: المُدَّثِّر في اللسان القرآني — هندسة الإنذار والتطهير والتذكرة
 **Book 133 (EN):** Al-Muddaththir in the Qur’anic Language
-- **مجلد Google Drive:** `133-Al-Muddaththir-in-the-Qur’ani` — https://drive.google.com/drive/folders/1wj_6fml6UvCgWpy6K5OsMMu0q1E6bAOk
+- **مجلد Google Drive:** `133-Al-Muddaththir-in-the-Qurani - المدثر في اللسان القرآني - هندسة الإنذار والتطهير` — https://drive.google.com/drive/folders/1wj_6fml6UvCgWpy6K5OsMMu0q1E6bAOk
 - **الملخص (عربي):** نسخة تحريرية معدة للنشر، تدرس شبكة الإنذار والتطهير والتذكرة في سورة المدثر، مع ملخص ودليل قراءة ومخططات بصرية، وتمييز البيان عن استنباط المؤلف.
 - **Summary (English):** An editorial edition prepared for publication, studying warning, purification, and reminder, distinguishing textual statement from authorial inference.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، QCROS، المدثر، الإنذار، التطهير، التذكرة
@@ -2184,7 +2184,7 @@
 
 ### الكتاب 134: الأسماء الحسنى في اللسان القرآني — الجزء الثاني
 **Book 134 (EN):** The Beautiful Names in Qur’anic Discourse — Part II
-- **مجلد Google Drive:** `134-The-Beautiful-Names-in-Quranic-Part-II` — https://drive.google.com/drive/folders/1_qkT1thfV2fG2fCgmO6KePcJayVdx5yW
+- **مجلد Google Drive:** `134-The-Beautiful-Names-in-Quranic-Part-II - الأسماء الحسنى في اللسان القرآني - الجزء 2` — https://drive.google.com/drive/folders/1_qkT1thfV2fG2fCgmO6KePcJayVdx5yW
 - **الملخص (عربي):** بحث مرحلي في البنية والاقتران والوظيفة، يميز النص والبيان والاستنباط والفرضية والنموذج التشغيلي، دون ادعاء اكتمال الحصر أو التحقيق.
 - **Summary (English):** An ongoing study of structure, pairing, and function, distinguishing textual evidence, explanation, inference, hypotheses, and operational models.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، الأسماء الحسنى، الأسماء الحسنى في القرآن، الاقتران والوظيفة
@@ -2196,7 +2196,7 @@
 
 ### الكتاب 135: تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران
 **Book 135 (EN):** Qur’anic Reflections on Hajj
-- **مجلد Google Drive:** `135-Hajj_Quranic_Reflections` — https://drive.google.com/drive/folders/10yCXDBSQ79bx4moTLRbjsdNGOxBC6iDz
+- **مجلد Google Drive:** `135-Hajj_Quranic_Reflections - تدبرات في آيات الحج - الشعيرة ومقاصدها` — https://drive.google.com/drive/folders/10yCXDBSQ79bx4moTLRbjsdNGOxBC6iDz
 - **الملخص (عربي):** الكتاب الثاني من ثلاثية الحج القرآني؛ دراسة استقرائية وفق QCROS، تقابل الفرضيات بالآيات وسياقاتها وتبيّن حدود الاستنباط والنماذج البشرية.
 - **Summary (English):** The second book of the Qur’anic Hajj trilogy: contextual inquiry using QCROS, testing hypotheses against verses and distinguishing evidence from interpretive models.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، الحج، آيات الحج، مقاصد الشعيرة، المعرفة والعمران
@@ -2208,7 +2208,7 @@
 
 ### الكتاب 136: فلسفة الحج والاستخلاف
 **Book 136 (EN):** Philosophy of Hajj and Stewardship
-- **مجلد Google Drive:** `136-Philosophy_of_Hajj_and_Stewardship` — https://drive.google.com/drive/folders/1Sf_Q_-WXmGcUVHchj3jpU_ftkZk0_QBz
+- **مجلد Google Drive:** `136-Philosophy_of_Hajj_and_Stewardship - فلسفة الحج والاستخلاف` — https://drive.google.com/drive/folders/1Sf_Q_-WXmGcUVHchj3jpU_ftkZk0_QBz
 - **الملخص (عربي):** من تزكية النفس ونقد الطقسية إلى مدارس العلم ونهوض العمران؛ الكتاب الثالث من ثلاثية الحج، يعرض قراءات فلسفية ومقاصدية ونماذج قابلة للمراجعة.
 - **Summary (English):** From self-purification and the critique of ritualism to schools of knowledge and human flourishing: philosophical inquiry in the third book of the Hajj trilogy.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، فلسفة الحج، الحج، الاستخلاف
@@ -2220,7 +2220,7 @@
 
 ### الكتاب 137: لسان التسامي: نحو قراءة باطنية-تكاشفية للنص القرآني والوجود
 **Book 137 (EN):** The Language of Transcendence — Lisan al-Tasami
-- **مجلد Google Drive:** `137-Lisan-al-Tasami` — https://drive.google.com/drive/folders/1xWloIaztUxa287f16Q40huRzNQfif1tD
+- **مجلد Google Drive:** `137-Lisan-al-Tasami - لسان التسامي - نحو قراءة باطنية تكاشفية` — https://drive.google.com/drive/folders/1xWloIaztUxa287f16Q40huRzNQfif1tD
 - **الملخص (عربي):** دراسة في القراءة التكاشفية والتأويل الرمزي والتحليل الروحي، تعرض اجتهاد المؤلف في العلاقة بين النص والوعي والوجود.
 - **Summary (English):** An inquiry into unveiling interpretation, symbolism, and spiritual analysis, presenting the author’s reading of text, awareness, and existence.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، لسان التسامي، القراءة التكاشفية، التأويل الرمزي، التحليل الروحي
@@ -2232,7 +2232,7 @@
 
 ### الكتاب 138: كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف
 **Book 138 (EN):** The Dignity of Women in the Qur’an — Part II: Woman and Man: Restoring the Balance of Relationships and the Responsibility of Stewardship
-- **مجلد Google Drive:** `138-dignity_of_women_part_II` — https://drive.google.com/drive/folders/1c1qpJ6Xth82X_Kehe5gR5qEE6t-eFW-e
+- **مجلد Google Drive:** `138-dignity_of_women_part_II - كرامة المرأة في القرآن - الجزء 2 - المرأة والرجل` — https://drive.google.com/drive/folders/1c1qpJ6Xth82X_Kehe5gR5qEE6t-eFW-e
 - **الملخص (عربي):** دراسة منهجية وفق نظام QCROS وفقه اللسان القرآني تفحص الميزان التشغيلي والتشريعي للعلاقات بين المرأة والرجل في حق الحياة والبيان، وبناء الميثاق الغليظ، وضوابط التعدد، وملك اليمين، والطلاق والعدّة، وحدود الرجوع ونقد التحايل.
 - **Summary (English):** A methodological study applying QCROS and Qur’anic linguistic jurisprudence to examine the relational and legal balance between woman and man across voice and agency, the solemn marriage covenant, polygyny and fairness, milk al-yamīn, divorce and waiting periods, and the critique of legal evasions.
 - **الكلمات المفتاحية (عربي):** كرامة المرأة، الميثاق الغليظ، فقه الوجدان، القسط والعدل، ملك اليمين، الطلاق والعدة، QCROS
@@ -2244,7 +2244,7 @@
 
 ### الكتاب 139: مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين
 **Book 139 (EN):** Mirrors of the Cave — Volume II: From the Fiqh of Withdrawal to the Architecture of Empowerment
-- **مجلد Google Drive:** `139-Mirrors_of_the_Cave_Vol_II` — https://drive.google.com/drive/folders/1-gIHzAbuvcs3ZMYMEzfoE8Z3nJTo-8Fq
+- **مجلد Google Drive:** `139-Mirrors_of_the_Cave_Vol_II - مرايا الكهف 2 - من فقه الاعتزال إلى هندسة التمكين` — https://drive.google.com/drive/folders/1-gIHzAbuvcs3ZMYMEzfoE8Z3nJTo-8Fq
 - **الملخص (عربي):** دراسة بنيوية استقرائية في آيات سورة الكهف وقصصها الأربع وفق فقه اللسان القرآني ونظام المثاني ومنهج QCROS، تميّز بين منطوق النص والأدلة المقاومة والنماذج التربوية.
 - **Summary (English):** A structural and inductive reading of Sūrat al-Kahf and its four principal narratives using Qur’anic linguistic jurisprudence, the Mathānī system, and QCROS, distinguishing textual evidence, counterevidence, and operational models.
 - **الكلمات المفتاحية (عربي):** سورة الكهف، الرقيم، فقه اللسان القرآني، المثاني، QCROS، التدبر
@@ -2256,7 +2256,7 @@
 
 ### الكتاب 140: نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات
 **Book 140 (EN):** The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations
-- **مجلد Google Drive:** `140-The_measure_of_stewardship_in_surah_sad` — https://drive.google.com/drive/folders/1hsuiaNAfV5sJ6gI9iugW0f6Dq8bwO-nv
+- **مجلد Google Drive:** `140-The_measure_of_stewardship_in_surah_sad - نبأ الخصم وميزان الاستخلاف في سورة ص - النعجة` — https://drive.google.com/drive/folders/1hsuiaNAfV5sJ6gI9iugW0f6Dq8bwO-nv
 - **الملخص (عربي):** دراسة بنيوية تدبّرية في نبأ الخصم بسورة «ص» (الآيات ٢١–٢٦): تفصل منطوق النص القرآني والاستعمال المعجمي للفظ «النعجة» وشاهد «الأرض الناعجة» عن سيناريو الأرض وحقوق الارتفاق، وتوازن بين خمس أطروحات تفسيرية، وتضبط طبقات الفهم بمراتب الإثبات، وتفحص دعوى «المئة كلمة» وفق معيار عدّ معلن. النسخة الإنجليزية تكييف مفاهيمي مختصر.
 - **Summary (English):** A structural, contemplative study of the disputants’ account in Surah Sad (38:21–26). It distinguishes the Qur’anic wording and the lexical sense of naʿjah (ewe) from the attested expression ard nāʿijah (productive land) and from an agrarian property-and-easement hypothesis, compares five interpretive approaches, and holds that complementary layers of understanding carry unequal evidential weight. Condensed English adaptation.
 - **الكلمات المفتاحية (عربي):** سورة ص، نبأ الخصم، النعجة، الأرض الناعجة، الاستخلاف، العدل، حقوق الارتفاق، فقه اللسان القرآني، QCROS
@@ -2268,7 +2268,7 @@
 
 ### الكتاب 141: مفاتيح التدبّر القرآني: المثاني وهندسة المعنى
 **Book 141 (EN):** Keys to Quranic Contemplation: Al-Mathani and the Engineering of Meaning
-- **مجلد Google Drive:** `141-Keys_to_Quranic_Contemplation_Al-Mathani_and_the_Engineering_of_Meaning` — https://drive.google.com/drive/folders/1RUJ1xmgsx5eoqy88bKrDW-3V7o2n1ALH
+- **مجلد Google Drive:** `141-keys-to-quranic-contemplation - مفاتيح التدبر القرآني - المثاني وهندسة المعنى` — https://drive.google.com/drive/folders/1RUJ1xmgsx5eoqy88bKrDW-3V7o2n1ALH
 - **الملخص (عربي):** طبعة منقّحة ومثرّاة من «نحو تدبرٍ واعٍ». دليل عملي يربط قراءة القرآن بالعمل، ويفرّق بين المثاني والسبع المثاني ونظام المثاني، ويقدّم أمثلة وتمارين لاختبار الاستنتاجات وفق منهج QCROS. ويخصّص الفصل التاسع لأولي الألباب والاستماع الواعي واتباع أحسن القول.
 - **Summary (English):** A revised and expanded edition of “Towards Conscious Contemplation.” A practical guide connecting Qur’anic reading with action, distinguishing al-Mathānī, the Seven Mathānī, and the Mathānī system, and providing examples and exercises to test conclusions using the QCROS methodology, with a dedicated ninth chapter on Ulū al-Albāb, conscious listening, and following the best of speech.
 - **الكلمات المفتاحية (عربي):** تدبر القرآن، نحو تدبر واع، المثاني، السبع المثاني، نظام المثاني، فقه اللسان القرآني، هندسة المعنى، QCROS، أولو الألباب، اتباع أحسن القول، التذكر والاستجابة
@@ -2280,7 +2280,7 @@
 
 ### الكتاب 142: تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS)
 **Book 142 (EN):** Deconstructing the Qur’anic Texts and Islamic Heritage: From the Chaos of Literal Fragmentation and the Custody of Tradition to the Architecture of Consciousness and the Investigation Protocol (QCROS)
-- **مجلد Google Drive:** `142-Deconstructing_the_quranic_texts_and_islamic_heritage` — https://drive.google.com/drive/folders/15Qp8-ekSVt_-10UcA_hLmO4EoOS0PLBF
+- **مجلد Google Drive:** `142-Deconstructing_the_quranic_texts_and_islamic_heritage - تفكيك النصوص القرآنية والتراث الإسلامي` — https://drive.google.com/drive/folders/15Qp8-ekSVt_-10UcA_hLmO4EoOS0PLBF
 - **الملخص (عربي):** دراسة تأصيلية في فقه اللسان القرآني وهندسة الوحي تعالج ثنائية وصاية الموروث وفوضى التقطيع المعزول عن السياق، وتقدم البديل البنيوي واللساني عبر بروتوكول التحقيق الإبستمولوجي (QCROS)، وحجية المخطوط الأصلي والرسم العثماني، ونظام المثاني (MATHANI-NET)، مع دراسة تطبيقية في سورة الطور وتصميم نموذج مدارس العلم.
 - **Summary (English):** A foundational study in Qur’anic linguistic jurisprudence addressing both traditional tutelage and context-isolated fragmentation. It establishes an alternative structural framework governed by the QCROS epistemological protocol, original ʿUthmānic manuscript orthography (Rasm), and the Mathānī network (MATHANI-NET), with an applied study of Sūrat al-Ṭūr and the Schools of Knowledge model.
 - **الكلمات المفتاحية (عربي):** تفكيك النصوص القرآنية، التراث الإسلامي، فقه اللسان القرآني، هندسة الوعي، QCROS، المثاني، MATHANI-NET، الرسم العثماني، المخطوطات القرآنية الأصلية، سورة الطور، الكتاب المسطور والكتاب المنشور، مدارس العلم، التدبر
@@ -2292,7 +2292,7 @@
 
 ### الكتاب 143: رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني
 **Book 143 (EN):** The Architecture of Precision and the Infallibility of Revelation: From the Illusion of Abrogation (Naskh) to the Journey of Elucidation and Detail in Qur’anic Linguistic Jurisprudence
-- **مجلد Google Drive:** `143-The_Architecture_of_Precision_and_the Infallibility_of_Revelation` — https://drive.google.com/drive/folders/1yjiMkHXZE3Z3yZJtJj5wN7oey0D728cW
+- **مجلد Google Drive:** `143-The_Architecture_of_Precision_and_Infallibility_of_Revelation - رحلة البيان والتفصيل في آيات الأحكام - هندسة الإحكام` — https://drive.google.com/drive/folders/1yjiMkHXZE3Z3yZJtJj5wN7oey0D728cW
 - **الملخص (عربي):** دراسة تأصيلية وتطبيقية في تفكيك دعوى النسخ الإبطالي والإجماع التراثي ومحاكمتها بميزان السياق والاختبارات العكسية وفق منهجية (QCROS)؛ تحرر جذر (ن-س-خ) والآيات الثلاث العمدة، وتفند نسخ القرآن بالرواية، وتثبت إحكام الآيات الخمس الكبرى وقائمة السيوطي (22 آية) ودوران الحكم مع مناطه.
 - **Summary (English):** A foundational and applied study deconstructing the traditional doctrine of nullifying abrogation (Naskh) and consensus claims through contextual analysis and Reverse Stress Testing (QCROS). It establishes the intra-Qur’anic meaning of N-S-Kh as transcription and elucidation, refutes abrogation by solitary reports, and demonstrates the permanent validity (Iḥkām) of the five disputed verses and al-Suyūṭī’s twenty-two verses.
 - **الكلمات المفتاحية (عربي):** هندسة الإحكام، الناسخ والمنسوخ، البيان والتفصيل، آيات الأحكام، الحياء المعرفي، الترتيل الموضعي، دوران الحكم مع المناط، فقه اللسان القرآني، اختبارات المقاومة العكسية، QCROS
@@ -2304,7 +2304,7 @@
 
 ### الكتاب 144: عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف
 **Book 144 (EN):** The Architecture of Revelation and the Formation of Consciousness: Functional Distinctions among Kitāb, Qurʾān, Dhikr, and Furqān
-- **مجلد Google Drive:** `144-Architecture_of_Revelation` — https://drive.google.com/drive/folders/10ASHrjPTCO-xodvmtyCcoX1roFgqJQQ1
+- **مجلد Google Drive:** `144-Architecture_of_Revelation - عمارة الوحي وهندسة الوعي - الكتاب والقرآن والذكر والفرقان` — https://drive.google.com/drive/folders/10ASHrjPTCO-xodvmtyCcoX1roFgqJQQ1
 - **الملخص (عربي):** دراسة تأصيلية شاملة في ضوء فقه اللسان القرآني ونظام المثاني (MATHANI-NET) وبروتوكول (QCROS)؛ تبيّن الإعجاز التأليفي في الماكرو المعماري للمصحف، وتنقض أطروحة حصر القرآن في عشر سور مع استيعاب البناء الدائري لسورة الشورى، وتفكك الدورة التشغيلية لأقطاب الوحي الأربعة (الكتاب، القرآن، الذكر، الفرقان) ومسألة السبع المثاني.
 - **Summary (English):** A comprehensive study in Qur’anic linguistic jurisprudence, MATHANI-NET, and QCROS examining the compositional architecture of the Muṣḥaf, critiquing the ten-sūrah restriction while integrating the circular structure of Sūrat al-Shūrā, and analyzing the operational cycle of the four principal terms of revelation (Kitāb, Qurʾān, Dhikr, and Furqān) and the Seven Mathānī.
 - **الكلمات المفتاحية (عربي):** عمارة الوحي، هندسة الوعي، الإعجاز التأليفي، الكتاب والقرآن والذكر والفرقان، السبع المثاني، سورة الشورى، فقه اللسان القرآني، MATHANI-NET، QCROS
@@ -2316,7 +2316,7 @@
 
 ### الكتاب 145: هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي
 **Book 145 (EN):** The Architecture of Qur’anic Awareness: Functional and Operational Meanings in the Language of Revelation
-- **مجلد Google Drive:** `145-Architecture_of_Quranic_Awareness` — https://drive.google.com/drive/folders/1FMwrUzgBJjCd67gJSw04stpp5xouGXRy
+- **مجلد Google Drive:** `145-Architecture_of_Quranic_Awareness - هندسة الوعي القرآني - الدلالات الوظيفية والتشغيلية` — https://drive.google.com/drive/folders/1FMwrUzgBJjCd67gJSw04stpp5xouGXRy
 - **الملخص (عربي):** قراءة بنيوية تشغيلية تنقل التعامل مع القرآن من التفسير الساكن إلى هندسة النظم وفق ضابط «النواة الصلبة والامتداد الوظيفي» وبروتوكول (QCROS)؛ تستكشف تضاريس الكون الأنفسي (القلب، البصر، الفلك، السماء، الأرض)، وشبكة التغذية المعرفية، والعائلة المعرفية، وهندسة الإنتاج (الولد، البنون، الأبناء)، وديناميكية ترميم الوعي والتكافل المعرفي في سورة النور.
 - **Summary (English):** A structural and operational reading that moves from static exegesis to systems engineering governed by the Core-and-Functional-Extension principle and QCROS. It explores the inner cognitive landscape, intellectual nourishment, family and kinship terms, generative continuity (walad, banūn, abnāʾ), and the ethics of privacy, awareness, and shared resources in Sūrat al-Nūr.
 - **الكلمات المفتاحية (عربي):** هندسة الوعي القرآني، الدلالات الوظيفية والتشغيلية، النواة الصلبة والامتداد الوظيفي، الكون الأنفسي، القلب السليم، العائلة المعرفية، سورة النور، التكافل المعرفي، فقه اللسان القرآني، QCROS
@@ -2328,7 +2328,7 @@
 
 ### الكتاب 146: هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني
 **Book 146 (EN):** The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid
-- **مجلد Google Drive:** `146-The_Architecture_of_Divine_Dominion` — https://drive.google.com/drive/folders/1asWZCpwGVrpvjts-nCm-S6fUCObQlr23
+- **مجلد Google Drive:** `146-The_Architecture_of_Divine_Dominion - هندسة الملكوت - كيف يدير الرحمن خلقه` — https://drive.google.com/drive/folders/1asWZCpwGVrpvjts-nCm-S6fUCObQlr23
 - **الملخص (عربي):** قراءة تأصيلية في فقه اللسان القرآني وشبكات التنزيل ومسارات الاستخلاف؛ تعالج أزمة «إله التاريخ الغائب» مقابل القيوم الحي الحاضر، وتكامل الكتاب المسطور والكتاب المنشور وفق بروتوكول (QCROS)، وتفكك ثنائية الخلق والأمر، وشبكة التوصيل الكوني (الملائكة والجنود والتنزيلات)، ومقامات النبيين والأنبياء والرسل، وتنقية السيرة، وتفعيل الصلاة على النبي ﷺ.
 - **Summary (English):** A foundational study in Qur’anic linguistic jurisprudence examining divine governance through creation and command, the integration of the Inscribed Book and the Unfolded Book under QCROS, angelic and cosmic communication networks, functional distinctions among prophets and messengers, critical evaluation of biographical reports, and the living practice of blessings upon the Prophet.
 - **الكلمات المفتاحية (عربي):** هندسة الملكوت، عرش الرحمن، الخلق والأمر، النبي والرسول، النبيون والأنبياء، شبكات التنزيل، الكتاب المسطور والكتاب المنشور، الصلاة على النبي، الاستخلاف، الحج المعرفي، فقه اللسان القرآني، QCROS
@@ -2340,7 +2340,7 @@
 
 ### الكتاب 147: مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل
 **Book 147 (EN):** Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position
-- **مجلد Google Drive:** `147-Muhammad_in_Quran` — https://drive.google.com/drive/folders/1EqpC0BKE2Fy6NhHL95loBQbpng6uC1rK
+- **مجلد Google Drive:** `147-Muhammad_in_Quran - محمد في القرآن - من العلم التاريخي إلى المقام الوظيفي` — https://drive.google.com/drive/folders/1EqpC0BKE2Fy6NhHL95loBQbpng6uC1rK
 - **الملخص (عربي):** دراسة استقرائية وبنيوية في فقه اللسان القرآني وهندسة الوحي (QCROS)؛ تجرد مواضع اسم «محمد» الأربعة وبشارة «أحمد» وصيغ النداء بالمقام والوصف، وتحلل جذر الحمد والمقام المحمود، ومصفوفة وظائف الرسول وآية خاتم النبيين وعالمية الخطاب، والخُلُق العظيم والأسوة الحسنة وتفعيل الصلاة على النبي ﷺ واستمرار الرسالة وبناء الأمة.
 - **Summary (English):** An inductive and structural study under the QCROS protocol examining the four occurrences of 'Muḥammad' and one of 'Aḥmad' in the Qur’ān, functional forms of prophetic address, the morphology of praise (ḥamd) and the Praiseworthy Station, prophetic functions and the Seal of the Prophets, moral exemplarity (uswah), ṣalāh upon the Prophet, and the continuity of the Message.
 - **الكلمات المفتاحية (عربي):** محمد في القرآن، أحمد، المقام الوظيفي، خاتم النبيين، وظيفة الرسول، الحمد والمقام المحمود، الخلق العظيم، الأسوة الحسنة، الصلاة على النبي، عالمية الرسالة، فقه اللسان القرآني، QCROS
@@ -2352,7 +2352,7 @@
 
 ### الكتاب 148: وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية
 **Book 148 (EN):** The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning
-- **مجلد Google Drive:** `148-Valley_of_the_Ants` — https://drive.google.com/drive/folders/10CTiuyrcP55ZiaXNqAxEHXP9tQ0lQGQ-
+- **مجلد Google Drive:** `148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم` — https://drive.google.com/drive/folders/10CTiuyrcP55ZiaXNqAxEHXP9tQ0lQGQ-
 - **الملخص (عربي):** دراسة بنيوية تدبّرية في مشهد وادي النمل (سورة النمل: 15–19) وامتداده إلى نبأ الهدهد وامتحان الشكر؛ تميّز بين سؤال الهوية وسؤال الوظيفة، وتفحص مادة (ن م ل) ونظام المثاني، وتحرر دلالة «القول» و«المنطق» و«الإشارة»، وتوازن بين سبع أطروحات متمايزة مع بروتوكول تطبيقي للإنذار المحلي والقيادة المستمعة وفق ميزان (QCROS v2.5).
 - **Summary (English):** A structural and contemplative study of the Valley of the Ants narrative (Surah al-Naml 27:15–19) under QCROS v2.5. It separates speaker identity from civic and operational function, analyzes the root n-m-l and Mathānī letter-pairs under counter-evidence constraints, examines qawl, manṭiq, and ishārah, and evaluates seven interpretive theses alongside a testable institutional protocol for early warning and attentive leadership.
 - **الكلمات المفتاحية (عربي):** وادي النمل، سورة النمل، مفهوم النملة، سليمان عليه السلام، هندسة الاستخلاف، هندسة الحماية، الإنذار المبكر، منطق الطير، القول والمنطق والإشارة، معجم الكائنات التشغيلية، MATHANI-NET، QCROS
@@ -2364,7 +2364,7 @@
 
 ### الكتاب 149: هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر
 **Book 149 (EN):** The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing
-- **مجلد Google Drive:** `149-The_Bee_Innate_Revelation_and_Stewardship-` — https://drive.google.com/drive/folders/1DbJchlCE7ibj-NVftLx8n0xBzBBUDnuV
+- **مجلد Google Drive:** `149-The_Bee_Innate_Revelation_and_Stewardship - النحل - هندسة الوحي الفطري ومسارات الاستخلاف` — https://drive.google.com/drive/folders/1DbJchlCE7ibj-NVftLx8n0xBzBBUDnuV
 - **الملخص (عربي):** دراسة بنيوية تدبّرية في آيتي النحل (سورة النحل: 68–69) ضمن ثلاثية التحويل في السورة؛ تفصل بين سؤال الهوية وسؤال الآلية وسؤال الوظيفة وفق بروتوكول (QCROS v1.4)، وتستقرئ جذري (ن ح ل) و(ع س ل) مع اختبارات التنبؤ القبلي للمثاني، وتبني المصفوفة التشغيلية للإنتاج المعرفي التراكمي ونموذج خفض الوساطة.
 - **Summary (English):** A structural study of the Bee verses (Surah al-Nahl 16:68–69) within the surah’s triad of transformation under QCROS v1.4. It distinguishes identity, biological mechanism, and operational function, audits roots n-ḥ-l and ʿ-s-l with independent Mathānī prior-prediction tests, and develops a four-stage knowledge-production protocol and mediation-reduction framework.
 - **الكلمات المفتاحية (عربي):** سورة النحل، مفهوم النحل، الوحي الفطري، مسارات الاستخلاف، شراب مختلف ألوانه، مدرسة الشفاء، الإنتاج المعرفي، خفض الوساطة، نظام السريان الرباعي، معجم الكائنات التشغيلية، MATHANI-NET، QCROS
@@ -2376,7 +2376,7 @@
 
 ### الكتاب 150: الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب»
 **Book 150 (EN):** The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”
-- **مجلد Google Drive:** `150-The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS` — https://drive.google.com/drive/folders/1xyLxHQmvr3uNkIAcUqQgvvffUOc5yCaZ
+- **مجلد Google Drive:** `150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة` — https://drive.google.com/drive/folders/1xyLxHQmvr3uNkIAcUqQgvvffUOc5yCaZ
 - **الملخص (عربي):** دراسة بنيوية وتشغيلية لمَثَل الذباب في سورة الحج (الآيتان 73–74) ضمن البناء المعماري للسورة؛ تفكك اجتماع التحدي الكلي بالإيجاد مع قانون الاستلاب السريع والعجز عن الاستنقاذ ومعادلة ﴿ضَعُفَ الطَّالِبُ وَالْمَطْلُوبُ﴾، وتفحص ثماني أطروحات متنافسة ومادة (ذ ب ب) ومرويات الذباب واقتصاد الانتباه وبروتوكول استرداد المسلوب وفق ميزان (QCROS v1.8).
 - **Summary (English):** A structural and operational study of the parable of the fly in Surah al-Ḥajj (Q 22:73–74) under QCROS v1.8. It analyzes the dual test of creational incapacity and failure to rescue what is snatched, the verdict 'Weak are the seeker and the sought,' two unique Qur’anic lexical occurrences (salb and istinqādh), eight competing theses, cognitive attention-hijacking ('the Inner Fly'), and a testable Reclamation Protocol.
 - **الكلمات المفتاحية (عربي):** سورة الحج، مثل الذباب، ضعف الطالب والمطلوب، هندسة العجز، استلاب الإرادة، السلب والاستنقاذ، اقتصاد الانتباه، بروتوكول استرداد المسلوب، معجم الكائنات التشغيلية، فقه اللسان القرآني، MATHANI-NET، QCROS
@@ -2388,7 +2388,7 @@
 
 ### الكتاب 151: العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة
 **Book 151 (EN):** The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol
-- **مجلد Google Drive:** `151-THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an` — https://drive.google.com/drive/folders/1z68N6zf3mWW2IUC62RLh3l84xkei0tvZ
+- **مجلد Google Drive:** `151-The_Spider_Fragility_of_Houses_in_Quran - العنكبوت - وهن البيوت وشبكات الوهم` — https://drive.google.com/drive/folders/1z68N6zf3mWW2IUC62RLh3l84xkei0tvZ
 - **الملخص (عربي):** دراسة بنيوية وتشغيلية لمثل «بيت العنكبوت» في سورة العنكبوت (الآيات 41–43) موصولًا بالبناء المعماري للسورة من مطلع الفتنة إلى خاتمة الهداية إلى السبل، ومقارنًا بـ«شفا جرف هار» و«بيت النحل» و«مساكن النمل»؛ تفحص ثماني أطروحات متنافسة، والفرق الهندسي بين متانة الخيط ووهن البيت، والجذر (ع ن ك ب) وحجية المخطوط وبروتوكول تفكيك الشبكات الهشة وفق (QCROS).
 - **Summary (English):** A structural and operational study of the parable of the spider’s house in Surah al-ʿAnkabūt (Q 29:41–43) within the surah’s full architectural arc and compared with the crumbling cliff-edge (Q 9:109), the bee’s house, and the ants’ dwellings. Under QCROS v2.0, it evaluates eight competing theses, thread strength versus architectural fragility, root ʿ-n-k-b and manuscript orthography, epistemic fog, and the 30-day De-Webbing Protocol.
 - **الكلمات المفتاحية (عربي):** سورة العنكبوت، بيت العنكبوت، وهن البيوت، الأمان الزائف، المنظومات الضبابية، تفكيك الشبكات الهشة، الجرف الهار، معجم الكائنات التشغيلية، فقه اللسان القرآني، MATHANI-NET، QCROS
@@ -2400,7 +2400,7 @@
 
 ### الكتاب 152: الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار
 **Book 152 (EN):** The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol
-- **مجلد Google Drive:** `152-he_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS` — https://drive.google.com/drive/folders/1kyk87FZl4GuClt_DIq7hRHxnbLhykKk8
+- **مجلد Google Drive:** `152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين` — https://drive.google.com/drive/folders/1kyk87FZl4GuClt_DIq7hRHxnbLhykKk8
 - **الملخص (عربي):** دراسة بنيوية وتشغيلية لمشهد الهدهد في سورة النمل (الآيات 20–28) ضمن سياق السورة الممتد (15–44)؛ تؤسس لهندسة الاستطلاع الخارجي وحوكمة تدفق المعلومة، وتوازن بين دعوى المبلّغ ﴿بِنَبَإٍ يَقِينٍ﴾ وحوكمة القائد ﴿سَنَنظُرُ أَصَدَقْتَ أَمْ كُنتَ مِنَ الْكَاذِبِينَ﴾، وتفحص ثماني أطروحات متنافسة وفقه المراسلة الدبلوماسية وبروتوكول التحقق الإعلامي وفق (QCROS).
 - **Summary (English):** A structural and operational study of the hoopoe narrative in Surah al-Naml (Q 27:20–28) within its extended arc (27:15–44) under QCROS v1.7. It examines leadership inspection conditioned on clear proof (sulṭān mubīn), peripheral reconnaissance ('I have encompassed what you have not encompassed'), the four-step executive verification loop ('We shall see whether you have spoken truth'), eight competing theses, and an operational Information Governance Protocol.
 - **الكلمات المفتاحية (عربي):** سورة النمل، مشهد الهدهد، هندسة الاستطلاع، حوكمة النبأ اليقين، أحطت بما لم تحط به، بروتوكول سننظر، السلطان المبين، فقه المراسلة والقرار، معجم الكائنات التشغيلية، فقه اللسان القرآني، MATHANI-NET، QCROS
@@ -2412,7 +2412,7 @@
 
 ### الكتاب 153: من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني
 **Book 153 (EN):** From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an
-- **مجلد Google Drive:** `153-From_Supposition_to_the_Truth_of_Certainty` — https://drive.google.com/drive/folders/1pWvoCFLS2xE9Y8DW67UKklW4YoRmKRql
+- **مجلد Google Drive:** `153-From_Supposition_to_the_Truth_of_Certainty - من الظن إلى حق اليقين - هندسة الإدراك والمعرفة` — https://drive.google.com/drive/folders/1pWvoCFLS2xE9Y8DW67UKklW4YoRmKRql
 - **الملخص (عربي):** دراسة تأسيسية موسعة في هندسة الإدراك القرآني؛ تستقصي المدونة القرآنية الكاملة للظن (69 موضعًا) وتفكك أبعاده الستة بين الظن المحمود بلقاء الله والظن المذموم الذي لا يغني من الحق شيئًا، وتحلل أدوات المعرفة (السمع والأبصار والأفئدة)، ومفردات الاضطراب المعرفي (الشك، الريب، المرية)، ومراتب اليقين (علم اليقين، عين اليقين، حق اليقين) ومسؤولية الحقيقة والعمل.
 - **Summary (English):** A comprehensive foundational study in the Qur’anic Architecture of Cognition. It analyzes the complete 69-occurrence corpus of ẓann across six dimensions, examines cognitive faculties (hearing, sight, heart/fuʾād), maps terms of epistemic disturbance (shakk, rayb, miryah), tests letter-level Mathānī hypotheses against counter-evidence, and traces the progression of certainty (ʿilm, ʿayn, and ḥaqq al-yaqīn) and moral responsibility.
 - **الكلمات المفتاحية (عربي):** من الظن إلى حق اليقين، هندسة الإدراك القرآني، الظن في القرآن، علم اليقين وعين اليقين وحق اليقين، الشك والريب والمرية، السمع والأبصار والأفئدة، البصيرة، مسؤولية المعرفة، فقه اللسان القرآني، MATHANI-NET، QCROS
@@ -2424,7 +2424,7 @@
 
 ### الكتاب 154: تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني
 **Book 154 (EN):** Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue
-- **مجلد Google Drive:** `154-Renewal_of_Convictions` — https://drive.google.com/drive/folders/1-OkSpnvLTtINSxAiyPUOVSCv1sxJYBp2
+- **مجلد Google Drive:** `154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين` — https://drive.google.com/drive/folders/1-OkSpnvLTtINSxAiyPUOVSCv1sxJYBp2
 - **الملخص (عربي):** الكتاب الثاني في مسار هندسة الإدراك (6 أبواب و40 فصلًا)؛ يعالج كيف تتكوّن القناعات وتتحول إلى حُجُب معرفية، ويؤصل مراتب الوعي الأربع (الموروث، الناقد، المتدبر، البصير)، والتدبر التوليدي المنضبط (CGT) وبروتوكول (QCROS)، وقانون المددين (مدد الهدى ومدد الضلال)، والصيام والحج المعرفيين، وتطبيقات تحرير المصطلح القرآني.
 - **Summary (English):** Book Two in the Architecture of Cognition track (6 parts, 40 chapters). It examines how convictions form and ossify into cognitive veils, models four overlapping tiers of consciousness (inherited, critical, contemplative, insightful), establishes Controlled Generative Tadabbur (CGT) under QCROS, analyzes the Law of Two Supplies (madad of guidance and madad of prolonging in wandering), and presents applied laboratories for renewing convictions.
 - **الكلمات المفتاحية (عربي):** تجديد القناعات، هندسة الوعي، قانون المددين، مراتب الوعي الأربع، التدبر التوليدي المنضبط، الحجب المعرفية، الصيام المعرفي، الحج المعرفي، تحرير المصطلح القرآني، فقه اللسان القرآني، MATHANI-NET، QCROS
