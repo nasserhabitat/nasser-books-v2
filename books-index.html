@@ -310,7 +310,7 @@
                     <div class="book-header ${langClass}">
                         <div class="language-badge">${langText}</div>
                         <div class="book-icon">📖</div>
-                        <h3 class="book-title">${escapeHtml(book.title)}</h3>
+                        <h3 class="book-title">${book.bookNumber ? book.bookNumber + '. ' : ''}${escapeHtml(book.title)}</h3>
                         <div class="book-author">${escapeHtml(book.author)}</div>
                     </div>
                     <div class="book-body">
@@ -359,6 +359,7 @@
                 if (book.ar && (book.ar.pdf_direct || book.ar.pdf_external || book.ar.docx || book.ar.txt_direct)) {
                     formatted.push({
                         id: book.id + '-ar',
+                        bookNumber: book.book_number,
                         originalId: book.id,
                         title: book.titles?.ar || 'عنوان غير متوفر',
                         author: book.metadata?.author || "ناصر ابن داوود",
@@ -374,6 +375,7 @@
                 if (book.en && (book.en.pdf_direct || book.en.pdf_external || book.en.docx || book.en.txt_direct)) {
                     formatted.push({
                         id: book.id + '-en',
+                        bookNumber: book.book_number,
                         originalId: book.id,
                         title: book.titles?.en || 'Title not available',
                         author: book.metadata?.author || "Nasser Ibn Dawood",
