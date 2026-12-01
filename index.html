@@ -27,9 +27,54 @@
             background: linear-gradient(135deg, #1e3c2c, #2c5f4a);
             color: white;
             text-align: center;
-            padding: 40px 20px;
+            padding: 36px 20px 40px;
             border-radius: 0 0 30px 30px;
             margin-bottom: 30px;
+        }
+        .site-logo-wrap {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+        .site-logo {
+            width: 116px;
+            height: 116px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #d4b97a;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32), 0 0 0 5px rgba(212, 185, 122, 0.18);
+            background: #1e3c2c;
+            transition: transform 0.25s ease;
+        }
+        .site-logo:hover {
+            transform: scale(1.04);
+        }
+        .library-hero-banner {
+            position: relative;
+            border-radius: 28px;
+            overflow: hidden;
+            margin: 10px 0 32px;
+            box-shadow: 0 14px 36px rgba(30, 60, 44, 0.16);
+            border: 2px solid #e0d2b4;
+            background: #1e3c2c;
+        }
+        .library-hero-banner img {
+            width: 100%;
+            max-height: 390px;
+            display: block;
+            object-fit: cover;
+            object-position: center 45%;
+        }
+        .library-hero-caption {
+            background: linear-gradient(135deg, rgba(30, 60, 44, 0.96), rgba(44, 95, 74, 0.94));
+            color: #fef9ef;
+            padding: 16px 24px;
+            text-align: center;
+            border-top: 2px solid #d4b97a;
+            font-size: 1.05rem;
+        }
+        .library-hero-caption strong {
+            color: #ffd966;
         }
         header h1 { font-size: 2.2rem; margin-bottom: 10px; }
         header a { color: #ffd966; text-decoration: none; }
@@ -326,6 +371,9 @@
 
         @media (max-width: 760px) {
             .author-avatar { width: 70px; height: 70px; }
+            .site-logo { width: 88px; height: 88px; }
+            .library-hero-banner img { max-height: 240px; }
+            .library-hero-caption { font-size: 0.95rem; padding: 12px 16px; }
         }
     </style>
 
@@ -383,8 +431,32 @@
 
 
 
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="canonical" href="https://nasserhabitat.github.io/nasser-books-v2/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="مكتبة ناصر ابن داوود | Nasser Ibn Dawood Library">
+    <meta property="og:title" content="مكتبة ناصر ابن داوود | Nasser Ibn Dawood Digital Library">
+    <meta property="og:description" content="مكتبة رقمية شاملة لمؤلفات ناصر ابن داوود في علوم القرآن وفقه اللسان القرآني وهندسة الوعي - 154 كتابًا و308 إصدارًا بالعربية والإنجليزية مجانًا بالكامل.">
     <meta property="og:url" content="https://nasserhabitat.github.io/nasser-books-v2/">
+    <meta property="og:image" content="https://nasserhabitat.github.io/nasser-books-v2/images/library-banner.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="670">
+    <meta property="og:image:alt" content="مكتبة ناصر ابن داوود الرقمية - Nasser Ibn Dawood Digital Library">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مكتبة ناصر ابن داوود | Nasser Ibn Dawood Digital Library">
+    <meta name="twitter:description" content="154 كتابًا و308 إصدارًا بالعربية والإنجليزية في علوم القرآن وفقه اللسان القرآني مجانًا بالكامل.">
+    <meta name="twitter:image" content="https://nasserhabitat.github.io/nasser-books-v2/images/library-banner.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "مكتبة ناصر ابن داوود الرقمية — Nasser Ibn Dawood Digital Library",
+      "url": "https://nasserhabitat.github.io/nasser-books-v2/",
+      "logo": "https://nasserhabitat.github.io/nasser-books-v2/images/library-logo.png",
+      "image": "https://nasserhabitat.github.io/nasser-books-v2/images/library-banner.jpg"
+    }
+    </script>
 </head>
 <body class="ar-mode">
     <div class="lang-switch">
@@ -393,6 +465,9 @@
     </div>
 
     <header>
+        <div class="site-logo-wrap">
+            <img src="images/library-logo.png" alt="شعار مكتبة ناصر ابن داوود الرقمية — Nasser Ibn Dawood Digital Library Logo" class="site-logo" width="116" height="116">
+        </div>
         <div class="ar-content">
             <h1>مكتبة ناصر ابن داوود - باحث اسلامي ومهندس</h1>
             <p>مكتبة رقمية شاملة في علوم القرآن والتدبر والدراسات القرآنية الرقمية - المعرفة حق مشاع مجاني للجميع</p>
@@ -406,6 +481,15 @@
     </header>
 
     <main class="container">
+        <!-- الصورة التعريفية للمكتبة -->
+        <figure class="library-hero-banner">
+            <img src="images/library-banner.jpg" alt="مكتبة ناصر ابن داوود الرقمية — فقه اللسان القرآني وهندسة الوعي والتدبر" width="1200" height="670" loading="eager">
+            <figcaption class="library-hero-caption">
+                <div class="ar-content"><strong>مكتبة ناصر ابن داوود الرقمية</strong> — 154 كتابًا و308 إصدارًا في فقه اللسان القرآني وهندسة الوعي والتدبر (مفتوحة المصدر ومجانية بالكامل بصيغ PDF وDOCX وTXT)</div>
+                <div class="en-content"><strong>Nasser Ibn Dawood Digital Library</strong> — 154 Books &amp; 308 Bilingual Editions in Qur'anic Linguistic Jurisprudence &amp; Contemplation (100% Free Open Access in PDF, DOCX &amp; TXT)</div>
+            </figcaption>
+        </figure>
+
         <!-- الأزرار الرئيسية -->
         <div class="library-buttons">
             <a href="arabic-books.html" class="library-card">
