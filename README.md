@@ -21,6 +21,8 @@
 | [books.html](https://nasserhabitat.github.io/nasser-books-v2/books.html) | جميع الكتب وروابط الصيغ المتاحة |
 | [books-index.html](https://nasserhabitat.github.io/nasser-books-v2/books-index.html) | التصفح والتصفية |
 | [search.html](https://nasserhabitat.github.io/nasser-books-v2/search.html) | البحث الداخلي |
+| [index_books.md](https://nasserhabitat.github.io/nasser-books-v2/index_books.md) | الفهرس الجامع ثنائي اللغة للذكاء الاصطناعي (Markdown — يربط العناوين العربية بأسماء مجلدات وروابط Google Drive الإنجليزية لـ 154 كتابًا) |
+| [index_books.txt](https://nasserhabitat.github.io/nasser-books-v2/index_books.txt) | الفهرس الجامع ثنائي اللغة بصيغة نصية صافية (TXT) للبحث عبر Gemini وNotebookLM |
 | ai-index.json | البيانات الوصفية وروابط الموارد |
 | search-index.json | بيانات البحث؛ ليست نسخة زائدة من الفهرس الرئيسي |
 | books/{folder}/{ar أو en}/index.html | صفحة الكتاب |

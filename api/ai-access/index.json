@@ -8,7 +8,9 @@
   },
   "resources": {
     "books_index": "https://nasserhabitat.github.io/nasser-books-v2/books-index.html",
-    "api_books": "https://nasserhabitat.github.io/nasser-books-v2/ai-index.json"
+    "api_books": "https://nasserhabitat.github.io/nasser-books-v2/ai-index.json",
+    "master_index_md": "https://nasserhabitat.github.io/nasser-books-v2/index_books.md",
+    "master_index_txt": "https://nasserhabitat.github.io/nasser-books-v2/index_books.txt"
   },
   "ai_accessibility": {
     "version": "2.0",
@@ -19,6 +21,18 @@
         "path": "/nasser-books-v2/ai-index.json",
         "method": "GET",
         "description": "الحصول على قائمة كاملة بجميع الكتب المتاحة (154 كتابًا) مع العناوين والأوصاف والروابط وصور الأغلفة باللغتين العربية والإنجليزية"
+      },
+      {
+        "name": "الفهرس الجامع ثنائي اللغة (Markdown)",
+        "path": "/nasser-books-v2/index_books.md",
+        "method": "GET",
+        "description": "فهرس جامع للذكاء الاصطناعي يربط المواضيع والعناوين العربية بأسماء مجلدات وملفات Google Drive الإنجليزية وروابطها المباشرة لجميع الكتب (1–154)"
+      },
+      {
+        "name": "الفهرس الجامع ثنائي اللغة (TXT)",
+        "path": "/nasser-books-v2/index_books.txt",
+        "method": "GET",
+        "description": "نسخة نصية صافية من الفهرس الجامع مخصصة للبحث السريع عبر Gemini وNotebookLM وأدوات الذكاء الاصطناعي"
       }
     ],
     "supported_formats": [
