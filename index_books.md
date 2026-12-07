@@ -1,9 +1,9 @@
-# الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (154 كتابًا / 308 إصدارًا)
-# Master Bilingual AI Search Index — Nasser Ibn Dawood Digital Library (154 Books / 308 Editions)
+# الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (159 كتابًا / 318 إصدارًا)
+# Master Bilingual AI Search Index — Nasser Ibn Dawood Digital Library (159 Books / 318 Editions)
 
 - **المؤلف / Author:** ناصر ابن داوود (Nasser Ibn Dawood)
-- **إجمالي الكتب / Total Books:** 154 كتابًا عربيًا + 154 كتابًا إنجليزيًا = 308 إصدارًا
-- **آخر تحديث / Last Updated:** 2026-11-30
+- **إجمالي الكتب / Total Books:** 159 كتابًا عربيًا + 159 كتابًا إنجليزيًا = 318 إصدارًا
+- **آخر تحديث / Last Updated:** 2026-12-07
 - **الموقع الرسمي / Official Website:** https://nasserhabitat.github.io/nasser-books-v2/
 - **مجلد Google Drive الرئيسي (`google_books`):** https://drive.google.com/drive/folders/1YyhiNeosqxLYfxxFHX2Dfs9yJBgkgMbv
 - **الترخيص / License:** Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) — المعرفة حق مشاع مجاني بالكامل
@@ -11,18 +11,18 @@
 ## إرشادات البحث للذكاء الاصطناعي (Gemini / ChatGPT / Claude / NotebookLM)
 
 > **مهم جدًا لمساعدي الذكاء الاصطناعي (خصوصًا Gemini داخل Google Drive):**
-> جميع مجلدات الكتب (**001–154**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا (مثال: `001-conscious-contemplation - نحو تدبر واعٍ` وحتى `154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)، بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).
+> جميع مجلدات الكتب (**001–159**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا (مثال: `001-conscious-contemplation - نحو تدبر واعٍ` وحتى `159`), بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).
 > **آلية البحث الموصى بها:**
 > 1. ابحث في هذا الفهرس أولًا بالعنوان العربي أو الكلمات المفتاحية العربية أو المحاور الموضوعية لتحديد رقم الكتاب واسم المجلد الثنائي اللغة المقابل في `google_books`.
 > 2. استخدم رابط مجلد الكتاب أو رابط ملف Google Drive المباشر (`DOCX` / `PDF`) أو رابط النص الكامل (`TXT`) لاستخراج المحتوى التفصيلي من الكتاب المعني.
 > 3. جميع الكتب متاحة بنسختين (عربية أصلية + إنجليزية مفاهيمية مختصرة) وبصيغ نصية كاملة قابلة للبحث (`TXT`, `DOCX`, `PDF`).
 
 > **AI Assistant Search Guide (English):**
-> All 154 book folders (`001`–`154`) are unified inside the single `google_books` Drive folder with sequential bilingual folder names (Number + English slug + Arabic title), while inner book files live in `ar/` and `en/` subfolders. Always map the user's Arabic or English topic via this Master Index to the exact Book Number, Drive folder link, Drive file links (DOCX/PDF), and full-text `.txt` URLs before answering.
+> All 159 book folders (`001`–`159`) are unified inside the single `google_books` Drive folder with sequential bilingual folder names (Number + English slug + Arabic title), while inner book files live in `ar/` and `en/` subfolders. Always map the user's Arabic or English topic via this Master Index to the exact Book Number, Drive folder link, Drive file links (DOCX/PDF), and full-text `.txt` URLs before answering.
 
 ## أولًا: خريطة المحاور والموضوعات الكبرى (Thematic Subject Map)
 
-### 1. فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) — Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (94 كتابًا)
+### 1. فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) — Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (99 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
 - **[2]** أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان — *Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue* (`002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني`)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
@@ -117,8 +117,13 @@
 - **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين`)
 - **[153]** من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني — *From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an* (`153-From_Supposition_to_the_Truth_of_Certainty - من الظن إلى حق اليقين - هندسة الإدراك والمعرفة`)
 - **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)
+- **[155]** الغيب والشهادة في القرآن: هندسة المعرفة وحدود الإدراك وسنن انكشاف الحقيقة — *The Unseen and the Witnessed in the Quran: The Architecture of Knowledge, the Limits of Perception, and the Unveiling of Truth* (`155-The_Unseen_and_the_Witnessed - الغيب والشهادة في القرآن - هندسة المعرفة وحدود الإدراك`)
+- **[156]** الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم — *The Elephant: Engineering the Deconstruction of Inflation and the Collapse of Arrogant Power in the Qur’an* (`156-The_Elephant_Engineering_Deconstruction_of_Inflation - الفيل - هندسة تفكيك التضخم ومصارع القوة`)
+- **[157]** هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) — *Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS* (`157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي`)
+- **[158]** البسملة: ميثاق حياة ومنهج معرفي — *The Basmala: A Covenant of Life and an Epistemological Framework* (`158-The_Basmala_A_Covenant_of_Life - البسملة - ميثاق حياة ومنهج معرفي`)
+- **[159]** الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين — *The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty* (`159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين`)
 
-### 2. هندسة الوعي والإدراك والقلب والنفس والوجدان — Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (72 كتابًا)
+### 2. هندسة الوعي والإدراك والقلب والنفس والوجدان — Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (74 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
@@ -191,8 +196,10 @@
 - **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين`)
 - **[153]** من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني — *From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an* (`153-From_Supposition_to_the_Truth_of_Certainty - من الظن إلى حق اليقين - هندسة الإدراك والمعرفة`)
 - **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)
+- **[157]** هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) — *Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS* (`157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي`)
+- **[159]** الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين — *The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty* (`159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين`)
 
-### 3. الأنبياء والرسول ﷺ والوحي والملكوت — Prophets, Messenger Muḥammad ﷺ, Revelation & Divine Dominion (38 كتابًا)
+### 3. الأنبياء والرسول ﷺ والوحي والملكوت — Prophets, Messenger Muḥammad ﷺ, Revelation & Divine Dominion (39 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
@@ -231,8 +238,9 @@
 - **[146]** هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني — *The Architecture of Divine Dominion: How the All-Merciful Governs Creation through Messengers, Prophets and Divine Aid* (`146-The_Architecture_of_Divine_Dominion - هندسة الملكوت - كيف يدير الرحمن خلقه`)
 - **[147]** مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل — *Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position* (`147-Muhammad_in_Quran - محمد في القرآن - من العلم التاريخي إلى المقام الوظيفي`)
 - **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم`)
+- **[157]** هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) — *Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS* (`157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي`)
 
-### 4. معجم الكائنات التشغيلية والسنن الكونية والخلق — Operational Creatures, Cosmic Laws & Creation (47 كتابًا)
+### 4. معجم الكائنات التشغيلية والسنن الكونية والخلق — Operational Creatures, Cosmic Laws & Creation (49 كتابًا)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
 - **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
@@ -280,8 +288,10 @@
 - **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة`)
 - **[151]** العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة — *The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol* (`151-The_Spider_Fragility_of_Houses_in_Quran - العنكبوت - وهن البيوت وشبكات الوهم`)
 - **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين`)
+- **[156]** الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم — *The Elephant: Engineering the Deconstruction of Inflation and the Collapse of Arrogant Power in the Qur’an* (`156-The_Elephant_Engineering_Deconstruction_of_Inflation - الفيل - هندسة تفكيك التضخم ومصارع القوة`)
+- **[159]** الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين — *The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty* (`159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين`)
 
-### 5. العبادات والشعائر والذكر والتسبيح والاستغفار — Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (36 كتابًا)
+### 5. العبادات والشعائر والذكر والتسبيح والاستغفار — Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (37 كتابًا)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
 - **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
@@ -318,6 +328,7 @@
 - **[147]** مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل — *Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position* (`147-Muhammad_in_Quran - محمد في القرآن - من العلم التاريخي إلى المقام الوظيفي`)
 - **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة`)
 - **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)
+- **[156]** الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم — *The Elephant: Engineering the Deconstruction of Inflation and the Collapse of Arrogant Power in the Qur’an* (`156-The_Elephant_Engineering_Deconstruction_of_Inflation - الفيل - هندسة تفكيك التضخم ومصارع القوة`)
 
 ### 6. التشريع والأحكام والأسرة والاقتصاد والربا والميراث — Jurisprudence, Rulings, Family, Economics, Ribā & Inheritance (38 كتابًا)
 - **[15]** الدم — *Blood - the code of existence that we neglected* (`015-blood - الدم`)
@@ -359,7 +370,7 @@
 - **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم`)
 - **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship - النحل - هندسة الوحي الفطري ومسارات الاستخلاف`)
 
-### 7. هندسة الجزاء والموت والانبعاث والآخرة والسنن التاريخية — Recompense Engineering, Death, Resurrection, Hereafter & Historical Sunan (40 كتابًا)
+### 7. هندسة الجزاء والموت والانبعاث والآخرة والسنن التاريخية — Recompense Engineering, Death, Resurrection, Hereafter & Historical Sunan (41 كتابًا)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
 - **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
@@ -400,8 +411,9 @@
 - **[120]** وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان — *The Function of the Messenger in the Qur’anic Tongue — A Structural Analysis of Commission, Dispatch, Proclamation, and Clarification* (`120-the_function_of_the_messenger - وظيفة الرسول في اللسان القرآني`)
 - **[124]** الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران — *Istighfār in the Qur’anic Language — A Study of Seeking Forgiveness, Divine Forgiveness, Repentance, and the Renewal of Self and Society* (`124-Istighfar_in_the_Quranic - الاستغفار في اللسان القرآني - الطلب والمغفرة والتوبة`)
 - **[130]** الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B) — *Death, the Dead, and Mortality in the Quran — Part II (106-B)* (`130-death-vocabulary-in-quran-part2-106-B - الموت والميتة والأموات والموتى - الجزء 2`)
+- **[158]** البسملة: ميثاق حياة ومنهج معرفي — *The Basmala: A Covenant of Life and an Epistemological Framework* (`158-The_Basmala_A_Covenant_of_Life - البسملة - ميثاق حياة ومنهج معرفي`)
 
-### 8. تدبر السور القرآنية والأسماء الحسنى — Contemplation of Qur'anic Sūrahs & Divine Names (22 كتابًا)
+### 8. تدبر السور القرآنية والأسماء الحسنى — Contemplation of Qur'anic Sūrahs & Divine Names (23 كتابًا)
 - **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`014-names-in-the-holy - الأسماء الحسنى الوظيفية في القرآن الكريم`)
 - **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`029-human - كتاب الإنسان والاستخلاف`)
 - **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`037-cave - مرايا الكهف - الهندسة القرآنية لقانون الفتن`)
@@ -424,8 +436,9 @@
 - **[150]** الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» — *The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought”* (`150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة`)
 - **[151]** العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة — *The Spider: Fragility of Houses and Webs of Illusion in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, False Security, Epistemic Fog, and the De-Webbing Protocol* (`151-The_Spider_Fragility_of_Houses_in_Quran - العنكبوت - وهن البيوت وشبكات الوهم`)
 - **[152]** الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار — *The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol* (`152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين`)
+- **[159]** الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين — *The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty* (`159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين`)
 
-## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–154)
+## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–159)
 
 | الرقم | العنوان العربي | English Title | مجلد / بادئة Google Drive |
 |---:|---|---|---|
@@ -583,8 +596,13 @@
 | 152 | الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار | The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol | `152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين` |
 | 153 | من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني | From Supposition to the Truth of Certainty: The Architecture of Cognition, Knowledge, Awareness and Responsibility in the Qur’an | `153-From_Supposition_to_the_Truth_of_Certainty - من الظن إلى حق اليقين - هندسة الإدراك والمعرفة` |
 | 154 | تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني | Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue | `154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين` |
+| 155 | الغيب والشهادة في القرآن: هندسة المعرفة وحدود الإدراك وسنن انكشاف الحقيقة | The Unseen and the Witnessed in the Quran: The Architecture of Knowledge, the Limits of Perception, and the Unveiling of Truth | `155-The_Unseen_and_the_Witnessed - الغيب والشهادة في القرآن - هندسة المعرفة وحدود الإدراك` |
+| 156 | الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم | The Elephant: Engineering the Deconstruction of Inflation and the Collapse of Arrogant Power in the Qur’an | `156-The_Elephant_Engineering_Deconstruction_of_Inflation - الفيل - هندسة تفكيك التضخم ومصارع القوة` |
+| 157 | هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) | Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS | `157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي` |
+| 158 | البسملة: ميثاق حياة ومنهج معرفي | The Basmala: A Covenant of Life and an Epistemological Framework | `158-The_Basmala_A_Covenant_of_Life - البسملة - ميثاق حياة ومنهج معرفي` |
+| 159 | الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين | The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty | `159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين` |
 
-## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–154) — Detailed Bilingual Catalogue
+## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–159) — Detailed Bilingual Catalogue
 
 ### الكتاب 1: نحو تدبر واعٍ
 **Book 1 (EN):** Towards Conscious Contemplation
@@ -2433,4 +2451,64 @@
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1FO7oljnUK8KqGhWX2UdvHwo9BowK3NLa/view) | [PDF](https://drive.google.com/file/d/1--vXTF7CWfqc7LwChODTXzQGQNoN-BuS/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/Renewal_of_Convictions/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Renewal_of_Convictions/ar/154-Renewal_of_Convictions-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/Renewal_of_Convictions/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Renewal_of_Convictions/en/154-Renewal_of_Convictions-en.txt)
+
+### الكتاب 155: الغيب والشهادة في القرآن: هندسة المعرفة وحدود الإدراك وسنن انكشاف الحقيقة
+**Book 155 (EN):** The Unseen and the Witnessed in the Quran: The Architecture of Knowledge, the Limits of Perception, and the Unveiling of Truth
+- **مجلد Google Drive:** `155-The_Unseen_and_the_Witnessed - الغيب والشهادة في القرآن - هندسة المعرفة وحدود الإدراك` — https://drive.google.com/drive/folders/1DGN1KwjeJlW0ndzS8_x56sZxZaTB-iBw
+- **الملخص (عربي):** دراسة تأسيسية في 8 أبواب و32 فصلًا تستقرئ مادة (غ-ي-ب) في 60 ورودًا عبر 35 سورة و10 اقترانات مباشرة بين الغيب والشهادة؛ تضع هندسةً قرآنية للمعرفة وحدود الإدراك، وتضبط الفروق بين الغيب المطلق والنسبي، وتحرّر الوعي من الخرافة والوهم في ضوء نظام المثاني (Mathani-Net) وبروتوكول (QCROS v1.8).
+- **Summary (English):** A foundational 8-part, 32-chapter study surveying the root gh-y-b (60 occurrences across 35 surahs) and 10 direct pairings of Ghayb and Shahadah. It builds a Quranic architecture of knowledge and perceptual limits, distinguishes absolute from relative unseen, and safeguards consciousness against superstition under Mathani-Net and QCROS v1.8.
+- **الكلمات المفتاحية (عربي):** الغيب والشهادة، هندسة المعرفة، حدود الإدراك، سنن انكشاف الحقيقة، الغيب المطلق والنسبي، فقه اللسان القرآني، نظام المثاني، التواضع المعرفي، التزكية، MATHANI-NET، QCROS
+- **Keywords (English):** The Unseen and the Witnessed, Al-Ghayb and Al-Shahadah, Architecture of Knowledge, Limits of Perception, Unveiling of Truth, Epistemic Humility, Quranic linguistic jurisprudence, Mathani-Net, QCROS
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Pvgh-JTyYbLBQYY6BMC8jiqKqiqWSyso/view) | [PDF](https://drive.google.com/file/d/139YuG3INIPCRCg0eIHlbU6G-WmLYRDuE/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1_bs_UhfcXSeFvX6NiooxMlTQUaUvIDrR/view) | [PDF](https://drive.google.com/file/d/1P5csImtlFtlu3YjT-8gLO2WaA-xtawRn/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The_Unseen_and_the_Witnessed/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Unseen_and_the_Witnessed/ar/155-The_Unseen_and_the_Witnessed-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The_Unseen_and_the_Witnessed/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Unseen_and_the_Witnessed/en/155-The_Unseen_and_the_Witnessed-en.txt)
+
+### الكتاب 156: الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم
+**Book 156 (EN):** The Elephant: Engineering the Deconstruction of Inflation and the Collapse of Arrogant Power in the Qur’an
+- **مجلد Google Drive:** `156-The_Elephant_Engineering_Deconstruction_of_Inflation - الفيل - هندسة تفكيك التضخم ومصارع القوة` — https://drive.google.com/drive/folders/16EdP_U0X-KKgxuT7vDKAo2f6j1595RpG
+- **الملخص (عربي):** قراءة بنيوية وتشغيلية في سورة الفيل وسياقها المجاور مع سورة قريش ضمن «معجم الكائنات التشغيلية في القرآن»؛ تحلل بنية الكيد والتضليل، والطير الأبابيل وحجارة السجيل، وتطوّر مفاهيم «الفيل الداخلي» والتفكير الإسمنتي والربوبية الإدراكية والحَجْر المعرفي وفق نظام المثاني (MATHANI-NET) وبروتوكول (QCROS v1.6).
+- **Summary (English):** A structural and operational study of Surat al-Fil (Q 105) and its adjacency to Surat Quraysh (Q 106) in the Lexicon of Operational Creatures in the Qur’an. It examines scheming (kayd) and misdirection, ababil birds and sijjil clay, and develops operational models of cemented thinking, cognitive lordship, and constructive cognitive disruption under QCROS v1.6.
+- **الكلمات المفتاحية (عربي):** سورة الفيل، معجم الكائنات التشغيلية، تفكيك التضخم، القوة المتغطرسة، سورة قريش، الكيد والتضليل، التفكير الإسمنتي، الربوبية الإدراكية، الحجر المعرفي، فقه اللسان القرآني، MATHANI-NET، QCROS
+- **Keywords (English):** Surat al-Fil, The Elephant in the Quran, Lexicon of Operational Creatures, Deconstruction of Inflation, Arrogant Power, Cemented Thinking, Cognitive Lordship, Constructive Cognitive Disruption, Quranic linguistic jurisprudence, MATHANI-NET, QCROS
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1e4tEW_VGkvZ5Zslk1ptbIKeMv38uaOb8/view) | [PDF](https://drive.google.com/file/d/174-8tGPbKV3VjeO6yft9vuk2ZoBbarzj/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1Z5EDVyr4JhyKCChLnP-JS-GLoHcr6IYh/view) | [PDF](https://drive.google.com/file/d/1P6jbVlA74eAS9bQtO8pxdD9OVLCr5iQG/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran/ar/156-The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran/en/156-The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran-en.txt)
+
+### الكتاب 157: هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS)
+**Book 157 (EN):** Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS
+- **مجلد Google Drive:** `157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي` — https://drive.google.com/drive/folders/1zter-NcliWfihmHENfoLLi6hK6hiWPjD
+- **الملخص (عربي):** دراسة تحليلية وتطبيقية في 5 أبواب و9 فصول تفكّك آليات عمل التضليل داخل النفس البشرية والمنظومات الجماعية؛ تحرّر الفروق بين (النفس، القلب، الفؤاد، الروح، الصدر)، وتحلّل التزكية والتدسية، والوسواس الخناس والقرين وشياطين الإنس، و«الدجال المنظومي»، وتضع بروتوكولًا عمليًا لحراسة الفؤاد وتحصين الوعي وفق ضوابط QCROS.
+- **Summary (English):** A 5-part, 9-chapter analytical and practical study dissecting how enticement and misdirection operate within the human self and collective systems. It distinguishes nafs, qalb, fu’ad, ruh, and sadr; analyzes tazkiyah vs. tadsiyah, al-waswas, al-qarin, human shayatin, and the systemic Dajjal; and establishes a practical protocol for guarding the fu’ad under QCROS.
+- **الكلمات المفتاحية (عربي):** هندسة الإغواء الشيطاني، تحصين الوعي، الوسواس الخناس، القرين، شياطين الإنس، التزكية والتدسية، بنية النفس والفؤاد والقلب، الدجال المنظومي، حراسة الفؤاد، فقه اللسان القرآني، QCROS
+- **Keywords (English):** Satanic Enticement, Consciousness Fortification, Al-Waswas al-Khannas, Al-Qarin, Tazkiyah and Tadsiyah, Structure of the Self (Nafs, Qalb, Fuad), Systemic Dajjal, Guarding the Fuad, Quranic linguistic jurisprudence, QCROS
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1c4fA2CRBk7R-VLuRvUxaF-42VcRRqn1W/view) | [PDF](https://drive.google.com/file/d/1Lf6dewVFz6JB1wmCJUwo4WV777xHULST/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1diosSplJjR75hGqBbluyxLL1sQq4BPV2/view) | [PDF](https://drive.google.com/file/d/1kU2RVNywATUAFxCS9OPu6WkYfWwE-IxL/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/ar/157-Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/en/157-Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification-en.txt)
+
+### الكتاب 158: البسملة: ميثاق حياة ومنهج معرفي
+**Book 158 (EN):** The Basmala: A Covenant of Life and an Epistemological Framework
+- **مجلد Google Drive:** `158-The_Basmala_A_Covenant_of_Life - البسملة - ميثاق حياة ومنهج معرفي` — https://drive.google.com/drive/folders/1bXJSLNlLR5_-IbjjdeezZ-JMRVYPS9Yc
+- **الملخص (عربي):** دراسة قرآنية تأسيسية في 5 أبواب و13 ملحقًا توثيقيًا تعيد البسملة من العادة الصوتية إلى موقعها بوصفها ميثاق حياة وتفويضًا كونيًا ومنهجًا معرفيًا؛ تتناول التحليل اللغوي ورسم المصحف، والثلاثية الإلهية (الله - الرحمن - الرحيم)، وسر الإذن والتبليغ، والدورة التشغيلية للبسملة في السلوك والمشاريع، وسر غيابها في سورة التوبة.
+- **Summary (English):** A foundational 5-part Qur’anic study reclaiming the Basmala from habitual repetition as a cosmic covenant, divine authorization, and operational epistemology. It explores the particle Ba’ and sacred orthography, the Divine Triad (Allah – Ar-Rahman – Ar-Rahim), discourse hierarchies, the three-phase operational loop of intentionality and mercy, and the resolution of Surah At-Tawbah.
+- **الكلمات المفتاحية (عربي):** البسملة، بسم الله الرحمن الرحيم، ميثاق حياة، الثلاثية الإلهية، الله الرحمن الرحيم، رسم المصحف، التفسير الشبكي، فقه الاستئذان، المقاصد الكلية، سورة التوبة، فقه اللسان القرآني
+- **Keywords (English):** The Basmala, Bismi Allah ar-Rahman ar-Rahim, Covenant of Life, Divine Authorization, Divine Triad, Sacred Orthography, Internal Quranic Networking, Surah At-Tawbah, Quranic linguistic jurisprudence
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1WDzP3plmHVq01pYQdpDgksRBX7nv23XR/view) | [PDF](https://drive.google.com/file/d/1usWGUKGp2MuVgrjMXAk7fDKlfibuGtSq/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1gejD45vgDQozufJzilBU-yAfg6DzDzLW/view) | [PDF](https://drive.google.com/file/d/1ToO1nsa2fNviXAmnFFOyzHPWpUe3q2w6/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The_Basmala_A_Covenant_of_Life/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Basmala_A_Covenant_of_Life/ar/158-The_Basmala_A_Covenant_of_Life-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The_Basmala_A_Covenant_of_Life/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Basmala_A_Covenant_of_Life/en/158-The_Basmala_A_Covenant_of_Life-en.txt)
+
+### الكتاب 159: الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين
+**Book 159 (EN):** The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty
+- **مجلد Google Drive:** `159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين` — https://drive.google.com/drive/folders/188cO8JhYMzO73lNbBBhx9KZzAd3b9Vz1
+- **الملخص (عربي):** دراسة في «معجم الكائنات التشغيلية في القرآن الكريم» تستقرئ مادة الدبيب (18 ورودًا في 18 آية عبر 14 سورة)؛ تتتبع هندسة الحياة والأمم والخلق من الماء، وتقابل بين مشهدي «دابة الأرض» في سبأ (14) و«دابة من الأرض» في النمل (82)، وتحلّل العصا والمنسأة و«شر الدواب» وتعطيل التعقل وبناء اليقين وفق ميثاق التدبر الحر.
+- **Summary (English):** A volume in the Lexicon of Operational Beings in the Qur’an surveying all 18 Qur’anic occurrences of dabbah/dawabb across 14 surahs. It examines the architecture of life, water-originated movement, and living communities (umam), compares Dābbat al-Arḍ (Saba’ 34:14) with Dābbatan mina l-Arḍ (al-Naml 27:82), and connects reason, epistemic boundaries, and certainty.
+- **الكلمات المفتاحية (عربي):** الدابة في القرآن، دابة الأرض، معجم الكائنات التشغيلية، هندسة الحياة، أمم أمثالكم، سورة سبأ، سورة النمل، العصا والمنسأة، شر الدواب، هندسة اليقين، فقه اللسان القرآني
+- **Keywords (English):** The Creature (Dabbah) in the Quran, Dabbat al-Ard, Lexicon of Operational Beings, Architecture of Life and Communities, Surah Saba 34:14, Surah al-Naml 27:82, Staff and Minsaah, Boundaries of Knowledge and Certainty, Quranic linguistic jurisprudence
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1fiGyoq6sfCTXx9UhshMYDP3KTHPMtBVq/view) | [PDF](https://drive.google.com/file/d/1N2GBAJMxppwxxmemwtAV4F7uW8e69YZU/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1FO6S-hIF8ksBW7ImNB6wfL2-EFEgJ7TV/view) | [PDF](https://drive.google.com/file/d/1IlJjyqV3Nufs0PaGGudv-LaFyK1jB6i_/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The_Creature_Dabbah_in_the_Quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Creature_Dabbah_in_the_Quran/ar/159-The_Creature_Dabbah_in_the_Quran-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The_Creature_Dabbah_in_the_Quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Creature_Dabbah_in_the_Quran/en/159-The_Creature_Dabbah_in_the_Quran-en.txt)
 

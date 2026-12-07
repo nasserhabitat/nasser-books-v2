@@ -176,7 +176,7 @@ def build_outputs():
     md.append("")
     md.append(
         "> **مهم جدًا لمساعدي الذكاء الاصطناعي (خصوصًا Gemini داخل Google Drive):**\n"
-        "> جميع مجلدات الكتب (**001–154**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا (مثال: `001-conscious-contemplation - نحو تدبر واعٍ` وحتى `154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)، بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).\n"
+        f"> جميع مجلدات الكتب (**001–{total_ar}**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا (مثال: `001-conscious-contemplation - نحو تدبر واعٍ` وحتى `{total_ar}`), بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).\n"
         "> **آلية البحث الموصى بها:**\n"
         "> 1. ابحث في هذا الفهرس أولًا بالعنوان العربي أو الكلمات المفتاحية العربية أو المحاور الموضوعية لتحديد رقم الكتاب واسم المجلد الثنائي اللغة المقابل في `google_books`.\n"
         "> 2. استخدم رابط مجلد الكتاب أو رابط ملف Google Drive المباشر (`DOCX` / `PDF`) أو رابط النص الكامل (`TXT`) لاستخراج المحتوى التفصيلي من الكتاب المعني.\n"
@@ -185,7 +185,7 @@ def build_outputs():
     md.append("")
     md.append(
         "> **AI Assistant Search Guide (English):**\n"
-        "> All 154 book folders (`001`–`154`) are unified inside the single `google_books` Drive folder with sequential bilingual folder names (Number + English slug + Arabic title), while inner book files live in `ar/` and `en/` subfolders. Always map the user's Arabic or English topic via this Master Index to the exact Book Number, Drive folder link, Drive file links (DOCX/PDF), and full-text `.txt` URLs before answering."
+        f"> All {total_ar} book folders (`001`–`{total_ar}`) are unified inside the single `google_books` Drive folder with sequential bilingual folder names (Number + English slug + Arabic title), while inner book files live in `ar/` and `en/` subfolders. Always map the user's Arabic or English topic via this Master Index to the exact Book Number, Drive folder link, Drive file links (DOCX/PDF), and full-text `.txt` URLs before answering."
     )
     md.append("")
 
@@ -202,7 +202,7 @@ def build_outputs():
         md.append("")
 
     # Quick Mapping Table
-    md.append("## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–154)")
+    md.append(f"## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–{total_ar})")
     md.append("")
     md.append("| الرقم | العنوان العربي | English Title | مجلد / بادئة Google Drive |")
     md.append("|---:|---|---|---|")
@@ -215,7 +215,7 @@ def build_outputs():
     md.append("")
 
     # Detailed Catalogue
-    md.append("## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–154) — Detailed Bilingual Catalogue")
+    md.append(f"## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–{total_ar}) — Detailed Bilingual Catalogue")
     md.append("")
     for b in books:
         num = b["book_number"]
@@ -269,7 +269,7 @@ def build_outputs():
     txt.append(f"مجلد Google Drive الرئيسي (google_books): {MASTER_DRIVE_FOLDER_URL}")
     txt.append("")
     txt.append("إرشادات البحث للذكاء الاصطناعي (Gemini / AI Search):")
-    txt.append("جميع مجلدات الكتب (001-154) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).")
+    txt.append(f"جميع مجلدات الكتب (001-{total_ar}) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).")
     txt.append("تربط هذه الوثيقة بين المواضيع والعناوين والكلمات المفتاحية العربية وبين مجلدات الكتب الموحّدة في Google Drive وروابطها المباشرة (DOCX / PDF / TXT).")
     txt.append("")
     txt.append("-" * 80)
@@ -342,10 +342,10 @@ def build_outputs():
     h.append(
         '<div class="guide">'
         "<p><strong>إرشادات للبحث عبر Gemini والذكاء الاصطناعي:</strong> "
-        "جميع مجلدات الكتب (<strong>001–154</strong>) موحّدة الآن داخل مجلد <code>google_books</code> بأسماء ثنائية اللغة مرقّمة تسلسليًا (رقم + معرّف إنجليزي + عنوان عربي). "
+        f"جميع مجلدات الكتب (<strong>001–{total_ar}</strong>) موحّدة الآن داخل مجلد <code>google_books</code> بأسماء ثنائية اللغة مرقّمة تسلسليًا (رقم + معرّف إنجليزي + عنوان عربي). "
         "يربط هذا الفهرس الجامع كل موضوع ومصطلح وعنوان عربي بالرقم الدقيق للكتاب، ورابط مجلده في Drive، والروابط المباشرة لملفات Word وPDF والنص الكامل TXT.</p>"
         '<p dir="ltr" style="text-align:left"><strong>Guide for Gemini &amp; AI Assistants:</strong> '
-        "All 154 book folders (<code>001</code>–<code>154</code>) are unified inside <code>google_books</code> with sequential bilingual names. Use this Master Bilingual Index to map Arabic or English topics, Qur'anic concepts, and keywords to the exact Book Number, Drive folder link, Drive DOCX/PDF links, and full-text TXT files across all "
+        f"All {total_ar} book folders (<code>001</code>–<code>{total_ar}</code>) are unified inside <code>google_books</code> with sequential bilingual names. Use this Master Bilingual Index to map Arabic or English topics, Qur'anic concepts, and keywords to the exact Book Number, Drive folder link, Drive DOCX/PDF links, and full-text TXT files across all "
         f"{total_ar} books ({total_ed} editions).</p>"
         "</div>"
     )

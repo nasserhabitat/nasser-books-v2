@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-11-30",
   "summary": {
-    "ready": 304,
+    "ready": 314,
     "pending": 4
   },
   "editions": [
@@ -2468,6 +2468,86 @@
       "title": "Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue",
       "status": "ready",
       "drive_id": "1--vXTF7CWfqc7LwChODTXzQGQNoN-BuS"
+    },
+    {
+      "number": 155,
+      "book_id": "The_Unseen_and_the_Witnessed",
+      "language": "ar",
+      "title": "الغيب والشهادة في القرآن: هندسة المعرفة وحدود الإدراك وسنن انكشاف الحقيقة",
+      "status": "ready",
+      "drive_id": "139YuG3INIPCRCg0eIHlbU6G-WmLYRDuE"
+    },
+    {
+      "number": 155,
+      "book_id": "The_Unseen_and_the_Witnessed",
+      "language": "en",
+      "title": "The Unseen and the Witnessed in the Quran: The Architecture of Knowledge, the Limits of Perception, and the Unveiling of Truth",
+      "status": "ready",
+      "drive_id": "1P5csImtlFtlu3YjT-8gLO2WaA-xtawRn"
+    },
+    {
+      "number": 156,
+      "book_id": "The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran",
+      "language": "ar",
+      "title": "الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم",
+      "status": "ready",
+      "drive_id": "174-8tGPbKV3VjeO6yft9vuk2ZoBbarzj"
+    },
+    {
+      "number": 156,
+      "book_id": "The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran",
+      "language": "en",
+      "title": "The Elephant: Engineering the Deconstruction of Inflation and the Collapse of Arrogant Power in the Qur’an",
+      "status": "ready",
+      "drive_id": "1P6jbVlA74eAS9bQtO8pxdD9OVLCr5iQG"
+    },
+    {
+      "number": 157,
+      "book_id": "Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification",
+      "language": "ar",
+      "title": "هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS)",
+      "status": "ready",
+      "drive_id": "1Lf6dewVFz6JB1wmCJUwo4WV777xHULST"
+    },
+    {
+      "number": 157,
+      "book_id": "Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification",
+      "language": "en",
+      "title": "Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS",
+      "status": "ready",
+      "drive_id": "1kU2RVNywATUAFxCS9OPu6WkYfWwE-IxL"
+    },
+    {
+      "number": 158,
+      "book_id": "The_Basmala_A_Covenant_of_Life",
+      "language": "ar",
+      "title": "البسملة: ميثاق حياة ومنهج معرفي",
+      "status": "ready",
+      "drive_id": "1usWGUKGp2MuVgrjMXAk7fDKlfibuGtSq"
+    },
+    {
+      "number": 158,
+      "book_id": "The_Basmala_A_Covenant_of_Life",
+      "language": "en",
+      "title": "The Basmala: A Covenant of Life and an Epistemological Framework",
+      "status": "ready",
+      "drive_id": "1ToO1nsa2fNviXAmnFFOyzHPWpUe3q2w6"
+    },
+    {
+      "number": 159,
+      "book_id": "The_Creature_Dabbah_in_the_Quran",
+      "language": "ar",
+      "title": "الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين",
+      "status": "ready",
+      "drive_id": "1N2GBAJMxppwxxmemwtAV4F7uW8e69YZU"
+    },
+    {
+      "number": 159,
+      "book_id": "The_Creature_Dabbah_in_the_Quran",
+      "language": "en",
+      "title": "The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty",
+      "status": "ready",
+      "drive_id": "1IlJjyqV3Nufs0PaGGudv-LaFyK1jB6i_"
     }
   ]
 }
