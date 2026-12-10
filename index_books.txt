@@ -1,21 +1,21 @@
 ================================================================================
-الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (159 كتابًا / 318 إصدارًا)
-MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (159 BOOKS)
+الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (160 كتابًا / 320 إصدارًا)
+MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (160 BOOKS)
 ================================================================================
 المؤلف / Author: ناصر ابن داوود (Nasser Ibn Dawood)
-آخر تحديث / Last Updated: 2026-12-07
+آخر تحديث / Last Updated: 2026-12-10
 الموقع الرسمي / Website: https://nasserhabitat.github.io/nasser-books-v2/
 مجلد Google Drive الرئيسي (google_books): https://drive.google.com/drive/folders/1YyhiNeosqxLYfxxFHX2Dfs9yJBgkgMbv
 
 إرشادات البحث للذكاء الاصطناعي (Gemini / AI Search):
-جميع مجلدات الكتب (001-159) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).
+جميع مجلدات الكتب (001-160) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).
 تربط هذه الوثيقة بين المواضيع والعناوين والكلمات المفتاحية العربية وبين مجلدات الكتب الموحّدة في Google Drive وروابطها المباشرة (DOCX / PDF / TXT).
 
 --------------------------------------------------------------------------------
 أولًا: خريطة المحاور والموضوعات الكبرى (THEMATIC SUBJECT MAP)
 --------------------------------------------------------------------------------
 
-[1] فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) | Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (99 كتابًا)
+[1] فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) | Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (100 كتابًا)
   - الكتاب 1: نحو تدبر واعٍ | Towards Conscious Contemplation | Drive: 001-conscious-contemplation - نحو تدبر واعٍ
   - الكتاب 2: أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان | Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue | Drive: 002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني
   - الكتاب 3: تغيير المفاهيم | Changing the Concepts | Drive: 003-changing-the-concepts - تغيير المفاهيم
@@ -115,6 +115,7 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (159 BOOK
   - الكتاب 157: هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) | Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS | Drive: 157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي
   - الكتاب 158: البسملة: ميثاق حياة ومنهج معرفي | The Basmala: A Covenant of Life and an Epistemological Framework | Drive: 158-The_Basmala_A_Covenant_of_Life - البسملة - ميثاق حياة ومنهج معرفي
   - الكتاب 159: الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين | The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty | Drive: 159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين
+  - الكتاب 160: رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني: من الرؤية إلى الواقع الرقمي | Digitizing the Original Manuscripts of the Qur'an — Part II: From Vision to Digital Reality | Drive: 160-digitizing-part2 - رقمنة المخطوطات القرآنية - الجزء الثاني
 
 [2] هندسة الوعي والإدراك والقلب والنفس والوجدان | Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (74 كتابًا)
   - الكتاب 1: نحو تدبر واعٍ | Towards Conscious Contemplation | Drive: 001-conscious-contemplation - نحو تدبر واعٍ
@@ -432,7 +433,7 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (159 BOOK
   - الكتاب 159: الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين | The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty | Drive: 159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين
 
 ================================================================================
-ثانيًا: البطاقة التفصيلية لجميع الكتب (1–159)
+ثانيًا: البطاقة التفصيلية لجميع الكتب (1–160)
 ================================================================================
 
 [الكتاب 1 / Book 1]
@@ -3137,3 +3138,20 @@ Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/The_Creatur
 Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/The_Creature_Dabbah_in_the_Quran/ar/159-The_Creature_Dabbah_in_the_Quran-ar.txt
 Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/The_Creature_Dabbah_in_the_Quran/en/
 Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/The_Creature_Dabbah_in_the_Quran/en/159-The_Creature_Dabbah_in_the_Quran-en.txt
+
+[الكتاب 160 / Book 160]
+العنوان العربي: رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني: من الرؤية إلى الواقع الرقمي
+English Title: Digitizing the Original Manuscripts of the Qur'an — Part II: From Vision to Digital Reality
+مجلد Google Drive: 160-digitizing-part2 - رقمنة المخطوطات القرآنية - الجزء الثاني (https://drive.google.com/drive/folders/1MdWR3NKNnlTk-ACVPDh_2JipUkLGY4YQ)
+الملخص العربي: يوثّق تحوّل رقمنة أربع مخطوطات قرآنية كبرى (القاهرة، الإمام، طوب قابي، صنعاء) إلى واقع رقمي متاح للعامة، ويضم حزمة القارئ السريعة (5 ملفات PDF)، ومنهجية الترقيم، والنسخة الذهبية بلا صور، ودليل التشغيل الكامل، مع دعوة الباحثين والمتدبرين لاستكمال تدقيق محتوى صور المخطوطات.
+English Summary: Documents the transformation of digitizing four major early Qur'anic manuscripts (Cairo, Imam/Tashkent, Topkapi, and Sana'a) into an open digital reality. Includes the Quick Reader Pack (5 searchable PDFs), folio numbering methodology, the Golden Unified text-only edition, complete operating guide, and an open scholarly call to continue word-by-word visual verification.
+الكلمات المفتاحية (عربي): رقمنة المخطوطات القرآنية، حزمة القارئ السريعة، مصحف القاهرة، مصحف طوب قابي، مصحف صنعاء، مصحف الإمام طشقند، النسخة الذهبية الموحدة، الروايات السبع، الرسم الكوفي، تدقيق المخطوطات، فقه اللسان القرآني
+Keywords (EN): Digitizing Quranic Manuscripts, Quick Reader Pack, Cairo Codex, Topkapi Codex, Sanaa Codex, Imam Tashkent Codex, Golden Unified Edition, Seven Canonical Readings, Early Kufic Rasm, Manuscript Verification, Quranic linguistic jurisprudence
+Drive AR DOCX: https://drive.google.com/file/d/1E5t27BMweOSvlILq0al5EBZOV1N_gg9O/view
+Drive AR PDF:  https://drive.google.com/file/d/1uxj3tzyrKEWDw2MXuR0S2G9NOSJD67SC/view
+Drive EN DOCX: https://drive.google.com/file/d/1ha7qrUglVyd_zINd3SjHYH0yn9e88Te0/view
+Drive EN PDF:  https://drive.google.com/file/d/1T3UlEtk-MPCBbhUOZ6k-MCAJu2P_amHs/view
+Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/digitizing-part2/ar/
+Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/digitizing-part2/ar/160-digitizing-part2-ar.txt
+Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/digitizing-part2/en/
+Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/digitizing-part2/en/160-digitizing-part2-en.txt

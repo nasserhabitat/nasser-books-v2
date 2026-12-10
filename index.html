@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>مكتبة ناصر ابن داوود | Nasser Ibn Dawood Library - البحث والتدبر</title>
-    <meta name="description" content="مكتبة رقمية شاملة لمؤلفات ناصر ابن داوود في علوم القرآن والتدبر - 159 عنوانًا و318 إصدارًا بالعربية والإنجليزية مجاناً بالكامل وبصيغ متعددة (PDF, TXT, DOCX).">
+    <meta name="description" content="مكتبة رقمية شاملة لمؤلفات ناصر ابن داوود في علوم القرآن والتدبر - 160 عنوانًا و320 إصدارًا بالعربية والإنجليزية مجاناً بالكامل وبصيغ متعددة (PDF, TXT, DOCX).">
     <style>
         * {
             margin: 0;
@@ -128,6 +128,178 @@
         .library-card:hover { transform: translateY(-6px); }
         .library-icon { font-size: 3rem; margin-bottom: 10px; }
         .book-count { background: #2c5f8a20; padding: 5px 12px; border-radius: 30px; font-size: 0.8rem; display: inline-block; margin-top: 12px; font-weight: bold; }
+
+        /* قسم المخطوطات القرآنية الرقمية وحزمة القارئ السريعة */
+        .manuscripts-section {
+            background: linear-gradient(180deg, #ffffff 0%, #fcf8ef 100%);
+            border: 2px solid #d4b97a;
+            border-radius: 36px;
+            padding: 34px 26px;
+            margin: 36px 0;
+            box-shadow: 0 14px 34px rgba(30, 60, 44, 0.1);
+        }
+        .manuscripts-header {
+            text-align: center;
+            margin-bottom: 26px;
+        }
+        .manuscripts-header h2 {
+            color: #1e3c2c;
+            font-size: 1.85rem;
+            margin-bottom: 10px;
+        }
+        .manuscripts-header p {
+            color: #425260;
+            max-width: 820px;
+            margin: 0 auto;
+        }
+        .ms-badge {
+            display: inline-block;
+            background: #1e3c2c;
+            color: #ffd966;
+            padding: 5px 16px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .book160-spotlight {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+            background: linear-gradient(135deg, #1e3c2c, #2c5f4a);
+            color: #fef9ef;
+            border-radius: 26px;
+            padding: 24px;
+            margin-bottom: 28px;
+            border: 2px solid #d4b97a;
+        }
+        .book160-cover {
+            width: 150px;
+            border-radius: 14px;
+            border: 2px solid #d4b97a;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+            flex-shrink: 0;
+            display: block;
+            margin: 0 auto;
+        }
+        .book160-body {
+            flex: 1;
+            min-width: 260px;
+        }
+        .book160-body h3 {
+            color: #ffd966;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        .book160-body p {
+            color: #f3f7f5;
+            margin-bottom: 14px;
+            font-size: 0.98rem;
+        }
+        .ms-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .ms-btn {
+            display: inline-block;
+            padding: 9px 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .ms-btn:hover { transform: translateY(-2px); }
+        .ms-btn-gold { background: #ffd966; color: #1e3c2c; }
+        .ms-btn-gold:hover { background: #f5c842; }
+        .ms-btn-light { background: rgba(255, 255, 255, 0.16); color: #ffffff; border: 1px solid rgba(255, 217, 102, 0.55); }
+        .ms-btn-light:hover { background: rgba(255, 255, 255, 0.28); }
+        .ms-btn-green { background: #1e3c2c; color: #ffffff; }
+        .ms-btn-green:hover { background: #2c5f4a; }
+        .ms-btn-blue { background: #2c5f8a; color: #ffffff; }
+        .ms-btn-blue:hover { background: #1e4568; }
+        .quick-pack-title {
+            color: #1e3c2c;
+            font-size: 1.35rem;
+            margin: 10px 0 8px;
+        }
+        .quick-pack-note {
+            color: #4a5a68;
+            margin-bottom: 18px;
+            font-size: 0.95rem;
+        }
+        .quick-pack-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .ms-file-card {
+            background: #ffffff;
+            border: 1px solid #e2d5bc;
+            border-radius: 20px;
+            padding: 18px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 12px;
+            box-shadow: 0 5px 14px rgba(30, 60, 44, 0.06);
+        }
+        .ms-file-card.ms-bonus {
+            border: 1.5px dashed #2c5f8a;
+            background: #f5f9fc;
+        }
+        .ms-file-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .ms-num {
+            background: #1e3c2c;
+            color: #ffd966;
+            padding: 3px 11px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .ms-bonus .ms-num {
+            background: #2c5f8a;
+            color: #ffffff;
+        }
+        .ms-meta {
+            font-size: 0.82rem;
+            color: #5b6b79;
+            font-weight: 600;
+        }
+        .ms-file-card h4 {
+            color: #1e2a36;
+            font-size: 1.05rem;
+            line-height: 1.45;
+        }
+        .ms-archive-box {
+            background: #f2f7f4;
+            border: 1px solid #c9ddd1;
+            border-radius: 22px;
+            padding: 20px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .ms-archive-box h3 {
+            color: #1e3c2c;
+            font-size: 1.15rem;
+            margin-bottom: 4px;
+        }
+        .ms-archive-box p {
+            color: #425260;
+            font-size: 0.92rem;
+        }
 
         /* أهمية البحث */
         .research-importance-section {
@@ -437,7 +609,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="مكتبة ناصر ابن داوود | Nasser Ibn Dawood Library">
     <meta property="og:title" content="مكتبة ناصر ابن داوود | Nasser Ibn Dawood Digital Library">
-    <meta property="og:description" content="مكتبة رقمية شاملة لمؤلفات ناصر ابن داوود في علوم القرآن وفقه اللسان القرآني وهندسة الوعي - 159 كتابًا و318 إصدارًا بالعربية والإنجليزية مجانًا بالكامل.">
+    <meta property="og:description" content="مكتبة رقمية شاملة لمؤلفات ناصر ابن داوود في علوم القرآن وفقه اللسان القرآني وهندسة الوعي - 160 كتابًا و320 إصدارًا بالعربية والإنجليزية مجانًا بالكامل.">
     <meta property="og:url" content="https://nasserhabitat.github.io/nasser-books-v2/">
     <meta property="og:image" content="https://nasserhabitat.github.io/nasser-books-v2/images/library-banner.jpg">
     <meta property="og:image:width" content="1200">
@@ -445,7 +617,7 @@
     <meta property="og:image:alt" content="مكتبة ناصر ابن داوود الرقمية - Nasser Ibn Dawood Digital Library">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="مكتبة ناصر ابن داوود | Nasser Ibn Dawood Digital Library">
-    <meta name="twitter:description" content="159 كتابًا و318 إصدارًا بالعربية والإنجليزية في علوم القرآن وفقه اللسان القرآني مجانًا بالكامل.">
+    <meta name="twitter:description" content="160 كتابًا و320 إصدارًا بالعربية والإنجليزية في علوم القرآن وفقه اللسان القرآني مجانًا بالكامل.">
     <meta name="twitter:image" content="https://nasserhabitat.github.io/nasser-books-v2/images/library-banner.jpg">
     <script type="application/ld+json">
     {
@@ -485,8 +657,8 @@
         <figure class="library-hero-banner">
             <img src="images/library-banner.jpg" alt="مكتبة ناصر ابن داوود الرقمية — فقه اللسان القرآني وهندسة الوعي والتدبر" width="1200" height="670" loading="eager">
             <figcaption class="library-hero-caption">
-                <div class="ar-content"><strong>مكتبة ناصر ابن داوود الرقمية</strong> — 159 كتابًا و318 إصدارًا في فقه اللسان القرآني وهندسة الوعي والتدبر (مفتوحة المصدر ومجانية بالكامل بصيغ PDF وDOCX وTXT)</div>
-                <div class="en-content"><strong>Nasser Ibn Dawood Digital Library</strong> — 159 Books &amp; 318 Bilingual Editions in Qur'anic Linguistic Jurisprudence &amp; Contemplation (100% Free Open Access in PDF, DOCX &amp; TXT)</div>
+                <div class="ar-content"><strong>مكتبة ناصر ابن داوود الرقمية</strong> — 160 كتابًا و320 إصدارًا في فقه اللسان القرآني وهندسة الوعي والتدبر (مفتوحة المصدر ومجانية بالكامل بصيغ PDF وDOCX وTXT)</div>
+                <div class="en-content"><strong>Nasser Ibn Dawood Digital Library</strong> — 160 Books &amp; 320 Bilingual Editions in Qur'anic Linguistic Jurisprudence &amp; Contemplation (100% Free Open Access in PDF, DOCX &amp; TXT)</div>
             </figcaption>
         </figure>
 
@@ -494,15 +666,150 @@
         <div class="library-buttons">
             <a href="arabic-books.html" class="library-card">
                 <div class="library-icon">📚</div>
-                <div class="ar-content"><h3>الكتب العربية</h3><p>الدراسات القرآنية</p><span class="book-count">159 كتابًا</span></div>
-                <div class="en-content"><h3>Arabic Books</h3><p>Quranic Studies</p><span class="book-count">159 books</span></div>
+                <div class="ar-content"><h3>الكتب العربية</h3><p>الدراسات القرآنية</p><span class="book-count">160 كتابًا</span></div>
+                <div class="en-content"><h3>Arabic Books</h3><p>Quranic Studies</p><span class="book-count">160 books</span></div>
             </a>
             <a href="english-books.html" class="library-card">
                 <div class="library-icon">🌟</div>
-                <div class="ar-content"><h3>الكتب الإنجليزية</h3><p>Faith Studies</p><span class="book-count">159 كتابًا</span></div>
-                <div class="en-content"><h3>English Books</h3><p>Faith Studies</p><span class="book-count">159 books</span></div>
+                <div class="ar-content"><h3>الكتب الإنجليزية</h3><p>Faith Studies</p><span class="book-count">160 كتابًا</span></div>
+                <div class="en-content"><h3>English Books</h3><p>Faith Studies</p><span class="book-count">160 books</span></div>
+            </a>
+            <a href="#manuscripts-quick-pack" class="library-card" style="border: 2px solid #d4b97a; background: #fffdf7;">
+                <div class="library-icon">📜</div>
+                <div class="ar-content"><h3 style="color:#1e3c2c;">المخطوطات القرآنية الرقمية</h3><p>حزمة القارئ السريعة والكتاب 160</p><span class="book-count" style="background:#1e3c2c;color:#ffd966;">5 ملفات PDF + الأرشيف</span></div>
+                <div class="en-content"><h3 style="color:#1e3c2c;">Digitized Manuscripts</h3><p>Quick Reader Pack &amp; Book 160</p><span class="book-count" style="background:#1e3c2c;color:#ffd966;">5 Searchable PDFs</span></div>
             </a>
         </div>
+
+        <!-- قسم الكتاب 160 + حزمة القارئ السريعة للمخطوطات القرآنية الرقمية + الأرشيف الكامل -->
+        <section id="manuscripts-quick-pack" class="manuscripts-section">
+            <div class="manuscripts-header">
+                <div class="ar-content">
+                    <span class="ms-badge">✨ إصدار محوري جديد — الكتاب رقم 160</span>
+                    <h2>📜 مشروع رقمنة المخطوطات القرآنية وحزمة القارئ السريعة</h2>
+                    <p>من الرؤية التأسيسية (الكتاب 008) إلى الواقع الرقمي المتاح للعامة: أربع مخطوطات قرآنية كبرى مرقّمة وقابلة للبحث الفوري بالروايات السبع، مجانًا بالكامل للباحثين والمتدبرين.</p>
+                </div>
+                <div class="en-content">
+                    <span class="ms-badge">✨ Landmark Release — Book 160</span>
+                    <h2>📜 Digitized Early Qur’anic Manuscripts &amp; Quick Reader Pack</h2>
+                    <p>From foundational vision (Book 008) to open digital reality: four historic Qur’anic codices numbered, aligned, and instantly searchable across seven canonical readings—100% free for everyone.</p>
+                </div>
+            </div>
+
+            <!-- بطاقة الكتاب الجديد رقم 160 -->
+            <div class="book160-spotlight">
+                <img src="books/digitizing-part2/ar/digitizing-part2-ar-cover.png" alt="غلاف كتاب رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني" class="book160-cover ar-content" loading="lazy">
+                <img src="books/digitizing-part2/en/digitizing-part2-en-cover.png" alt="Digitizing the Original Manuscripts of the Qur'an — Part II Cover" class="book160-cover en-content" loading="lazy">
+                <div class="book160-body">
+                    <div class="ar-content">
+                        <h3>الكتاب 160: رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني: من الرؤية إلى الواقع الرقمي</h3>
+                        <p>يوثّق تحوّل رقمنة أربع مخطوطات قرآنية كبرى (القاهرة، الإمام، طوب قابي، صنعاء) إلى واقع رقمي متاح للعامة، ويضم حزمة القارئ السريعة (5 ملفات PDF)، ومنهجية الترقيم، والنسخة الذهبية بلا صور، ودليل التشغيل الكامل، مع دعوة الباحثين والمتدبرين لاستكمال تدقيق محتوى صور المخطوطات.</p>
+                        <div class="ms-actions">
+                            <a href="books/digitizing-part2/ar/" class="ms-btn ms-btn-gold">📖 صفحة الكتاب 160</a>
+                            <a href="https://drive.google.com/file/d/1uxj3tzyrKEWDw2MXuR0S2G9NOSJD67SC/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-light">📄 PDF مباشر</a>
+                            <a href="https://drive.google.com/file/d/1E5t27BMweOSvlILq0al5EBZOV1N_gg9O/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-light">📝 Word (DOCX)</a>
+                            <a href="https://drive.google.com/file/d/1ILYDh39mx7uvzXO5EIpXZkdYzHUCNQMl/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-light">📃 TXT</a>
+                            <a href="https://drive.google.com/drive/folders/1MdWR3NKNnlTk-ACVPDh_2JipUkLGY4YQ" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-light">📁 مجلد الكتاب في Drive</a>
+                        </div>
+                    </div>
+                    <div class="en-content">
+                        <h3>Book 160: Digitizing the Original Manuscripts of the Qur’an — Part II: From Vision to Digital Reality</h3>
+                        <p>Documents the transformation of digitizing four major early Qur’anic codices (Cairo, Imam/Tashkent, Topkapi, and Sana’a) into an open digital reality. Features the Quick Reader Pack (5 searchable PDFs), folio numbering methodology, the Golden Unified text-only edition, full operating guide, and an open scholarly call to continue word-by-word plate verification.</p>
+                        <div class="ms-actions">
+                            <a href="books/digitizing-part2/en/" class="ms-btn ms-btn-gold">📖 Book 160 Page</a>
+                            <a href="https://drive.google.com/file/d/1T3UlEtk-MPCBbhUOZ6k-MCAJu2P_amHs/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-light">📄 English PDF</a>
+                            <a href="https://drive.google.com/file/d/1ha7qrUglVyd_zINd3SjHYH0yn9e88Te0/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-light">📝 English DOCX</a>
+                            <a href="https://drive.google.com/file/d/1uxj3tzyrKEWDw2MXuR0S2G9NOSJD67SC/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-light">📄 Arabic PDF</a>
+                            <a href="https://drive.google.com/drive/folders/1MdWR3NKNnlTk-ACVPDh_2JipUkLGY4YQ" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-light">📁 Drive Folder</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حزمة القارئ السريعة (5 ملفات PDF قابلة للبحث + خيار التكبير المجهري) -->
+            <div class="ar-content">
+                <h3 class="quick-pack-title">⚡ حزمة القارئ السريعة — المخطوطات القرآنية الرقمية (5 ملفات PDF قابلة للبحث)</h3>
+                <p class="quick-pack-note">موجّهة للقارئ العادي لتحميل ملفات محدودة وسريعة البحث (حفص إملائي بلا تشكيل للبحث الفوري عبر <code>Ctrl+F</code> + فهرس السور Bookmarks):</p>
+            </div>
+            <div class="en-content">
+                <h3 class="quick-pack-title">⚡ Quick Reader Pack — Digitized Qur’anic Manuscripts (5 Searchable PDFs)</h3>
+                <p class="quick-pack-note">Curated compact downloads for everyday readers (unvocalized plain Ḥafṣ search via <code>Ctrl+F</code> + full Surah Bookmarks):</p>
+            </div>
+
+            <div class="quick-pack-grid">
+                <article class="ms-file-card">
+                    <div>
+                        <div class="ms-file-top"><span class="ms-num">1</span><span class="ms-meta">156 ص · 1.62 MB</span></div>
+                        <h4 class="ar-content">النسخة الذهبية الموحّدة للمتدبرين (بلا صور — نص طوب قابي المنقّى)</h4>
+                        <h4 class="en-content">Golden Unified Text-Only Edition (Cleaned Topkapi Rasm — No Images)</h4>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1dHvlZtjj-NVfR-HPUCSAITK_HnFhg4Mr/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-green">⬇ تحميل / عرض PDF</a>
+                </article>
+
+                <article class="ms-file-card">
+                    <div>
+                        <div class="ms-file-top"><span class="ms-num">2</span><span class="ms-meta">114 سورة · 1,093 ص · 146.2 MB</span></div>
+                        <h4 class="ar-content">مصحف القاهرة الكامل — تحقيق أ.د. طيار آلتي قولاج</h4>
+                        <h4 class="en-content">Cairo Codex Complete — Prof. Dr. Tayyar Altıkulaç (114 Surahs)</h4>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1v-yUGQdbMFbxTEO0mwNg6kOAg8aTAClp/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-green">⬇ تحميل / عرض PDF</a>
+                </article>
+
+                <article class="ms-file-card">
+                    <div>
+                        <div class="ms-file-top"><span class="ms-num">3</span><span class="ms-meta">114 سورة · 1,061 ص · 158.8 MB</span></div>
+                        <h4 class="ar-content">مصحف طوب قابي الشامل — تحقيق آلتي قولاج العربي والتركي</h4>
+                        <h4 class="en-content">Topkapi Codex Complete — Altıkulaç Arabic &amp; Turkish Studies (114 Surahs)</h4>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1C98ODtbYwYtKswc0Cezr9jvegBfTQy9Q/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-green">⬇ تحميل / عرض PDF</a>
+                </article>
+
+                <article class="ms-file-card">
+                    <div>
+                        <div class="ms-file-top"><span class="ms-num">4</span><span class="ms-meta">58 سورة · 784 ص · 165.1 MB</span></div>
+                        <h4 class="ar-content">مصحف صنعاء المنسوب لعلي بن أبي طالب — تحقيق آلتي قولاج</h4>
+                        <h4 class="en-content">Sana’a Codex (Attributed to ʿAlī ibn Abī Ṭālib) — Altıkulaç (58 Surahs)</h4>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1Vrl_BYnY5204jFZ4wXDeLViLKlTQcNji/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-green">⬇ تحميل / عرض PDF</a>
+                </article>
+
+                <article class="ms-file-card">
+                    <div>
+                        <div class="ms-file-top"><span class="ms-num">5</span><span class="ms-meta">114 سورة · 1,316 ص · 198.7 MB</span></div>
+                        <h4 class="ar-content">مصحف الإمام الكامل (نسخة طشقند)</h4>
+                        <h4 class="en-content">Imam Codex Complete (Tashkent Edition — 114 Surahs)</h4>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1mGWcaMS1Hb_AdeAMIpEE-vxJuR_7ZWtL/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-green">⬇ تحميل / عرض PDF</a>
+                </article>
+
+                <article class="ms-file-card ms-bonus">
+                    <div>
+                        <div class="ms-file-top"><span class="ms-num">🔍 خيار إضافي</span><span class="ms-meta">1920×2560 px · 819 ص · 156.9 MB</span></div>
+                        <h4 class="ar-content">للتكبير المجهري — مصحف طوب قابي جودة فائقة (Ultra-HD)</h4>
+                        <h4 class="en-content">Microscopic Zoom Bonus — Topkapi Ultra-HD Photographic Plates</h4>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1Q3gpgyaFw-X4pFxkaeXA24Yts--LjT0K/view" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-blue">⬇ تحميل / عرض Ultra-HD</a>
+                </article>
+            </div>
+
+            <!-- روابط الأرشيف الكامل للمشروع للباحثين -->
+            <div class="ms-archive-box">
+                <div>
+                    <div class="ar-content">
+                        <h3>🏛️ الأرشيف الكامل للمشروع (للباحثين — الروايات السبع وملفات Word)</h3>
+                        <p>مرآتان متطابقتان تضمّان جميع الروايات السبع المتواترة، وملفات Word القابلة للتعديل، وملفات الترميز المثبت، وتقارير التدقيق الكاملة.</p>
+                    </div>
+                    <div class="en-content">
+                        <h3>🏛️ Full Project Research Archive (Seven Qirāʾāt &amp; Editable Word Files)</h3>
+                        <p>Two synchronized public mirrors hosting all seven canonical readings, editable Word (.docx) editions, verified folio encodings, and audit logs.</p>
+                    </div>
+                </div>
+                <div class="ms-actions">
+                    <a href="https://drive.google.com/drive/folders/1sDK1RjttoSktKQaqUvL1lUqzZMfjSAeF" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-green">📂 Google Drive</a>
+                    <a href="https://1drv.ms/f/c/5840890994f66798/IgCYZ_aUCYlAIIBYrT0BAAAAAVJqE6se6QsS70A5O8lN8Jw?e=y0psoq" target="_blank" rel="noopener noreferrer" class="ms-btn ms-btn-blue">☁️ OneDrive</a>
+                </div>
+            </div>
+        </section>
 
         <!-- أهمية البحث وأنواعه -->
         <section class="research-importance-section">
@@ -678,19 +985,19 @@
                 <span class="en-content">Show All (308)</span>
             </button>
             <button class="filter-btn" onclick="filterBooks('ar', this)">
-                <span class="ar-content">📚 الكتب العربية (159)</span>
-                <span class="en-content">📚 Arabic Books (159)</span>
+                <span class="ar-content">📚 الكتب العربية (160)</span>
+                <span class="en-content">📚 Arabic Books (160)</span>
             </button>
             <button class="filter-btn" onclick="filterBooks('en', this)">
-                <span class="ar-content">🌟 الكتب الإنجليزية (159)</span>
-                <span class="en-content">🌟 English Books (159)</span>
+                <span class="ar-content">🌟 الكتب الإنجليزية (160)</span>
+                <span class="en-content">🌟 English Books (160)</span>
             </button>
         </div>
 
         <!-- الكتب العربية -->
         <section id="arabic-books" class="books-section" data-lang="ar">
-            <div class="ar-content"><h2>📚 الدراسات القرآنية - العربية (159 مجلداً)</h2></div>
-            <div class="en-content"><h2>📚 Quranic Studies - Arabic (159 Volumes)</h2></div>
+            <div class="ar-content"><h2>📚 الدراسات القرآنية - العربية (160 مجلداً)</h2></div>
+            <div class="en-content"><h2>📚 Quranic Studies - Arabic (160 Volumes)</h2></div>
             <div class="book-grid">
                 <div class="book-card" lang="ar" dir="rtl">
                     <div class="book-cover"><a href="books/keys-to-quranic-contemplation/ar/"><img src="books/keys-to-quranic-contemplation/ar/keys-to-quranic-contemplation-ar-cover.svg" alt="غلاف مفاتيح التدبّر القرآني: المثاني وهندسة المعنى" loading="lazy"></a></div>
@@ -729,14 +1036,14 @@
                     </div>
                 </div>
             </div>
-            <div class="ar-content" style="text-align:center; margin:25px;"><a href="arabic-books.html" style="font-weight:bold; color:#2c5f8a;">عرض جميع الكتب العربية (159) ←</a></div>
-            <div class="en-content" style="text-align:center; margin:25px;"><a href="arabic-books.html" style="font-weight:bold; color:#2c5f8a;">View all Arabic books (159) →</a></div>
+            <div class="ar-content" style="text-align:center; margin:25px;"><a href="arabic-books.html" style="font-weight:bold; color:#2c5f8a;">عرض جميع الكتب العربية (160) ←</a></div>
+            <div class="en-content" style="text-align:center; margin:25px;"><a href="arabic-books.html" style="font-weight:bold; color:#2c5f8a;">View all Arabic books (160) →</a></div>
         </section>
 
         <!-- الكتب الإنجليزية -->
         <section id="english-books" class="books-section" data-lang="en">
-            <div class="ar-content"><h2>🌟 Faith Studies - الإنجليزية (159 مجلداً)</h2></div>
-            <div class="en-content"><h2>🌟 Faith Studies - English (159 Volumes)</h2></div>
+            <div class="ar-content"><h2>🌟 Faith Studies - الإنجليزية (160 مجلداً)</h2></div>
+            <div class="en-content"><h2>🌟 Faith Studies - English (160 Volumes)</h2></div>
             <div class="book-grid">
                 <div class="book-card">
                     <div class="book-cover"><img src="books/conscious-contemplation/en/conscious-contemplation-cover-en.png" alt="cover" onerror="this.src='https://via.placeholder.com/120x160?text=No+Cover'"></div>
@@ -765,8 +1072,8 @@
                     </div>
                 </div>
             </div>
-            <div class="ar-content" style="text-align:center; margin:25px;"><a href="english-books.html" style="font-weight:bold; color:#2c5f8a;">عرض جميع الكتب الإنجليزية (159) ←</a></div>
-            <div class="en-content" style="text-align:center; margin:25px;"><a href="english-books.html" style="font-weight:bold; color:#2c5f8a;">View all English books (159) →</a></div>
+            <div class="ar-content" style="text-align:center; margin:25px;"><a href="english-books.html" style="font-weight:bold; color:#2c5f8a;">عرض جميع الكتب الإنجليزية (160) ←</a></div>
+            <div class="en-content" style="text-align:center; margin:25px;"><a href="english-books.html" style="font-weight:bold; color:#2c5f8a;">View all English books (160) →</a></div>
         </section>
 
         <!-- قسم المؤلف -->
@@ -788,7 +1095,7 @@
                     <div class="author-info" style="flex: 2; min-width: 280px;">
                         <div class="ar-content info-card">
                             <h3>📖 السيرة الذاتية والأبحاث</h3>
-                            <p>خريج جامعة مونس (بلجيكا)، باحث متخصص في اللغويات البنيوية وتحليل النظم النصية والدراسات القرآنية الرقمية. قام بجمع وتأليف مجمّع علمي شامل يضم 159 عنوانًا متاحًا بالعربية والإنجليزية.</p>
+                            <p>خريج جامعة مونس (بلجيكا)، باحث متخصص في اللغويات البنيوية وتحليل النظم النصية والدراسات القرآنية الرقمية. قام بجمع وتأليف مجمّع علمي شامل يضم 160 عنوانًا متاحًا بالعربية والإنجليزية.</p>
                             <ul style="margin-top: 10px; margin-right: 20px;">
                                 <li>لغويات القرآن والتفكيك البنيوي</li>
                                 <li>التحليل الرقمي والنمذجة الخوارزمية للنصوص</li>
@@ -797,7 +1104,7 @@
                         </div>
                         <div class="en-content info-card">
                             <h3>📖 Biography & Research</h3>
-                            <p>Graduate of the University of Mons (Belgium), researcher specializing in structural linguistics, textual systems analysis, and digital Quranic studies. Author of an open-access collection of 159 titles across Arabic and English.</p>
+                            <p>Graduate of the University of Mons (Belgium), researcher specializing in structural linguistics, textual systems analysis, and digital Quranic studies. Author of an open-access collection of 160 titles across Arabic and English.</p>
                             <ul style="margin-top: 10px; margin-left: 20px;">
                                 <li>Quranic Linguistics & Structural Deconstruction</li>
                                 <li>Digital Manuscript & Textual Systems Modeling</li>
@@ -839,7 +1146,8 @@
                 </div>
             </div>
         </section>
-    <section><h2>الكتب الجديدة — New books</h2><ul><li><a href="books/The_Creature_Dabbah_in_the_Quran/ar/">159. الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين</a> · <a href="books/The_Creature_Dabbah_in_the_Quran/en/">English</a></li><li><a href="books/The_Basmala_A_Covenant_of_Life/ar/">158. البسملة: ميثاق حياة ومنهج معرفي</a> · <a href="books/The_Basmala_A_Covenant_of_Life/en/">English</a></li><li><a href="books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/ar/">157. هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS)</a> · <a href="books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/en/">English</a></li><li><a href="books/The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran/ar/">156. الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم</a> · <a href="books/The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran/en/">English</a></li><li><a href="books/The_Unseen_and_the_Witnessed/ar/">155. الغيب والشهادة في القرآن: هندسة المعرفة وحدود الإدراك وسنن انكشاف الحقيقة</a> · <a href="books/The_Unseen_and_the_Witnessed/en/">English</a></li><li><a href="books/Renewal_of_Convictions/ar/">154. تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني</a> · <a href="books/Renewal_of_Convictions/en/">English</a></li><li><a href="books/From_Supposition_to_the_Truth_of_Certainty/ar/">153. من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني</a> · <a href="books/From_Supposition_to_the_Truth_of_Certainty/en/">English</a></li><li><a href="books/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS/ar/">152. الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار</a> · <a href="books/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS/en/">English</a></li><li><a href="books/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an/ar/">151. العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة</a> · <a href="books/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an/en/">English</a></li><li><a href="books/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS/ar/">150. الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب»</a> · <a href="books/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS/en/">English</a></li><li><a href="books/The_Bee_Innate_Revelation_and_Stewardship/ar/">149. هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر</a> · <a href="books/The_Bee_Innate_Revelation_and_Stewardship/en/">English</a></li><li><a href="books/Valley_of_the_Ants/ar/">148. وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية</a> · <a href="books/Valley_of_the_Ants/en/">English</a></li><li><a href="books/Muhammad_in_Quran/ar/">147. مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل</a> · <a href="books/Muhammad_in_Quran/en/">English</a></li><li><a href="books/The_Architecture_of_Divine_Dominion/ar/">146. هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني</a> · <a href="books/The_Architecture_of_Divine_Dominion/en/">English</a></li><li><a href="books/Architecture_of_Quranic_Awareness/ar/">145. هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي</a> · <a href="books/Architecture_of_Quranic_Awareness/en/">English</a></li><li><a href="books/Architecture_of_Revelation/ar/">144. عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف</a> · <a href="books/Architecture_of_Revelation/en/">English</a></li><li><a href="books/The_Architecture_of_Precision_and_the_Infallibility_of_Revelation/ar/">143. رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني</a> · <a href="books/The_Architecture_of_Precision_and_the_Infallibility_of_Revelation/en/">English</a></li><li><a href="books/Deconstructing_the_quranic_texts_and_islamic_heritage/ar/">142. تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS)</a> · <a href="books/Deconstructing_the_quranic_texts_and_islamic_heritage/en/">English</a></li><li><a href="books/keys-to-quranic-contemplation/ar/">141. مفاتيح التدبّر القرآني: المثاني وهندسة المعنى</a> · <a href="books/keys-to-quranic-contemplation/en/">English</a></li><li><a href="books/The_measure_of_stewardship_in_surah_sad/ar/">140. نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات</a> · <a href="books/The_measure_of_stewardship_in_surah_sad/en/">English</a></li><li><a href="books/Mirrors_of_the_Cave_Vol_II/ar/">139. مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين</a> · <a href="books/Mirrors_of_the_Cave_Vol_II/en/">English</a></li><li><a href="books/dignity_of_women_part_II/ar/">138. كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف</a> · <a href="books/dignity_of_women_part_II/en/">English</a></li><li><a href="books/Lisan-al-Tasami/ar/">137. لسان التسامي: نحو قراءة باطنية-تكاشفية للنص القرآني والوجود</a> · <a href="books/Lisan-al-Tasami/en/">English</a></li><li><a href="books/Philosophy_of_Hajj_and_Stewardship/ar/">136. فلسفة الحج والاستخلاف</a> · <a href="books/Philosophy_of_Hajj_and_Stewardship/en/">English</a></li><li><a href="books/Hajj_Quranic_Reflections/ar/">135. تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران</a> · <a href="books/Hajj_Quranic_Reflections/en/">English</a></li><li><a href="books/The-Beautiful-Names-in-Quranic-Part-II/ar/">134. الأسماء الحسنى في اللسان القرآني — الجزء الثاني</a> · <a href="books/The-Beautiful-Names-in-Quranic-Part-II/en/">English</a></li></ul><ul><li><a href="books/Al-Muddaththir-in-the-Qurani/ar/">133. المُدَّثِّر في اللسان القرآني — هندسة الإنذار والتطهير والتذكرة</a> · <a href="books/Al-Muddaththir-in-the-Qurani/en/">English</a></li><li><a href="books/riba-quran-banking-vol4-96/ar/">132. الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع</a> · <a href="books/riba-quran-banking-vol4-96/en/">English</a></li><li><a href="books/riba-quran-banking-vol3-96/ar/">131. الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث</a> · <a href="books/riba-quran-banking-vol3-96/en/">English</a></li><li><a href="books/death-vocabulary-in-quran-part2-106-B/ar/">130. الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B)</a> · <a href="books/death-vocabulary-in-quran-part2-106-B/en/">English</a></li><li><a href="books/Isfar_AlSubh/ar/">129. إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني</a> · <a href="books/Isfar_AlSubh/en/">English</a></li><li><a href="books/Rabb_al_Alamin/ar/">128. رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟</a> · <a href="books/Rabb_al_Alamin/en/">English</a></li><li><a href="books/The_Mosque_and_the_House_in_Quranic/ar/">127. المسجد والبيت في اللسان القرآني</a> · <a href="books/The_Mosque_and_the_House_in_Quranic/en/">English</a></li><li><a href="books/Jinn_and_Devils_Quran_Volume_II/ar/">126. الجن والشياطين في القرآن — الجزء الثاني</a> · <a href="books/Jinn_and_Devils_Quran_Volume_II/en/">English</a></li></ul><ul><li><a href="books/The-Messiah-and-the-Dajjal/ar/">125. المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة</a> · <a href="books/The-Messiah-and-the-Dajjal/en/">English</a></li><li><a href="books/Istighfar_in_the_Quranic/ar/">124. الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران</a> · <a href="books/Istighfar_in_the_Quranic/en/">English</a></li><li><a href="books/Dhikr_in_the_Quranic/ar/">123. الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله</a> · <a href="books/Dhikr_in_the_Quranic/en/">English</a></li><li><a href="books/The-Qur'an-the-Prophetic-Elucidation-and-the-Narrated-Reports/ar/">122. القرآن والبيان النبوي والمرويات — مساءلة المرجعية واختبار اللسان</a> · <a href="books/The-Qur'an-the-Prophetic-Elucidation-and-the-Narrated-Reports/en/">English</a></li><li><a href="books/is-knowledge-sold/ar/">121. هل يُباع العلم أم يُباع الحق؟ — هندسة الشراء والثمن والكتمان في اللسان القرآني</a> · <a href="books/is-knowledge-sold/en/">English</a></li><li><a href="books/the_function_of_the_messenger/ar/">120. وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان</a> · <a href="books/the_function_of_the_messenger/en/">English</a></li></ul><ul><li><a href="books/fiqh-al-ilm-wal-lisan-part2/ar/">119. فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق</a> · <a href="books/fiqh-al-ilm-wal-lisan-part2/en/">English</a></li></ul><ul><li><a href="books/Engineering_Reflection_Qur’anic_Linguistic_Inquiry_and_the_Numerical_Measure_19/ar/">118. هندسة التدبر: فقه اللسان والختم السيبراني للوحي</a> · <a href="books/Engineering_Reflection_Qur’anic_Linguistic_Inquiry_and_the_Numerical_Measure_19/en/">English</a></li></ul><ul><li><a href="books/THE_BOOK_AS_WITNESS/ar/">117. الكِتَابُ الشَّاهِد</a> · <a href="books/THE_BOOK_AS_WITNESS/en/">English</a></li><li><a href="books/SHIRK_Engineering_of_Illusion_simplified/ar/">116. الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة</a> · <a href="books/SHIRK_Engineering_of_Illusion_simplified/en/">English</a></li></ul><ul><li><a href="books/SHIRK_Engineering_of_Illusion/ar/">115. الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني</a> · <a href="books/SHIRK_Engineering_of_Illusion/en/">English</a></li><li><a href="books/Fiqh_al-Wijdan/ar/">114. فقه الوجدان في اللسان القرآني</a> · <a href="books/Fiqh_al-Wijdan/en/">English</a></li><li><a href="books/Engineering_Transgression_Temptation_and_the_Tree/ar/">113. هندسة المخالفة والإغواء والشجرة في القرآن</a> · <a href="books/Engineering_Transgression_Temptation_and_the_Tree/en/">English</a></li></ul><p>90 كتابًا جديدًا، بترقيم 70–159.</p><a href="books-index.html">الفهرس الكامل — Full catalogue</a> · <a href="arabic-books.html">الكتب العربية</a> · <a href="english-books.html">English Books</a> · <a href="books.html">جدول جميع الكتب</a><!-- complete-crawlable-links:start --><details style="margin-top:16px"><summary style="cursor:pointer;font-weight:bold">فهرس الروابط المباشرة لجميع الكتب (1–159) — Complete Direct Book Links (318 Editions)</summary><ul>
+    <section><h2>الكتب الجديدة — New books</h2><ul><li><a href="books/digitizing-part2/ar/">160. رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني: من الرؤية إلى الواقع الرقمي</a> · <a href="books/digitizing-part2/en/">English</a></li><li><a href="books/The_Creature_Dabbah_in_the_Quran/ar/">159. الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين</a> · <a href="books/The_Creature_Dabbah_in_the_Quran/en/">English</a></li><li><a href="books/The_Basmala_A_Covenant_of_Life/ar/">158. البسملة: ميثاق حياة ومنهج معرفي</a> · <a href="books/The_Basmala_A_Covenant_of_Life/en/">English</a></li><li><a href="books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/ar/">157. هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS)</a> · <a href="books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/en/">English</a></li><li><a href="books/The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran/ar/">156. الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم</a> · <a href="books/The_Elephant_Engineering_the_Deconstruction_of_Inflation_in_the_Quran/en/">English</a></li><li><a href="books/The_Unseen_and_the_Witnessed/ar/">155. الغيب والشهادة في القرآن: هندسة المعرفة وحدود الإدراك وسنن انكشاف الحقيقة</a> · <a href="books/The_Unseen_and_the_Witnessed/en/">English</a></li><li><a href="books/Renewal_of_Convictions/ar/">154. تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني</a> · <a href="books/Renewal_of_Convictions/en/">English</a></li><li><a href="books/From_Supposition_to_the_Truth_of_Certainty/ar/">153. من الظنّ إلى حقّ اليقين: هندسة الإدراك والمعرفة والوعي والمسؤولية في اللسان القرآني</a> · <a href="books/From_Supposition_to_the_Truth_of_Certainty/en/">English</a></li><li><a href="books/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS/ar/">152. الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار</a> · <a href="books/The_Hoopoe_Architecture_of_Reconnaissance_and_Governance_of_Sure_Tidings_QCROS/en/">English</a></li><li><a href="books/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an/ar/">151. العنكبوت: وهن البيوت وشبكات الوهم في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وهندسة الأمان الزائف، وتفكيك المنظومات الضبابية والشبكات الهشة</a> · <a href="books/THE_SPIDER_Fragility_of_Houses_and_Webs_of_Illusion_in_the_Qur_an/en/">English</a></li><li><a href="books/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS/ar/">150. الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب»</a> · <a href="books/The_Fly_Architecture_of_Impotence_and_Dispossession_of_Will_QCROS/en/">English</a></li><li><a href="books/The_Bee_Innate_Revelation_and_Stewardship/ar/">149. هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر</a> · <a href="books/The_Bee_Innate_Revelation_and_Stewardship/en/">English</a></li><li><a href="books/Valley_of_the_Ants/ar/">148. وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية</a> · <a href="books/Valley_of_the_Ants/en/">English</a></li><li><a href="books/Muhammad_in_Quran/ar/">147. مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل</a> · <a href="books/Muhammad_in_Quran/en/">English</a></li><li><a href="books/The_Architecture_of_Divine_Dominion/ar/">146. هندسة الملكوت: كيف يُدير الرَّحْمَٰنُ خَلْقَهُ عبر الرُّسُل، والأنبياء، والمَدَد الكوني</a> · <a href="books/The_Architecture_of_Divine_Dominion/en/">English</a></li><li><a href="books/Architecture_of_Quranic_Awareness/ar/">145. هندسة الوعي القرآني: الدلالات الوظيفية والتشغيلية في لسان الوحي</a> · <a href="books/Architecture_of_Quranic_Awareness/en/">English</a></li><li><a href="books/Architecture_of_Revelation/ar/">144. عمارة الوحي وهندسة الوعي: الفروق التشغيلية بين (الكتاب، القرآن، الذكر، الفرقان) وأسرار الإعجاز التأليفي في بناء المصحف</a> · <a href="books/Architecture_of_Revelation/en/">English</a></li><li><a href="books/The_Architecture_of_Precision_and_the_Infallibility_of_Revelation/ar/">143. رحلة البيان والتفصيل في آيات الأحكام: من وهم النسخ والإبطال إلى هندسة الإحكام في فقه اللسان القرآني</a> · <a href="books/The_Architecture_of_Precision_and_the_Infallibility_of_Revelation/en/">English</a></li><li><a href="books/Deconstructing_the_quranic_texts_and_islamic_heritage/ar/">142. تفكيك النصوص القرآنية والتراث الإسلامي: من فوضى التقطيع الحرفي ووصاية الموروث إلى هندسة الوعي وبروتوكول التحقيق (QCROS)</a> · <a href="books/Deconstructing_the_quranic_texts_and_islamic_heritage/en/">English</a></li><li><a href="books/keys-to-quranic-contemplation/ar/">141. مفاتيح التدبّر القرآني: المثاني وهندسة المعنى</a> · <a href="books/keys-to-quranic-contemplation/en/">English</a></li><li><a href="books/The_measure_of_stewardship_in_surah_sad/ar/">140. نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات</a> · <a href="books/The_measure_of_stewardship_in_surah_sad/en/">English</a></li><li><a href="books/Mirrors_of_the_Cave_Vol_II/ar/">139. مرايا الكهف (2) — من فقه الاعتزال إلى هندسة التمكين</a> · <a href="books/Mirrors_of_the_Cave_Vol_II/en/">English</a></li><li><a href="books/dignity_of_women_part_II/ar/">138. كرامة المرأة في القرآن — الجزء الثاني: المرأة والرجل: تحرير ميزان العلاقات وسيادة الاستخلاف</a> · <a href="books/dignity_of_women_part_II/en/">English</a></li><li><a href="books/Lisan-al-Tasami/ar/">137. لسان التسامي: نحو قراءة باطنية-تكاشفية للنص القرآني والوجود</a> · <a href="books/Lisan-al-Tasami/en/">English</a></li><li><a href="books/Philosophy_of_Hajj_and_Stewardship/ar/">136. فلسفة الحج والاستخلاف</a> · <a href="books/Philosophy_of_Hajj_and_Stewardship/en/">English</a></li><li><a href="books/Hajj_Quranic_Reflections/ar/">135. تدبّرات في آيات الحج — الشعيرة ومقاصدها وآفاق المعرفة والعمران</a> · <a href="books/Hajj_Quranic_Reflections/en/">English</a></li><li><a href="books/The-Beautiful-Names-in-Quranic-Part-II/ar/">134. الأسماء الحسنى في اللسان القرآني — الجزء الثاني</a> · <a href="books/The-Beautiful-Names-in-Quranic-Part-II/en/">English</a></li></ul><ul><li><a href="books/Al-Muddaththir-in-the-Qurani/ar/">133. المُدَّثِّر في اللسان القرآني — هندسة الإنذار والتطهير والتذكرة</a> · <a href="books/Al-Muddaththir-in-the-Qurani/en/">English</a></li><li><a href="books/riba-quran-banking-vol4-96/ar/">132. الربا في القرآن والنظام المصرفي المعاصر — المجلد الرابع</a> · <a href="books/riba-quran-banking-vol4-96/en/">English</a></li><li><a href="books/riba-quran-banking-vol3-96/ar/">131. الربا في القرآن والنظام المصرفي المعاصر — المجلد الثالث</a> · <a href="books/riba-quran-banking-vol3-96/en/">English</a></li><li><a href="books/death-vocabulary-in-quran-part2-106-B/ar/">130. الموت والميتة والأموات والموتى في القرآن — الجزء الثاني (106-B)</a> · <a href="books/death-vocabulary-in-quran-part2-106-B/en/">English</a></li><li><a href="books/Isfar_AlSubh/ar/">129. إسفار الصبح المعرفي — قراءة لسانية روحية في هندسة الوعي القرآني</a> · <a href="books/Isfar_AlSubh/en/">English</a></li><li><a href="books/Rabb_al_Alamin/ar/">128. رَبُّ الْعَالَمِينَ وَرَبُّ «الْعَلِمِينَ»؟</a> · <a href="books/Rabb_al_Alamin/en/">English</a></li><li><a href="books/The_Mosque_and_the_House_in_Quranic/ar/">127. المسجد والبيت في اللسان القرآني</a> · <a href="books/The_Mosque_and_the_House_in_Quranic/en/">English</a></li><li><a href="books/Jinn_and_Devils_Quran_Volume_II/ar/">126. الجن والشياطين في القرآن — الجزء الثاني</a> · <a href="books/Jinn_and_Devils_Quran_Volume_II/en/">English</a></li></ul><ul><li><a href="books/The-Messiah-and-the-Dajjal/ar/">125. المسيح والدجال: من البيان القرآني إلى صناعة الأسطورة</a> · <a href="books/The-Messiah-and-the-Dajjal/en/">English</a></li><li><a href="books/Istighfar_in_the_Quranic/ar/">124. الاستغفار في اللسان القرآني — دراسة في الطلب والمغفرة والتوبة وإصلاح النفس والعمران</a> · <a href="books/Istighfar_in_the_Quranic/en/">English</a></li><li><a href="books/Dhikr_in_the_Quranic/ar/">123. الذِّكْر في اللسان القرآني — هندسة الحضور والوعي والرجوع إلى الله</a> · <a href="books/Dhikr_in_the_Quranic/en/">English</a></li><li><a href="books/The-Qur'an-the-Prophetic-Elucidation-and-the-Narrated-Reports/ar/">122. القرآن والبيان النبوي والمرويات — مساءلة المرجعية واختبار اللسان</a> · <a href="books/The-Qur'an-the-Prophetic-Elucidation-and-the-Narrated-Reports/en/">English</a></li><li><a href="books/is-knowledge-sold/ar/">121. هل يُباع العلم أم يُباع الحق؟ — هندسة الشراء والثمن والكتمان في اللسان القرآني</a> · <a href="books/is-knowledge-sold/en/">English</a></li><li><a href="books/the_function_of_the_messenger/ar/">120. وظيفة الرسول في اللسان القرآني — قراءة بنيوية في شبكة البعث والإرسال والبلاغ والبيان</a> · <a href="books/the_function_of_the_messenger/en/">English</a></li></ul><ul><li><a href="books/fiqh-al-ilm-wal-lisan-part2/ar/">119. فقه العلم واللسان القرآني — الجزء الثاني: شبكة العلم والاستخلاف والحضارة والأخلاق</a> · <a href="books/fiqh-al-ilm-wal-lisan-part2/en/">English</a></li></ul><ul><li><a href="books/Engineering_Reflection_Qur’anic_Linguistic_Inquiry_and_the_Numerical_Measure_19/ar/">118. هندسة التدبر: فقه اللسان والختم السيبراني للوحي</a> · <a href="books/Engineering_Reflection_Qur’anic_Linguistic_Inquiry_and_the_Numerical_Measure_19/en/">English</a></li></ul><ul><li><a href="books/THE_BOOK_AS_WITNESS/ar/">117. الكِتَابُ الشَّاهِد</a> · <a href="books/THE_BOOK_AS_WITNESS/en/">English</a></li><li><a href="books/SHIRK_Engineering_of_Illusion_simplified/ar/">116. الشِّرْك: كيف أحفظ قلبي لله؟ — الطبعة الميسّرة</a> · <a href="books/SHIRK_Engineering_of_Illusion_simplified/en/">English</a></li></ul><ul><li><a href="books/SHIRK_Engineering_of_Illusion/ar/">115. الشِّرْك: هندسة الوهم وتحرير الوعي الإنساني</a> · <a href="books/SHIRK_Engineering_of_Illusion/en/">English</a></li><li><a href="books/Fiqh_al-Wijdan/ar/">114. فقه الوجدان في اللسان القرآني</a> · <a href="books/Fiqh_al-Wijdan/en/">English</a></li><li><a href="books/Engineering_Transgression_Temptation_and_the_Tree/ar/">113. هندسة المخالفة والإغواء والشجرة في القرآن</a> · <a href="books/Engineering_Transgression_Temptation_and_the_Tree/en/">English</a></li></ul><p>91 كتابًا جديدًا، بترقيم 70–160.</p><a href="books-index.html">الفهرس الكامل — Full catalogue</a> · <a href="arabic-books.html">الكتب العربية</a> · <a href="english-books.html">English Books</a> · <a href="books.html">جدول جميع الكتب</a><!-- complete-crawlable-links:start --><details style="margin-top:16px"><summary style="cursor:pointer;font-weight:bold">فهرس الروابط المباشرة لجميع الكتب (1–160) — Complete Direct Book Links (320 Editions)</summary><ul>
+<li><a href="books/digitizing-part2/ar/">160. رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني: من الرؤية إلى الواقع الرقمي</a> · <a href="books/digitizing-part2/en/">Digitizing the Original Manuscripts of the Qur&#x27;an — Part II: From Vision to Digital Reality (English)</a></li>
 <li><a href="books/The_Creature_Dabbah_in_the_Quran/ar/">159. الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين</a> · <a href="books/The_Creature_Dabbah_in_the_Quran/en/">The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty (English)</a></li>
 <li><a href="books/The_Basmala_A_Covenant_of_Life/ar/">158. البسملة: ميثاق حياة ومنهج معرفي</a> · <a href="books/The_Basmala_A_Covenant_of_Life/en/">The Basmala: A Covenant of Life and an Epistemological Framework (English)</a></li>
 <li><a href="books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/ar/">157. هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS)</a> · <a href="books/Engineering_Satanic_Enticement_and_Mechanisms_of_Consciousness_Fortification/en/">Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS (English)</a></li>

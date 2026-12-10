@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-11-30",
   "summary": {
-    "ready": 314,
+    "ready": 316,
     "pending": 4
   },
   "editions": [
@@ -2548,6 +2548,22 @@
       "title": "The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty",
       "status": "ready",
       "drive_id": "1IlJjyqV3Nufs0PaGGudv-LaFyK1jB6i_"
+    },
+    {
+      "number": 160,
+      "book_id": "digitizing-part2",
+      "language": "ar",
+      "title": "رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني: من الرؤية إلى الواقع الرقمي",
+      "status": "ready",
+      "drive_id": "1uxj3tzyrKEWDw2MXuR0S2G9NOSJD67SC"
+    },
+    {
+      "number": 160,
+      "book_id": "digitizing-part2",
+      "language": "en",
+      "title": "Digitizing the Original Manuscripts of the Qur'an — Part II: From Vision to Digital Reality",
+      "status": "ready",
+      "drive_id": "1T3UlEtk-MPCBbhUOZ6k-MCAJu2P_amHs"
     }
   ]
 }

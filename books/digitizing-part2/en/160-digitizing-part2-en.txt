@@ -1,0 +1,233 @@
+LIGHT OF THE MIND & AUTHENTIC CONTEMPLATION SERIES
+
+Digitizing the Original Manuscripts of the Qur'an
+
+Part II: From Vision to Digital Reality
+
+Nasser Ibn Dawood — Condensed Conceptual English Edition (2026)
+
+[I. The Global Knowledge Manifesto]
+Knowledge is a universal right. The author firmly believes that wisdom should not be locked behind paywalls or language barriers.
+Global Access Policy: All books in this library are available for free in multiple digital formats (PDF, HTML, DOCX, TXT).
+The Digital Library: As of early 2026, the collection hosts 236 volumes (118 in Arabic and 118 in English), fully optimized for AI-assisted research and digital archiving.
+Official Platforms — Main Website: nasserhabitat.github.io/nasser-books-v2/ -> https://nasserhabitat.github.io/nasser-books-v2/
+GitHub Repository: github.com/nasserhabitat/nasser-books-v2 -> https://github.com/nasserhabitat/nasser-books-v2
+This manifesto is reproduced here as supplied by the author for this condensed edition.
+
+[II. Translator’s Note: The Bridge of Meaning]
+This English edition is a condensed conceptual adaptation. It is not a word-for-word translation, but rather an "extraction of essence." It presents the core philosophical framework in accessible English, omitting the exhaustive linguistic debates and classical references found in the original Arabic text.
+For the academic researcher: The original Arabic version remains the primary source for comprehensive linguistic analysis, detailed exegesis (Tafsir), and the complete bibliography.
+This adaptation also preserves the methodological status of the Arabic edition. A claim marked OPEN remains open; a CANDIDATE remains a candidate; a RESISTED or STRONGLY RESISTED claim is not revived through simplification; and a CLOSED result remains closed only within its declared scope. The aim is clarity without scientific inflation.
+Key Qur’anic terms are sometimes retained in transliteration—such as nafs, tawaffī, barzakh, and baʿth—when a single English equivalent would prematurely narrow the field under study.
+Primary Arabic Edition (Book 160 — Part II): Open Arabic Edition on Google Drive -> https://drive.google.com/drive/folders/1WjaF1Wc7E1rQDBTljSmx_ootSSFF0oKY
+Foundational Arabic Edition (Book 008 — Part I, March 2025): Open Part I Folder on Google Drive -> https://drive.google.com/drive/folders/1XfkyVs_5Tzx_eUL9xe2p9I_Ub1fslxr4
+
+
+==================================================
+Chapter 1: From Vision to Digital Reality
+==================================================
+
+“Read in the name of your Lord who created.” (Al-ʿAlaq 96:1)
+
+With that inaugural command, the journey of Qur’anic revelation began—calling humanity to mindful reading, inquiry, and direct reflection (tadabbur). Yet across centuries of habit, printed standardization, and surface-level recitation, an urgent question confronts the digital generation: how can readers reconnect directly with the pristine Qur’anic text as it stood in its earliest centuries, rather than viewing it solely through inherited layers of convention?
+
+
+--- 1.1 From Early Parchment to the Open Digital Age ---
+
+The Companions and early scribes recorded the Qur’an on parchment across the founding centers of Islam—Medina, Mecca, Kufa, Basra, Damascus, Cairo, and Yemen—in a majestic unpointed Kufic script (rasm) free of diacritical dots and vowel marks. That unpointed orthographic skeleton intentionally accommodated the recognized canonical readings (Qirāʾāt) while preserving the unity of the written scripture. Generations of specialists—from classical authorities like Abū ʿAmr al-Dānī to modern critical editors led by Prof. Dr. Tayyar Altıkulaç—studied and photographed surviving codices housed in museums worldwide.
+
+In Part I of this work (March 2025), digitizing those surviving codices was introduced as an ambitious vision. Today, in Part II (2026), that vision has matured into an open, verifiable digital reality: four major early Qur’anic codices—Cairo (Al-Mashhad al-Ḥusaynī), Imam (Tashkent / Dār Ṭalās), Topkapi Palace (Istanbul), and Sana’a (attributed to ʿAlī ibn Abī Ṭālib)—have been numbered, visually aligned, indexed by Surah, paired with seven canonical readings, and released freely to the global public.
+
+
+--- 1.2 Philosophy of Contemplation Across Multiple Readings (Qirāʾāt) ---
+
+Every early codex and every canonical reading displays documented nuances in orthography (rasm), verse numbering, or phonetic vocalization. Rather than concealing these variations or locking the reader into a single rigid printed mold, our framework embraces transparent comparative contemplation (tadabbur). Each digitized page therefore presents three distinct, honest layers:
+
+- 1. The Original Manuscript Plate (Final Authority): A high-clarity photograph of the actual parchment folio—the primary witness to which the reader always returns.
+
+- 2. Proposed Black Kufic Transcription (OPEN for Ongoing Verification): A plain-text digital rendering reflecting the manuscript’s unpointed Kufic rasm, offered to aid reading and inviting readers and scholars to verify every letter against the image.
+
+- 3. Dark-Red Search Reference Layer (Seven Canonical Readings): A modern vocalized or plain-orthography reference layer (Ḥafṣ Uthmani, Ḥafṣ Plain, Warsh, Qālūn, al-Dūrī, al-Sūsī, and Shuʿbah) added strictly for rapid keyword search and comparative study—never misrepresented as identical to the ancient rasm.
+
+[Methodological Honesty: What Is Completed vs. What Remains OPEN]
+COMPLETED WITHIN DECLARED SCOPE: Folio-by-folio numbering, visual boundary alignment, Surah bookmarking, multi-reading integration, duplicate/orientation repair, and public archiving across all four major manuscripts (Cairo, Imam, Topkapi, and Sana’a), plus the Golden Unified text-only edition.
+OPEN (Shared Scholarly Mandate): Exhaustive word-by-word and letter-by-letter visual verification of every manuscript plate image against the proposed black Kufic text remains OPEN. Serving the Qur’anic heritage is a collective, cumulative effort—every contemplating reader is invited to inspect the plates and report refinements.
+
+
+--- 1.3 From Six Founding Books to an Expanding 150+ Book Qur’anic Library ---
+
+When Part I appeared in March 2025, the project began with a founding nucleus of six books on Qur’anic orthography (rasm), Qur’anic linguistics, and manuscript-based contemplation. By 2026, that seed has blossomed on the official digital library platform (nasserhabitat.github.io/nasser-books-v2/) into 150 Arabic works dedicated to Qur’anic contemplation grounded in the pristine manuscripts—alongside its growing multilingual companion catalog—spanning Qur’anic terminology, narrative studies, psychology, ethics, and cosmology.
+
+
+==================================================
+Chapter 2: Quick Reader Pack (5 PDFs) & Open Repository
+==================================================
+
+
+--- 2.1 The Quick Reader Pack — 5 Searchable PDFs for Everyday Readers ---
+
+The complete research archive (covering seven canonical readings and uncompressed Word documents) exceeds 25 GB—invaluable for specialists, yet unnecessarily heavy for everyday readers who simply want a compact, fast, searchable set of manuscripts on a laptop, tablet, or phone. We therefore curated the Quick Reader Pack: just five core searchable PDF files (using modern unvocalized Ḥafṣ plain orthography for effortless Ctrl+F searching and full Surah Bookmarks), totaling under 675 MB combined across all four historic codices.
+
+# | Manuscript / Edition (Searchable PDF) | Scope & Structure | Size | Direct Google Drive Link
+1 | Golden Unified Text-Only Edition (Topkapi Rasm + Verification Appendix) | 156 pp · 114 Surahs (6,236 verses) | 1.62 MB | Download PDF (https://drive.google.com/file/d/1dHvlZtjj-NVfR-HPUCSAITK_HnFhg4Mr/view)
+2 | Cairo Codex Complete (Altıkulaç Color Edition + Plain Search) | 1,093 pp · All 114 Surahs | 146.2 MB | Download PDF (https://drive.google.com/file/d/1v-yUGQdbMFbxTEO0mwNg6kOAg8aTAClp/view)
+3 | Topkapi Codex Complete (Altıkulaç Arabic & Turkish Studies + 819 Plates) | 1,061 pp · 114 Surahs + 116 Bookmarks | 158.8 MB | Download PDF (https://drive.google.com/file/d/1C98ODtbYwYtKswc0Cezr9jvegBfTQy9Q/view)
+4 | Sana’a Codex (Attributed to ʿAlī) (Altıkulaç Study + 562 Color Plates) | 784 pp · 58 Continuous Surahs | 165.1 MB | Download PDF (https://drive.google.com/file/d/1Vrl_BYnY5204jFZ4wXDeLViLKlTQcNji/view)
+5 | Imam Codex Complete (Tashkent / Dār Ṭalās) (All 14 Sections Unified + Plain Search) | 1,316 pp · All 114 Surahs | 198.7 MB | Download PDF (https://drive.google.com/file/d/1mGWcaMS1Hb_AdeAMIpEE-vxJuR_7ZWtL/view)
+Bonus | Topkapi Ultra-HD Photographic Edition (1920×2560 px High-Zoom Plates) | 819 pp · 114 Surahs | 156.9 MB | Download PDF (https://drive.google.com/file/d/1Q3gpgyaFw-X4pFxkaeXA24Yts--LjT0K/view)
+
+
+--- 2.2 Complete Research Archive (Google Drive & OneDrive Mirrors) ---
+
+Researchers needing all seven canonical readings, editable Word (.docx) editions, verified encoding manuscripts, and technical audit reports can access two synchronized mirrors of the full archive:
+
+[Master Project Mirrors (Identical Synchronized Archives)]
+Google Drive Master Folder: https://drive.google.com/drive/folders/1sDK1RjttoSktKQaqUvL1lUqzZMfjSAeF -> https://drive.google.com/drive/folders/1sDK1RjttoSktKQaqUvL1lUqzZMfjSAeF
+Microsoft OneDrive Master Folder: Open Complete OneDrive Mirror -> https://1drv.ms/f/c/5840890994f66798/IgCYZ_aUCYlAIIBYrT0BAAAAAVJqE6se6QsS70A5O8lN8Jw?e=y0psoq
+
+Production Folder / File | Contents & Scope | Google Drive Link
+1. 02_النسخة_الأم (Master Edition) | Audited core digital text in authentic Kufic rasm (114 Surahs · 6,236 verses) | Open Folder (https://drive.google.com/drive/folders/18Tn8r2GWHCYOs7AinK-TJxhqKIFVC-Ll)
+2. Text-Only Digital Editions | Golden Unified Edition (Word & PDF — 156 pp) + 4-way comparison | Open Folder (https://drive.google.com/drive/folders/1CFjq0LYTVmlRibCSjBA5bFgJ0fU-W3FG)
+3. 03_نسخة_الترميز (Encoding Files) | Verified Cairo (1–2173) & 14 Imam section encodings (5–1316) | Open Folder (https://drive.google.com/drive/folders/1eykICdsZGoh8VcN_CQEoLklxeG9s61CH)
+4. 04_القاهرة_صفحات (Cairo) | 7-Qirāʾāt Word editions (1–2173) + Altıkulaç 114-Surah Word & PDF | Open Folder (https://drive.google.com/drive/folders/14nCgko7RUkSIfMTdID5Yii4_3gx2kddx)
+5. 04_الإمام_صفحات (Imam) | 7-Qirāʾāt unified Word editions (1–1316) + Searchable PDF subfolder | Open Folder (https://drive.google.com/drive/folders/1o1pT2u55mi6sKeS259GVbwyMO8P7gkfa)
+6. 04_طوب_قابي_صفحات (Topkapi) | 7-Qirāʾāt line-marked (^) + UHD 1920×2560 + Altıkulaç Arabic/Turkish | Open Folder (https://drive.google.com/drive/folders/1ccwNiemti2woaJQjiQIXvghDVE2uEyf8)
+7. Topkapi Line-Marked Audited | 3 audited masters (images with ^, images without ^, text-only: 12,335 ^) | Open Folder (https://drive.google.com/drive/folders/1pmk7fD89uLQw_IOdFRatYjezwoGoXQpX)
+8. 04_صنعاء_صفحات (Sana’a) | Verified encoding (1–564) + Altıkulaç complete Word & PDF (784 pp) | Open Folder (https://drive.google.com/drive/folders/1aj8yU7o_FxhKJDjztQMf5GHgt46_jBZB)
+9. 06_التقارير (Reports & Refs) | Audit reports, statistical logs, comparisons & scholarly references | Open Folder (https://drive.google.com/drive/folders/1ZZieXYoV_Pp-R1hHFvl1KZck9oTQkbKA)
+Workspace Guide & Status Report | Quick folder map (دليل مجلد العمل.txt) & full log (تقرير الحالة.txt) | Status Report (https://drive.google.com/file/d/1e32cg7eTXjLvi-WtWHyRAcvqEyfi7RTI/view)
+
+
+==================================================
+Chapter 3: Digitization & Alignment Methodology
+==================================================
+
+Standard optical character recognition (OCR) consistently fails on unpointed early Kufic Qur’anic script—misreading letterforms, scrambling columns, and corrupting verse markers. This project therefore replaced blind OCR with a disciplined hybrid methodology combining deterministic Python verification with direct page-by-page visual inspection.
+
+
+--- 3.1 The Three-Pillar Rule ---
+
+- Pillar 1 — Structural Numbering Reference (REF-numbering.json): Used exclusively to track the 114 Surahs and 6,236 Kufic verse boundaries; never permitted to overwrite the manuscript’s ancient spelling.
+
+- Pillar 2 — Authentic Rasm Master (MASTER-rasm.json): Preserves original unvocalized Kufic orthography (e.g., al-ṣalwah, al-ḥaywah, al-samawāt without alif) after comprehensive cleanup of merged verse numbers and shifted verse breaks.
+
+- Pillar 3 — The Manuscript Photograph as Final Authority: Whenever a word, letter, or page break is in doubt, the high-resolution folio photograph overrides every secondary digital text.
+
+
+--- 3.2 Preserving Authentic Kufic Scribal Features ---
+
+- Sequential Visual Encoding (*** → [N] N+1): Visually verified page boundaries are marked sequentially and programmatically converted into chained brackets [N] N+1, strictly audited for 0 gaps, 0 duplicates, and 0 overlaps.
+
+- Split Words Across Lines & Folios: Early Kufic scribes freely split a single Arabic word across two lines or two pages. Our transcriptions honor this faithfully—preserving both folio splits (e.g., Cairo [1821] 1822) and all 12,335 line-end markers (^) in Topkapi.
+
+- Documenting Historical Lacunae & Scan Defects: Historically missing leaves are explicitly tagged without shifting subsequent page numbering; upside-down scans (180°), duplicate scans, and binder swaps are documented and corrected.
+
+
+--- 3.3 Quantitative Harvest Across the Four Major Codices ---
+
+Qur’anic Codex | Verified Coverage | Key Visual & Technical Findings | Published Formats
+1. Cairo Codex (Al-Mashhad al-Ḥusaynī) | 2,173 aligned pages (114 Surahs) + Altıkulaç: 1,093 pp (114 Surahs) | 100% continuous sequence (0 gaps · 0 merged numbers); 42 replacement leaves documented; 2 missing Ghāfir spreads [814/b–816/a] restored in Altıkulaç. | 7-Qirāʾāt Word (1–2173) + Altıkulaç Word & PDF (114 Bookmarks)
+2. Imam Codex (Tashkent / Dār Ṭalās) | 1,316 aligned pages (14 sections) Al-Fātiḥah p.5 to Al-Nās p.1309 | Aligned strictly to black Kufic script (ignoring modern red glosses); fixed 5 upside-down 180° scans (pp. 151, 678, 708, 819, 1008); logged duplicate leaf (231–232) & swaps (940↔941, 1186, 1278). | 7-Qirāʾāt Unified Word + Searchable PDF (1,316 pp · 114 Bookmarks)
+3. Topkapi Codex (Istanbul Palace) | 6,236 verses · 12,335 (^) markers + UHD 819 pp + Altıkulaç 1,061 pp | Uniform page breaks eliminating overlap; removed 96 duplicates & restored 2 missing folios (pp. 133–134, 357–358) in UHD; unified Arabic study (124 pp), Surah index (2 pp) & Turkish study (116 pp). | 7-Qirāʾāt (^) Word + UHD Word & PDF + Complete Arabic/Turkish Word & PDF
+4. Sana’a Codex (Attributed to ʿAlī) | 547 Qur’anic folio sides ([1/b]–[275/a]) 58 Surahs (2:143–59:18) + Altıkulaç 784 pp | All 560 plates visually read (0 alignment errors); documented non-Qur’anic leaf [149/a] (notes & magic square between Al-Kahf and Maryam) and all 9 historical lacunae (including effaced bottom of [84/b], 8:62–65). | Verified Encoding (1–564) + Altıkulaç Word & PDF (58 Bookmarks)
+
+
+--- 3.4 The Seven Canonical Readings (Qirāʾāt) Reference Layer ---
+
+The Cairo, Imam, and Topkapi editions integrate seven search-and-comparison layers sourced from King Fahd Glorious Qur’an Printing Complex digital datasets: (1) Ḥafṣ ʿan ʿĀṣim (Uthmani script), (2) Ḥafṣ Plain (unvocalized modern spelling for instant search), (3) Warsh ʿan Nāfiʿ, (4) Qālūn ʿan Nāfiʿ, (5) al-Dūrī ʿan Abī ʿAmr, (6) al-Sūsī ʿan Abī ʿAmr, and (7) Shuʿbah ʿan ʿĀṣim.
+
+
+==================================================
+Chapter 4: The Golden Unified Text-Only Edition
+==================================================
+
+Many readers need a featherweight, image-free Qur’anic manuscript text (< 2 MB) for daily mobile reading and fast lexical searching. To construct a genuinely trustworthy text-only edition, we ran a word-by-word comparison across four pre-existing digital transcriptions in the workspace and then arbitrated every divergence directly against high-resolution Topkapi plates from Prof. Altıkulaç’s edition across 10 benchmark folios.
+
+
+--- 4.1 What 10/10 Direct Visual Verification Proved ---
+
+Inspecting plates [1/b–3/b], [5/a–b], [11/a], [37/a], [57/b], [144/a], [167/b], [188/b], [224/b], [240/a], [298/a], and [395/a] confirmed that the audited Master Edition (النسخة الأم) was remarkably faithful to the physical Topkapi codex:
+
+- Restoration Folios Preserved Faithfully: Opening folios of Sūrat al-Baqarah ([1/b–3/b]) are later physical museum restorations with distinctive spellings; the Master Edition faithfully reflects what actually appears on those leaves.
+
+- Authentic Scribe Traits Documented—Not Erased: Three remarkable physical scribal readings were visually verified on the parchment itself—kulū kulū in 2:57 (plate [5/b]), an yaqtulūnakum in 4:90 (plate [57/b]), and ūlā al-albāb in 39:18 (plate [298/a]). Rather than silently 'correcting' history, the Golden Edition preserves them honestly and documents each plate in its appendix.
+
+
+--- 4.2 Six Purely Digital Typo Fixes ---
+
+Conversely, visual inspection caught exactly six purely electronic transcription typos absent from the parchment—located in Al-Aʿrāf (7:191, 7:192), Al-Anfāl (8:48), Yūsuf (12:40, 12:41), and Al-Nūr (24:33). Fixing those six typos yielded the Golden Unified Edition for Contemplators (156 pages · 1.62 MB PDF · 308 KB DOCX · 114 Surah Bookmarks · methodological preface & verification appendix)—designed as a light daily companion that guides you back to the photographic plates whenever a verse invites deeper inquiry.
+
+
+==================================================
+Chapter 5: Practical User Manual & Folder Guide
+==================================================
+
+
+--- 5.1 Quick Decision Guide: Which File Should I Open? ---
+
+Your Reading or Research Goal | Recommended File | Where to Find It
+Light daily reading & fast phone search | Golden Unified Text-Only PDF (1.62 MB) | Quick Reader Pack #1 or Text-Only folder
+Instant Arabic keyword search jumping straight to a manuscript plate | Plain Ḥafṣ Searchable PDFs (Cairo, Topkapi, Sana’a, Imam) | Quick Reader Pack #2–#5 (Chapter 2)
+Comparing Kufic rasm against a specific Qirāʾah (Warsh, Qālūn, Dūrī, Sūsī, Shuʿbah) | Matching Qirāʾah Word (.docx) edition | 04_القاهرة / 04_الإمام / 04_طوب_قابي folders
+Academic apparatus, scholarly introductions & color facsimile plates | Prof. Tayyar Altıkulaç PDF editions | Cairo (1,093 pp) · Topkapi AR+TR (1,061 pp) · Sana’a (784 pp)
+Microscopic inspection of Kufic letterforms & parchment texture | Topkapi Ultra-HD PDF (1920×2560 px) | Quick Reader Pack Bonus or Topkapi/PDF
+Adding personal reflections, notes, or visual verification corrections | Downloadable Word (.docx) copy saved locally | Any production folder on Drive / OneDrive
+
+
+--- 5.2 Fast Navigation & Search Tips (PDF & Word) ---
+
+- 1. PDF Files (Fastest Across All Devices): Open in Adobe Acrobat Reader, Chrome, Edge, or any modern PDF viewer. Open the Bookmarks panel to jump instantly to any of the 114 Surahs (or 58 in Sana’a, plus the Surah Index and Turkish study in Topkapi). Press Ctrl+F and type two or three words from any verse.
+
+- 2. Large Word (.docx) Editions (100 MB–1 GB): Download the file to local storage first rather than previewing in a web browser, then open in desktop Microsoft Word. Press Ctrl+F and select the Headings tab in the Navigation Pane for one-click Surah navigation.
+
+- 3. Modern Spelling vs. Kufic Rasm Search: Search the dark-red reference layer with everyday modern Arabic spelling; if searching inside the black Kufic text, use manuscript orthography (e.g., الصلوة instead of الصلاة, السموت instead of السماوات).
+
+
+--- 5.3 Key to Symbols Inside the Files ---
+
+- Black Text Beneath the Plate: Proposed Kufic rasm transcription—meant to be read, contemplated, and visually verified against the photograph above it.
+
+- Dark-Red Text Beneath the Black Text: Modern reference text in the chosen canonical reading (Qirāʾah) for rapid searching and comparison—not assumed identical to the ancient rasm.
+
+- Markers [N], ^, and ❖: [N] denotes a verified page/folio boundary in encoding files; ^ marks an original manuscript line break in Topkapi; ❖ visually separates verse numbers cleanly in the Golden Unified Edition.
+
+
+==================================================
+Chapter 6: This Book Is You! — Contact & Licensing
+==================================================
+
+Part II is not the end of the journey—it is an open invitation to enter a new era of direct, evidence-grounded Qur’anic contemplation. With four major codices aligned and accessible, the Quick Reader Pack ready in five clicks, and an expanding open library of 150+ Qur’anic books, the next chapter belongs to you:
+
+- Contemplate Directly: Engage the Book of God with an open mind and humble heart, encountering the pristine parchment witness before inherited assumptions narrow its horizon.
+
+- Verify & Refine (OPEN Mandate): Choose a Surah or a set of folios from Cairo, Imam, Topkapi, or Sana’a; compare the parchment photograph letter-by-letter against the black transcription and canonical readings; and record any correction or orthographic insight you uncover.
+
+- Share Openly: Send your verification notes and reflections so they can enrich future releases of this free global archive.
+
+Let us make the digital era a golden age of authentic Qur’anic contemplation.
+
+
+--- Contact & Official Direct Access ---
+
+Author: Nasser Ibn Dawood (Engineer & Qur’anic Researcher) (https://nasserhabitat.github.io/nasser-books-v2/)
+
+Email: nasserhabitat@gmail.com (mailto:nasserhabitat@gmail.com)
+
+Official Digital Library Website: https://nasserhabitat.github.io/nasser-books-v2/ (https://nasserhabitat.github.io/nasser-books-v2/)
+
+GitHub Repository: https://github.com/nasserhabitat/nasser-books-v2 (https://github.com/nasserhabitat/nasser-books-v2)
+
+Book 160 Folder (Part II — Arabic & English): https://drive.google.com/drive/folders/1MdWR3NKNnlTk-ACVPDh_2JipUkLGY4YQ (https://drive.google.com/drive/folders/1MdWR3NKNnlTk-ACVPDh_2JipUkLGY4YQ)
+
+Book 008 Folder (Part I — Foundational March 2025): https://drive.google.com/drive/folders/1XfkyVs_5Tzx_eUL9xe2p9I_Ub1fslxr4 (https://drive.google.com/drive/folders/1XfkyVs_5Tzx_eUL9xe2p9I_Ub1fslxr4)
+
+Complete Digitized Manuscripts (Google Drive): https://drive.google.com/drive/folders/1sDK1RjttoSktKQaqUvL1lUqzZMfjSAeF (https://drive.google.com/drive/folders/1sDK1RjttoSktKQaqUvL1lUqzZMfjSAeF)
+
+Complete Digitized Manuscripts (OneDrive): Open Synchronized OneDrive Mirror (https://1drv.ms/f/c/5840890994f66798/IgCYZ_aUCYlAIIBYrT0BAAAAAVJqE6se6QsS70A5O8lN8Jw?e=y0psoq)
+
+AI-Optimized Index: ai-index.json
+
+
+--- Open License ---
+
+This project is released under the MIT License. All textual and educational content is freely available for study, verification, translation, and non-restrictive sharing under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).

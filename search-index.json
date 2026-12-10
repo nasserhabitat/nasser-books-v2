@@ -11076,6 +11076,69 @@
           "cover": "books/The_Creature_Dabbah_in_the_Quran/en/The_Creature_Dabbah_in_the_Quran-en-cover.png"
         }
       }
+    },
+    {
+      "id": "digitizing-part2",
+      "book_number": 160,
+      "titles": {
+        "ar": "رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني: من الرؤية إلى الواقع الرقمي",
+        "en": "Digitizing the Original Manuscripts of the Qur'an — Part II: From Vision to Digital Reality"
+      },
+      "description": {
+        "ar": "يوثّق تحوّل رقمنة أربع مخطوطات قرآنية كبرى (القاهرة، الإمام، طوب قابي، صنعاء) إلى واقع رقمي متاح للعامة، ويضم حزمة القارئ السريعة (5 ملفات PDF)، ومنهجية الترقيم، والنسخة الذهبية بلا صور، ودليل التشغيل الكامل، مع دعوة الباحثين والمتدبرين لاستكمال تدقيق محتوى صور المخطوطات.",
+        "en": "Documents the transformation of digitizing four major early Qur'anic manuscripts (Cairo, Imam/Tashkent, Topkapi, and Sana'a) into an open digital reality. Includes the Quick Reader Pack (5 searchable PDFs), folio numbering methodology, the Golden Unified text-only edition, complete operating guide, and an open scholarly call to continue word-by-word visual verification."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "رقمنة المخطوطات القرآنية",
+          "حزمة القارئ السريعة",
+          "مصحف القاهرة",
+          "مصحف طوب قابي",
+          "مصحف صنعاء",
+          "مصحف الإمام طشقند",
+          "النسخة الذهبية الموحدة",
+          "الروايات السبع",
+          "الرسم الكوفي",
+          "تدقيق المخطوطات",
+          "فقه اللسان القرآني"
+        ],
+        "topics_en": [
+          "Digitizing Quranic Manuscripts",
+          "Quick Reader Pack",
+          "Cairo Codex",
+          "Topkapi Codex",
+          "Sanaa Codex",
+          "Imam Tashkent Codex",
+          "Golden Unified Edition",
+          "Seven Canonical Readings",
+          "Early Kufic Rasm",
+          "Manuscript Verification",
+          "Quranic linguistic jurisprudence"
+        ],
+        "edition_notes": {
+          "ar": "الإصدار المستقل (2026) — الجزء الثاني المكمّل للكتاب التأسيسي رقم 008 (مارس 2025)، يضم حزمة القارئ السريعة (5 ملفات PDF قابلة للبحث) وروابط الأرشيف الكامل للمشروع على Google Drive وOneDrive.",
+          "en": "Condensed Conceptual English Edition (2026) — Part II complementing the foundational Book 008 (March 2025), featuring the Quick Reader Pack (5 searchable PDFs) and full dual-mirror research archives."
+        }
+      },
+      "links": {
+        "ar": {
+          "text": "books/digitizing-part2/ar/160-digitizing-part2-ar.txt",
+          "cover": "books/digitizing-part2/ar/digitizing-part2-ar-cover.png"
+        },
+        "en": {
+          "text": "books/digitizing-part2/en/160-digitizing-part2-en.txt",
+          "cover": "books/digitizing-part2/en/digitizing-part2-en-cover.png"
+        }
+      }
     }
   ]
 }
