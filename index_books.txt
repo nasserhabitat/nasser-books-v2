@@ -1,6 +1,6 @@
 ================================================================================
-الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (165 كتابًا / 330 إصدارًا)
-MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (165 BOOKS)
+الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (167 كتابًا / 334 إصدارًا)
+MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (167 BOOKS)
 ================================================================================
 المؤلف / Author: ناصر ابن داوود (Nasser Ibn Dawood)
 آخر تحديث / Last Updated: 2026-12-16
@@ -8,14 +8,14 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (165 BOOK
 مجلد Google Drive الرئيسي (google_books): https://drive.google.com/drive/folders/1YyhiNeosqxLYfxxFHX2Dfs9yJBgkgMbv
 
 إرشادات البحث للذكاء الاصطناعي (Gemini / AI Search):
-جميع مجلدات الكتب (001-165) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).
+جميع مجلدات الكتب (001-167) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).
 تربط هذه الوثيقة بين المواضيع والعناوين والكلمات المفتاحية العربية وبين مجلدات الكتب الموحّدة في Google Drive وروابطها المباشرة (DOCX / PDF / TXT).
 
 --------------------------------------------------------------------------------
 أولًا: خريطة المحاور والموضوعات الكبرى (THEMATIC SUBJECT MAP)
 --------------------------------------------------------------------------------
 
-[1] فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) | Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (105 كتابًا)
+[1] فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) | Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (107 كتابًا)
   - الكتاب 1: نحو تدبر واعٍ | Towards Conscious Contemplation | Drive: 001-conscious-contemplation - نحو تدبر واعٍ
   - الكتاب 2: أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان | Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue | Drive: 002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني
   - الكتاب 3: تغيير المفاهيم | Changing the Concepts | Drive: 003-changing-the-concepts - تغيير المفاهيم
@@ -121,6 +121,8 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (165 BOOK
   - الكتاب 163: هندسة القيّومية والملكوت — المرافق العلمي والتوثيقي (السجلات والملاحق A–E وH) | The Architecture of Qayyūmiyyah and Malakūt: Scientific and Documentary Companion (Appendices A–E & H) | Drive: 163-Qayyumiyyah_Companion - هندسة القيومية والملكوت - المرافق العلمي
   - الكتاب 164: الناقة: هندسة تقاسم الموارد وحُرمة السنن المشتركة في القرآن الكريم | The She-Camel (Al-Nāqah): Architecture of Resource Sharing and Sanctity of Shared Laws in the Qur’an | Drive: 164-The-She-Camel-الناقة-في-القرآن
   - الكتاب 165: الأنعام في القرآن الكريم: بين الرسم العثماني (الانعم)، والأزواج الثمانية، وهندسة النِّعَم الحيّة المسخَّرة | Al-Anʿām in the Qur’an: Livestock, the ʿUthmānic Script, and the Eight Pairs — How Living Beings Become a Source of Provision | Drive: 165-ANAM-الانعام-في-القرآن
+  - الكتاب 166: الكبش والفداء في مشهد الذبح العظيم: دراسة بنيوية وتشغيلية في فقه الذبح والنحر والهدي والفداء | The Ram and the Ransom in the Scene of the Mighty Sacrifice: A Structural and Operational Study in Dhabḥ, Naḥr, Hady, and Fidāʾ | Drive: 166-DHIBH-الكبش-والذبح-العظيم
+  - الكتاب 167: الطير في القرآن الكريم: سنن الإمساك والتسبيح والأممية، وهندسة المنطق والإرسال والبلاغ | The Bird in the Qur’an: Sunan of Suspension, Glorification, and Communal Order under QCROS v1.6 | Drive: 167-The_Bird_in_the_Quran_الطير_في_القرآن
 
 [2] هندسة الوعي والإدراك والقلب والنفس والوجدان | Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (74 كتابًا)
   - الكتاب 1: نحو تدبر واعٍ | Towards Conscious Contemplation | Drive: 001-conscious-contemplation - نحو تدبر واعٍ
@@ -242,7 +244,7 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (165 BOOK
   - الكتاب 162: هندسة القيّومية والملكوت: الذات الإلهية ومراتب التدبير الكوني في اللسان القرآني (النسخة العلمية) | The Architecture of Qayyūmiyyah and Malakūt: The Divine Essence and the Tiers of Cosmic Governance in the Qur’anic Tongue (Scientific Edition) | Drive: 162-Qayyumiyyah_Scientific - هندسة القيومية والملكوت - العلمية
   - الكتاب 163: هندسة القيّومية والملكوت — المرافق العلمي والتوثيقي (السجلات والملاحق A–E وH) | The Architecture of Qayyūmiyyah and Malakūt: Scientific and Documentary Companion (Appendices A–E & H) | Drive: 163-Qayyumiyyah_Companion - هندسة القيومية والملكوت - المرافق العلمي
 
-[4] معجم الكائنات التشغيلية والسنن الكونية والخلق | Operational Creatures, Cosmic Laws & Creation (54 كتابًا)
+[4] معجم الكائنات التشغيلية والسنن الكونية والخلق | Operational Creatures, Cosmic Laws & Creation (56 كتابًا)
   - الكتاب 3: تغيير المفاهيم | Changing the Concepts | Drive: 003-changing-the-concepts - تغيير المفاهيم
   - الكتاب 4: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1 | Drive: 004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1
   - الكتاب 5: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2 | Drive: 005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2
@@ -297,8 +299,10 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (165 BOOK
   - الكتاب 163: هندسة القيّومية والملكوت — المرافق العلمي والتوثيقي (السجلات والملاحق A–E وH) | The Architecture of Qayyūmiyyah and Malakūt: Scientific and Documentary Companion (Appendices A–E & H) | Drive: 163-Qayyumiyyah_Companion - هندسة القيومية والملكوت - المرافق العلمي
   - الكتاب 164: الناقة: هندسة تقاسم الموارد وحُرمة السنن المشتركة في القرآن الكريم | The She-Camel (Al-Nāqah): Architecture of Resource Sharing and Sanctity of Shared Laws in the Qur’an | Drive: 164-The-She-Camel-الناقة-في-القرآن
   - الكتاب 165: الأنعام في القرآن الكريم: بين الرسم العثماني (الانعم)، والأزواج الثمانية، وهندسة النِّعَم الحيّة المسخَّرة | Al-Anʿām in the Qur’an: Livestock, the ʿUthmānic Script, and the Eight Pairs — How Living Beings Become a Source of Provision | Drive: 165-ANAM-الانعام-في-القرآن
+  - الكتاب 166: الكبش والفداء في مشهد الذبح العظيم: دراسة بنيوية وتشغيلية في فقه الذبح والنحر والهدي والفداء | The Ram and the Ransom in the Scene of the Mighty Sacrifice: A Structural and Operational Study in Dhabḥ, Naḥr, Hady, and Fidāʾ | Drive: 166-DHIBH-الكبش-والذبح-العظيم
+  - الكتاب 167: الطير في القرآن الكريم: سنن الإمساك والتسبيح والأممية، وهندسة المنطق والإرسال والبلاغ | The Bird in the Qur’an: Sunan of Suspension, Glorification, and Communal Order under QCROS v1.6 | Drive: 167-The_Bird_in_the_Quran_الطير_في_القرآن
 
-[5] العبادات والشعائر والذكر والتسبيح والاستغفار | Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (37 كتابًا)
+[5] العبادات والشعائر والذكر والتسبيح والاستغفار | Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (39 كتابًا)
   - الكتاب 3: تغيير المفاهيم | Changing the Concepts | Drive: 003-changing-the-concepts - تغيير المفاهيم
   - الكتاب 4: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1 | Drive: 004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1
   - الكتاب 5: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2 | Drive: 005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2
@@ -336,6 +340,8 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (165 BOOK
   - الكتاب 150: الذباب: هندسة العجز واستلاب الإرادة في القرآن الكريم — قراءة بنيوية وتشغيلية في فقه اللسان، وتفكيك منظومات الاستلاب، وميزان «ضعف الطالب والمطلوب» | The Fly: The Architecture of Impotence and the Dispossession of Will in the Qur’an — A Structural and Operational Reading in Qur’anic Semantics, Dispossession Systems, and the Balance of “Weak Are the Seeker and the Sought” | Drive: 150-The_Fly_Architecture_of_Impotence_QCROS - الذباب - هندسة العجز واستلاب الإرادة
   - الكتاب 154: تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني | Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue | Drive: 154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين
   - الكتاب 156: الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم | The Elephant: Engineering the Deconstruction of Inflation and the Collapse of Arrogant Power in the Qur’an | Drive: 156-The_Elephant_Engineering_Deconstruction_of_Inflation - الفيل - هندسة تفكيك التضخم ومصارع القوة
+  - الكتاب 166: الكبش والفداء في مشهد الذبح العظيم: دراسة بنيوية وتشغيلية في فقه الذبح والنحر والهدي والفداء | The Ram and the Ransom in the Scene of the Mighty Sacrifice: A Structural and Operational Study in Dhabḥ, Naḥr, Hady, and Fidāʾ | Drive: 166-DHIBH-الكبش-والذبح-العظيم
+  - الكتاب 167: الطير في القرآن الكريم: سنن الإمساك والتسبيح والأممية، وهندسة المنطق والإرسال والبلاغ | The Bird in the Qur’an: Sunan of Suspension, Glorification, and Communal Order under QCROS v1.6 | Drive: 167-The_Bird_in_the_Quran_الطير_في_القرآن
 
 [6] التشريع والأحكام والأسرة والاقتصاد والربا والميراث | Jurisprudence, Rulings, Family, Economics, Ribā & Inheritance (38 كتابًا)
   - الكتاب 15: الدم | Blood - the code of existence that we neglected | Drive: 015-blood - الدم
@@ -446,7 +452,7 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (165 BOOK
   - الكتاب 159: الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين | The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty | Drive: 159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين
 
 ================================================================================
-ثانيًا: البطاقة التفصيلية لجميع الكتب (1–165)
+ثانيًا: البطاقة التفصيلية لجميع الكتب (1–167)
 ================================================================================
 
 [الكتاب 1 / Book 1]
@@ -3253,3 +3259,37 @@ Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/Al_Anam_Liv
 Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/Al_Anam_Livestock_in_the_Quran/ar/165-Al_Anam_Livestock_in_the_Quran-ar.txt
 Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/Al_Anam_Livestock_in_the_Quran/en/
 Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/Al_Anam_Livestock_in_the_Quran/en/165-Al_Anam_Livestock_in_the_Quran-en.txt
+
+[الكتاب 166 / Book 166]
+العنوان العربي: الكبش والفداء في مشهد الذبح العظيم: دراسة بنيوية وتشغيلية في فقه الذبح والنحر والهدي والفداء
+English Title: The Ram and the Ransom in the Scene of the Mighty Sacrifice: A Structural and Operational Study in Dhabḥ, Naḥr, Hady, and Fidāʾ
+مجلد Google Drive: 166-DHIBH-الكبش-والذبح-العظيم (https://drive.google.com/drive/folders/1fJIw2C64h-HCC00S_woXipTcYZplhu_D)
+الملخص العربي: المجلد 13 في «معجم الكائنات التشغيلية في القرآن» (DHIBH-01 — QCROS v1.6)؛ يستقرئ مشهد الرؤيا والابتلاء والفداء في سورة الصافات (99–111)، ويحرّر الألفاظ الأربعة (ذ ب ح، ن ح ر، هـ د ي، ف د ي) والفارق بين «الذَّبْح» و«الذِّبْح»، ويحلّل ميزان التقوى (الحج: 37) ومصفوفة السكوت النصي ونقد المرويات في 85 دعوى محكّمة.
+English Summary: Volume 13 of the Lexicon of Operational Creatures in the Qur’an (DHIBH-01 — QCROS v1.6). Audits the scene of vision, trial, and ransom in Sūrat al-Ṣāffāt (Q 37:99–111), conducts exhaustive corpus induction of dhabḥ, naḥr, hady, and fidāʾ, moves from the 'physics of blood' to the 'chemistry of purification' (Q 22:37), and documents 85 audited claims.
+الكلمات المفتاحية (عربي): الكبش والفداء، الذبح العظيم، معجم الكائنات التشغيلية، سورة الصافات، الذبح والنحر والهدي والفداء، ميزان التقوى، السكوت النصي، الأضحية والهدي، فقه اللسان القرآني، QCROS
+Keywords (EN): The Ram and the Ransom, Mighty Sacrifice (Dhibh Azim), Lexicon of Operational Creatures, Surat al-Saffat, Dhabh Nahr Hady Fida, Taqwa and Purification, Textual Silence, Quranic linguistic jurisprudence, QCROS
+Drive AR DOCX: https://drive.google.com/file/d/1bQGNC37ZCUP-Z8a86zj-ao8rHqtrSD_b/view
+Drive AR PDF:  https://drive.google.com/file/d/1TFj1aPnonEm_oXFkcgcfmTBmo7dtVaeR/view
+Drive EN DOCX: https://drive.google.com/file/d/1eYm9LALi-rKTchef9MgiWa-RGuamAsnf/view
+Drive EN PDF:  https://drive.google.com/file/d/1F46F_hOsMMUopfHRlcW08X5r-br_raaY/view
+Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/Al_Dhibh_The_Ram_and_Great_Sacrifice/ar/
+Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/Al_Dhibh_The_Ram_and_Great_Sacrifice/ar/166-Al_Dhibh_The_Ram_and_Great_Sacrifice-ar.txt
+Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/Al_Dhibh_The_Ram_and_Great_Sacrifice/en/
+Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/Al_Dhibh_The_Ram_and_Great_Sacrifice/en/166-Al_Dhibh_The_Ram_and_Great_Sacrifice-en.txt
+
+[الكتاب 167 / Book 167]
+العنوان العربي: الطير في القرآن الكريم: سنن الإمساك والتسبيح والأممية، وهندسة المنطق والإرسال والبلاغ
+English Title: The Bird in the Qur’an: Sunan of Suspension, Glorification, and Communal Order under QCROS v1.6
+مجلد Google Drive: 167-The_Bird_in_the_Quran_الطير_في_القرآن (https://drive.google.com/drive/folders/1blz4cNlB9GGxB-iLoMF23djRNyv3aPCC)
+الملخص العربي: دراسة قرآنية تحكيمية شاملة في 26 وحدة (TAYR-01 — QCROS v1.6) ضمن «معجم الكائنات التشغيلية»؛ تستقرئ جميع موارد مادة (ط ي ر) (29 موضعاً في 24 آية) في ستة محاور، وتفحص سنن الإمساك والتسبيح والأممية، ومنطق الطير، ورسم الطير واختبار الهمزة، مع قاعدة عدم الانهيار المتبادل والأطروحات الثماني (H01–H08).
+English Summary: A comprehensive 26-unit adjudicative study (TAYR-01 — QCROS v1.6) surveying all 29 Qur’anic occurrences of root ṭ-y-r across 24 verses. Explores the cosmic laws (sunan) of divine suspension, glorification, communal order (umam), avian speech (manṭiq al-ṭayr), and Uthmanic orthography under the Non-Collapse Rule and Mathani-Net.
+الكلمات المفتاحية (عربي): الطير في القرآن، معجم الكائنات التشغيلية، سنن الإمساك والتسبيح، الأممية، منطق الطير، رسم الطير واختبار الهمزة، قاعدة عدم الانهيار المتبادل، فقه اللسان القرآني، MATHANI-NET، QCROS
+Keywords (EN): The Bird in the Quran, Al-Tayr, Lexicon of Operational Creatures, Divine Suspension and Glorification, Communal Order (Umam), Mantiq al-Tayr, Non-Collapse Rule, Quranic linguistic jurisprudence, QCROS
+Drive AR DOCX: https://drive.google.com/file/d/1hy7tlD_yXCYWADK8T1ZcGJsiN_XAiYsR/view
+Drive AR PDF:  
+Drive EN DOCX: https://drive.google.com/file/d/1aK4_vF3qFKO0qYno5MFgm-MfkDGvcJi5/view
+Drive EN PDF:  
+Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/ar/
+Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/ar/167-The_Bird_in_the_Quran-ar.txt
+Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/en/
+Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/en/167-The_Bird_in_the_Quran-en.txt

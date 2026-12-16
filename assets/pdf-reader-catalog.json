@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-11-30",
   "summary": {
-    "ready": 326,
-    "pending": 4
+    "ready": 328,
+    "pending": 6
   },
   "editions": [
     {
@@ -2644,6 +2644,36 @@
       "title": "Al-Anʿām in the Qur’an: Livestock, the ʿUthmānic Script, and the Eight Pairs — How Living Beings Become a Source of Provision",
       "status": "ready",
       "drive_id": "1f_Bq4tXuxJ_S0sVUzg_BNfUikVv9A6g5"
+    },
+    {
+      "number": 166,
+      "book_id": "Al_Dhibh_The_Ram_and_Great_Sacrifice",
+      "language": "ar",
+      "title": "الكبش والفداء في مشهد الذبح العظيم: دراسة بنيوية وتشغيلية في فقه الذبح والنحر والهدي والفداء",
+      "status": "ready",
+      "drive_id": "1TFj1aPnonEm_oXFkcgcfmTBmo7dtVaeR"
+    },
+    {
+      "number": 166,
+      "book_id": "Al_Dhibh_The_Ram_and_Great_Sacrifice",
+      "language": "en",
+      "title": "The Ram and the Ransom in the Scene of the Mighty Sacrifice: A Structural and Operational Study in Dhabḥ, Naḥr, Hady, and Fidāʾ",
+      "status": "ready",
+      "drive_id": "1F46F_hOsMMUopfHRlcW08X5r-br_raaY"
+    },
+    {
+      "number": 167,
+      "book_id": "The_Bird_in_the_Quran",
+      "language": "ar",
+      "title": "الطير في القرآن الكريم: سنن الإمساك والتسبيح والأممية، وهندسة المنطق والإرسال والبلاغ",
+      "status": "pending"
+    },
+    {
+      "number": 167,
+      "book_id": "The_Bird_in_the_Quran",
+      "language": "en",
+      "title": "The Bird in the Qur’an: Sunan of Suspension, Glorification, and Communal Order under QCROS v1.6",
+      "status": "pending"
     }
   ]
 }

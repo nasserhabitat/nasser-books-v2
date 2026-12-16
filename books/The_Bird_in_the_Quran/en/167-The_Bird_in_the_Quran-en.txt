@@ -1,0 +1,459 @@
+THE QUR'ANIC CONCEPTUAL LIBERATION PROJECT — RECORD TAYR-01
+
+The Bird in the Qur'an
+
+A Condensed Conceptual Adaptation under the QCROS v1.6 Adjudication Protocol
+(Based on the Complete 26-Unit Arabic Edition)
+
+Nasser Ibn Dawood
+2026
+
+I. The Global Knowledge Manifesto
+
+Knowledge is a universal right. The author firmly believes that wisdom should not be locked behind paywalls or language barriers.
+
+Global Access Policy: All books in this library are available for free in multiple digital formats (PDF, HTML, DOCX, TXT).
+
+The Digital Library: As of early 2026, the collection hosts 236 volumes (118 in Arabic and 118 in English), fully optimized for AI-assisted research and digital archiving.
+
+Official Platforms: Main Website: nasserhabitat.github.io/nasser-books -v2/  |  GitHub: nasserhabitat/nasser-books -v2
+
+This manifesto is reproduced here as supplied by the author for this condensed edition.
+
+II. Translator’s Note: The Bridge of Meaning
+
+This English edition is a condensed conceptual adaptation. It is not a word-for-word translation, but rather an "extraction of essence." It presents the core philosophical framework in accessible English, omitting the exhaustive linguistic debates and classical references found in the original Arabic text.
+
+For the academic researcher: The original Arabic version remains the primary source for comprehensive linguistic analysis, detailed exegesis (Tafsir), and the complete bibliography.
+
+This adaptation also preserves the methodological status of the Arabic edition. A claim marked OPEN remains open; a CANDIDATE remains a candidate; a RESISTED or STRONGLY RESISTED claim is not revived through simplification; and a CLOSED result remains closed only within its declared scope. The aim is clarity without scientific inflation.
+
+Key Qur’anic terms are sometimes retained in transliteration—such as nafs, tawaffī, barzakh, and baʿth—when a single English equivalent would prematurely narrow the field under study.
+
+Table of Contents
+
+Note: Update this field upon opening in Microsoft Word or Google Docs to populate exact page numbers.
+
+Foundational Introduction: Methodological Architecture (Units 00–01)
+
+The Qur'an does not present the bird (al-ṭayr) as decorative scenery or mere folklore. Across its verses, avian flight, formation, communication, and divine suspension serve as living signs of cosmic governance (taskhīr), prophetic epistemology, and inner spiritual reintegration. Yet modern commentary frequently swings between two distorting extremes: literalist flattening that misses functional laws, and unrestrained symbolism that erases the physical winged creature altogether.
+
+The Non-Collapse Rule & QCROS v1.6 Epistemic Ranks
+
+To resolve this tension without sacrificing either textual fidelity or reflective depth, TAYR-01 operates under the Qur'anic Conceptual & Reflective Oversight System (QCROS v1.6). Its cornerstone is the Non-Collapse Rule: multiple layers of understanding complement one another without collapsing into equal levels of proof. The textual core [ن] and classical exegetical consensus [ب] govern the field; cosmic laws [س], cognitive models [و], bounded scientific resonance [م], and exploratory phonetic hypotheses [ف] remain subordinate servants to the text—never its abrogators.
+
+Rank Code
+
+Epistemic Layer
+
+Function & Authority in TAYR-01
+
+[ن]
+
+Governing Qur'anic Text
+
+Exact Uthmani text (quran-uthmani.txt — Tanzil v1.1). Absolute baseline.
+
+[ا]
+
+Exhaustive Census
+
+Complete morphological and contextual inventory of root (ṭ-y-r) and adjacent terms.
+
+[ب]
+
+Lexicon & Classical Tafsīr
+
+Core consensus of al-Ṭabarī, al-Qurṭubī, Ibn Kathīr, al-Rāzī, and Ibn ʿĀshūr.
+
+[س]
+
+Cosmic & Functional Laws
+
+Systemic patterns (sunan) of suspension, formation, and accountability.
+
+[و]
+
+Cognitive & Operational Models
+
+Human reflective frameworks (MODEL-01, MODEL-02) — never lexical definitions.
+
+[م]
+
+Scientific & Manuscript Evidence
+
+Bounded ornithology, aerodynamics, and physical codex verification.
+
+[ف]
+
+Exploratory Heuristics
+
+Phonetic symmetry hypotheses (MATHANI-NET) subject to falsification.
+
+[خ]
+
+Counter-Evidence & Self-Audit
+
+Adversarial testing, No Cherry-Picking, and TRANSFER self-correction (TAYR-SC-01).
+
+[ح]
+
+Textual Silence & Guardrails
+
+Explicit boundaries marking what the Qur'an leaves unspecified (FINAL DEFINITION: OPEN).
+
+Eight Competing Theses (H01–H08) & the TRANSFER Constraint
+
+Eight distinct theses emerge across classical and modern readings: H01 (Literal Biological & Cosmic Reality), H02 (Classical Exegetical Core & Filtered Narrations), H03 (Total Symbolic Erasure of Physical Birds), H04 (Lexical Root & MATHANI-NET Phonetic Structure), H05 (Functional Governance & Sunan), H06 (Cognitive & Spiritual Reflection), H07 (Applied Training Protocol), and H08 (Self-Audit of Author's Prior Works). Under the TRANSFER constraint, the author's earlier books (nos. 21, 49, 5, 62, 152, 156, 159, 165) are treated strictly as a hypothesis reservoir—never as circular proof.
+
+Part I: The Qur'anic Text & Exhaustive Corpus Survey (Units 02–04)
+
+1.1 Morpho-Contextual Census of Root (ṭ-y-r) [CLOSED / SUPPORTED]
+
+An exhaustive computational and morphological audit of quran-uthmani.txt identifies exactly 29 occurrences of the root (ṭ-y-r) across 24 verses in 19 surahs. Rigorous semantic sorting divides these 29 occurrences into two non-interchangeable categories, barring any statistical conflation:
+
+Category A — Living Winged Birds (21 occurrences): Covers physical avian creatures across 17 verses (including al-ṭayr, ṭayran, ṭāʾir, and yaṭīru bi-janāḥayhi in al-Anʿām 6:38).
+
+Category B — Destiny, Ill-Omen & Spreading (8 occurrences): Covers metaphorical or behavioral derivatives: ṭāʾirahu (his destiny/deed-record in al-Isrāʾ 17:13), ill-omen verbs (yaṭṭayyarū, iṭṭayyarnā, taṭayyarnā in al-Aʿrāf 7:131, al-Naml 27:47, Yā-Sīn 36:18–19), and mustaṭīran (widespread evil in al-Insān 76:7).
+
+Adjacent avian terms outside root (ṭ-y-r) are tracked separately to prevent false root conflation: al-hudhud (the hoopoe, al-Naml 27:20), ghurāban (the raven, al-Māʾidah 5:31), al-salwā (quails, al-Baqarah 2:57), abābīl (successive flocks, al-Fīl 105:3), and ṣāffāt wa-yaqbiḍn (outspreading and folding wings, al-Mulk 67:19). Note: FULL CORPUS MATCH AUDIT remains OPEN pending final end-to-end automated verification.
+
+1.2 Anatomy of the Major Qur'anic Bird Scenes
+
+Scene & Reference
+
+Core Structural Elements
+
+Adjudicated Status
+
+Abraham's Four Birds (al-Baqarah 2:260)
+
+Six-stage sequence: request for heart-tranquility (li-yaṭmaʾinna qalbī), taking four birds, drawing/inclining them (fa-ṣurhunna), placing portions on hills, calling, and swift return (yaʾtīnaka saʿyan).
+
+CLOSED / SUPPORTED [ن، ب]
+
+Solomon, the Hoopoe & Manṭiq al-Ṭayr (al-Naml 27:16–28)
+
+Four-part architecture: endowment of avian speech/communication (manṭiq al-ṭayr), marshaling of troops (jinn, humans, birds), inspection of ranks (tafaqqada al-ṭayr), and verified intelligence from Sheba via a physical letter.
+
+CLOSED / SUPPORTED [ن، ب، س]
+
+Ṭayran Abābīl & Sijjīl (al-Fīl 105:1–5)
+
+Divine dispatch of successive bird flocks pelting the Elephant army with baked-clay stones (ḥijāratin min sijjīl), reducing them to devoured stubble. Directly contrasted with al-Ḥajj 22:31 (falling from heaven to be snatched by birds).
+
+CLOSED / SUPPORTED [ن، ب]
+
+Jesus's Clay Bird (Āl ʿImrān 3:49; al-Māʾidah 5:110)
+
+Shaping physical clay into the likeness of a bird and breathing into it by God's leave so it becomes a living bird—affirming tangible physicality.
+
+CLOSED / SUPPORTED [ن، ب]
+
+Cosmic Suspension & Glorification (6:38, 16:79, 24:41, 67:19)
+
+Birds are nations like humanity (umamun amthālukum), each knowing its prayer and glorification (ṣalātahu wa-tasbīḥahu), held aloft in mid-air solely by God (mā yumsikuhunna illā Allāh).
+
+CLOSED / SUPPORTED [ن، ب، س]
+
+1.3 Textual Silence [ح] & Part I Claim Registry
+
+Part I concludes with 19 adjudicated claims (TAYR-C1.1-01 through TAYR-C1.3-04) and establishes the principle of Textual Silence [ح]: what the Qur'an omits—such as the exact species of Abraham's four birds, the number of hills, the species of Jesus's bird or the abābīl, the exact duration of the hoopoe's absence, or the phonetic mechanics of manṭiq al-ṭayr—must remain explicitly marked as unspecified rather than filled by conjecture.
+
+Part II: Exegetical Heritage, Science & Self-Audit (Units 05–07)
+
+2.1 Classical Exegetical Core & Filtered Narrations
+
+Across the five benchmark classical commentaries—al-Ṭabarī, al-Qurṭubī, Ibn Kathīr, Fakhr al-Dīn al-Rāzī, and Ibn ʿĀshūr—there is unbroken consensus (SUPPORTED [ب]) on the physical reality of birds in all major scenes and their theological purpose (demonstrating divine sovereignty, resurrection, and prophetic aid). However, unauthenticated narrative embellishments—such as the hoopoe seeing underground water, carrying a physical sunshade, naming Abraham's four species, or detailing Abraha's elephant 'Maḥmūd'—are isolated as OPEN / RESISTED [م/ح]. Because exact page numbers in classical editions were not audited physically against print volumes, PAGE-LEVEL CITATION AUDIT remains OPEN.
+
+2.2 Bounded Scientific Resonance [OPEN / BOUNDED]
+
+Modern ornithology, avian aerodynamics, and migration ecology illuminate the physical plausibility of Qur'anic descriptions without dictating textual meaning. Wing-spreading and folding (ṣāffāt wa-yaqbiḍn, al-Mulk 67:19) reflect alternating lift-gliding and powered flapping flight; the Eurasian hoopoe (Upupa epops) possesses seasonal long-distance migratory range between the Levant and Yemen and acute diurnal visual acuity (dispelling the myth of 'seeing water through solid rock,' while grounding its natural foraging and reconnaissance). Yet two guardrails hold: External Accuracy ≠ Textual Selection Cause, and Scientific Compatibility ≠ Scientific Prediction.
+
+2.3 Self-Correction Registry (TAYR-SC-01) under TRANSFER
+
+In an explicit act of methodological transparency (H08 / TAYR-SC-01), the author audited his own prior writings under the TRANSFER constraint (17 claims total in Part II: TAYR-C2.1-01 through C2.3-06):
+
+Prior Work
+
+Nature of Prior Treatment
+
+TAYR-01 Adjudication (TRANSFER)
+
+Book 21 (The Universe) & Book 5 (Terminology)
+
+Early symbolic or phonetic readings of Abraham's birds and avian motifs.
+
+SELF-CORRECTED: Symbolic erasure phrases retracted; valid reflective insights reclassified as MODEL [و].
+
+Book 49 (Jurisprudence) & Book 62 (Nutrition)
+
+Abbreviated lexical treatment of manṭiq al-ṭayr and dietary references.
+
+SELF-CORRECTED: Lexical reduction corrected; dietary distinctions preserved.
+
+Book 152 (The Hoopoe) & Book 156 (The Elephant)
+
+Detailed reconnaissance/governance architecture (152) and inflation-deconstruction (156) + Cairo mushaf inspection.
+
+TRANSFER-BOUNDED: Governance insights retained in [س، و]; hoopoe traits barred from generalizing to all birds (Category ≠ Member).
+
+Books 159 & 165 (Dābbah & Anʿām)
+
+Parallel animal-concept monographs in the series.
+
+TRANSFER-BOUNDED: Used strictly for cross-systemic comparison (3.3).
+
+Part III: Lexicon, Mathānī, Comparative Matrix & Script (Units 08–11)
+
+3.1 Lexical Precision & Functional Categories
+
+Unit 08 establishes strict lexical boundaries (CLOSED / SUPPORTED [ن، ا، ب]): ṣāffāt (wings outspread in flight, distinct from the angelic ranks of al-Ṣāffāt 37:1), manṭiq al-ṭayr (structured communicative expression), abābīl (successive, clustered flocks), sijjīl (hardened baked-clay stones—rejecting the speculative hypothesis that reduces them to 'continuous pouring of verses'), and hudhud (quadriliteral onomatopoeic root f-ʿ-f-ʿ, distinct from h-d-y and h-d-d). Legally and functionally, al-ṭayr is distinguished from trained hunting predators (al-jawāriḥ, al-Māʾidah 5:4) and wild beasts (al-sibāʿ, al-Māʾidah 5:3).
+
+3.2 MATHANI-NET Counter-Testing: Micro vs. Macro
+
+Unit 09 subjects phonetic symmetry hypotheses (MATHANI-NET) to a neutral 10-root counter-test (ṭ-y-n, ṭ-y-b, kh-y-r, gh-y-r, ḥ-y-r, n-ṭ-ḥ, q-n-ṭ, ṭ-b-q, ṭ-r-q, h-d-m). Micro-Mathānī (letter-level phonetic laws) is REJECTED as an invariant lexical law due to decisive counter-examples and constrained to OPEN / BOUNDED HEURISTIC [ف، خ] under the rule Mathani Structural Similarity ≠ Semantic Identity (with MATHANI PRE-REGISTERED TEST: OPEN). Conversely, Macro-Mathānī—structural verse and surah pairings such as ṣāffāt ↔ yaqbiḍn (67:19), manṭiq al-ṭayr ↔ iṭṭayyarnā bika (27:16, 47), and al-Fīl 105:3 ↔ al-Ḥajj 22:31—remains OBSERVED / SUPPORTED [ن، س] independently of micro-phonetic fate.
+
+3.3 Comparative Network under TRANSFER (12 Units)
+
+Unit 10 locates al-ṭayr within the trilogy Dābbah (terrestrial umbrella) ↔ Anʿām (domestication, ritual sacrifice, civilization) ↔ Ṭayr (airspace, divine suspension, formation, tidings), and maps it across 12 comparative units from the series (including the ant, bee, fly, spider, hoopoe, elephant, cow, and she-camel) while preserving each surah's textual distinctiveness.
+
+3.4 Uthmani Script, Qirāʾāt & Manuscript Verification
+
+Unit 11 (closing Part III with 21 total claims: TAYR-C3.1-01 to C3.4-05) separates four digital tools (diacriticized text, concordances, manuscript images, diplomatic transcriptions) and distinguishes the consonantal rasm (e.g., standard alif omission in ṣāffāt) from later vocalization (ḍabṭ, dagger alif) that preserves oral mutawātir recitation (CLOSED / SUPPORTED [ن، ب]). Claims of scribal tampering are REJECTED. MANUSCRIPT IMAGE VERIFICATION is PARTIALLY VERIFIED for al-Fīl 1–5 (Cairo codex pp. 2131–2132 via TRANSFER) and remains OPEN for the remaining 24 verses across major historical codices.
+
+Part IV: Independent Adjudication, Functional Laws & Guardrails (Units 12–14)
+
+4.1 Independent Adjudication Across the Five Questions
+
+Rather than staging a zero-sum debate where one thesis annihilates all others, Unit 12 adjudicates the eight theses across five independent questions under the Non-Collapse Rule:
+
+Independent Question
+
+Adjudicated Verdict
+
+Preserved vs. Rejected
+
+Q1: Identity & Referent (H01 vs. H03)
+
+H01: CLOSED / SUPPORTED [ن، ب]
+H03: STRONGLY RESISTED / REJECTED
+
+Preserves physical winged birds across 7 decisive texts; rejects total symbolic erasure.
+
+Q2: Purpose, Tafsīr & Script (H02 + 3.4)
+
+H02 Core: SUPPORTED [ب]
+Additions: OPEN / RESISTED
+Rasm/Ḍabṭ: CLOSED [ن، ب]
+
+Preserves 5-imam consensus and rasm/ḍabṭ distinction; isolates folklore; Manuscript Audit remains OPEN.
+
+Q3: Ecological & Aerodynamic Plausibility (2.2)
+
+OPEN / BOUNDED [م، خ، ح]
+
+Preserves aerodynamic/migratory plausibility; bars binding revelation to shifting theories.
+
+Q4: Lexicon, Mathānī & Comparison (H04)
+
+Lexicon/Matrix: CLOSED / SUPPORTED
+Micro-Mathānī: REJECTED as law / OPEN HEURISTIC
+Macro-Mathānī: OBSERVED / SUPPORTED
+
+Preserves 21/8 split & 12-unit matrix; rejects universal phonetic determinism (Pre-Registered Test: OPEN).
+
+Q5: Sunan, Models, Pilot & Self-Audit (H05–H08)
+
+H05: SUPPORTED [س]
+H06: CANDIDATE / MODEL [و]
+H07: DESIGNED / NOT YET EXECUTED
+H08: SELF-CORRECTED
+
+Preserves governance laws & cognitive models; bars turning human models into lexicon or fiqh.
+
+4.2 Functional Laws (Sunan) Derived from Avian Scenes [س، و]
+
+Unit 13 distills three systemic functional laws grounded in explicit Qur'anic texts without eroding their literal core:
+
+1. Law of Suspension, Subjugation & Formation Discipline: Flight in mid-air is sustained by divine hold (al-Mulk 67:19; al-Naḥl 16:79), while marshaled ranks (yūzaʿūn, al-Naml 27:17; abābīl, al-Fīl 105:3) demonstrate coordinated order.
+
+2. Architecture of Tidings Governance & Accountability: In al-Naml 27:16–28, Solomon's inspection (tafaqqada), demand for clear justification (bi-sulṭānin mubīn), verification rule (sa-nanẓuru a-ṣadaqta), and material dispatch model epistemic discipline in information governance.
+
+3. Reintegration & Heart-Tranquility: In al-Baqarah 2:260, moving from affirmed belief to heart-tranquility (li-yaṭmaʾinna qalbī) unfolds through gathering, dividing, and summoning scattered parts into unified, swift return.
+
+4.3 Refuting Objections & the Six QCROS Guardrails
+
+Unit 14 (closing Part IV with 16 claims: TAYR-C4.1-01 to C4.3-05) dismantles five skeptical and reductionist objections—including claims that miracles violate cosmic laws or that abābīl denotes an epidemic—and codifies six non-negotiable guardrails: (1) Operational Model ≠ Lexical Definition; (2) No Unlicensed Fiqh Derivation; (3) Category Function ≠ Member Definition; (4) Scientific Compatibility ≠ Scientific Prediction; (5) Mathani Similarity ≠ Semantic Identity; and (6) the TRANSFER non-circularity constraint.
+
+Part V: Cognitive Models, Pilot Protocol & Central Registry (Units 15–17)
+
+5.1 Operational Cognitive Models [CANDIDATE / MODEL]
+
+Unit 15 translates the functional laws of Part IV into two human reflective tools—explicitly tagged as CANDIDATE / MODEL [و], never as binding scripture or lexical definitions:
+
+MODEL-01 (Attention, Formation & Tidings Governance): A four-station cognitive loop: (1) Expansion & Contraction (al-Mulk 67:19) for balanced focus; (2) Rank Inspection (al-Naml 27:20) for auditing missing elements; (3) Verification Standard 'sa-nanẓuru' (al-Naml 27:27) before acting on reports; and (4) Deconstructing Inflation (al-Fīl 105:3–4) against hubris.
+
+MODEL-02 (Reintegration after Fragmentation & Elevation): Contrasts gathering scattered thoughts into purposeful response (al-Baqarah 2:260) against spiritual descent and distraction—falling from high orientation to be snatched by scattering forces (al-Ḥajj 22:31).
+
+5.2 Four-Week Pilot Protocol [DESIGNED / NOT YET EXECUTED]
+
+Unit 16 designs a 4-week reflective training cycle for MODEL-01 (Weeks 1–2) and MODEL-02 (Weeks 3–4), including a Week 0 baseline and pre/post metrics. Crucially, the protocol is stamped DESIGNED / NOT YET EXECUTED and governed by four No Cherry-Picking rules: reporting the full sample, pre-registering criteria, prohibiting selective deletion of failed trials, and insulating the truth of revelation from human experimental outcomes (Non-Collapse Rule).
+
+5.3 Five Governing Principles, 86 Claims & Six Open Gates
+
+Unit 17 closes the main body of TAYR-01 by condensing its constitution into five principles: (1) Textual & Literal Reference; (2) Non-Collapse Rule; (3) Six Inference Guardrails; (4) Tool Independence & No Cherry-Picking; and (5) Documentary Honesty & Textual Silence. Every claim passes a Dual-Check Gate (internal textual/rank check + external counter-evidence/silence check).
+
+Part & Units
+
+Claim Range
+
+Count
+
+Core Adjudicated Focus
+
+Part I (Units 02–04)
+
+TAYR-C1.1-01 – C1.3-04
+
+19
+
+29-occurrence root census (21 + 8), major scenes, 7 domains of Textual Silence.
+
+Part II (Units 05–07)
+
+TAYR-C2.1-01 – C2.3-06
+
+17
+
+5-imam consensus, filtered narrations, bounded science, H01–H08, TAYR-SC-01.
+
+Part III (Units 08–11)
+
+TAYR-C3.1-01 – C3.4-05
+
+21
+
+Lexical precision, MATHANI-NET counter-test, 12-unit matrix, rasm vs. ḍabṭ.
+
+Part IV (Units 12–14)
+
+TAYR-C4.1-01 – C4.3-05
+
+16
+
+5-Question adjudication, functional sunan, refutation of 5 objections, 6 guardrails.
+
+Part V (Units 15–17)
+
+TAYR-C5.1-01 – C5.3-05
+
+13
+
+MODEL-01 & MODEL-02, 4-week pilot (not executed), 5 principles, 6 open gates.
+
+Total Corpus
+
+TAYR-C1.1-01 – C5.3-05
+
+86
+
+Complete adjudicated body of TAYR-01 across Parts I–V.
+
+Open Gate
+
+Current Status
+
+Condition Required for Closure
+
+1. FINAL DEFINITION
+
+OPEN
+
+Comprehensive conceptual synthesis remains open to future cross-book integration.
+
+2. FULL CORPUS MATCH AUDIT
+
+OPEN
+
+100% automated character-level match of all quotes against quran-uthmani.txt.
+
+3. MANUSCRIPT IMAGE VERIFICATION
+
+PARTIALLY VERIFIED / OPEN
+
+Al-Fīl 1–5 verified in Cairo (pp. 2131–2132); 24 remaining verses open across codices.
+
+4. PAGE-LEVEL CITATION AUDIT
+
+OPEN
+
+Physical page-number verification across the five classical tafsīr and lexical editions.
+
+5. MATHANI PRE-REGISTERED TEST
+
+OPEN
+
+Pre-registered statistical evaluation across a large neutral root sample.
+
+6. Field Pilot Protocol (H07)
+
+DESIGNED / NOT YET EXECUTED
+
+Controlled execution of the 4-week protocol under No Cherry-Picking logging.
+
+Conclusion & Condensed Technical Appendices (Units 18–25)
+
+Unit 18 synthesizes the seven major findings of TAYR-01: (1) strict 21/8 morphological separation of the 29 root occurrences; (2) preservation of the physical winged bird against total symbolic erasure; (3) protection of revelation via the Non-Collapse Rule; (4) transparent self-audit (TAYR-SC-01) under TRANSFER; (5) governance of Uthmani rasm, lexicon, and Mathānī counter-testing; (6) extraction of disciplined functional sunan and cognitive models; and (7) codification of five principles, 86 adjudicated claims, and six open gates.
+
+Author's Closing Word (Nasser Ibn Dawood): Soaring in understanding requires two balanced wings: the wing of steadfastness upon the explicit text and its physical reality [ن، ب], and the wing of disciplined reflection upon its cosmic laws and cognitive models [س، و], beneath the sky of pure monotheism: 'None holds them up except Allah' (al-Mulk 67:19). Thus, FINAL DEFINITION remains OPEN.
+
+Roadmap to the Seven Technical Appendices (Original Arabic Edition)
+
+Appendix (Unit)
+
+Technical Contents in Full Arabic Edition
+
+Linked Gate
+
+Appendix 1 (Unit 19)
+
+Verified Qur'anic text of all 24 verses (quran-uthmani.txt), qirāʾāt table, lexical summary, and codex status.
+
+FULL CORPUS MATCH AUDIT & MANUSCRIPT VERIFICATION
+
+Appendix 2 (Unit 20)
+
+Comparative species matrix (Dābbah ↔ Anʿām ↔ Ṭayr) across 12 series units under TRANSFER.
+
+TRANSFER Constraint
+
+Appendix 3 (Unit 21)
+
+Full QCROS v1.6 Glossary, etymological table, TAYR-SC-01 log, and 7-domain Textual Silence registry.
+
+MATHANI PRE-REGISTERED TEST: OPEN
+
+Appendix 4 (Unit 22)
+
+4-Week Pilot Operational Manual (baseline form, weekly cards, No Cherry-Picking log, control group).
+
+DESIGNED / NOT YET EXECUTED
+
+Appendix 5 (Unit 23)
+
+Four architectural diagrams (Mermaid + ASCII) mapping QCROS ranks, Dual-Check Gate, and models.
+
+Visual Verification
+
+Appendix 6 (Unit 24)
+
+Three Visual Plates (Plate 01: Corpus Map; Plate 02: QCROS Pyramid & Matrix; Plate 03: Models & Pilot).
+
+Visual Legend
+
+Appendix 7 (Unit 25)
+
+12-Slide Executive Deck, bibliography under TRANSFER, CC BY-SA 4.0 / MIT licensing, and back-cover copy.
+
+PAGE-LEVEL CITATION AUDIT: OPEN
