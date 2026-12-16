@@ -1,0 +1,235 @@
+﻿
+
+
+
+JURISPRUDENCE OF THE QUR’ANIC TONGUE — ARCHITECTURE OF REVELATION
+The Architecture of
+Qayyūmiyyah and Malakūt
+Scientific and Documentary Companion
+A condensed conceptual English adaptation of the Arabic Companion v5.8
+Nasser Ibn Dawood
+December 2026
+Research documentation • Appendices A–E and H
+For researchers, reviewers and readers seeking the evidentiary record behind the main volume.
+H12 = GLOBAL REVIEW CANDIDATE
+SCIENTIFIC FREEZE = OPEN
+PUBLICATION = LOCKED
+Nasser Ibn Dawood Digital Library
+https://nasserhabitat.github.io/nasser-books-v2/
+
+
+READING GUIDE
+About this companion
+Arabic source locator: ¶0–68, 151–165, 1566–1591 (zero-based paragraph locators in the Arabic DOCX)
+Global Knowledge Manifesto
+Knowledge should remain accessible across languages and disciplines. The library’s open-knowledge commitment is to make research available for reading, examination and improvement, with attribution and shared benefit. The book’s intended license is CC BY-SA 4.0; this draft is not a release authorization. The Qur’anic text has its own source notice and terms.
+Translator’s note
+This is a conceptual adaptation of the Scientific and Documentary Companion, not a translation of the main narrative and not a line-by-line replacement for the Arabic audit archive. It retains the architecture of Appendices A–E and H, the decision vocabulary, claim identifiers, test findings, corrections and limits. Repeated historical notes, full Arabic verse atlases, verbatim transcript excerpts and detailed machine-readable registers remain in the Arabic source. Verse references are given by sūrah name and verse number; English explanations are analytical glosses, not a new translation of the Qur’an. No new independent verification of the underlying research is claimed.
+For readers outside the Islamic tradition
+In this inquiry, Allāh denotes God. Qayyūmiyyah (القيّومية) concerns divine self-subsistence and sustaining action; malakūt (الملكوت) concerns comprehensive dominion. These terms are retained where an English equivalent would narrow their meaning. The Qur’an governs the author’s argument; the documents record human interpretations and their examination, not revealed rulings of their own.
+Which volume should I consult?
+EditionPurposeGeneral Reader v5.8.1Accessible exposition, with selected verses and visual aids.Scientific Reader v5.8.2Full scholarly argument and illustrated chapters; derived from the approved Reader v5.8.Scientific Companion v5.8Archival appendices, provenance, tests and limits; the source of this adaptation.Comprehensive Research v5.7Preserved combined Arabic research record.
+
+CONTENTS
+Document map and status
+Arabic source locator: ¶15–49, 151–165, 1566–1591
+SectionPageReading guide / translator’s note2Document map and status3Methodological charter and evidence ranks4A — Corpus audit and classification5A — Context corrections and register use6B — Historical propositions H01–H067B — Historical propositions H07–H12 and LT8B — Transcript provenance and attribution9C — Names, attributes and acts10D — Pronouns and attribution: D01–D0611D — Pronouns and attribution: D07–D1112E-1 — Lexicon of cosmic governance13E-1 — Counter-tests and scope boundaries14E-2 — Angels, Gabriel and Michael15E-2 — Supplementary tests and sources16H — Card bridge and ablation tests (1)17H — Ablation tests (2)18H — Ablation tests (3)19H — Ten historical tensions20H — Semantic adjudication and lexical checks21H — Open research gates22Source register and rights notice23The Arabic Companion retains A–E and H. The linguistic studies LT01–LT02 (Appendix F) and structural plates (Appendix G) belong to the scientific reader; references to them here are cross-references, not missing appendices.
+
+
+FOUNDATION
+Methodological charter and evidence ranks
+Arabic source locator: ¶50–68, 122–165, 1386–1591
+The Qur’an is the primary and governing reference. Human sources serve as comparison or corroboration, never as a substitute for the text. For each proposition, identify its source and transmitter, delimit the corpus and exclusions, register the evidence and alternative explanations, define a test before judging it, retain counter-evidence, assign a status and specify the scope. Independent review follows. Internal coherence cannot promote a model into a law.
+Rank / Arabic codeFunction[ن] TextExplicit wording and attribution.[ب] ClarificationLexical or contextual exposition.[ا] InductionObserved patterns in a defined corpus.[س] DeductionInference from identified evidence.[و] ModelAnalytical framework, not the reality itself.[ف] HypothesisProposition to be tested.[ح] BoundaryLimits of the inference and its application.[م] CorroborationSupporting comparative material.[خ] TestReverse test, counter-example or ablation.[ر] ReviewRevision and audit trail.Decision vocabulary
+OBSERVED: recorded in the stated source. SUPPORTED: supported within the tested scope. MODEL: descriptive or explanatory construction. OPEN: unresolved. RESISTED: the proposed inference is insufficient or encounters counter-evidence; not necessarily a proof of the opposite in every possible case.
+TRANSFER prevents circularity: earlier works and repeated citations do not count as independent Qur’anic proof. Mathānī-Net (نظام المثاني) proposes pairs for testing, not automatic oppositions. Distinguish grammatical form from reference, temporal order from textual order, and historical documentation from current adjudication.
+
+
+APPENDIX A
+The Qur’anic corpus and its audit
+Arabic source locator: ¶167–186, 222–255; ¶1574 for the later update
+The record distinguishes a quoted span, a numbered verse and an evidentiary unit supporting a particular claim. An exact citation does not alone validate the inference built upon it. Formatting examples and partial excerpts are not counted as complete verses. The historical quotation and canonical text are retained in different fields.
+Historical v5.4 measureCount / interpretationRecorded spans in v5.02,959; excludes Tanzil license lines.Exact text with reference2,131Matches after normalization72Conservative union of references1,167; full canonical text checked locally.Remaining classified spans756; procedural classes, not semantic verdicts.Near matches456 (359 verse-length, 97 excerpts); reference text verified, not automatic exactness of historical quote.Digital atlas1,449 unique references, including candidates and cross-appendix material; not a count of proven evidentiary verses.The 756 procedural classifications
+CategoryCountCategoryCountNear match456Normalized partial115Normalized full73Multiple verses62Discontinuous20Context split16Exact partial8Word boundary3Reference boundary1Exact full1Excluded example1Total756Later v5.6 completed the designated textual/contextual review of 719 items. The earlier 756-span classification is preserved as history; it must not be read as a new unresolved count. The wider orthographic, readings and printed-edition questions remain open.
+
+
+APPENDIX A
+Context corrections and source records
+Arabic source locator: ¶187–228
+AnchorAdjudicationRow 1202EXCLUDE_TEMPLATE: “verse text” is a formatting example, not a verse. Keep it in the audit history only.Rows 1203–1204PARTIAL_CONTEXT: min qablu belongs to al-Ḥijr 27; do not treat it as a full quotation.Row 338PARTIAL_CONTEXT: listening to revelation belongs to Ṭā-Hā 13. The staff and hand are a different contextual unit.Row 553CONTEXT_RANGE: Ṣād 71–73; the parallel passage in al-Ḥijr remains a separate witness.Maryam 51 / 53The description of Moses as chosen and a prophet-messenger is verse 51; the gift of Aaron is verse 53, not 52.Al-Naml 10 / al-Qaṣaṣ 31Extend the scene of the staff to these endpoints; do not collapse the two narrative contexts.Al-Naḥl 12Use the complete contextual wording for the subjection of night, day, sun and moon; do not quote the list as an unqualified standalone formula.Al-Baqarah 237Maintaining gracious conduct between divorcing spouses is explicit; it does not depend upon a family-centered reading of the middle prayer.Retrieving evidence
+A_v5.4_quote_decisions.tsv contains 2,959 rows with historical span, anchor, classification and reference. A_v5.4_canonical_atlas.tsv contains 1,449 references. A_v5.4_context_actions.tsv contains 51 proposed contextual/reference actions. CDE_v5.4_verse_map.tsv contains 241 rows across the three appendices (37, 91, 113 references). These are navigation records; repeated appearances remain cross-references.
+Before applying an amendment, verify its exact textual anchor. Do not silently expand an excerpt into a full verse inside a historical quotation or merge alternative passages from different sūrahs. The Arabic archive preserves full wording.
+
+
+APPENDIX B
+Historical propositions: H01–H06
+Arabic source locator: ¶122–136, 444–456
+The following are condensed translations of the historical v0.2 propositions under examination, not endorsements or audio-verified verbatim quotations. Their direct source is the earlier charter, which itself recorded a room’s summary. The later attribution corrections on page 9 govern any renewed use.
+IDRecorded proposition or questionH01Allāh is the unique name of the absolute Essence; rabb and its possessive forms are treated as functional administration and assigned to Gabriel or delegated agents. A voice-message sender separates the prohibitions of “your Lord” in al-Anʿām 151–153 from those attributed to Allāh in al-Baqarah 172–173 and invokes the third-person mode.H02The guest’s recorded thesis treats the Beautiful Names as functional ranks, separates al-Raḥmān from Allāh on the basis of aw (“or”), and assigns throne and teaching language to a delegated rank. The voice-message sender differs, retaining Allāh and al-Raḥmān as the two names of the Essence.H03The recorded thesis denies the plural of majesty in Arabic and Semitic languages and reads naḥnu as a cosmic administrative council. Comparative creation language and shifts between singular and plural are invoked.H04God originates existence but, according to the thesis, does not directly govern it thereafter; specialized delegated authorities administer creation. Human governmental and school analogies illustrate the proposal.H05Gabriel and Michael are said to be excluded from the angelic class by wa in al-Baqarah 98 and al-Taḥrīm 4. Gabriel is assigned governance and revelation; a separate voice-message sender uses the expression “author of the Qur’an” and identifies him with the means of approach.H06The thesis reassigns Moses’ calling and the manifestation to the mountain to Gabriel, appealing to transcendence, the particle lākin and al-Shūrā 51. It also identifies Gabriel in the scene of al-Najm.A claim’s original formulation remains preserved even when the evidence or later source comparison resists it. Historical wording is not silently rewritten to resemble the final judgment.
+
+
+APPENDIX B
+Historical propositions: H07–H12 and LT
+Arabic source locator: ¶137–150, 457–471
+IDRecorded proposition or questionH07A hierarchy of the exalted assembly (al-malaʾ al-aʿlā), al-ʿālīn and angels is proposed; the contention is dated after the separation of heaven and earth. The speaker attributes Adam’s appointment and instruction, angelic dialogue and Iblīs’s disobedience to Gabriel rather than God.H08The speaker rejects popular spectral depictions of jinn, emphasizes their shared moral accountability with humans and reads al-Aʿrāf 27 as relative concealment rather than absolute invisibility. The later transcript correction also retains the attribute/created-being wording.H09Delegation and permission do not entail partnership in sovereignty; the recorded thesis distinguishes obedience to appointed agents from worship of God alone. Whether this licenses calling them lords or redirecting prayer is separately tested.H10The sender identifies wasīlah with Gabriel and his instructions. The guest interprets rabbāniyyūn as emulating delegated obedience, confines the prohibition to belief in independent lords, and proposes Iblīs’s refusal as the first historical association. These are distinct claims.H11The guest’s recorded reading of Āl ʿImrān 195 assigns expiation and admission to delegated lords while attributing reward to God. The historical thesis denies vision of God in both worlds on the assumption that vision requires enclosure.H12The author’s own four-pole proposal distinguishes levels of attribution and authorized action while maintaining unity of sovereignty. MODEL / OPEN; it cannot be used to establish its own premises.LT01–LT02The dialogue’s side tests concern the middle prayer and ʿaṣr. A proposed exclusion from the ordinary prayers and a root-based account of pressure/time are examined independently. The later transcript expressly retains the meaning of time.Appendix F in the scientific reader holds the independent linguistic studies. Rejecting an inference from conjunction does not identify the middle prayer; resisting a root-only inference does not exclude temporal meaning or decide the prayer schedule.
+
+
+APPENDIX B
+Transcript provenance and attribution
+Arabic source locator: ¶256–521
+The expanded register preserves 84 text windows and 84 review cards from the 55 Word paragraphs of the transcript file “2 حلقات.docx”. All 84 windows and 1,428 timestamp units were compared textually after whitespace normalization. This establishes textual correspondence, not a verified voice identity, the truth of a proposition, or audio timing. The 30 preliminary windows overlap the expanded register and must not be added as 114 independent pieces of evidence.
+ThemeWindow IDsCountH01S001–S01010H02S011–S02111H03S022–S0287H04S029–S0346H05S035–S0439H06S044–S0518H07S052–S0598H08S060–S0612H09S062–S0676H10S068–S0714H11S072–S0809LT01 / LT02S081–S082 / S083–S0842 + 2Five controlling attribution corrections
+S040 | Episode 1, 26:02: the wording of authorship was excepted from agreement; do not turn reservation into an explicit denial or assign an unverified voice. S060 | Episode 1, 9:40–9:47: preserve the description as an attribute, denial of creation and qualification as a being together. S064 | Episode 2, 54:55: separate the partnership question from the response and preserve the command qualification. S076 | Episode 2, 1:07:14: Gabriel is named in relation to expiation and reward attributed to God; do not cite the same time in episode 1. S084 | Episode 1, 32:36: time is explicitly retained alongside the analogy of compression.
+B_v5.4_speech_verified.tsv retains full context and source formulations; H12_v5.1_transcript_preliminary.tsv is the earlier bridge. Audio and source-edition verification remain OPEN.
+
+
+APPENDIX C
+Names, attributes and acts
+Arabic source locator: ¶522–580, 656–685
+The matrix distinguishes name, referent, attribute and act. A lexical difference does not establish a second being; a shared term does not imply sameness of essence or modality. Allāh is treated as the comprehensive proper name in the analysis, with etymology open. Rabb al-ʿālamīn is a construct phrase; bounded human uses of rabb in Yūsuf must be retained. Al-Raḥmān and al-Raḥīm are not exhaustively reduced to a general/specific division. Al-Raḥīm can describe the Prophet in al-Tawbah 128, without implying likeness to God. Al-Ḥayy al-Qayyūm and the names in al-Ḥashr 23 are jointly attributed. A verbal predicate (yudabbiru l-amr) does not automatically yield a canonically established name.
+Reverse testResult and referencesH01-ANecessary separation of referents resisted; al-Baqarah 139, al-Anʿām 102, 164; Fuṣṣilat 30.H01-BBounded human rabb supported locally; Yūsuf 42, 50; verse 23 remains a possible instance.H01-CIndependent sources of prohibition not established; al-Anʿām 151–153, al-Aʿrāf 33, al-Naḥl 115–116.H02-AAw alone cannot prove two entities; al-Isrāʾ 110–111, al-Ḥashr 22–24.H02-BRanks of separate beings resisted in explicit attribution; al-Ḥashr 22–24, Ṭā-Hā 8.H02-CExclusive general/specific mercy division resisted; Maryam 96, al-Baqarah 143, al-Aḥzāb 43.H04-ATranscendence does not entail cessation of action; al-Shūrā 11, Yūnus 3, al-Baqarah 255.H03/H06Ṭā-Hā 14 establishes attribution; al-Shūrā 51 does not settle modality.H02-DShaʾn does not necessarily imply change of Essence or inactivity; al-Raḥmān 29, Yūnus 3.C-R01: relational map = MODEL; local findings = SUPPORTED; exhaustive root surveys, external comparison and detailed exegesis = OPEN. The 37-reference atlas in C is preserved in Arabic.
+
+
+APPENDIX D
+Pronouns and shifts of attribution: D01–D06
+Arabic source locator: ¶686–722
+H03 is partially open. A pronoun alone is insufficient to identify a specific administrative body. The descriptive account of multiple attributions is supported only within the sample; broad rhetorical and historical claims remain open.
+ID / witnessesObservation, reverse test and limitD01
+Al-Dhāriyāt 56–58; Ṭā-Hā 14Singular speech and explicit divine name: the aim of worship is attributed to the speaker. Necessary change of referent RESISTED; no claim about modality.D02
+Al-Anbiyāʾ 25; al-Māʾidah 44; Ṭā-Hā 124–126Plural-to-singular and singular-to-plural shifts occur. Distinguish reported speech from unquoted discourse. Local identification OPEN; necessary change resisted.D03
+Al-Aʿrāf 57; al-Raḥmān 29–31Explicit name or third person moves to first-person plural. Shared topic is relevant; faʾ alone does not establish identity. Necessary change RESISTED; rhetorical explanation OPEN.D04
+Al-Zumar 42; al-Sajdah 11; al-Anʿām 60–62; al-Naḥl 28, 32Taking souls (tawaffī) is attributed to God, the Angel of Death, messengers and angels. SUPPORTED in the sample; no textual ordering among agents. Further witnesses: al-Nisāʾ 97; Muḥammad 27.D05
+Al-Zumar 23; al-Ḥijr 9; al-Baqarah 97; al-Naḥl 102; al-Shuʿarāʾ 193–194Revelation attributed through several expressions. Source and permission are explicit in some passages; neither identity of a plural speaker nor equivalence of every designation follows. SUPPORTED locally; H05 OPEN.D06
+Al-Zumar 62; al-Raʿd 16; al-Muʾminūn 12–14; al-Māʾidah 110Distinguish unrestricted divine creation, plural expressions, bounded creation and fabrication. The comparative expression “best of creators” does not identify a council. RESISTED as sufficient inference; semantic survey OPEN. Compare Fāṭir 3, al-Ṣāffāt 125–126, al-ʿAnkabūt 17.
+
+APPENDIX D
+Pronouns and shifts of attribution: D07–D11
+Arabic source locator: ¶723–757, 942–971
+ID / witnessesObservation, reverse test and limitD07
+Al-Anfāl 17; al-Tawbah 14Affirmation and negation of throwing; punishment through human hands. Multiple attribution is SUPPORTED in these passages, not a disclosed mechanism.D08
+Al-Aʿrāf 127; al-Muʾminūn 99; al-Kahf 79–82; al-Fātiḥah 2–5Different shifts and address forms do not directly establish the pure majestic plural. Historical lexical inquiry OPEN.D09
+Al-Kahf 29; al-Nisāʾ 56–57; al-Zukhruf 41; Qāf 43; al-Nūr 42Plural forms also occur in warning and destiny contexts. Restriction to singular speech RESISTED; no identification of speaker from form alone.D10
+Al-Shūrā 3, 7, 51–52; al-Insān 23–30; al-Zumar 2; al-Fatḥ 1–2Alternating attribution in revelation, victory and will. Separate source from messenger; the passages do not necessarily describe one event. H06 details OPEN.D11
+Al-Qaṣaṣ 56; al-Shūrā 52; al-Wāqiʿah 58–74; al-Aḥqāf 25; al-Ḥajj 5Guidance, sowing, growth and destruction differ in object, syntax and context. Scope distinctions SUPPORTED; no general causal law.D-R01: editorial control
+Distinguish a change of pronoun from a change of referent, and plural agency from plural sovereignty. Order of mention is not proof of order of execution. The local context must determine each pronoun; a general unity rule does not automatically resolve every referent.
+Remaining work
+Compile overt, attached and implicit pronouns, separating reported quotations and their referents, exclusions and duplicates. Test historical Arabic and other Semitic languages using independent dated corpora. The atlas contains 91 references. Earlier source warnings are retained as historical records, not reversals of later textual review.
+
+
+APPENDIX E-1
+Lexicon of creation, command and governance
+Arabic source locator: ¶972–1022
+Term / rootOperational sense and limitKhalq (خلق), kh-l-qCreation, measure, formation. Al-Aʿrāf 54; al-Zumar 62; al-Māʾidah 110. Distinguish unrestricted divine attribution from bounded agency.Amr (أمر), ʾ-m-rCommand, effective decree, governance, obligation in context. Al-Aʿrāf 54; Yā-Sīn 82; al-Shūrā 51. Not a technical program or administrative hierarchy.Tadbīr (تدبير), d-b-rGovernance and ordering consequences. Yūnus 3, 31; al-Raʿd 2; al-Sajdah 5. Al-Nāziʿāt 5 does not itself name the agent.Idhn (إذن), ʾ-dh-nPermission, notification or authorization in context. Al-Baqarah 97, 255; al-Qadr 4. Authorization does not entail independent sovereignty or absence of its source.Taskhīr (تسخير), s-kh-rSubjection of creation to ordered functions. Ibrāhīm 32–33; al-Jāthiyah 12–13; al-Naḥl 12. Distinguish from moral obligation; no general ruling on volition.Tawkīl (توكيل), w-k-lEntrusting a particular task; divine sufficiency/preservation also occurs in this root. Al-Sajdah 11; al-Zumar 62; al-Anʿām 89. No universal delegation rule.Tanzīl (تنزيل), n-z-lDescent or conveyance according to form and context. Al-Wāqiʿah 80; al-Zumar 23; al-Baqarah 97. Gradualness not entailed in every occurrence.Malakūt (ملكوت), m-l-kComprehensive dominion: al-Anʿām 75; al-Aʿrāf 185; al-Muʾminūn 88; Yā-Sīn 83. No specification of unseen mechanics.Qayyūmiyyah (قيّومية), q-w-mSelf-subsistence, sustaining and continuous preservation. Al-Baqarah 255; Āl ʿImrān 2; Ṭā-Hā 111; al-Raʿd 33. Modality open.Sulṭān (سلطان), s-l-ṭProof or bounded authority in context. Al-Naml 21; Ibrāhīm 22; al-Ḥijr 42. No absolute power for created agents.Mashīʾah (مشيئة), sh-y-ʾDivine will and human choice. Al-Takwīr 29; al-Insān 30, 3; al-Kahf 29. No closure of the philosophical problem of decree.
+
+APPENDIX E-1
+Reverse tests and scope boundaries
+Arabic source locator: ¶1023–1058
+CardJudgmentH04-1Divine withdrawal after creation: RESISTED by the continuing attribution of governance and preservation (Yūnus 3, 31; al-Raʿd 2; al-Baqarah 255; Fāṭir 41).H04-2Authorized specific tasks: SUPPORTED within scope (al-Sajdah 11; al-Anʿām 61; al-Naḥl 2); al-Zumar 42 and al-Anfāl 17 resist removing God from action.H04-3Human administrative analogy: RESISTED as ontological proof. It is limited to illustration and cannot imply divine need, inability or absence.H04-4Identifying “who is in heaven,” throne-bearing or the coming of the Lord with Gabriel: RESISTED as identification; interpretation and modality OPEN (al-Mulk 16–17; al-Ḥāqqah 17; al-Fajr 22).H09-1Entrusted tasks and permission do not entail shared sovereignty: SUPPORTED in cited passages. Identification of honored servants in al-Anbiyāʾ 26–27 is contextual.H09-2Worship of God and conditional obedience: distinction SUPPORTED locally; further theological scope in H10 (al-Fātiḥah 5; al-Nisāʾ 59, 80).H09-3TESTED CLAIM: naming entrusted agents (Gabriel and angels) “lords from God” and redirecting prayer and daily lordship to them. RESISTED (Āl ʿImrān 80; al-Anʿām 164; al-Baqarah 186).E-12–E-19: eight retained limits
+E-12: four malakūt occurrences; distinguish construction from attribution. E-13: “Be, and it is” establishes effectiveness, not duration. E-14: agents of amran in al-Nāziʿāt and al-Dhāriyāt remain unidentified. E-15: armies, tranquility and wind are not one category merely by adjacency. E-16: sky, throne and coming do not name Gabriel or disclose modality. E-17: mashīʾah and irādah have different roots; functional similarity is not synonymy. E-18: local permission/entrustment is supported; universalization is MODEL/OPEN. E-19: continuous sustaining resists withdrawal; manner of action remains open.
+
+
+APPENDIX E-2
+Angels, Gabriel and Michael: H05
+Arabic source locator: ¶1060–1100
+E-2 preserves the historical H05 matrix formerly labeled F; its identifiers remain unchanged. The actual Appendix F is reserved for the two independent linguistic tests.
+BranchEvidence and statusH05-1[Text] Gabriel conveys revelation by God’s permission (al-Baqarah 97) and is named in the context of support (al-Taḥrīm 4). [Deduction] their comparison supports his prominent function. Identifying the noble messenger in al-Takwīr 19–21 is contextual weighting, not explicit naming. SUPPORTED within scope.H05-2Excluding Gabriel and Michael from angels from wa alone is RESISTED. Al-Aḥzāb 7 and al-Ḥajj 75 are counter-witnesses; rejecting exclusion does not establish the converse from conjunction alone.H05-3Gabriel as al-Raḥmān, the worshipped Lord or an independent cosmic governor: RESISTED (al-Baqarah 97; al-Ḥashr 22–24; Āl ʿImrān 80; al-Anʿām 164).H05-4aAbsolute denial of contact between God and angels: RESISTED (al-Anfāl 12; Ṣād 71; al-Naḥl 2). How contact occurs remains OPEN.H05-4bAuthorship attributed to Gabriel: RESISTED by divine attribution of revelation (al-Baqarah 97; al-Shuʿarāʾ 192–195; al-Naḥl 102; al-Zumar 23). Permission alone does not answer every question about wording.H05-4cExclusive identification of wasīlah with Gabriel is unestablished; al-Isrāʾ 56–57 does not name him. Refer to H10, separately from authorship.H05-5Michael’s specific function is OPEN; independent lordship and exclusion by wa are not established. Historical occurrence count requires its own verification.H05-6Revelation functions overlap (al-Baqarah 97; al-Shuʿarāʾ 192–195; al-Naḥl 102). Contextual co-reference is inferred, not a universal identity of all uses of rūḥ. Other contexts remain OPEN.Attribution control P02: the transcript of episode 1 at 26:02 records a reservation about authorship. The voice remains unverified; the reservation is not recast as an explicit denial.
+
+
+APPENDIX E-2
+Supplementary tests and source limits
+Arabic source locator: ¶1101–1127, 1355–1384
+Historical IDPreserved distinctionF-07Recording, guarding and throne-bearing: separate explicit naming from contextual identification and reported function from unseen reality. Classification OPEN.F-08Source–conveyor–recipient is a MODEL; no universal temporal sequence, software equivalence or closed hierarchy.F-09Books 24, 17, 146 and 107 are comparison material under TRANSFER; not independent proofs or newly verified editions.F-10Editorial incorporation of the original batch 211420 into v0.8 passed; older documentation warnings remain historical.F-11Malak (angel), malik (king), mulk (dominion) differ contextually (al-Sajdah 11; Yūsuf 54; al-Mulk 1). Lisān al-ʿArab is cited for etymological discussion; similarity of spelling does not prove identity.F-12Al-Ḥajj 75 and Fāṭir 1 establish overlap between messengers and angels, not automatic classification of each named individual.F-13Wa does not necessarily separate categories (al-Aḥzāb 7); al-Nisāʾ 163 and al-Baqarah 238 provide comparison.F-14Al-Taḥrīm 4 is a context of support, not proof of an administrative sequence; Ibn ʿĀshūr is corroborative comparison.F-15Al-Ṭabarī on al-Baqarah 98 is consulted as comparative exegesis, not independently authenticated transmission.F-16Servitude and obedience of angels supported locally (al-Nisāʾ 172; al-Naḥl 49–50); al-Ṣāffāt 164–166 requires contextual identification.F-17Preserve earlier dialogue material, comparison passages and the independence of LT01; no alteration of H05-2.E-R01: retain E-1 and E-2 separately; do not conflate permitted creation with independent creation, regularities of nature (sunan) with accountable servants, or conjunction with proof of category membership. Relational diagrams are MODEL; local results are SUPPORTED. The E atlas contains 113 references.
+
+
+APPENDIX H
+Card bridge and ablation tests (1)
+Arabic source locator: ¶1386–1425
+The bridge contains 470 unique identifiers: 451 original cards + 8 H12-G01–G08 + 10 linguistic cards from v5.2 + LT01-M06. R01–R05 are review links, not new claims. There are 110,215 unordered pairs, of which 202 were screened as candidates (191 original, 11 expanded). Screening is not full pairwise adjudication. The author verified the bridge, not a complete rerun of the screening algorithm.
+Deletion tests: what survives when an anchor is removed?
+The following abridged register retains every test ID and the removed witness. Remaining references are available in H12_03_REVERSE_TESTS.tsv and the Arabic Companion. A surviving general finding does not restore information unique to a deleted verse.
+Test / removed witnessOutcome after deletionH01-01
+Al-Baqarah 139Universal identification of possessive rabb with Gabriel remains resisted; divine and human uses remain in al-Anʿām, Fuṣṣilat and Yūsuf.H01-02
+Al-Aʿrāf 33Exclusive division of prohibitions fails: al-Anʿām combines rabbukum and God’s prohibition of killing.H01-03
+Ṭā-Hā 14Explicit first-person identification survives in al-Qaṣaṣ 30; no frequency or cross-language conclusion.H02-01
+Al-Isrāʾ 110Unity of referent remains supported in al-Ḥashr; unfamiliarity does not determine reference.H02-02
+Al-Ḥashr 22–24Beautiful Names remain attributed to God, but the particular enumerated names lose a major anchor.H03-01
+Al-Anbiyāʾ 25Plural form alone still cannot name a cosmic council; the specific within-verse comparison is lost.H03-02
+Al-Sajdah 11Multiple attributions of tawaffī survive, but the named Angel of Death and his entrustment disappear from the bundle.H03-03
+Al-Ḥijr 9Historical Semitic-language generalization remains outside the sample. Independent historical corpora needed.H04-01
+Al-Baqarah 255; Yūnus 3Continued governance and preservation remain in al-Raʿd, al-Sajdah and Fāṭir. No disclosed mechanism.H04-02
+Al-Muʾminūn 88–89Malakūt remains attributed to God; no administrative ladder follows from it.H04-03
+Al-Ḥāqqah 17Al-Mulk 16–17 does not name Gabriel. Silence is not a proof of nonexistence.
+
+APPENDIX H
+Ablation tests (2): revelation and creation
+Arabic source locator: ¶1426–1461
+Test / removed witnessOutcome after deletionH05-01
+Al-Baqarah 238Wa does not necessitate categorical exclusion; Moses is joined to prophets in al-Aḥzāb and named a prophet in Maryam. No converse classification from wa alone.H05-02
+Al-Baqarah 97Revelation from the Lord and the Trustworthy Spirit remain; the explicit combination of Gabriel’s name and permission is lost.H05-03
+Al-Baqarah 97Distinction between conveying and composing remains; al-Anfāl retains divine address to angels.H06-01
+Al-Nisāʾ 164Divine attribution of Moses’ speech survives in al-Aʿrāf, Ṭā-Hā and al-Qaṣaṣ. No disclosed absence of mediation.H06-02
+Maryam 11Different recipients and channels of waḥy still resist universal identification with Gabriel. The pronoun referent in al-Najm remains open.H06-03
+Al-Aʿrāf 143Identity of the speaker remains in other passages, but the manifestation to the mountain is lost from the sample. Lākin cannot reassign the referent.H07-01
+Ṣād 69, 75Contention and al-ʿālīn are lost; other occurrences of assembly or elevation cannot establish a chronology or hierarchy.H07-02
+Al-Kahf 50The objection to Gabriel alone is still resisted by the creation and command passages; the specific anchor for Iblīs’s kind is lost.H08-01
+Al-Dhāriyāt 56Shared accountability remains in al-Anʿām and al-Jinn, without identical detailed obligations.H08-02
+Al-Ḥijr 26–27Reduction of jinn to concealed behavior remains resisted by al-Raḥmān’s creation contrast. The jān/jinn relation and mechanism of hiddenness remain open.H09-01
+Al-Sajdah 11; al-Taḥrīm 6Non-partnership and permission remain supported in Sabaʾ and the permitted acts of Jesus. No generalized designation as lords.H09-02
+Al-Nisāʾ 80Conditional obedience and the prohibition of obeying parents in shirk remain; no absolute separation between obedience and worship.
+
+APPENDIX H
+Ablation tests (3): worship and recompense
+Arabic source locator: ¶1462–1489
+Test / removed witnessOutcome after deletionH10-01
+Al-Isrāʾ 56–57Al-Māʾidah 35 still commands seeking wasīlah toward God, but alone does not define the term or name a person. Detail weakens.H10-02
+Āl ʿImrān 79The rabbāniyyūn remain linked to Scripture and prohibition of wrongdoing; the explicit teaching rationale is lost. Ribbiyyūn is not automatically equivalent.H10-03
+Al-Zumar 3Restricting shirk to independent agency remains resisted by Yūnus 18; no judgment on named individuals.H10-04
+Al-Baqarah 34Arrogance and disobedience remain; the first historical act of shirk and identity of the conveyor are not established.H11-01
+Āl ʿImrān 195Divine forgiveness and reward remain in other passages; the deleted pronoun cannot be reassigned by substitution. Angels pray for forgiveness.H11-02
+Al-Taḥrīm 6Angelic keepers and divine reckoning remain; not every passive construction names its agent.H11-03
+Āl ʿImrān 185The reduction of the Hereafter to present psychological experience remains resisted by depictions of the two destinations and punishment.H11-04
+Al-Baqarah 255Ownership, permission and approval of intercession remain; conditions do not establish its occurrence for a particular person.H11-05
+Al-Qiyāmah 22–23The specific phrase of looking toward the Lord is lost. Neither negation of idrāk nor meeting replaces it; no universal negation or disclosed modality follows.Ablation is a test of evidentiary dependence
+A test is not just a count of surviving citations. Removing al-Sajdah 11 removes the named Angel of Death; removing al-Baqarah 97 removes the conjunction of Gabriel and permission; removing al-Qiyāmah 22–23 removes the specific looking-toward-the-Lord wording. A different proposition cannot substitute for the missing predicate.
+
+
+APPENDIX H
+Ten historical tension axes
+Arabic source locator: ¶1490–1526
+The following axes remain as a historical cross-chapter review register. Their preservation is compatible with the later finding of no newly confirmed contradiction among the 202 screened relationships.
+Axis / cross-chapter linkResolution or limitT01 • Parts 1/3Transcendence vs. continuous action: al-Shūrā 11 and Fāṭir 41 resist suspension of action; the report does not disclose its mechanism.T02 • Parts 1/7Rabbuhum and Allāh in reward: Āl ʿImrān 135, 195; al-Taghābun 9. Local pronoun inquiry remains necessary.T03 • Parts 2/3Plural speech vs. angel identity: al-Aʿrāf 57 and al-Anfāl 12. Named recipients differ from unspecified pronouns.T04 • Parts 2/7Taking souls vs. judgment: al-Anʿām 61–62 and al-Sajdah 11. Separate task from authority to judge.T05 • Parts 3/4Trustworthy Spirit and Gabriel: al-Baqarah 97, al-Shuʿarāʾ 193–194. Compare designations without assuming separate beings or universal equivalence.T06 • Parts 3/5Conjunction vs. exception: al-Aḥzāb 7, al-Kahf 50. Neither syntax alone determines category membership; explicit designation of Iblīs is stronger.T07 • Parts 4/7Moses’ request vs. eschatological looking: al-Aʿrāf 143, al-Qiyāmah 22–23, al-Anʿām 103. Contexts and predicates differ; modality OPEN.T08 • Parts 5/6Iblīs and first shirk: al-Kahf 50, Ṣād 74, al-Baqarah 34. Descriptions of disobedience cannot date the first act of shirk.T09 • Parts 6/7Approach, intercession and prayer: Yūnus 18, Ghāfir 7, al-Zumar 44. Distinguish supplicant, beneficiary and addressee.T10 • Parts 3/6/7Does authorized service legitimate every request? Sabaʾ 22–23, al-Zumar 3, al-Māʾidah 110. Reject reversal of the implication.
+
+APPENDIX H
+Independent semantic adjudication and lexical controls
+Arabic source locator: ¶1527–1571
+The v5.7 review examined all 202 unique screened pairs across 122 of the 470 identifiers. It distinguished topic, scope, context, rank and shared evidence, without replacing the original claim statuses.
+Relation classCountShareCOMPLEMENTARY7838.6%CONTEXT_DISTINCT4220.8%SCOPE_DISTINCT3215.8%EVIDENCE_RANK_DISTINCT3014.9%REDUNDANT115.4%COMPATIBLE94.5%REAL_TENSION / CONTRADICTION / OPEN0 / 0 / 00.0%Total202100.0%No newly confirmed tension or contradiction in the examined relationships is not a certificate for every pair or the whole manuscript. P02 (H05-4) preserves the reservation about authorship and open voice identity; P03 (H05-1) separates text, deduction and contextual weighting; P04 (H09-3) labels the complete wording as a tested claim. Applied at six locations. The original proposal register contains P02–P04, not P01; no reason is inferred.
+Selected root controls: 37 rows, seven roots
+ʾ-dh-n: ear (al-Baqarah 19) differs from authorization (255). N-ẓ-r: a debtor’s respite (al-Baqarah 280), Iblīs’s request for delay (al-Aʿrāf 14) and looking toward the Lord (al-Qiyāmah 23). Sh-f-ʿ: evenness in al-Fajr 3 is excluded from intercession evidence. M-l-k: distinguish king, dominion and malakūt. J-n-n: distinguish allegations of a condition, jinn, the staff simile and an oath taken as a shield. J-z-y: jizyah (al-Tawbah 29) is not eschatological judgment. D-y-n: the Day of Judgment (al-Fātiḥah 4) differs from debt transactions (al-Baqarah 282). These are selective morphology/semantics tests, not exhaustive definitions.
+
+
+APPENDIX H
+Open research gates and release conditions
+Arabic source locator: ¶1572–1591
+GateCondition still requiredSource attributionAudio and visual timing, speaker separation and disputed passages; textual transcript correspondence is not audio verification.Text / printed editionsDesignated 719-item review completed; orthography, canonical readings, facsimile editions and comprehensive visual review remain open.H01–H02Frequency, possessive rabb, referent and distinction of name/attribute before counting.H03Dated independent Arabic/Semitic corpora and counterexamples for plural-of-majesty claims.H04–H05Independent explicit identification of unnamed agents; classification, rūḥ and Michael’s function require evidence beyond conjunction.H06Pronouns in al-Najm and scope of non-messenger speech; no universalization.H07–H08Contention, al-ʿālīn, readings and choice; semantic bridge between jān and jinn and scope of concealment.H09–H10Identify agent, beneficiary, authority and permission for each act; etymology, tawassul and classification require independent evidence without general personal judgments.H11Distinguish vision, meeting, coming and return by local contexts; separate D5 into its components.LT01–LT02Identify the middle prayer independently of wa; compare al-ʿAṣr 1–3, al-Nabaʾ 14, Yūsuf 49 without assuming compressed time.MorphologyComplete tokenization, roots and sense tagging; external word-by-word QAC checks in early Parts 1–4 and H07.H12Recalculate affected findings after open investigations; model must not become evidence of its own premises.H12 = GLOBAL REVIEW CANDIDATE. SCIENTIFIC FREEZE = OPEN. PUBLICATION = LOCKED. The four-pole synthesis remains MODEL. The limits concerning unseen modalities are retained by methodological design, not as defects that must be resolved by speculation.
+
+
+REFERENCE KEY
+Sources, traceability and rights
+Arabic source locator: ¶151–165, 222–255, 514–521, 1566–1591
+Primary Arabic edition
+Nasser Ibn Dawood, Handasat al-Qayyūmiyyah wa-l-Malakūt: Scientific and Documentary Companion (v5.8), derived from the preserved Comprehensive Research Edition v5.7. The English adaptation uses zero-based paragraph locators (¶) in the Arabic DOCX, not page numbers. For the complete historical wording and verse atlases, consult the Arabic original.
+Arabic DOCX SHA-256: 2bc6671a02dac29925b7d603acbd37be93e6b988d20e8aed4a7f688455e9843f
+Arabic source: https://drive.google.com/file/d/1NXfQCDkL7VsZyRtHIw4tFV2W_HYbqGls/view
+Principal audit files cited in the source
+A_v5.4_quote_decisions.tsv; A_v5.4_canonical_atlas.tsv; A_v5.4_context_actions.tsv; CDE_v5.4_verse_map.tsv; B_v5.4_speech_verified.tsv; H12_v5.1_transcript_preliminary.tsv; H11_v4.3_source_register.tsv; LT01_v5.3_source_register.tsv; LT_v5.2_source_register.tsv.
+H12_01_CARD_BRIDGE.tsv; H12_03_REVERSE_TESTS.tsv; H12_04_PAIR_SCREEN.tsv; H12_08_V5_756.tsv; H12_08_V5_456_ALIGNMENT.tsv; H12_08_CONTEXT_REVIEW.tsv; H12_08_SEMANTIC_TESTS.tsv; H12_09_FINAL_ADJUDICATION_REPORT.docx.
+H12_v5.7_ADJUDICATION_REPORT.docx; H12_v5.7_SEMANTIC_DECISIONS.tsv; H12_v5.7_REAL_TENSIONS.tsv; H12_v5.7_PROPOSED_PATCHES.tsv; H12_v5.7_RESUME_STATE.tsv. These filenames identify source records; their contents have not been newly re-audited in this adaptation.
+Qur’anic source notice
+Tanzil Quran Text (Uthmani, Version 1.1), Copyright (C) 2007–2026 Tanzil Project. Creative Commons Attribution 3.0. https://tanzil.net — updates: https://tanzil.net/updates/ . The Arabic source retains the full original copyright and terms of use; the verbatim Qur’anic text must not be altered. This English adaptation contains references and explanatory glosses, not a replacement Qur’anic text.
+Canonical file recorded in the Arabic source: quran-uthmani.txt, 6,236 verses; SHA-256: 6933e133dd56db778c801bf738848454e43648105a151e8d84d86a7cae39ec5f.
+Book license: CC BY-SA 4.0. Nasser Ibn Dawood Digital Library. Author review required; publication remains locked.
+QAYYŪMIYYAH & MALAKŪT  /  SCIENTIFIC COMPANION
+
+Nasser Ibn Dawood  •  English conceptual adaptation  •  2
+

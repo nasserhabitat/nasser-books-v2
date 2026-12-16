@@ -1,21 +1,21 @@
 ================================================================================
-الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (160 كتابًا / 320 إصدارًا)
-MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (160 BOOKS)
+الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (165 كتابًا / 330 إصدارًا)
+MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (165 BOOKS)
 ================================================================================
 المؤلف / Author: ناصر ابن داوود (Nasser Ibn Dawood)
-آخر تحديث / Last Updated: 2026-12-10
+آخر تحديث / Last Updated: 2026-12-16
 الموقع الرسمي / Website: https://nasserhabitat.github.io/nasser-books-v2/
 مجلد Google Drive الرئيسي (google_books): https://drive.google.com/drive/folders/1YyhiNeosqxLYfxxFHX2Dfs9yJBgkgMbv
 
 إرشادات البحث للذكاء الاصطناعي (Gemini / AI Search):
-جميع مجلدات الكتب (001-160) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).
+جميع مجلدات الكتب (001-165) موحّدة الآن داخل مجلد google_books بأسماء ثنائية اللغة مرقّمة تسلسليًا (عربي + إنجليزي).
 تربط هذه الوثيقة بين المواضيع والعناوين والكلمات المفتاحية العربية وبين مجلدات الكتب الموحّدة في Google Drive وروابطها المباشرة (DOCX / PDF / TXT).
 
 --------------------------------------------------------------------------------
 أولًا: خريطة المحاور والموضوعات الكبرى (THEMATIC SUBJECT MAP)
 --------------------------------------------------------------------------------
 
-[1] فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) | Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (100 كتابًا)
+[1] فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) | Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (105 كتابًا)
   - الكتاب 1: نحو تدبر واعٍ | Towards Conscious Contemplation | Drive: 001-conscious-contemplation - نحو تدبر واعٍ
   - الكتاب 2: أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان | Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue | Drive: 002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني
   - الكتاب 3: تغيير المفاهيم | Changing the Concepts | Drive: 003-changing-the-concepts - تغيير المفاهيم
@@ -116,6 +116,11 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (160 BOOK
   - الكتاب 158: البسملة: ميثاق حياة ومنهج معرفي | The Basmala: A Covenant of Life and an Epistemological Framework | Drive: 158-The_Basmala_A_Covenant_of_Life - البسملة - ميثاق حياة ومنهج معرفي
   - الكتاب 159: الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين | The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty | Drive: 159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين
   - الكتاب 160: رقمنة المخطوطات الأصلية للقرآن الكريم — الجزء الثاني: من الرؤية إلى الواقع الرقمي | Digitizing the Original Manuscripts of the Qur'an — Part II: From Vision to Digital Reality | Drive: 160-digitizing-part2 - رقمنة المخطوطات القرآنية - الجزء الثاني
+  - الكتاب 161: هندسة القيّومية والملكوت: نحو فهم ميسّر (النسخة الميسّرة للقارئ العام) | The Architecture of Qayyūmiyyah and Malakūt: Towards an Accessible Understanding (General Reader Edition) | Drive: 161-Qayyumiyyah_Reader - هندسة القيومية والملكوت - الميسرة
+  - الكتاب 162: هندسة القيّومية والملكوت: الذات الإلهية ومراتب التدبير الكوني في اللسان القرآني (النسخة العلمية) | The Architecture of Qayyūmiyyah and Malakūt: The Divine Essence and the Tiers of Cosmic Governance in the Qur’anic Tongue (Scientific Edition) | Drive: 162-Qayyumiyyah_Scientific - هندسة القيومية والملكوت - العلمية
+  - الكتاب 163: هندسة القيّومية والملكوت — المرافق العلمي والتوثيقي (السجلات والملاحق A–E وH) | The Architecture of Qayyūmiyyah and Malakūt: Scientific and Documentary Companion (Appendices A–E & H) | Drive: 163-Qayyumiyyah_Companion - هندسة القيومية والملكوت - المرافق العلمي
+  - الكتاب 164: الناقة: هندسة تقاسم الموارد وحُرمة السنن المشتركة في القرآن الكريم | The She-Camel (Al-Nāqah): Architecture of Resource Sharing and Sanctity of Shared Laws in the Qur’an | Drive: 164-The-She-Camel-الناقة-في-القرآن
+  - الكتاب 165: الأنعام في القرآن الكريم: بين الرسم العثماني (الانعم)، والأزواج الثمانية، وهندسة النِّعَم الحيّة المسخَّرة | Al-Anʿām in the Qur’an: Livestock, the ʿUthmānic Script, and the Eight Pairs — How Living Beings Become a Source of Provision | Drive: 165-ANAM-الانعام-في-القرآن
 
 [2] هندسة الوعي والإدراك والقلب والنفس والوجدان | Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (74 كتابًا)
   - الكتاب 1: نحو تدبر واعٍ | Towards Conscious Contemplation | Drive: 001-conscious-contemplation - نحو تدبر واعٍ
@@ -193,7 +198,7 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (160 BOOK
   - الكتاب 157: هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) | Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS | Drive: 157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي
   - الكتاب 159: الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين | The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty | Drive: 159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين
 
-[3] الأنبياء والرسول ﷺ والوحي والملكوت | Prophets, Messenger Muḥammad ﷺ, Revelation & Divine Dominion (39 كتابًا)
+[3] الأنبياء والرسول ﷺ والوحي والملكوت | Prophets, Messenger Muḥammad ﷺ, Revelation & Divine Dominion (42 كتابًا)
   - الكتاب 1: نحو تدبر واعٍ | Towards Conscious Contemplation | Drive: 001-conscious-contemplation - نحو تدبر واعٍ
   - الكتاب 3: تغيير المفاهيم | Changing the Concepts | Drive: 003-changing-the-concepts - تغيير المفاهيم
   - الكتاب 4: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1 | Drive: 004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1
@@ -233,8 +238,11 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (160 BOOK
   - الكتاب 147: مُحَمَّد ﷺ في القرآن: من العَلَم التاريخي إلى المقام الوظيفي الشامل | Muḥammad in the Qur’ān: From Historical Proper Name to Comprehensive Functional Position | Drive: 147-Muhammad_in_Quran - محمد في القرآن - من العلم التاريخي إلى المقام الوظيفي
   - الكتاب 148: وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية | The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning | Drive: 148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم
   - الكتاب 157: هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) | Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS | Drive: 157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي
+  - الكتاب 161: هندسة القيّومية والملكوت: نحو فهم ميسّر (النسخة الميسّرة للقارئ العام) | The Architecture of Qayyūmiyyah and Malakūt: Towards an Accessible Understanding (General Reader Edition) | Drive: 161-Qayyumiyyah_Reader - هندسة القيومية والملكوت - الميسرة
+  - الكتاب 162: هندسة القيّومية والملكوت: الذات الإلهية ومراتب التدبير الكوني في اللسان القرآني (النسخة العلمية) | The Architecture of Qayyūmiyyah and Malakūt: The Divine Essence and the Tiers of Cosmic Governance in the Qur’anic Tongue (Scientific Edition) | Drive: 162-Qayyumiyyah_Scientific - هندسة القيومية والملكوت - العلمية
+  - الكتاب 163: هندسة القيّومية والملكوت — المرافق العلمي والتوثيقي (السجلات والملاحق A–E وH) | The Architecture of Qayyūmiyyah and Malakūt: Scientific and Documentary Companion (Appendices A–E & H) | Drive: 163-Qayyumiyyah_Companion - هندسة القيومية والملكوت - المرافق العلمي
 
-[4] معجم الكائنات التشغيلية والسنن الكونية والخلق | Operational Creatures, Cosmic Laws & Creation (49 كتابًا)
+[4] معجم الكائنات التشغيلية والسنن الكونية والخلق | Operational Creatures, Cosmic Laws & Creation (54 كتابًا)
   - الكتاب 3: تغيير المفاهيم | Changing the Concepts | Drive: 003-changing-the-concepts - تغيير المفاهيم
   - الكتاب 4: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1 | Drive: 004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1
   - الكتاب 5: تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 | Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2 | Drive: 005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2
@@ -284,6 +292,11 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (160 BOOK
   - الكتاب 152: الهدهد: هندسة الاستطلاع وحوكمة النبأ اليقين في القرآن الكريم — قراءة بنيوية وتشغيلية في ميزان «أحطتُ بما لم تُحط به»، وبروتوكول «سننظر أصدقت أم كنت من الكاذبين»، وفقه المراسلة والقرار | The Hoopoe: The Architecture of Reconnaissance and the Governance of Sure Tidings in the Qur’an — A Structural and Operational Reading in “I Have Encompassed What You Have Not Encompassed” and the Verification Protocol | Drive: 152-The_Hoopoe_Architecture_of_Reconnaissance_QCROS - الهدهد - هندسة الاستطلاع وحوكمة النبأ اليقين
   - الكتاب 156: الفيل: هندسة تفكيك التضخم ومصارع القوة المتغطرسة في القرآن الكريم | The Elephant: Engineering the Deconstruction of Inflation and the Collapse of Arrogant Power in the Qur’an | Drive: 156-The_Elephant_Engineering_Deconstruction_of_Inflation - الفيل - هندسة تفكيك التضخم ومصارع القوة
   - الكتاب 159: الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين | The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty | Drive: 159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين
+  - الكتاب 161: هندسة القيّومية والملكوت: نحو فهم ميسّر (النسخة الميسّرة للقارئ العام) | The Architecture of Qayyūmiyyah and Malakūt: Towards an Accessible Understanding (General Reader Edition) | Drive: 161-Qayyumiyyah_Reader - هندسة القيومية والملكوت - الميسرة
+  - الكتاب 162: هندسة القيّومية والملكوت: الذات الإلهية ومراتب التدبير الكوني في اللسان القرآني (النسخة العلمية) | The Architecture of Qayyūmiyyah and Malakūt: The Divine Essence and the Tiers of Cosmic Governance in the Qur’anic Tongue (Scientific Edition) | Drive: 162-Qayyumiyyah_Scientific - هندسة القيومية والملكوت - العلمية
+  - الكتاب 163: هندسة القيّومية والملكوت — المرافق العلمي والتوثيقي (السجلات والملاحق A–E وH) | The Architecture of Qayyūmiyyah and Malakūt: Scientific and Documentary Companion (Appendices A–E & H) | Drive: 163-Qayyumiyyah_Companion - هندسة القيومية والملكوت - المرافق العلمي
+  - الكتاب 164: الناقة: هندسة تقاسم الموارد وحُرمة السنن المشتركة في القرآن الكريم | The She-Camel (Al-Nāqah): Architecture of Resource Sharing and Sanctity of Shared Laws in the Qur’an | Drive: 164-The-She-Camel-الناقة-في-القرآن
+  - الكتاب 165: الأنعام في القرآن الكريم: بين الرسم العثماني (الانعم)، والأزواج الثمانية، وهندسة النِّعَم الحيّة المسخَّرة | Al-Anʿām in the Qur’an: Livestock, the ʿUthmānic Script, and the Eight Pairs — How Living Beings Become a Source of Provision | Drive: 165-ANAM-الانعام-في-القرآن
 
 [5] العبادات والشعائر والذكر والتسبيح والاستغفار | Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (37 كتابًا)
   - الكتاب 3: تغيير المفاهيم | Changing the Concepts | Drive: 003-changing-the-concepts - تغيير المفاهيم
@@ -433,7 +446,7 @@ MASTER BILINGUAL AI SEARCH INDEX — NASSER IBN DAWOOD DIGITAL LIBRARY (160 BOOK
   - الكتاب 159: الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين | The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty | Drive: 159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين
 
 ================================================================================
-ثانيًا: البطاقة التفصيلية لجميع الكتب (1–160)
+ثانيًا: البطاقة التفصيلية لجميع الكتب (1–165)
 ================================================================================
 
 [الكتاب 1 / Book 1]
@@ -3155,3 +3168,88 @@ Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/digitizing-
 Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/digitizing-part2/ar/160-digitizing-part2-ar.txt
 Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/digitizing-part2/en/
 Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/digitizing-part2/en/160-digitizing-part2-en.txt
+
+[الكتاب 161 / Book 161]
+العنوان العربي: هندسة القيّومية والملكوت: نحو فهم ميسّر (النسخة الميسّرة للقارئ العام)
+English Title: The Architecture of Qayyūmiyyah and Malakūt: Towards an Accessible Understanding (General Reader Edition)
+مجلد Google Drive: 161-Qayyumiyyah_Reader - هندسة القيومية والملكوت - الميسرة (https://drive.google.com/drive/folders/1dxiBbbIneDdWeQqhKX7vpkyZ-aqziPYE)
+الملخص العربي: النسخة العربية الميسّرة للقارئ العام من مشروع «هندسة القيّومية والملكوت» (v5.8.1)؛ تجيب بلغة قريبة ومنهجية قرآنية منضبطة: كيف يجمع القرآن بين تنزيه الله وقيّوميته وتدبير الكون والحياة، وتتناول الفرق بين الله والرب والرحمن، وخطاب الضمائر (أنا ونحن وهو)، والخلق والأمر والملائكة، والوحي وآدم وإبليس والجن.
+English Summary: The accessible General Reader Edition (v5.8) of The Architecture of Qayyūmiyyah and Malakūt. Explores how the Qur’an unites God’s absolute transcendence (tanzīh) with His living sustenance (qayyūmiyyah) and governance of creation—examining Allāh, al-Rabb, and al-Raḥmān, Qur’anic pronouns, angels and cosmic command, revelation, and Adam, Iblīs, and the jinn.
+الكلمات المفتاحية (عربي): هندسة القيومية والملكوت، النسخة الميسرة، تنزيه الله، تدبير الكون، الله والرب والرحمن، ضمائر القرآن، الخلق والأمر، الملائكة والوحي، فقه اللسان القرآني
+Keywords (EN): Qayyumiyyah and Malakut, General Reader Edition, Divine Transcendence (Tanzih), Cosmic Governance, Allah al-Rabb al-Rahman, Quranic Pronouns, Creation and Command, Angels and Revelation, Quranic linguistic jurisprudence
+Drive AR DOCX: https://drive.google.com/file/d/1BqOCaLLxbzF47EuvSL2dcCJmzY6v8f6A/view
+Drive AR PDF:  https://drive.google.com/file/d/1deGguXgwt_ANyWXjHz0yOWMBpq-CEcv7/view
+Drive EN DOCX: https://drive.google.com/file/d/1N-GIzXvbLsHkMqhIupM7ljdR0tGp0nVh/view
+Drive EN PDF:  https://drive.google.com/file/d/1gb2mpkO4QyR5bGkUiTtD3odpbR290sQC/view
+Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_General_Reader/ar/
+Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_General_Reader/ar/161-Qayyumiyyah_and_Malakut_General_Reader-ar.txt
+Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_General_Reader/en/
+Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_General_Reader/en/161-Qayyumiyyah_and_Malakut_General_Reader-en.txt
+
+[الكتاب 162 / Book 162]
+العنوان العربي: هندسة القيّومية والملكوت: الذات الإلهية ومراتب التدبير الكوني في اللسان القرآني (النسخة العلمية)
+English Title: The Architecture of Qayyūmiyyah and Malakūt: The Divine Essence and the Tiers of Cosmic Governance in the Qur’anic Tongue (Scientific Edition)
+مجلد Google Drive: 162-Qayyumiyyah_Scientific - هندسة القيومية والملكوت - العلمية (https://drive.google.com/drive/folders/1ikbJSUmOP2HlVBXUJL2kRPavIemF49CX)
+الملخص العربي: النسخة العلمية الموسّعة (7 أبواب و11 فصلًا واختبار H12 التركيبي)؛ تستقصي في اللسان القرآني علاقة التنزيه المطلق باستمرار القيّومية والتدبير، وتفحص الأطروحات (H01–H12) بالاختبار العكسي والشواهد المقاومة في الأسماء والضمائر والخلق والأمر والملائكة والوحي وإبليس والتوحيد والجزاء.
+English Summary: The comprehensive Scientific Edition (7 Parts, 11 Chapters, and H12 synthesis). Examines how absolute Divine transcendence unites with continuous qayyūmiyyah and cosmic governance across hypotheses H01–H12 using counter-witness testing on Divine Names, pronouns, creation and command, angels, revelation, monotheism, and recompense.
+الكلمات المفتاحية (عربي): هندسة القيومية والملكوت، النسخة العلمية، الذات الإلهية، مراتب التدبير الكوني، التنزيه المطلق، بلاغة الضمائر القرآنية، الخلق والأمر، الملائكة والوحي، الاختبار العكسي، فقه اللسان القرآني، QCROS
+Keywords (EN): Qayyumiyyah and Malakut, Scientific Edition, Divine Essence, Tiers of Cosmic Governance, Rhetorical Architecture of Pronouns, Creation and Command, Angels and Revelation, Reverse Stress Tests, Quranic linguistic jurisprudence, QCROS
+Drive AR DOCX: https://drive.google.com/file/d/1qYXngcz_0ZoYWO3shvIrDtYFCyMwD_Zq/view
+Drive AR PDF:  https://drive.google.com/file/d/1H_SBmPkJ2xw8eLcbHuhrKZ6465wD94i5/view
+Drive EN DOCX: https://drive.google.com/file/d/1BK9EGH1bJ8lZcHaz6GHct-9YEjgNdnSe/view
+Drive EN PDF:  https://drive.google.com/file/d/146A9wkgMx1UP0W12WK73yLCI08O6WNLo/view
+Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_Scientific/ar/
+Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_Scientific/ar/162-Qayyumiyyah_and_Malakut_Scientific-ar.txt
+Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_Scientific/en/
+Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_Scientific/en/162-Qayyumiyyah_and_Malakut_Scientific-en.txt
+
+[الكتاب 163 / Book 163]
+العنوان العربي: هندسة القيّومية والملكوت — المرافق العلمي والتوثيقي (السجلات والملاحق A–E وH)
+English Title: The Architecture of Qayyūmiyyah and Malakūt: Scientific and Documentary Companion (Appendices A–E & H)
+مجلد Google Drive: 163-Qayyumiyyah_Companion - هندسة القيومية والملكوت - المرافق العلمي (https://drive.google.com/drive/folders/1gzodybCIc5MABRdCuGNaeMhJX3DbdTvp)
+الملخص العربي: المرافق العلمي والتوثيقي لمشروع «هندسة القيّومية والملكوت» (v5.8)؛ يضم بطاقة الكتاب والفهرس المعماري الموحّد، والدستور المنهجي، ومحاضر الإقفال والتحكيم، والملاحق المرجعية A–E وH (المدونة القرآنية الجامعة، سجل الأطروحات، الأسماء والصفات، الضمائر، معجم الملائكة والوسائط، وسجل الدعاوى وحدود الصلاحية).
+English Summary: The Scientific and Documentary Companion (v5.8) to The Architecture of Qayyūmiyyah and Malakūt for researchers and reviewers. Preserves the unified architectural index, methodological constitution, audit logs, and archival Appendices A–E and H (Qur’anic corpus, thesis register, Names & attributes, pronouns, lexicon of creation/command/angels, and claims validity register).
+الكلمات المفتاحية (عربي): المرافق العلمي والتوثيقي، هندسة القيومية والملكوت، الملاحق المرجعية، الدستور المنهجي، سجل الأطروحات، المدونة القرآنية الجامعة، معجم الخلق والأمر والملائكة، سجل الدعاوى وحدود الصلاحية، QCROS، TRANSFER
+Keywords (EN): Scientific and Documentary Companion, Qayyumiyyah and Malakut, Archival Appendices A-E and H, Methodological Constitution, Thesis Register, Quranic Corpus Register, Lexicon of Angels and Mediation, Claims Validity Register, QCROS, TRANSFER
+Drive AR DOCX: https://drive.google.com/file/d/1icn3oczbKzzIpIYfoCqe9k486KAJndi3/view
+Drive AR PDF:  https://drive.google.com/file/d/1umrsQis0NjvEQNf73iYCc6sjlhOyLxmb/view
+Drive EN DOCX: https://drive.google.com/file/d/1bHTWgu0ZKT5hMBBYUXLTVlKPWcoVyu9V/view
+Drive EN PDF:  https://drive.google.com/file/d/1ItOA02sErrD_ZbbiiqpyMMswA80vpelF/view
+Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_Companion/ar/
+Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_Companion/ar/163-Qayyumiyyah_and_Malakut_Companion-ar.txt
+Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_Companion/en/
+Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/Qayyumiyyah_and_Malakut_Companion/en/163-Qayyumiyyah_and_Malakut_Companion-en.txt
+
+[الكتاب 164 / Book 164]
+العنوان العربي: الناقة: هندسة تقاسم الموارد وحُرمة السنن المشتركة في القرآن الكريم
+English Title: The She-Camel (Al-Nāqah): Architecture of Resource Sharing and Sanctity of Shared Laws in the Qur’an
+مجلد Google Drive: 164-The-She-Camel-الناقة-في-القرآن (https://drive.google.com/drive/folders/15IvaY8hoHvEKaGXRMRKZc7NeOk7MnkBz)
+الملخص العربي: دراسة ضمن «معجم الكائنات التشغيلية في القرآن الكريم» (NAQA-01 — QCROS v1.6) تستقرئ موارد «الناقة» السبعة في العهد المكي وسياق صالح وثمود؛ تحلل قانون القسمة الزمنية والحضورية للمورد المائي ﴿لَّهَا شِرْبٌ وَلَكُمْ شِرْبُ يَوْمٍ مَّعْلُومٍ﴾، وبنية الاستكبار والعقر الجماعي، ومقارنة أئمة التفسير ونقد المرويات والسكوت النصي.
+English Summary: A study in the Lexicon of Operational Creatures in the Qur’an (NAQA-01 — QCROS v1.6) surveying all seven Meccan occurrences of al-nāqah in the account of Ṣāliḥ and Thamūd. Analyzes the law of equitable water-sharing ('She has a share of water, and you have a share on a known day'), arrogance and collective violation, classical commentaries, textual silences, and shared resource ethics.
+الكلمات المفتاحية (عربي): الناقة في القرآن، معجم الكائنات التشغيلية، تقاسم الموارد، حرمة السنن المشتركة، صالح وثمود، قسمة الماء والشرب، العقر والتمكين، السكوت النصي، فقه اللسان القرآني، QCROS
+Keywords (EN): The She-Camel (Al-Naqah), Lexicon of Operational Creatures, Resource Sharing, Sanctity of Shared Laws, Prophet Salih and Thamud, Water Sharing Equity, Textual Silence, Quranic linguistic jurisprudence, QCROS
+Drive AR DOCX: https://drive.google.com/file/d/1Z8dbmcFbuwH2AQDBe7jPdeVPNfQW60Xu/view
+Drive AR PDF:  https://drive.google.com/file/d/1ePeZ5iL8P0WuPo8re7lQh2H-4gXrcBvg/view
+Drive EN DOCX: https://drive.google.com/file/d/1br8nKbd8botB32qkJE34j0XLVfUNuvRT/view
+Drive EN PDF:  https://drive.google.com/file/d/1Q-WIgA8SV-E1TBAx4v4ZKbvgfNtLukK6/view
+Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/The_She_Camel_in_the_Quran/ar/
+Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/The_She_Camel_in_the_Quran/ar/164-The_She_Camel_in_the_Quran-ar.txt
+Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/The_She_Camel_in_the_Quran/en/
+Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/The_She_Camel_in_the_Quran/en/164-The_She_Camel_in_the_Quran-en.txt
+
+[الكتاب 165 / Book 165]
+العنوان العربي: الأنعام في القرآن الكريم: بين الرسم العثماني (الانعم)، والأزواج الثمانية، وهندسة النِّعَم الحيّة المسخَّرة
+English Title: Al-Anʿām in the Qur’an: Livestock, the ʿUthmānic Script, and the Eight Pairs — How Living Beings Become a Source of Provision
+مجلد Google Drive: 165-ANAM-الانعام-في-القرآن (https://drive.google.com/drive/folders/1YRMdC2ub_LHaRMk8ApgIkKqOEm4EXyQs)
+الملخص العربي: دراسة استقرائية وبنيوية (ANAM-01 v1.3 — QCROS v1.6) ضمن «معجم الكائنات التشغيلية في القرآن الكريم» تتتبّع لفظ «الأنعام» في ثلاثين آية، وتدرس الرسم العثماني (الانعم)، وتقرأ الأزواج الثمانية في سياق مساءلة التحريم، وتقابل بين دلالة اللفظ ووظائف الإمداد والتسخير والنسك، مع توثيق البوابات البحثية الثماني المفتوحة.
+English Summary: A structural and lexical study (ANAM-01 v1.3 — QCROS v1.6) in the Lexicon of Operational Creatures in the Qur’an tracing al-anʿām (livestock) across thirty Qur’anic verses. Examines the ʿUthmānic script (الانعم), the eight pairs in the critique of unlawful prohibitions, and the operational functions of provision, carrying, and rite while documenting eight open audit gates.
+الكلمات المفتاحية (عربي): الأنعام في القرآن، معجم الكائنات التشغيلية، الرسم العثماني الانعم، الأزواج الثمانية، مساءلة التحريم، النعم الحية المسخرة، الإمداد والتسخير والنسك، الميزان المنهجي، فقه اللسان القرآني، QCROS
+Keywords (EN): Al-Anam in the Quran, Livestock in the Quran, Uthmanic Script, The Eight Pairs, Lexicon of Operational Creatures, Provision and Sustenance, Rite and Prohibition, Quranic linguistic jurisprudence, QCROS
+Drive AR DOCX: https://drive.google.com/file/d/19sIno4CC0uB_1IDaHPkbqHAgJohxrh2W/view
+Drive AR PDF:  https://drive.google.com/file/d/1ZtblrfFZ960bPj8O8_IjnR2BNq2wPrH7/view
+Drive EN DOCX: https://drive.google.com/file/d/1Td6EcPrBnFWQgl0FEvW_jrESA9s6711m/view
+Drive EN PDF:  https://drive.google.com/file/d/1f_Bq4tXuxJ_S0sVUzg_BNfUikVv9A6g5/view
+Website AR:    https://nasserhabitat.github.io/nasser-books-v2/books/Al_Anam_Livestock_in_the_Quran/ar/
+Full TXT AR:   https://nasserhabitat.github.io/nasser-books-v2/books/Al_Anam_Livestock_in_the_Quran/ar/165-Al_Anam_Livestock_in_the_Quran-ar.txt
+Website EN:    https://nasserhabitat.github.io/nasser-books-v2/books/Al_Anam_Livestock_in_the_Quran/en/
+Full TXT EN:   https://nasserhabitat.github.io/nasser-books-v2/books/Al_Anam_Livestock_in_the_Quran/en/165-Al_Anam_Livestock_in_the_Quran-en.txt

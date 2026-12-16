@@ -1,0 +1,225 @@
+﻿STUDIES IN THE LANGUAGE OF THE QUR’AN
+Al-Anʿām in the Qur’an
+Livestock, the ʿUthmānic Script, and the Eight Pairs
+How Living Beings Become a Source of Provision
+
+Nasser Ibn Dawood
+CONDENSED ENGLISH EDITION     /     2026
+nasserhabitat.github.io/nasser-books-v2/
+FRONT MATTER
+I. The Global Knowledge Manifesto
+Knowledge is a universal right. The author firmly believes that wisdom should not be locked behind paywalls or language barriers.
+Global Access Policy: All books in this library are available for free in multiple digital formats (PDF, HTML, DOCX, TXT).
+The Digital Library: As of early 2026, the collection hosts 236 volumes (118 in Arabic and 118 in English), fully optimized for AI-assisted research and digital archiving.
+Official Platforms:
+Main Website   nasserhabitat.github.io/nasser-books-v2/
+GitHub   nasserhabitat/nasser-books-v2
+This manifesto is reproduced here as supplied by the author for this condensed edition.
+II. Translator’s Note: The Bridge of Meaning
+This English edition is a condensed conceptual adaptation. It is not a word-for-word translation, but rather an "extraction of essence." It presents the core philosophical framework in accessible English, omitting the exhaustive linguistic debates and classical references found in the original Arabic text.
+For the academic researcher: The original Arabic version remains the primary source for comprehensive linguistic analysis, detailed exegesis (Tafsir), and the complete bibliography.
+This adaptation also preserves the methodological status of the Arabic edition. A claim marked OPEN remains open; a CANDIDATE remains a candidate; a RESISTED or STRONGLY RESISTED claim is not revived through simplification; and a CLOSED result remains closed only within its declared scope. The aim is clarity without scientific inflation.
+Key Qur’anic terms are sometimes retained in transliteration—such as nafs, tawaffī, barzakh, and baʿth—when a single English equivalent would prematurely narrow the field under study.
+INTRODUCTION   /   READING THE QUESTION
+What does a ship share with a flock?
+In the passage that first makes the question vivid for me, a reader encounters milk, food, and travel in quick succession. There is a lesson in livestock. We drink from what is in their bellies. We eat of them. Then ships enter the sentence, and the traveller is carried on both (23:21–22).
+Follow the pronouns. Which creatures have bellies? What carries us? At precisely what point does the second answer grow wider than the first? A ship can carry the traveller without becoming a member of the herd. The difference seems obvious until we begin to build definitions from lists of benefits.
+The measure of an interpretation
+I call this discipline the mīzān, the balance. It asks us to give each piece of evidence the weight it can bear. The Arabic term al-anʿām designates livestock. The passages in which it occurs also invite us to consider how nourishment reaches us, how work becomes possible, and what we do with a benefit once it is ours to distribute.
+One danger is to leave the reader with an inventory of four kinds of animal and no account of the human response. Another is to become so absorbed in the idea of blessing that the animals disappear. The argument of this book begins where both readings run into difficulty.
+Five questions to keep apart
+What does the name designate? What can the written form establish? What does the rite require? How far can a linguistic pattern carry us? Which of our applications can be tested? A single passage may contribute to several answers. Each answer still needs grounds of its own.
+References give sūrah and verse. Descriptions of Qur’anic passages in this edition are paraphrases. The Arabic text and its full apparatus are in ANAM-01.
+METHOD   /   THE READER’S COMPACT
+How a claim acquires its weight
+A claim can change its character in the space of a sentence. The passage mentions milk. A reader connects milk with the organization of provision. A community then designs a system for distributing food. The first statement can be checked against the wording. The last has to be checked against the lives of the people the system is meant to serve.
+The Arabic study uses nine signs in QCROS v1.6 to keep such transitions visible. A passage can carry several signs when it performs several tasks.
+Reading and interpretation
+[ن] Text identifies what the Qur’anic wording actually says. [ا] Induction gathers and sorts occurrences. [ب] Documented exposition brings linguistic evidence and the interpretive tradition to bear. [س] Inference states a relationship drawn from the comparison of contexts.
+Exploration and use
+[ف] Hypothesis names a possibility that could prove mistaken. [و] Operational model turns an interpretation into a human tool. [م] Supporting context draws on historical or scientific material whose authority extends only as far as its evidence.
+Testing and limits
+[خ] Testing seeks contrary cases and, where appropriate, field observations. [ح] Scope records where a warrant ends, including questions on which a passage is silent.
+Consider how these signs protect a reader. A beautifully illustrated chart can make a proposed relationship easy to remember. It cannot increase the number of independent observations behind it. A chart, a lecture, and a later book may all descend from one inference. Counting them as three witnesses would disguise the very dependence the method asks us to disclose.
+Arabic introduction, sections 0.2–0.4, and chapter 5.3. The six founding entries and the ninety-nine chapter claims have separate registers.
+PART ONE   /   1.1
+Thirty verses, thirty-two occurrences
+Start with a line that resists a quick count. In 6:138 livestock appears three times. The first occurrence joins animals to crops and concerns who may eat. The second concerns the use of animals’ backs. The third concerns the omission of God’s name. Count verses and you have one. Count occurrences and you have three. Read for the actions being regulated and you find three different objects of scrutiny.
+These distinctions explain the whole numerical difference between thirty verses and thirty-two occurrences across twenty-two sūrahs. They also explain why counting has interpretive value. One verse can expose several ways in which people restrict access to the same broad class of goods and attribute authority to their restrictions.
+From invented restrictions to the eight
+Read 6:136–144 as a sequence. Shares are assigned. Permissions and exclusions are pronounced. The passage turns to animals that bear burdens and to those described by the word farsh. Then it asks its challengers to specify the grounds of the prohibitions they announce.
+Sheep and goats appear first, camels and cattle next. For each kind the argument distinguishes male and female and asks about what the wombs contain. This is the setting of thamāniyata azwāj, the traditional “eight pairs.” The enumeration counts eight sexed members across four kinds. Reading it as sixteen individual animals misses the structure of the questioning.
+The challenge concerns authority as much as classification. Can the speaker locate the restriction in the males, the females, or what they carry? On what knowledge does the claim rest? The precision demanded of those who prohibit is a useful discipline for anyone who interprets.
+Text and induction • 6:136–144 and 39:6. The count applies to anʿām, including attached particles and possessive forms.
+PART ONE   /   1.2
+The person who drinks and the person who gives
+In 16:66 the reader is invited to attend to milk. The passage places the purity and ease of the drink alongside the bodily setting from which it comes. I use ʿibrah for this movement of attention. A familiar drink becomes an occasion to ask what has to happen before it can reach the drinker.
+A different scene opens in 22:28 and 22:36. Human beings who receive provision are addressed as people capable of feeding others. The movement from receiving to giving is central to my reading. The instructions that belong to the rite, however, have their warrant in the passages about the rite. No distribution rule can be calculated from the description of milk.
+A change in the direction of inquiry
+Suppose a community reports abundant supplies. Ask first what was available. Then ask who could obtain it. A full storehouse can coexist with an empty table. Measuring the first tells us little about the second until someone follows the food beyond the storehouse door.
+The Arabic terms al-qāniʿ and al-muʿtarr in 22:36 receive different explanations in the commentaries. Their juxtaposition matters for the practical question. Who will be seen when food is shared? Who might escape notice if a community responds only to the people who come forward most readily?
+I take this as grounds for examining access, including the position of those who make no public claim. The choice of a register, a route, or a way of safeguarding the recipient’s dignity remains a matter of human judgment. Each arrangement can be revised when those it overlooks become visible.
+Text • 16:66, 22:28, 22:33–37. Inference • the change from recipient to giver. Model • tracing access.
+PART ONE   /   1.3–1.4
+What is being compared?
+The comparison with livestock in 7:179 comes after a description of hearts, eyes, and ears that fail to serve understanding. In 25:44 the question concerns hearing and reasoning. In 47:12 the comparison attaches to eating. The repeated animal image is easy to recognize. The precise human failure takes more care to identify.
+Test the last passage against 22:36. Eating appears there in an instruction that also includes feeding others. If the act of eating were itself the fault, we could scarcely explain the two contexts together. The contrast directs attention to the orientation of the eater and to the horizon within which enjoyment ends.
+The ear in two settings
+The cutting of livestock ears occurs in a report of satanic intention in 4:119. A reader may hear an echo of the unheeding ear elsewhere. I retain that connection as a question for reflection. The ear of an animal in one scene and the failure of human understanding in another have distinct places in the argument. The echo supplies no independent history of biological change.
+The reach of silence
+There is a practical difference between “this passage leaves the kind unspecified” and “the Qur’an leaves the kind unspecified.” The first statement about 16:5 can stand beside the enumeration in 6:143–144. The second cannot survive it.
+The test also works in reverse. Naming camels in the enumeration gives us no warrant to reserve every benefit listed in 16:5–7 for the camel alone. A function predicated of a class cannot, by itself, define a member. This is why the register records both the scope of a search and the evidence that would overturn its conclusion.
+Chapters 1.3 and 1.4. A comparison has a point of contact. The interpreter must identify it before extending it.
+PART TWO   /   2.1–2.2
+What a witness can establish
+Al-Ṭabarī, al-Qurṭubī, Ibn Kathīr, al-Rāzī, and Ibn ʿĀshūr bring different resources to the passages on livestock. A report about usage, a legal distinction, and a reading of the sequence of an argument each answer a different question. The Arabic study finds agreement among these witnesses on the concrete animal referent.
+That shared ground matters. It is also possible to ask a narrower question about which animals qualify for a particular rite, or a wider one about lawful benefit. A citation directed to the first question of identity may leave both of these unanswered. A claim of legal consensus needs a precise proposition and an inquiry into dissent.
+A similar discipline for natural history
+The language of sending down in 39:6 occurs alongside the creation of human beings and the eight members of the livestock enumeration. What could an account of domestication contribute to the reading of that passage?
+Imagine two rival histories that both explain why people now obtain milk, hides, and transport from domestic animals. The existence of these benefits gives us no way to choose between the histories. We need an observation that one account leads us to expect and the other finds difficult to accommodate.
+The same constraint applies to a reading of anzala, “He sent down.” A proposed mechanism may fit a reader’s understanding of the verse. Establishing that the verse specifies that mechanism takes a further argument. The attempt to derive a particular evolutionary history from this expression remains RESISTED in the study.
+Supporting context • chapter 2.2. Compatibility can open a line of inquiry. A discriminating test must still do the work of choosing between explanations.
+PART TWO   /   2.3
+Eight proposals and an author’s revision
+Some apparent disputes vanish when we sort proposals by the questions they address. A reader may recognize the animals in the passage and also ask how the benefits associated with them circulate. Other disputes are real. The claim that the animals have disappeared from the meaning directly challenges the first reading.
+Identity and interpretation
+H01 identifies the concrete animals. H02 examines the exegetical and legal tradition. H03 attempts to derive an exclusively abstract meaning from the bare script. H04 brings together morphology, the lexicon, and a more speculative inquiry into recurring sound patterns. The parts of H04 have different levels of support.
+Use and accountability
+H05 concerns provision, equitable access, and the circulation of benefit in the rite. H06 explores attention and conduct. H07 proposes a thirty-day exercise. H08 turns the method back on my earlier work. Under the rule I call TRANSFER, an idea carried over from another book must again meet the evidence here.
+That rule has consequences for my own writing. I withdraw readings that deny material ransom in 37:107 or make the command in 108:2 refer exclusively to the sacrifice of the ego. A reader may still examine pride. The ethical exercise cannot cancel the material act on which the reflection draws.
+Try removing my expression “provision made tractable” from 36:71–73. Ownership, the animals’ tractability, riding, eating, benefits, drinks, and the question of gratitude remain visible. Restore the expression. What it contributes is a way of organizing these relationships. Its authority depends on how well it does so.
+H08 • SELF-CORRECTED / RECLASSIFIED. The Arabic record identifies the earlier works and the claims carried forward, restricted, or withdrawn.
+PART THREE   /   3.1
+Five forms of one root
+English makes it tempting to choose between “livestock” and “blessings” as though only one idea could belong to the Arabic root n–ʿ–m. The more demanding task is to follow each form into its sentence. I call this the principle of functional non-synonymy.
+A working lexicon
+Anʿām names the livestock under study. In 16:5 the surrounding actions and benefits give the reader a concrete setting. The word occurs thirty-two times in the corpus examined here.
+Anʿum occurs in 16:112 and 16:121. In the first setting a community responds to its blessings with ingratitude. In the second Abraham is grateful for them. Reading the two together makes the direction of the human response especially clear.
+Naʿam occurs in 5:95 in an assessment of recompense involving game. Something corresponding to what was killed must be assessed from livestock. The assessment requires a kind of specificity that “a blessing” leaves unresolved.
+Niʿmah, with the initial i, can name a favor received, as in 16:18 and 16:53. Naʿmah, with the initial a, evokes ease or affluence in 44:27 and 73:11. These last four passages are illustrative selections from a wider inquiry.
+A test by substitution
+Try using the single word “good” in the discussion of recompense and in the account of the town. What must the judges evaluate? What had the town enjoyed in security and provision? The paraphrase leaves each question harder to answer. The loss can be demonstrated from the work each expression performs in context.
+The shared root invites comparison. The five forms remain separate in the count. A full inventory of every derivative of the root remains OPEN.
+PART THREE   /   3.2–3.3
+Can a pattern predict a meaning?
+A sequence of sounds can seem to carry a physical gesture. Consider the cluster b–t in the Arabic forms bataka, batara, batala, and batta. Several uses gather around cutting or severance. The recurrence deserves attention. How can we tell whether our ear has discovered a productive pattern or selected the words that best suit it?
+In MATHANI-NET I explore structural correspondences. The reverse test begins before the next example is revealed. Write down the expected meaning and a result that would count against it. Include unfamiliar roots. Reverse the order of the sounds and keep the interpretive rule fixed. If either order accommodates every answer, the proposed rule has little power to discriminate.
+A local resemblance can survive the failure of a general law. The proposal to turn every such pairing into a dependable lexical rule is resisted. The larger preregistered study remains OPEN.
+The sea as a comparison
+Read 16:5–7 beside 16:14. Livestock supply food, warmth, beauty, and transport. The maritime passage brings together fresh flesh, adornment, and the sight of ships. Food, beauty, and movement connect the scenes. Who or what does the carrying? The animals bear loads. Ships move through the sea.
+A shared need can thus disclose differences in the means by which it is met. The fresh flesh of the sea, the game discussed in 5:95–96, and the birds desired in 56:21 belong to different settings. Placing them in a single nutritional hierarchy would require an independent measure. Their locations in the text cannot supply that measure.
+Chapters 3.2–3.3. Structural similarity can prompt a question. Lexical identity requires its own evidence.
+PART THREE   /   3.4
+What survives when the marks are removed?
+The rasm is the underlying written outline. In the spelling investigated here, the long vowel of anʿām can be indicated by a small raised alif rather than a full alif in the line. Remove the reading marks and the bare outline can invite comparison with anʿum. This is the observation from which the strongest dispute in the book begins.
+Four different witnesses
+A digital edition lets us locate a form systematically. An index helps us navigate. A photograph shows what can be read on a particular leaf. A tradition of recitation bears witness to how a word is read. Substituting any one of these for all the others changes the question without warning.
+Return the unmarked forms to 16:66 and 16:121. The first setting includes bellies and drink. The second concerns Abraham’s gratitude. A reader who restores the vowels may also be drawing on remembered recitation. The exercise cannot establish that the outline alone supplied the answer.
+What follows from the evidence?
+The Arabic study reports agreement among the ten canonical readings on the livestock form at the passages counted. It also describes two Cairo manuscript witnesses at 3:14 and 5:1. A diplomatic transcription records what is visible. An unreadable patch and a clearly visible space where a mark is absent deserve different descriptions. The broader image audit remains OPEN.
+H03 takes the shared outline to exclude animals altogether. That reading is STRONGLY RESISTED / REJECTED. The kinship between a living animal and a benefit received remains available for reflection, within the limits set by context and recitation.
+The distinction between outline, vocalization, and oral transmission is essential to the argument. The manuscript inventory remains a separate research task.
+PART FOUR   /   4.1
+Which conclusions stand together?
+Suppose a manuscript image becomes unavailable, or a word once thought legible turns out to be obscured. The particular claim about that leaf has lost its warrant. The comparison between the two passages in Sūrat al-Naḥl can still be made in the received text. Now suppose two historical claims both relied on the faulty transcription. Both need review.
+This is the non-collapse rule in its demanding form. It requires a map of dependence. It offers no protection to an interpretation whose only evidence has failed.
+The five decisions
+Identity. The animal referent and the enumeration are CLOSED / SUPPORTED within their stated scope. A final account of all the implications of al-anʿām remains OPEN.
+Writing. The distinction between the written outline and the received reading stands. The history of individual manuscript witnesses requires further work.
+Rite. The material act and the instructions to feed others retain their force. A particular economic design is a proposal about how people might organize the benefit.
+Language. The morphological distinctions stand on contextual and lexical evidence. The sound correspondences remain exploratory wherever they lack independent predictive support.
+Practice. The interpretation of provision and gratitude informs the proposals that follow. The four behavioral images are a CANDIDATE / MODEL. The field protocol is DESIGNED / NOT YET EXECUTED.
+The judgments need not be equally strong to belong in one inquiry. What matters is that a reader can retrace the move from a word to an inference and from that inference to a chosen course of action.
+Chapter 4.1. CLOSED always has an object and a scope. An open question elsewhere does not silently change that scope.
+PART FOUR   /   4.2
+From the dwelling to the road
+Watch the animals return in the evening and go out in the morning (16:6). The passage gives beauty a place beside the warmth and food of the preceding verse. To see the herd arrive is also to know the hour and to recognize the rhythm of a shared life. I draw four features of human settlement from this sequence and its counterparts.
+Warmth, beauty, and shelter
+Warmth protects the body. Beauty draws the eye to a daily event. In 16:80 the scene widens to include dwellings made from hides and goods made from wool, fur, and hair. A home that can be carried changes what it means to travel. The household can leave one place without surrendering all the means of dwelling in the next.
+Distance and mastery
+In 16:7 a burden reaches a destination that would otherwise cost its owner great exertion. In 40:79–80 transport serves a need held in the breast. The journey has an end, a human purpose that precedes the loading of the animal.
+At the moment of mounting, 43:12–14 asks the traveller to remember the favor that made the journey possible and to recall the return to God. Physical command of the mount could have encouraged a sense of absolute mastery. Remembrance interrupts that conclusion.
+I use taskhīr for this making available to human use. The related idea of tadhlīl in 36:72 draws attention to the animal’s tractability. In my reading, human stewardship begins with the recognition that the ability to use something does not exhaust the question of what one owes.
+The four features are an inference from the passages. Their organization into a theory of settlement belongs to the author.
+PART FOUR   /   4.2
+Where did the hundred portions go?
+Imagine a hundred portions prepared for fifty households. Give each household two and all fifty receive food. Give four each to twenty-five households and the rest go without. In both cases the total is one hundred. The average across all fifty households is still two.
+The difference comes into view when we count the households that received nothing. Even then we have further questions. How large was each household? Could the food be used when it arrived? Did a person have to advertise a private need in order to be seen?
+The measure of equitable provision
+I use taswiyah here for the work of bringing a distribution into balance. The example shows why equal totals cannot settle the issue. It supplies no religious quota. The obligation and the means of assessing our performance have different sources.
+In 22:36 the animal, the invocation of God’s name, the act of eating, and the feeding of others belong to the same scene. The next verse directs attention away from the idea that flesh or blood reaches God. What reaches Him is taqwā, the reverent awareness that governs conduct.
+An interpretation can go wrong in either direction. A distribution report may count every portion and have no measure of the giver’s intention. A discourse about inward devotion may overlook the person still waiting for food. Reading the two verses together keeps the recipient in view even as the giver is asked to examine the heart.
+A practical consequence
+Map the route from provision to receipt. Look for delay, spoilage, and exclusion. Change the arrangements when the evidence demands it. Those are human decisions about the conduct of a rite whose meaning exceeds what a distribution ledger can record.
+Illustrative model • the figures are hypothetical. Textual anchors • 22:28, 22:33–37.
+PART FOUR   /   4.3
+The distance between “some” and “all”
+A reader recommends paying attention to the quality of food. Another reports a personal preference. A third declares that everyone must live on a single category of food. The three speakers could point to the same account of benefits and still owe us three different arguments.
+The discussion of sea food in 5:96 is enough to challenge a claim that all permissible flesh must come from livestock. It tells us very little about why a particular person chooses a particular meal. Before criticizing a contemporary author, keep the words that determine the reach of the claim. Did the author say “some,” “all,” “may,” or “must”?
+The same test for an objection
+One objection asks whether physical sacrifice could be replaced by a payment whenever distribution becomes difficult. Difficulty can be real. It bears on questions of capacity, timing, organization, and the conditions of a particular case. An argument that abolishes the act altogether requires a different warrant.
+Another objection treats the comparison with livestock as contempt for the animal. Read the accounts of warmth, beauty, nourishment, and gratitude alongside the passages on heedlessness. The human being is questioned about the use of faculties for which the human being is accountable. The animal is not accused of failing a human obligation.
+The critic’s responsibility
+The strongest version of a criticism names the statement it contests, preserves its qualifications, and identifies what would count as a reply. If a critic turns a preference into a universal law before refuting it, the refutation has found a target of the critic’s own making.
+Chapter 4.3 brings these cases together with the objections about script and biological history. Each is assessed against the kind of evidence it would require.
+PART FIVE   /   5.1
+Four images for examining a decision
+Two readers keep their opinions after hearing an objection. The first had specified the evidence that would change her mind. It has yet to appear. The second changes his conditions of acceptance each time the requested evidence arrives. The outcome looks identical. The history of the decision reveals a difference between steadiness and rigidity.
+Now reverse the example. One reader changes his mind because a new witness resolves an ambiguity. The other agrees with whoever spoke last. Counting changes of opinion cannot tell us which reader has learned.
+The four carriers
+The camel stands for endurance through a long crossing. Ask what has allowed you to continue under pressure and what it would take to make you reconsider the route.
+Cattle evoke the patient work of laying foundations. Ask which parts of the inquiry have been recorded well enough for someone else to repeat them.
+Sheep evoke warmth, shelter, and the ability to offer reassurance. Ask whether a person who disagrees can still speak freely in the space you have made.
+Goats evoke agility on difficult ground. Ask whether the change of direction answers a feature of the terrain or merely the attraction of a new path.
+These are images I use to examine conduct. The Qur’anic enumeration supplies the four kinds of animal. I supply the associations. They are neither a taxonomy of human personalities nor a claim that a species has only one characteristic.
+H06 • CANDIDATE / MODEL. A reader can decline this exercise while retaining the textual argument about livestock.
+PART FIVE   /   5.1
+Before passing an idea on
+A striking claim arrives on a screen. Within minutes it has passed through several people whom I trust. When I follow their links, all the paths return to a single sentence whose original setting I cannot yet find. What exactly have I received?
+My expression “eating like livestock” extends a comparison in 47:12 into an inquiry about unexamined consumption. I ask what happens when information moves through me as quickly as it arrives. The image becomes useful only if it changes a decision I can describe.
+Four moments of discernment
+Pause. Separate the claim from the satisfaction of hearing it. Ask who made it and what evidence accompanied it.
+Remove what has attached itself to the claim in transit. A group’s enthusiasm, my resentment, and the prestige of a speaker may explain my reaction. They cannot authenticate the sentence.
+Recall the purpose for which the idea would be used. What would truthfulness require of me here, before God and in relation to the people concerned?
+Choose an action. Locate the source, qualify the claim, correct an earlier statement, or withhold judgment. Sometimes the useful outcome of an hour’s reading is a sentence one has decided to leave unsent.
+I call this exercise intellectual and emotional tadhkiyah. The term deliberately recalls the material context of 5:3. Its use here is analogical. The legal question in that passage retains its own terms and its own evidence.
+Chapter 5.1.2. The movement from a material description to an exercise in attention is the author’s proposal.
+PART FIVE   /   5.2
+Thirty days of observation
+The proposed exercise brings food, attention, and giving into one daily record. Its purpose is to make a pattern visible enough to question. It has yet to be tested. It offers no clinical assessment, treatment, or prescribed diet.
+Before the first day
+Choose in advance what counts as distracted screen time and how periods of focused reading will be recorded. If the first week includes an effort to change habits, obtain the baseline before that effort begins. Otherwise describe the week as the opening phase of practice. Record missing observations as missing.
+Days 1–7   /   Observe and begin to filter
+Record the kinds of food consumed, periods of digital distraction, and circumstances that interrupt attention. Select one incoming idea and trace it to its source. Note what was difficult to observe reliably.
+Days 8–14   /   Reduce unnecessary mediation
+Follow a meal and a piece of information back through the steps that brought them to you. Which steps helped preserve quality or accuracy? Which obscured the source? Choose one avoidable interruption and record what changes when it is removed.
+Days 15–21   /   Examine the balance
+Use the four carriers to review a decision. Record the neglected capacity and the one that dominated. If an interpretation fails to describe what happened, record that failure too.
+Days 22–30   /   Make giving regular
+Trace surplus and need. Record what reached someone, review the arrangements, and compare the final observations with the baseline. This phase lasts nine days. Raw totals across phases of different lengths can mislead.
+H07 • DESIGNED / NOT YET EXECUTED. The full daily worksheet appears in Arabic Appendix 4.
+PART FIVE   /   5.2–5.3
+How much changed, and for whom?
+The proposed comparison covers four outcomes. They are clarity of attention, quality of food, regularity of giving, and a sense of calm and balance. Each needs a definition agreed before results are examined. A log of screen hours captures one aspect of attention. A shorter time on screen could also mean that a device broke.
+A worked example
+Imagine that daily distraction in the group using the exercise falls from four hours to two and a half. In a comparison group it falls from three hours to two. The first group improves by ninety minutes, the second by sixty. The difference in improvement is thirty minutes. At the end, the comparison group still reports fewer hours.
+Who changed more? Who finished with the lower value? Both answers are correct. Deciding which question matters after seeing the figures would allow a researcher to select a preferred conclusion.
+What a fair test would require
+Choose the comparison condition in advance. Continuing an ordinary routine and receiving general guidance are different conditions. Use the same definitions in both groups, record the number of observed days, and report unfavorable findings alongside favorable ones. Expectations, differences at entry, and incomplete records can each affect the result.
+The figures here are invented for arithmetic practice. They report no intervention. A careful test might find no improvement at all. That would be a reason to examine the exercise, perhaps to discard it. A claim about the success of a human instrument must remain vulnerable to what people actually experience.
+The four measures belong to the proposed field study. A finding about them would concern the design and use of the exercise.
+CONCLUSION   /   THE REGISTER
+What would reopen the question?
+The Arabic study distinguishes six founding entries from ninety-nine claims across the five parts. The chapter totals are 28, 17, 21, 18, and 15. The first part’s consolidated register repeats twenty-five earlier entries and adds three. Repetition there makes a claim easier to find. It gives the claim no additional weight.
+Eight paths for further inquiry
+First, complete the corpus audit beyond the counted forms and the passages already compared. Second, check manuscript images leaf by leaf, with shelfmarks, sides, and lines. Third, locate precise pages in the editions cited. Fourth, compare the full texts of external studies with the uses made of them here.
+Fifth, preregister a wider test of sound patterns against roots chosen independently of the expected result. Sixth, test the thirty-day exercise and report what fails. Seventh, trace proposals carried over from my earlier work back to their first formulations. Eighth, keep the comprehensive definition OPEN.
+Returning to the traveller
+At the beginning we watched a ship enter a passage about animals. We could identify the point at which the ship joined the comparison. Now take the question one step further. The traveller has reached the destination. The load has arrived. Whose need did it meet?
+The first part of that journey can be traced by reading a sentence closely. To answer the last question we must leave the page and ask the person for whom the load was intended. For me, holding those two inquiries together is what gives the study of al-anʿām its continuing force.
+Nasser Ibn Dawood   /   ANAM-01. For the complete Arabic text, claim identifiers, sources, and research qualifications, consult the Arabic edition, especially chapter 5.3 and Appendices 1–7.
+Digital library   nasserhabitat.github.io/nasser-books-v2/
+NASSER IBN DAWOOD                                         AL-ANʿĀM IN THE QUR’AN
+
+2
+

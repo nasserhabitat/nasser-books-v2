@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-11-30",
   "summary": {
-    "ready": 316,
+    "ready": 326,
     "pending": 4
   },
   "editions": [
@@ -2564,6 +2564,86 @@
       "title": "Digitizing the Original Manuscripts of the Qur'an — Part II: From Vision to Digital Reality",
       "status": "ready",
       "drive_id": "1T3UlEtk-MPCBbhUOZ6k-MCAJu2P_amHs"
+    },
+    {
+      "number": 161,
+      "book_id": "Qayyumiyyah_and_Malakut_General_Reader",
+      "language": "ar",
+      "title": "هندسة القيّومية والملكوت: نحو فهم ميسّر (النسخة الميسّرة للقارئ العام)",
+      "status": "ready",
+      "drive_id": "1deGguXgwt_ANyWXjHz0yOWMBpq-CEcv7"
+    },
+    {
+      "number": 161,
+      "book_id": "Qayyumiyyah_and_Malakut_General_Reader",
+      "language": "en",
+      "title": "The Architecture of Qayyūmiyyah and Malakūt: Towards an Accessible Understanding (General Reader Edition)",
+      "status": "ready",
+      "drive_id": "1gb2mpkO4QyR5bGkUiTtD3odpbR290sQC"
+    },
+    {
+      "number": 162,
+      "book_id": "Qayyumiyyah_and_Malakut_Scientific",
+      "language": "ar",
+      "title": "هندسة القيّومية والملكوت: الذات الإلهية ومراتب التدبير الكوني في اللسان القرآني (النسخة العلمية)",
+      "status": "ready",
+      "drive_id": "1H_SBmPkJ2xw8eLcbHuhrKZ6465wD94i5"
+    },
+    {
+      "number": 162,
+      "book_id": "Qayyumiyyah_and_Malakut_Scientific",
+      "language": "en",
+      "title": "The Architecture of Qayyūmiyyah and Malakūt: The Divine Essence and the Tiers of Cosmic Governance in the Qur’anic Tongue (Scientific Edition)",
+      "status": "ready",
+      "drive_id": "146A9wkgMx1UP0W12WK73yLCI08O6WNLo"
+    },
+    {
+      "number": 163,
+      "book_id": "Qayyumiyyah_and_Malakut_Companion",
+      "language": "ar",
+      "title": "هندسة القيّومية والملكوت — المرافق العلمي والتوثيقي (السجلات والملاحق A–E وH)",
+      "status": "ready",
+      "drive_id": "1umrsQis0NjvEQNf73iYCc6sjlhOyLxmb"
+    },
+    {
+      "number": 163,
+      "book_id": "Qayyumiyyah_and_Malakut_Companion",
+      "language": "en",
+      "title": "The Architecture of Qayyūmiyyah and Malakūt: Scientific and Documentary Companion (Appendices A–E & H)",
+      "status": "ready",
+      "drive_id": "1ItOA02sErrD_ZbbiiqpyMMswA80vpelF"
+    },
+    {
+      "number": 164,
+      "book_id": "The_She_Camel_in_the_Quran",
+      "language": "ar",
+      "title": "الناقة: هندسة تقاسم الموارد وحُرمة السنن المشتركة في القرآن الكريم",
+      "status": "ready",
+      "drive_id": "1ePeZ5iL8P0WuPo8re7lQh2H-4gXrcBvg"
+    },
+    {
+      "number": 164,
+      "book_id": "The_She_Camel_in_the_Quran",
+      "language": "en",
+      "title": "The She-Camel (Al-Nāqah): Architecture of Resource Sharing and Sanctity of Shared Laws in the Qur’an",
+      "status": "ready",
+      "drive_id": "1Q-WIgA8SV-E1TBAx4v4ZKbvgfNtLukK6"
+    },
+    {
+      "number": 165,
+      "book_id": "Al_Anam_Livestock_in_the_Quran",
+      "language": "ar",
+      "title": "الأنعام في القرآن الكريم: بين الرسم العثماني (الانعم)، والأزواج الثمانية، وهندسة النِّعَم الحيّة المسخَّرة",
+      "status": "ready",
+      "drive_id": "1ZtblrfFZ960bPj8O8_IjnR2BNq2wPrH7"
+    },
+    {
+      "number": 165,
+      "book_id": "Al_Anam_Livestock_in_the_Quran",
+      "language": "en",
+      "title": "Al-Anʿām in the Qur’an: Livestock, the ʿUthmānic Script, and the Eight Pairs — How Living Beings Become a Source of Provision",
+      "status": "ready",
+      "drive_id": "1f_Bq4tXuxJ_S0sVUzg_BNfUikVv9A6g5"
     }
   ]
 }
