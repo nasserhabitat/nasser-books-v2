@@ -12218,19 +12218,21 @@
           "QCROS"
         ],
         "edition_notes": {
-          "ar": "الطبعة المحكّمة الشاملة (TAYR-01 v1.0 — ديسمبر 2026، الوحدات 00–25)؛ يتوفر النص الكامل TXT وملف Word على Google Drive (وملف PDF قيد التجهيز).",
-          "en": "Condensed Conceptual Adaptation (2026) of the complete 26-unit Arabic TAYR-01 study under QCROS v1.6; full TXT and Word DOCX available (PDF pending)."
+          "ar": "الطبعة المحكّمة الشاملة (TAYR-01 v1.0 — ديسمبر 2026، الوحدات 00–25)؛ متوفرة بالكامل بصيغ TXT وWord وPDF.",
+          "en": "Condensed Conceptual Adaptation (2026) of the complete 26-unit Arabic TAYR-01 study under QCROS v1.6; available in TXT, Word DOCX, and PDF."
         }
       },
       "ar": {
         "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/ar/167-The_Bird_in_the_Quran-ar.txt",
         "cover": "books/The_Bird_in_the_Quran/ar/The_Bird_in_the_Quran-ar-cover.png",
-        "docx": "https://drive.google.com/uc?export=download&id=1hy7tlD_yXCYWADK8T1ZcGJsiN_XAiYsR"
+        "docx": "https://drive.google.com/uc?export=download&id=1hy7tlD_yXCYWADK8T1ZcGJsiN_XAiYsR",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1dQ5kcPUFsmEGAm85Ydg81Q_hQfW4dobl"
       },
       "en": {
         "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/en/167-The_Bird_in_the_Quran-en.txt",
         "cover": "books/The_Bird_in_the_Quran/en/The_Bird_in_the_Quran-en-cover.png",
-        "docx": "https://drive.google.com/uc?export=download&id=1aK4_vF3qFKO0qYno5MFgm-MfkDGvcJi5"
+        "docx": "https://drive.google.com/uc?export=download&id=1aK4_vF3qFKO0qYno5MFgm-MfkDGvcJi5",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=10w4fkYhyVExD7-T8kOWa7btPPkJhD9wW"
       },
       "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/ar/The_Bird_in_the_Quran-ar-cover.png"
     },

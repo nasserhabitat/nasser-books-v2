@@ -2669,8 +2669,8 @@
 - **Summary (English):** A comprehensive 26-unit adjudicative study (TAYR-01 — QCROS v1.6) surveying all 29 Qur’anic occurrences of root ṭ-y-r across 24 verses. Explores the cosmic laws (sunan) of divine suspension, glorification, communal order (umam), avian speech (manṭiq al-ṭayr), and Uthmanic orthography under the Non-Collapse Rule and Mathani-Net.
 - **الكلمات المفتاحية (عربي):** الطير في القرآن، معجم الكائنات التشغيلية، سنن الإمساك والتسبيح، الأممية، منطق الطير، رسم الطير واختبار الهمزة، قاعدة عدم الانهيار المتبادل، فقه اللسان القرآني، MATHANI-NET، QCROS
 - **Keywords (English):** The Bird in the Quran, Al-Tayr, Lexicon of Operational Creatures, Divine Suspension and Glorification, Communal Order (Umam), Mantiq al-Tayr, Non-Collapse Rule, Quranic linguistic jurisprudence, QCROS
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1hy7tlD_yXCYWADK8T1ZcGJsiN_XAiYsR/view) | [PDF]()
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1aK4_vF3qFKO0qYno5MFgm-MfkDGvcJi5/view) | [PDF]()
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1hy7tlD_yXCYWADK8T1ZcGJsiN_XAiYsR/view) | [PDF](https://drive.google.com/file/d/1dQ5kcPUFsmEGAm85Ydg81Q_hQfW4dobl/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1aK4_vF3qFKO0qYno5MFgm-MfkDGvcJi5/view) | [PDF](https://drive.google.com/file/d/10w4fkYhyVExD7-T8kOWa7btPPkJhD9wW/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/ar/167-The_Bird_in_the_Quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Bird_in_the_Quran/en/167-The_Bird_in_the_Quran-en.txt)
 

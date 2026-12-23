@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-11-30",
   "summary": {
-    "ready": 350,
-    "pending": 6
+    "ready": 352,
+    "pending": 4
   },
   "editions": [
     {
@@ -2666,14 +2666,16 @@
       "book_id": "The_Bird_in_the_Quran",
       "language": "ar",
       "title": "الطير في القرآن الكريم: سنن الإمساك والتسبيح والأممية، وهندسة المنطق والإرسال والبلاغ",
-      "status": "pending"
+      "status": "ready",
+      "drive_id": "1dQ5kcPUFsmEGAm85Ydg81Q_hQfW4dobl"
     },
     {
       "number": 167,
       "book_id": "The_Bird_in_the_Quran",
       "language": "en",
       "title": "The Bird in the Qur’an: Sunan of Suspension, Glorification, and Communal Order under QCROS v1.6",
-      "status": "pending"
+      "status": "ready",
+      "drive_id": "10w4fkYhyVExD7-T8kOWa7btPPkJhD9wW"
     },
     {
       "number": 168,
