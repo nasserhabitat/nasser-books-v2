@@ -1,0 +1,353 @@
+APES AND SWINE IN THE QUR’AN (QIRD-KHINZIR-01)
+The Architecture of Metamorphosis and Impurity, Dietary Prohibition Governance, and Disentangling Literal Text from Moral Degeneration
+Series: Lexicon of Operational Creatures in the Qur’an · Episode 20 (Tier 3 — Division 3B: Named Creatures Outside Livestock and Birds)
+Author & Scientific Supervision: Nasser Ibn Dawood
+Edition: First English Edition — Condensed Conceptual Adaptation (QIRD-KHINZIR-01 — v1.0, December 2026)
+Methodological Constitution: QCROS v1.6 / v1.8 · Non-Collapse Rule · TRANSFER · Category Function ≠ Member Definition · External Accuracy ≠ Textual Selection Cause
+Standard Qur’anic Text: quran-uthmani.txt (Tanzil Uthmani v1.1 — 6,236 verses in 114 surahs, CC BY 3.0)
+Audited Scope: 27 Structural Units (00–26) · 92 Audited Research Entries (89 main-text claims + 3 closing entries) · Nine Open Audit Gates (FINAL DEFINITION: OPEN · H07: DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED · QC-036-04)
+Licensing: Analytical prose, tables, and visual plates under CC BY-SA 4.0; ASCII diagrams, worksheet templates, and QCROS schemas under MIT License.
+Suggested Citation: Ibn Dawood, Nasser (2026). Apes and Swine in the Qur’an (QIRD-KHINZIR-01): Condensed Conceptual English Edition. Lexicon of Operational Creatures in the Qur’an, Episode 20. Open Digital Library (nasserhabitat.github.io/nasser-books-v2/).
+
+========================================================================
+I. The Global Knowledge Manifesto
+========================================================================
+Knowledge is a universal right. The author firmly believes that wisdom should not be locked behind paywalls or language barriers.
+Global Access Policy: All books in this library are available for free in multiple digital formats (PDF, HTML, DOCX, TXT).
+The Digital Library: As of 2026, the collection hosts an expanding open-access corpus (Arabic and English editions), fully optimized for AI-assisted research and digital archiving.
+Official Platforms: Main Website: nasserhabitat.github.io/nasser-books-v2/ · GitHub: nasserhabitat/nasser-books-v2 · Philosophy Manifesto: nasserhabitat.github.io/nasser-books-v2/manifesto.html.
+
+========================================================================
+II. Translator’s Note: The Bridge of Meaning
+========================================================================
+This English edition is a condensed conceptual adaptation—not a word-for-word translation, but an extraction of essence. It presents the core architectural framework, evidentiary rankings, codicological findings, and ethical models of the full 27-unit Arabic monograph (QIRD-KHINZIR-01 — v1.0) in accessible English, omitting exhaustive grammatical debates and full verbatim Arabic quotations.
+For the academic researcher: The complete Arabic edition remains the primary source for full lexical entries, extended classical juristic texts, line-by-line Qur’anic verification tables, and the comprehensive bibliography.
+This adaptation strictly preserves the epistemic discipline of the Arabic volume under QCROS v1.6/v1.8: a claim marked OPEN remains open; a CANDIDATE / MODEL remains a candidate; a RESISTED or STRONGLY RESISTED claim is never softened or revived through simplification; and a CLOSED result remains closed solely within its declared textual or computational scope. The aim is clarity without scientific inflation. Key Qur’anic terms—such as maskh, rijs, fisq, nakāl, iḍṭirār, tadhkiyah, nafs, and tazkiyah—are retained in transliteration where a single English gloss would prematurely narrow their semantic field.
+
+Table of Contents (Executive Two-Level Map)
+-------------------------------------------
+
+========================================================================
+Reader’s Executive Guide: Core Thesis, Two-Pole Map, and How to Read This Volume
+========================================================================
+
+========================================================================
+Part 0 (Units 00–01): Research Question, Series Placement, QCROS v1.6/v1.8, Hypotheses H01–H08, and Self-Audit Declaration
+========================================================================
+
+========================================================================
+Part I (Units 02–05): Inductive Qur’anic Corpus (C01 & C01-Aux), Two-Pole Separation, and the Tenfold Silence Matrix (S-01–S-10)
+========================================================================
+
+========================================================================
+Part II (Units 06–08): Classical Exegesis, Jurisprudence, Isolated Hadith Layer, Epidemiology (WHO 2026 / CDC), Comparative Scholarship, and QIRD-KHINZIR-SC-01
+========================================================================
+
+========================================================================
+Part III (Units 09–12): Lexical Audit, MOD-MATHANI Reverse Counter-Test, 20-Creature Comparative Network (TRANSFER), and Four-Manuscript Codicological Audit (QC-036-04)
+========================================================================
+
+========================================================================
+Part IV (Units 13–15): Independent Arbitration (Non-Collapse Rule), Systemic Engineering (H05), Refutation of Six External Objections, and Six Prohibitive Boundaries
+========================================================================
+
+========================================================================
+Part V (Units 16–18): Three Ethical-Cognitive Models (H06), 30-Day Exploratory Protocol (H07), Master Register (89 Claims), and Nine Open Gates
+========================================================================
+
+========================================================================
+Synthesis Conclusion (Unit 19): Seven Major Findings, Closed-vs.-Open Balance, and Author’s Closing Word
+========================================================================
+Condensed Appendices A–E (Units 20–26): Corpus & Manuscript Summary, 20-Creature Matrix, Glossary, Blank H07 Worksheet, Four Visual Plates, 12-Slide Executive Deck, and Classified Bibliography
+
+========================================================================
+Reader’s Executive Guide: Core Thesis and How to Read This Volume
+========================================================================
+
+1. What This Volume Investigates
+--------------------------------
+Through a strict inductive audit of quran-uthmani.txt, this volume establishes that explicit Qur’anic references to apes (al-qiradah) and swine (al-khinzīr / al-khanāzīr) are confined to exactly 8 lexical occurrences across 7 distinct verses in 5 surahs (core corpus C01), strictly separated from the auxiliary corpus (C01-Aux). Rather than placing both creatures into a single homogeneous category, the Qur’anic discourse constructs a two-pole architecture governed by Category Function ≠ Member Definition:
+Pole 1 — Punitive Metamorphosis and Legal Trial (Q 2:65; 5:60; 7:166): A historically bounded, concrete punishment inflicted upon specific transgressing groups who defied divine prohibitions through formalistic circumvention and defiance after admonition. Its biological lineage is explicitly severed in the prophetic hadith corpus (Ṣaḥīḥ Muslim 2663), and the Qur’an encloses the narrative within explicit ethical fences banning ethnic or religious generalization (Q 7:159; 5:2, 8) while declaring its enduring purpose to be "an admonition for the God-conscious" (Q 2:66).
+Pole 2 — Dietary Prohibition, Impurity (Rijs), and Necessity Dispensation (Q 2:173; 5:3; 6:145; 16:115): A permanent dietary prohibition directed specifically at laḥm al-khinzīr (swine flesh)—never mentioning apes in the Qur’anic dietary text—explicitly rationalized in Q 6:145 as fa-innahū rijs ("for indeed it is impure/abomination"), extended juristically to all edible parts (al-Jaṣṣāṣ, al-Qurṭubī, Qalʿajī), and paired in all four verses with a life-preserving necessity dispensation (iḍṭirār) strictly distinct from ritual slaughter (tadhkiyah).
+
+2. Three Keys for Reading This Volume
+-------------------------------------
+Read Evidentiary Layers Separately: Every claim carries its QCROS tier tag—[N] Explicit Qur’anic Text, [B] Lexical/Exegetical/Juristic Core, [A] Statistical Induction, [S] Contextual/Systemic Deduction, [F] Exploratory Hypothesis, [W] Human Operational/Ethical Model, [M] Comparative Science/History/Manuscripts, [X] Reverse Counter-Test/Self-Audit, and [H] Validity Boundary/Silence. Human insights never override revealed text.
+Respect Open Gates (OPEN): Where a topic is marked OPEN (page-level classical citations, hadith chains, qirāʾāt details, final visual sign-off on manuscript composites, or the unexecuted H07 protocol), this is an explicit badge of scholarly transparency—not a hidden defect.
+Core Aim: To liberate Qur’anic discourse simultaneously from sectarian hate speech/generalization on one extreme and from revisionist literal-erasing readings (such as legalizing pork or alleging manuscript tampering in Q 5:60) on the other, transforming contemplation into ethical self-purification (tazkiyah).
+
+========================================================================
+Part 0 · Architecture, Methodology, and Research Horizon (Units 00–01)
+========================================================================
+0.1 Research Question, Series Placement, and Tazkiyah-Not-Insult Framing [N, S, H]
+Standing as Episode 20 in the Lexicon of Operational Creatures in the Qur’an (Tier 3, Division 3B, immediately following The Dog in the Qur’an, KALB-01, Episode 19), this study addresses a corpus historically torn among three distorted poles:
+Polemical Generalization: Reducing the metamorphosis verses into ethnic or religious invective, in direct violation of Q 7:159 ("Among the people of Moses is a community who guide by truth and by it establish justice") and Q 5:8 ("Do not let the hatred of a people prevent you from being just").
+Uncritical Folk & Apologetic Reductionism: Conflating the Qur’anic nucleus with unverified narratives, falsely claiming modern apes and pigs descend from transformed humans, or reducing the dietary prohibition exclusively to a single parasite—leaving religious law vulnerable whenever veterinary medicine advances.
+Radical Literal-Erasing Revisionism: Escaping the first two errors by denying the concrete reality of the animals altogether—either by alleging manuscript alteration in Q 5:60 or by claiming "swine flesh" is merely a metaphor for spoiled meat, thereby declaring pork lawful.
+Governing Question: How does a structural analysis governed by QCROS v1.6/v1.8 calibrate the Qur’anic presence of apes and swine across their two distinct poles so as to preserve concrete textual integrity, separate evidentiary strata, dismantle both hate speech and literal-erasing claims, and derive disciplined ethical guidance strictly above the revealed nucleus? (QIRD-C0.1).
+0.2 Constitutional Guardrails (QCROS v1.6/v1.8) and Digital Tool Independence [N–H]
+Six non-negotiable guardrails govern every chapter of this volume (QIRD-C0.2, QIRD-C0.3):
+Non-Collapse Rule: Ethical or cognitive models [W] never erase literal textual meaning [N], and human tools never inherit scriptural infallibility.
+Category Function ≠ Member Definition: Dietary prohibitions on swine cannot be mechanically projected onto apes in [N], nor can punitive narratives be generalized onto living species or human populations.
+External Accuracy ≠ Textual Selection Cause & Scientific Compatibility ≠ Scientific Prediction: Verified epidemiological hazards (WHO 2026 / CDC) confirm plausibility without exhausting the Qur’anic rationale (rijs).
+Mathani Structural Similarity ≠ Semantic Identity: Phonetic or letter-level patterns fail unless they survive pre-registered reverse testing on neutral Qur’anic roots.
+TRANSFER (Anti-Circularity Constraint): Ten of the author’s earlier volumes (Books 5, 15, 16, 19, 21, 49, 60, 63, 64, 66) are audited as a Legacy Hypothesis Reservoir under the public Self-Correction Log (QIRD-KHINZIR-SC-01), never cited as circular proof (QIRD-C0.4).
+Separation of Four Digital Tools & Textual Strata: Standard Uthmani text (quran-uthmani.txt), modern search layers, early manuscript photographs (QC-036-04), and graphic transcriptions are kept strictly independent; likewise, the Qur’anic stratum [N] is strictly separated from hadith (HADITH AUDIT: OPEN) and jurisprudence (PAGE-LEVEL CITATION AUDIT: OPEN).
+0.3 Map of the Eight Research Hypotheses (H01–H08)
+
+Code | Core Hypothesis | QCROS Tier | Status After Full Audit
+------------------------------------------------------------------------
+H01 | Literal corporeal identity of apes/swine and two-pole bifurcation of C01 (8/7/5) | [N, A, B] | CLOSED / SUPPORTED (pending final automated corpus scan)
+H02 | Classical exegetical consensus (literal temporary maskh vs. Mujāhid), juristic extension (al-Jaṣṣāṣ/Qalʿajī), and hadith isolation | [B, M, H] | SUPPORTED / BOUNDED (PAGE-LEVEL & HADITH: OPEN)
+H03 | Calibrated epidemiological plausibility (WHO 2026 / CDC) and comparative academic engagement (Uri Rubin) without reductionism | [M, X, H] | SUPPORTED / BOUNDED
+H04 | Lexical audit, MOD-MATHANI reverse counter-test, 20-creature comparative network, and four-manuscript audit (MS_AUDIT v0.3) | [A, B, F, M, H] | SUPPORTED (LEXICAL, QIRA'AT, MS IMAGE: OPEN)
+H05 | Systemic and civilizational engineering (circumvention, intellectual betrayal, maskh al-nafs, food security) | [N, S, H] | SUPPORTED [S] (FINAL DEFINITION: OPEN)
+H06 | Three ethical-cognitive models (MODEL-01..03) built above literal meaning under tazkiyah-not-insult | [W, H] | CANDIDATE / MODEL [W]
+H07 | 30-day controlled behavioral protocol (M1–M4, 1:1 active control, ITT, Denominator Rule) | [W, X, H] | DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED
+H08 | Refutation of six external objections (H08a/b/c) and public Self-Correction Log (QIRD-KHINZIR-SC-01) | [N–H] | COMPLETED & AUDITED (SOURCE VERIFICATION: OPEN)
+
+========================================================================
+Part I · The Qur’anic Corpus, Two-Pole Anatomy, and Textual Silence (Units 02–05)
+========================================================================
+1.1 Exhaustive Corpus Audit (C01) and Morphological Isolation [N, A, S]
+An exhaustive scan of quran-uthmani.txt yields exactly 8 explicit occurrences across 7 distinct verses in 5 surahs (with Q 5:60 uniting both creatures) (QIRD-C1.1-01–C1.1-05):
+
+Root | Exact Qur’anic Forms | Count | Verses & Surahs (Meccan / Medinan) | Morphological Isolation & Structural Pattern
+------------------------------------------------------------------------
+(q-r-d) | qiradatan (Q 2:65; 7:166), al-qiradata (Q 5:60) | 3 | 3 verses, 3 surahs: Medinan (2: Q 2, 5) × Meccan (1: Q 7) | 0 occurrences of singular qird or any verb/other derivative in all 6,236 verses. Strictly plural across all 3 occurrences.
+(kh-n-z-r) | al-khinzīr (Q 2:173; 5:3; 16:115), khinzīrin (Q 6:145), al-khanāzīra (Q 5:60) | 5 | 5 verses, 4 surahs: Medinan (2: Q 2, 5) × Meccan (2: Q 6, 16) | 18 orthographically adjacent forms from (kh-z-n) and (kh-z-y) isolated (e.g., tukhzinā 3:194, khazāʾin 6:50, bi-khāzinīn 15:22, khazanatuhā 39:71).
+Total C01 | Apes and Swine | 8 | 7 distinct verses · 5 surahs | Plural exclusively in metamorphosis (Pole 1); singular + laḥm exclusively in dietary law (Pole 2).
+
+Decisive Structural Asymmetric Finding: Apes (qiradah) never appear in the Qur’anic dietary prohibition verses (0 occurrences); swine alone bridge both poles—appearing in the plural once in Pole 1 (Q 5:60) and in the singular attached to laḥm four times in Pole 2 (balanced across two Meccan and two Medinan surahs). Furthermore, Q 6:145 is the sole verse where laḥm khinzīrin appears indefinite (within a negative-exceptive clause) and carries the explicit causal predicate fa-innahū rijs ("for indeed it is impure").
+1.2 Pole 1 Anatomy: Punitive Metamorphosis, Trial, and Anti-Generalization Fences [N, S, H]
+Al-Baqarah (Q 2:65–66): Shifts from the preceding "And remember when..." (wa-idh) historical reminders to an emphatic oath-like confirmation (wa-laqad ʿalimtum — "And you already knew"), strictly restricts the punishment by partitive action (alladhīna iʿtadaw minkum — "those among you who transgressed on the Sabbath"), and elevates the event into a trans-historical deterrent and "admonition for the God-conscious" (nakālan... wa-mawʿiẓatan li-l-muttaqīn) (QIRD-C1.2-01).
+Al-Aʿrāf (Q 7:163–166): Unpacks the operational mechanics of the trial at the coastal town: fish surfacing openly (shurraʿan) on the Sabbath as a causal test for prior transgression (bi-mā kānū yafsuqūn — a direct structural bridge to The Whale, HUT-01); a three-way social split (transgressors, principled admonishers who are explicitly saved in 7:165, and passive skeptics whose fate remains unspoken); and a three-stage moral descent (transgression → forgetting admonition → insolent defiance ʿataw) prior to the verdict. Crucially, four verses earlier, Q 7:159 erects an explicit anti-generalization barrier affirming the righteous community among Moses' people (QIRD-C1.2-02).
+Al-Māʾidah (Q 5:59–64): Unites al-qiradah and al-khanāzīr alongside ʿabada al-ṭāghūt (worship of false authority/tyranny) while preserving partitive precision five times across the passage (aktharakum, minhum, kathīran minhum, and ummatun muqtaṣidatun in 5:66). Grammatically, the relative pronoun man takes singular concord (laʿanahū, ghaḍiba ʿalayhi) and plural concord (minhum, ulāʾika) in standard Arabic syntax, refuting claims of strict individual singularity. Immediately following Q 5:60, Q 5:61–63 links societal decay to hypocrisy, racing toward illicit gain (suḥt), and the silence of scholars and rabbis (al-rabbāniyyūn wa-l-aḥbār)—resonating (under TRANSFER) with Book 174 (The Betrayal of Intellectual Trust, Section 0.4 on the "economy of concealment", while noting that Book 174's direct commentary on Q 5:63 remains SOURCE VERIFICATION: OPEN) (QIRD-C1.2-03, C1.2-04).
+Ethical Fence (C01-Aux): Within Surah Al-Māʾidah itself, Q 5:2 and Q 5:8 command uncompromising justice even toward hostile adversaries, establishing a textual ban against weaponizing Pole 1 for hate speech or aggression (QIRD-C1.2-05).
+1.3 Pole 2 Anatomy: Dietary Prohibition, Rijs, Iḍṭirār, and C01-Aux [N, S, H]
+Across Q 2:173, 5:3, 6:145, and 16:115, swine flesh is consistently embedded inside the same core quartet (carrion, blood, swine flesh, and what is dedicated to other than God), structurally framed by three fixed pillars (QIRD-C1.3-01–C1.3-05):
+Expansion of Wholesome Provision (Ṭayyibāt) & Warning Against Satanic Steps: In Q 2:168–172 and Q 6:142–144, dietary prohibition is preceded by a celebration of lawful abundance and a stern warning against "following the footsteps of Satan" (khuṭuwāt al-shayṭān) by fabricating false religious prohibitions (illuminated under TRANSFER by Book 174, Section 2.2 on speaking about God without knowledge, and Book 157 on "normalizing distortion" in livestock laws, with detailed commentary on Q 2:168/5:60 marked SOURCE VERIFICATION: OPEN).
+Distinction from Penal Restrictions & Precise Scope of Tadhkiyah: Q 6:146 separates permanent universal prohibitions (6:145) from historical penal restrictions imposed on the Jews ("that We recompensed them for their transgression"). In Q 5:3, the exception "except what you slaughter" (illā mā dhakkaytum) syntactically governs the five injured/dying edible animals listed immediately prior (strangled, beaten, fallen, gored, savaged)—never swine flesh, which is intrinsically prohibited (rijs).
+Invariable Necessity Dispensation (Iḍṭirār): Every single dietary prohibition verse concludes by lifting sin in cases of severe necessity/famine (ghayra bāghin wa-lā ʿādin / ghayra mutajānifin li-ithmin), sealed by God's forgiveness and mercy—anchoring the preservation of human life.
+Auxiliary Corpus (C01-Aux, statistically isolated from C01): Includes the sole Qur’anic verbal occurrence of the root (m-s-kh) in Q 36:67 (la-masakhnāhum ʿalā makānatihim), the overarching wholesome/impure standard (Q 7:157), anti-generalization and justice verses (Q 7:159; 5:2, 8), and the categorical prohibition of mocking Qur’anic verses under the pretext of play (Q 9:65–66).
+1.4 The Tenfold Textual Silence Matrix (S-01 – S-10) [N, X, H]
+Under QCROS Law EPI-07 (Textual Silence), ten questions are left explicitly unanswered in the direct Qur’anic text [N] and must never be filled by conjecture (QIRD-C1.4-01–C1.4-04):
+S-01: Exact identity of those transformed into swine in Q 5:60 (Sabbath elders vs. deniers of Jesus's Table).
+S-02: Duration of survival after metamorphosis (the "three days" report belongs to exegetical lore, not [N]) and lineage.
+S-03: Exact geographical name and prophetic era of the coastal town in Q 7:163 (Ayla/Midian/Tiberias).
+S-04: Physical mechanics of the Sabbath fishing stratagem (pits, nets, enclosures).
+S-05: Final fate of the third passive group in Q 7:164–165 ("Why do you advise a people...").
+S-06: Physiological mechanics of transformation or degree of retained human awareness.
+S-07: Direct Qur’anic dietary ruling on eating ape meat (absent from [N]; belongs to Sunnah/jurisprudence [B/M]).
+S-08: Explicit enumeration of non-flesh swine parts (fat, hide, bristle, bone) in [N].
+S-09: Specific biomedical pathogen behind the word rijs in Q 6:145.
+S-10: Modern biomedical derivatives (insulin, heparin, porcine heart valves) and chemical transformation (istiḥālah) within iḍṭirār.
+
+========================================================================
+Part II · Heritage, Epidemiology, Comparative Scholarship, and Self-Correction (Units 06–08)
+========================================================================
+2.1 Classical Exegesis, Isolated Hadith Layer, and Jurisprudence [B, M, H]
+Exegetical Polarity (QIRD-C2.1-01, C2.1-02): The overwhelming Sunni exegetical majority (al-Ṭabarī, Ibn Kathīr, al-Rāzī, al-Ālūsī, Ibn ʿĀshūr) hold that the metamorphosis was literal, physical, and temporary—grounded in the creative imperative kūnū ("Be!") and proportional correspondence between outer form and inner conduct. A respected minority view from the Successor Mujāhid ibn Jabr read it metaphorically as a metamorphosis of hearts and character; major exegetes critiqued his view scholarly without charging heresy. Disagreement over those turned into swine in Q 5:60 (deniers of Jesus’s Table per al-Ālūsī vs. Sabbath elders per a report from Ibn ʿAbbās; Book 13 Ch. 27 remains SOURCE VERIFICATION: OPEN) confirms S-01.
+Isolated Hadith Layer (HADITH AUDIT: OPEN — QIRD-C2.1-03):
+Severance of Lineage (Ṣaḥīḥ Muslim 2663): On the authority of ʿAbdullāh ibn Masʿūd, when asked whether modern apes and pigs descend from the transformed people, the Prophet ﷺ replied: "Indeed, God Almighty did not grant any transformed being offspring or lineage; apes and swine existed before that." Imam al-Nawawī confirmed this severs any biological link between modern species and the historical punishment.
+Eschatological & Legal Traditions: Reports concerning end-time maskh, prohibition of trading swine, predatory animals, and Jesus’s return (Miftāḥ Kunūz al-Sunnah p. 182) are isolated from [N] under HADITH AUDIT: OPEN.
+Juristic Nucleus (QIRD-C2.1-04, C2.1-05):
+Meat Specification (al-Jaṣṣāṣ, Aḥkām al-Qurʾān, & al-Qurṭubī, Issue 15): Specifying "flesh" (laḥm) reflects its primary object of consumption—analogous to specifying "killing game" during pilgrimage or "trading" at the Friday call—and encompasses all edible parts (fat, cartilage) while establishing that ritual slaughter (tadhkiyah) never renders swine lawful.
+Valid Juristic Divergence: Classical jurists debated non-living parts such as pig bristle for cobbling (permitted by Abū Ḥanīfah and Muḥammad by istiḥsān, disliked by Abū Yūsuf, prohibited by al-Shāfiʿī) and the homonymous "water-pig" (khinzīr al-māʾ: prohibited by al-Jaṣṣāṣ/Ḥanafīs, permitted by al-Shāfiʿī, al-Awzāʿī, and Ibn Abī Laylā; Mālik withheld judgment out of lexical caution).
+Non-Muslim Property Rights (Muḥammad Rawwās Qalʿajī, al-Mawsūʿah al-Fiqhiyyah al-Muyassarah, Vol. 1, Beirut 2000, p. 830): While swine holds no commercial value for a Muslim, classical jurisprudence recognizes it as protected property for non-Muslim citizens (dhimmī / muʿāhad); if a Muslim steals or destroys a non-Muslim’s pig, the Muslim is legally obligated to return or compensate it—a powerful legal refutation of aggression charges.
+2.2 Calibrated Epidemiology (H03: WHO 2026 & CDC) and Comparative Scholarship [M, X, H]
+The Taenia solium Life Cycle (WHO Fact Sheet, 24 Nov 2026; CDC DPDx, rev. 12 July 2019 — QIRD-C2.2-01, C2.2-02): Both agencies emphasize a strict distinction frequently garbled in popular apologetics:
+Intestinal Taeniasis: Adult tapeworm infection acquired by eating raw or undercooked infected pork containing larval cysts (cysticerci), with humans as definitive hosts (usually mild GI symptoms). Unlike T. saginata (beef) and T. asiatica, only T. solium causes human cysticercosis.
+Cysticercosis & Neurocysticercosis (NCC): Larval tissue/brain infection acquired exclusively via the fecal-oral route (ingesting microscopic eggs shed by a human tapeworm carrier), not directly by eating undercooked pork; thus NCC can even occur in non-pork-eating populations if a carrier is present, though endemic persistence relies on pigs as natural intermediate hosts.
+Global Burden (WHO 2026): NCC accounts for roughly 25% of epileptic seizures in endemic areas (reaching up to 70% in high-risk communities with free-roaming pigs and poor sanitation). WHO’s Foodborne Disease Burden Epidemiology Reference Group (FERG 2026) classifies T. solium as a leading cause of death from foodborne diseases, generating 1.3 million DALYs and affecting an estimated 2.56–8.30 million people globally.
+Anti-Reductionist Verdict: These authoritative figures refute online claims that swine carries zero epidemiological risk. Simultaneously, the proven efficacy of modern One Health interventions—pig vaccination (TSOL18), antiparasitic treatment (oxfendazole), and sanitation—proves External Accuracy ≠ Textual Selection Cause: the Qur’anic prohibition (rijs) is a permanent devotional norm, never reducible to a single treatable parasite.
+Comparative Academic Scholarship (QIRD-C2.2-03, C2.2-04):
+Uri Rubin (Israel Oriental Studies, Vol. XVII, 1997, pp. 89–105): Traces how the motif of transformation into apes and pigs shifted in early Islamic tradition to "eschatological maskh" warning sinful Muslims themselves (p. 89). Ironically, this very finding dismantles claims of Qur’anic racism: maskh operated in Islamic consciousness as a behavioral law, not an ethnic stigma. We accept this sociological observation while rejecting reductionist claims that revelation was mere sectarian identity-construction (PAGE-LEVEL CITATION AUDIT: OPEN for pp. 90–105).
+Uri Rubin (BSOAS, 78 i, 2015, pp. 25–40): Compares Q 7:166 with biblical and midrashic traditions (PAGE-LEVEL CITATION AUDIT: OPEN).
+Oral Memory & Stylistic Shift (QIRD-C2.2-05): Shaykh Bassam Jarrar notes the abrupt rhetorical pivot in Surah Al-Baqarah from ten consecutive wa-idh ("And remember when...") episodes to the emphatic wa-laqad ʿalimtum ("And you certainly knew", Q 2:65) and the challenging wasʾalhum ("Ask them", Q 7:163), proposing as a CANDIDATE [S] reading that the event persisted in Israelite oral memory despite omission from official written canons.
+2.3 Public Self-Correction Log (QIRD-KHINZIR-SC-01) Under TRANSFER [N–H]
+In accordance with our Library Manifesto ("admitting error is a scholarly virtue; revising prior ijtihād is an ethical duty"), ten of the author's prior books (5, 15, 16, 19, 21, 49, 60, 63, 64, 66) were audited and formally corrected (QIRD-C2.3-01–C2.3-05):
+
+Audit ID | Prior Books Audited (TRANSFER) | Earlier Hypothesis Under Review | QCROS Verdict & Corrective Ruling
+------------------------------------------------------------------------
+SC-01a | Books 49 (§4.26), 5, 16, 21 (§1.13: OPEN) | Adopting an alternative reading of Q 5:60 (Ihab Hariri) denying physical maskh, alleging manuscript tampering, and rendering qiradah/khinzīr as singular moral epithets. | STRONGLY RESISTED — Public Retraction. Refuted by four-manuscript evidence (MS_AUDIT v0.3: connected bi-sharr/minhum 4/4, explicit plural alif in Imam p. 249) and 3/3 plural closure of (q-r-d). Moral decay insight retained solely as MODEL [W].
+SC-01b | Books 16 (§3.11.42), 49, 5, 60, 15, 19, 66 (App. 7 §9.8.2 laḥm al-khanzarah) | Phonetic splitting of khinzīr into (kh-n-z + y-r) = "continuous structural corruption", "selfish desire" (19), or systemic chaos (66). | RESISTED Lexically/Legally. Fails neutral reverse testing (3.2) and violates quadriliteral morphology (3.1). Literal prohibition of swine flesh is binding in [N]; structural-corruption metaphor relocated strictly to MODEL [W].
+SC-01c | Books 16 (§3.11.43), 49 (§4.51), 15, 60, 19, 63–64 (OPEN) | Extending Q 5:3's illā mā dhakkaytum ("scientific tadhkiyah") to include purifying blood, carrion, and swine flesh via laboratory analysis. | Formal Juristic Correction. Illā mā dhakkaytum governs only the five injured edible livestock; modern medical uses of porcine derivatives are governed strictly by necessity (iḍṭirār) and chemical transformation (istiḥālah), never tadhkiyah.
+SC-01d | Books 5 (§13.7), 19, 21, Taghyīr al-Mafāhīm | Grouping Q 5:60 alongside Q 62:5 (donkey carrying books) and Q 7:176 (panting dog) under a single label of "animal parables." | Genre Separation. Q 62:5 & 7:176 are explicit similes (ka-mathal); Q 5:60 & dietary verses are punitive history and concrete law. The noble ethical motive (tazkiyah-not-insult) is preserved in Part V.
+
+========================================================================
+Part III · Lexicon, MOD-MATHANI Counter-Test, Comparative Network, and Four Manuscripts (Units 09–12)
+========================================================================
+3.1 Controlled Lexical Audit (LEXICAL AUDIT: OPEN) [A, B, F, H]
+Swine (khinzīr / khanāzīr — QIRD-C3.1-01): Al-Qurṭubī (Issue 19) records that the majority of Arab lexicographers classify khinzīr as an original quadriliteral noun on the pattern fiʿlīl (plural khanāzīr on faʿālīl). A minority view reported by Ibn Sīdah and al-Ṣiḥāḥ derives it triliterally from khazar (narrowing/squinting of the eye), yet explicitly as the concrete name of the animal itself—defeating modern attempts to cite khanzara to erase the animal.
+Apes (qiradah / al-qiradah — QIRD-C3.1-02): Broken plural (fiʿalah, like dibabah and fiyalah) of the concrete animal qird (Ibn ʿĀshūr), paired with the masculine plural participle khāsiʾīn (Q 2:65; 7:166) and coordinated with plural al-khanāzīr (Q 5:60). Calling it a singular noun from qarida al-jild ("spoiled hide") collapses morphologically and contextually.
+Five Companion Terms (QIRD-C3.1-03–C3.1-05): khāsiʾīn (abjectly expelled—a punitive state, not a biological slur), nakāl (trans-generational deterrent), rijs (impurity/abomination mandating avoidance), fisq (stepping outside covenant boundaries—the lexical bridge linking both poles), and iḍṭurra (dire compulsion bounded by non-aggression). Modern portmanteau claims (H08a: khinn/khanaz + zayar = "hardened rotten meat") collapse because they break quadriliteral morphology and create redundant tautology with al-maytah (carrion). (Full verbatim comparisons with Lisān al-ʿArab and ʿUmdat al-Ḥuffāẓ remain under LEXICAL AUDIT: OPEN.)
+3.2 MOD-MATHANI Contextual Pairs and Pre-Registered Reverse Counter-Test [F, X, H]
+Rather than forcing unverified phonetic splits, the surahs themselves present four explicit contextual mathānī pairings: (1) Ṭayyibāt vs. Rijs/Khabāʾith, (2) Enjoining Good vs. Circumvention, (3) Perfection of Religion vs. Fisq/Divination, and (4) Gratitude/Knowledge vs. Satanic Footsteps/Fabrication (QIRD-C3.2-01).
+To test the earlier phonetic split (kh-n-z + y-r) = "continuous structural corruption" (SC-01b) under Compound Analysis First (Book 48) and Mathani Structural Similarity ≠ Semantic Identity (requiring ≥ 80% consistency across neutral roots outside C01/C01-Aux), three neutral Qur’anic roots were tested (QIRD-C3.2-02–C3.2-04):
+
+Neutral Root | Structural Overlap with (kh-n-z + y-r) | Qur’anic Witnesses (quran-uthmani.txt) | Established Meaning | Counter-Test Verdict
+------------------------------------------------------------------------
+(kh-z-n) | Exact permutation of (kh-n-z) | bi-khāzinīn (15:22), khazāʾin (6:50), khazanatuhā (39:71) | Preservation, safekeeping, stewardship — the exact opposite of corruption. | STRONG COUNTER-EXAMPLE
+(kh-n-s) | Shared initial dyad (kh-n) | al-khunnas (81:15), al-khannās (114:4) | Receding, contracting, retreating (ordered celestial bodies in 81:15). | COUNTER-EXAMPLE
+(kh-y-r) | Shared initial kh + terminal (y-r) | khayrun (2:54, 2:103, dozens of verses) | Absolute goodness, excellence, benefit — the diametric opposite of rijs. | DECISIVE REFUTATION
+
+Verdict: The phonetic split (kh-n-z + y-r) fails the reverse counter-test (RESISTED [X]). Moreover, the visual gap appearing after the letter zāy in early Kufic codices (الخنز ير) is purely a calligraphic feature of non-connecting Arabic letters (alif, dāl, dhāl, rāʾ, zāy, wāw), never a morphological split. (Broader randomized root testing remains under MATHANI PRE-REGISTERED TEST: OPEN.)
+3.3 The 20-Creature Comparative Network (TRANSFER) [N, B, S/W, H]
+Positioned in Division 3B as the Dual Boundary Pole (punitive metamorphosis × intrinsic dietary prohibition), Episode 20 (QIRD-KHINZIR-01) interfaces structurally—without circular proof—with five benchmark episodes (QIRD-C3.3-01–C3.3-05):
+The Whale (HUT-01 — Ep. 15, Q 7:163 × 7:166): Surfacing fish serve as the instrument of the legal trial, while transformation into apes is the punitive outcome of defiance (169-HUT text verification remains OPEN).
+The Cow (Ep. 4, Book 67, Q 2:65–66 × 2:67–73): Immediately adjacent in Al-Baqarah; both diagnose evasion and prevarication before divine commands (practical circumvention vs. verbal quibbling).
+Livestock (ANAM-01 — Ep. 2, Q 6:143–144 × 6:145): The eight lawful livestock pairs stand directly beside the single impure exception (laḥm khinzīrin), unifying the correction of tadhkiyah (ANAM-C2.3-06 & SC-01c).
+The Dog (KALB-01 — Ep. 19, Q 5:3 × 5:4 & Q 7:176): Directly juxtaposed in Al-Māʾidah (intrinsically prohibited swine in 5:3 vs. trained hunting hounds in 5:4), while enforcing strict genre separation between the panting simile (7:176) and punitive maskh.
+Donkeys (KHAYL-01 — Ep. 14, Q 62:5 × Q 2:65): Separates passive non-application of scripture (book-laden donkey simile) from active circumvention of law (Sabbath transgressors).
+3.4 Orthography, Qirāʾāt, and Four-Manuscript Codicological Audit (QC-036-04) [N, A, B, M, H]
+Applying the methodology of Book 160 ("The manuscript photograph is the final arbiter") across four digitized early Kufic codices—Cairo (Al-Mashhad al-Ḥusaynī), Imam (Tashkent), Topkapi (Istanbul UHD 1920×2560), and Sanaa (attributed to ʿAlī)—our audit (MS_AUDIT v0.3: 56 full plates, 46 zoomed line-strips, and three 4× composite comparisons stored in INTERNAL AUDIT ONLY, with zero facsimile images embedded in public editions per QC-036-04) yields four decisive findings (QIRD-C3.4-01–C3.4-05):
+Two Directly Verified Plates (VERIFIED VISUALLY [M]) Explaining the الخنز ير Gap: Direct joint inspection of Cairo (Q 5:3, 12 Kufic lines) (QIRD-MS-VER-01) and Imam (Q 2:169–173, p. 56 L17, 18 black Kufic lines) (QIRD-MS-VER-02) confirms that the singular al-khinzīr has no alif (as expected for the singular in both Kufic and modern spelling) and exhibits a standard Kufic calligraphic space after the non-connecting zāy—identical to ذ كيتم (dhakkaytum) and ا ز لم (azlām) on the very same Cairo folio.
+The Decisive 3 × 1 Contrast in Q 5:60 Dismantling SC-01a / H08b (INITIAL VISUAL CHECK — PENDING AUTHOR CONFIRMATION):
+Both بشر (bi-sharr) and منهم (minhum) are written as single connected words in 4/4 codices (never disconnected as man hum?).
+Three early codices (Cairo [169a] L6, Topkapi [72b] L6, Sanaa [50a] L5) write the plural والخنزير with standard Kufic medial-alif omission (exactly like ا ز لم for al-azlām and السموت), objectively explaining how modern readers unfamiliar with Kufic orthography mistook it for a singular (Orthographic Deletion ≠ Morphological Singular). The inspection also caught a digital transcription typo (والخنزيز) in the black electronic layer of Cairo/Topkapi, resolved directly by the photograph.
+Crucially, 4× micro-inspection of Imam (p. 249 L2) contrasted side-by-side against Imam’s own three singular occurrences (5:3 p. 224 L3; 2:173 p. 56 L17; 16:115 p. 583 L5) confirms an explicit full-height vertical medial alif (والخنازير) in the original black Kufic ink, matching the Medina mushaf and proving deliberate graphic distinction between plural and singular inside the Kufic tradition itself.
+100% Internal Consistency & Mirror Contrast in Qiradatan Khāsiʾīn (Q 2:65 × Q 7:166): Cairo (khāsīn / khāsīn), Topkapi (khā^sīn / khāsīn, confirmed on original parchment folio 11 [6a] after the late restoration leaves [1b–3b]), and Sanaa (lacuna / khāsīn) retain the alif in khāsiʾīn, whereas Imam omits it consistently in both verses (khasiʾīn / khasiʾīn)—the exact mirror opposite of Q 5:60, refuting any thesis of uniform later alteration.
+Transparent Lacuna & Stuck-Leaf Documentation: In Topkapi, the first half of Q 5:3 (containing al-maytah, laḥm al-khinzīr, dhakkaytum, fisq) is PRESENT on folio 132 [66b], while only the second half (makhmaṣah) falls on the unphotographed stuck leaf 133. In Sanaa, Q 2:65 (opening lacuna) and Q 5:3 (pp. 93–94) are MISSING_HISTORICAL, Q 2:173 sits at EDGE_OF_LACUNA (p. 8 [3b]), and Q 36:67 is PRESENT (pp. 453–454). (Both QIRA'AT DETAIL AUDIT—especially Q 5:60 wa-ʿabada al-ṭāghūt—and final author visual sign-off on the three 4× composite plates remain OPEN.)
+
+========================================================================
+Part IV · Independent Arbitration, Systemic Laws, Objections, and Boundaries (Units 13–15)
+========================================================================
+4.1 Independent Arbitration of Five Core Questions Under Non-Collapse Rule [N–H]
+Literal Maskh vs. Moral Metamorphosis (QIRD-C4.1-01): Arbitrated in favor of the Integrative Non-Collapsing Approach: affirming the literal, temporary, non-reproducing historical maskh at the textual/exegetical stratum [N, B] (majority consensus + Ṣaḥīḥ Muslim 2663) while harnessing "metamorphosis of the self" (maskh al-nafs) as an ongoing systemic and ethical warning [S, W].
+Pronoun Antecedent in Fa-Innahū Rijs (Q 6:145 — QIRD-C4.1-02): Arbitrated in favor of comprehensive prohibition of all edible swine parts, combining the antecedent reference to khinzīr (Qalʿajī, Vol. 1, p. 830) with the juristic consensus of al-Jaṣṣāṣ and al-Qurṭubī on meat specification, while preserving legitimate classical variance on pig bristle and khinzīr al-māʾ (PAGE-LEVEL: OPEN for direct al-Ṭabarī/al-Shāfiʿī pagination).
+Medical Necessity & Chemical Transformation (QIRD-C4.1-03): Rejecting "scientific tadhkiyah" (SC-01c), modern pharmaceuticals containing porcine derivatives (heparin, insulin, heart valves) are governed strictly by necessity (iḍṭirār) and complete chemical transformation (istiḥālah)—grounded in al-Qurṭubī (Issue 29) (distinguishing altered essence by burning and qualifying prohibition of impure medicine to non-necessity: "for it is lawful to treat with poison though unlawful to drink it") and Islamic Fiqh Academy Journal (Muslim World League, Year 18, Issue 20, 2005, p. 89, Prof. ʿAbd al-Fattāḥ Muḥammad Idrīs)—subject to two conditions: absence of an equivalent pure alternative and trusted medical prescription (PAGE-LEVEL: OPEN).
+Principled Suspension of Judgment (QIRD-C4.1-04): Maintaining OPEN [H] on S-01 (identity of those turned into swine in Q 5:60) and S-05 (fate of the passive third group in Q 7:164).
+The Suspension Test (QIRD-C4.1-05): Even if every extra-Qur’anic report (pits, three days, town names) and every modern epidemiological statistic (WHO/CDC) were bracketed out, the four core Qur’anic pillars stand completely intact—proving the independence of revelation from mutable human knowledge.
+4.2 Systemic and Civilizational Engineering (H05) and Holistic Synthesis (4.2.5) [N, S, M, W, H]
+Four systemic laws emerge from the two poles (QIRD-C4.2-01–C4.2-05):
+Circumvention & Intellectual Betrayal: Formalistic loopholes that honor legal wording while gutting moral intent (aṣḥāb al-sabt) flourish whenever scholarly elites fall silent before illicit gain (al-rabbāniyyūn wa-l-aḥbār, Q 5:63 × Q 7:165; echoed under TRANSFER by Book 174 on the economy of concealment).
+Networked Recompense, Not Mechanical Linearity: Terms of consequence (laʿn, ghaḍab, ʿadhāb baʾīs, nakāl) function as a graded network of accountability rather than a single rigid formula (referencing Book 91 under PreviousSection ≠ Evidence and TRANSFER; specific lexical details in 91 remain SOURCE VERIFICATION: OPEN).
+"Maskh of the Self Precedes Maskh of Form": Drawing upon Dr. Farīd al-Anṣārī’s profound insight paired with Book 157 ("normalizing distortion"), human beings initiate their own inward degeneration when they erode natural conscience (fiṭrah), moral protective care (ghīrah), and truth-sensitivity—making any divine punitive transformation a mirror exposing a self-chosen inward state.
+Qur’anic Food Security & Legal vs. Medical Prohibition: Balances vast lawful abundance against explicit rijs protection and life-saving iḍṭirār, while strictly separating permanent universal divine prohibition (swine flesh) from temporary individual medical restriction (e.g., gluten or sugar sensitivity in nutrition volumes under TRANSFER).
+Holistic Conceptual Synthesis (4.2.5 — Under FINAL DEFINITION: OPEN):
+The Qur’anic presence of apes and swine constitutes a dual-pole system guarding human integrity from two complementary directions: guarding covenantal honesty (exposing legalistic circumvention, holding silent elites accountable, warning against inward degeneration while enforcing justice and banning ethnic generalization) and guarding physical and moral purity (prohibiting intrinsic rijs within a vast landscape of ṭayyibāt, freeing law from satanic fabrication, and preserving life through iḍṭirār).
+4.3 Refutation of Six External Objections, Three Internal Critiques, and Six Prohibitive Boundaries [N, B, S, X, H]
+
+# | Objection / Phenomenon Examined | Summary of Audited Refutation (QIRD-C4.3-01–C4.3-06)
+------------------------------------------------------------------------
+1 | Hate Speech & Ethnic Generalization | Dismantled by four converging proofs: partitive restriction (alladhīna iʿtadaw minkum & Q 7:159), justice mandate toward adversaries (Q 5:2, 8), universal warning extending to sinful Muslims (Q 2:66 & Uri Rubin 1997 p. 89), and classical juristic obligation to compensate a non-Muslim’s stolen/destroyed pig (Qalʿajī, Vol. 1, p. 830).
+2 | Biological Descent of Modern Apes/Pigs | Categorically refuted by Ṣaḥīḥ Muslim (2663), al-Nawawī’s commentary, and modern biology: transformed beings left no offspring, and both species existed beforehand.
+3 | Human Dignity & Mathūbah Irony | Human honor (takrīm) is upheld by fidelity to fiṭrah and forfeited by defiant rebellion; God’s absolute ownership of bodies affirms His power (Q 36:67); and mathūbah ("recompense") with bi-sharr is classical Arabic rhetorical irony.
+4 | "Pork is Lawful" Claims (H08a — Hariri videos) | Refuted by internal self-contradiction (defining laḥm khinzīr both as "rotten hardened meat" and as "treachery/deceit"), redundant overlap with al-maytah, impossibility of applying iḍṭirār to "treachery", confusion between ecological purpose of creation (snakes, scorpions, swine) and human dietary law, and WHO (2026) T. solium burden.
+5 | Alleged Manuscript Alteration in Q 5:60 (H08b) | Refuted materially by MS_AUDIT v0.3: 4/4 connected bi-sharr & minhum, 3×1 Kufic contrast with explicit vertical alif in Imam (p. 249 L2), mirror contrast in Q 2:65/7:166, and 3/3 plural closure of (q-r-d).
+6 | Digital Mockery of Qur’anic Verses via Ape Memes | Addressed directly via Q 9:65–66 ("Say: Was it God and His verses and His Messenger that you were mocking? Make no excuse..."): animals bear zero moral culpability; full legal and ethical liability falls solely on human content creators who turn revelation into viral comedy.
+
+Three Internal Critiques Resolved: (1) Public self-correction (SC-01) strengthens rather than weakens scholarly credibility; (2) preserving nine OPEN gates embodies epistemic honesty rather than incompleteness; (3) retaining ethical models (H06) above literal text is protected by Non-Collapse Rule.
+The Six Prohibitive Boundaries (4.3.3): (1) No ethnic generalization or hate speech; (2) No literal-erasing allegory; (3) No conflating Pole 1 with Pole 2 or similes with punitive history; (4) No reducing rijs to a single pathogen; (5) No extending tadhkiyah to swine; (6) No closing audit gates without proof or embedding facsimile images (QC-036-04).
+
+========================================================================
+Part V · Ethical Models, 30-Day Exploratory Protocol, Master Register, and Open Gates (Units 16–18)
+========================================================================
+5.1 Three Ethical-Cognitive Models (H06 — CANDIDATE / MODEL [W]) [N, S, W, H]
+Built strictly above the concrete textual nucleus under tazkiyah-not-insult framing—neither lexical definitions, nor new jurisprudence, nor clinical therapy—each model displays parallel, independent levels of reflection (Individual · Institutional · Societal) with zero automated causal arrows between them (QIRD-C5.1-01–C5.1-05):
+MODEL-01 · Dismantling Formalistic Circumvention & Redirecting Motion Toward Fruitfulness (inspired by Q 2:65–66; 7:163–166; 5:63; incorporating Dr. Yūsuf Abū ʿAwwād’s insight on "restless fruitless motion" in Book 5 and ethical transparency in Book 174 under TRANSFER):
+Self-Audit Prompt: Am I honoring the spirit of a principle or engineering a formal loophole? Does my daily activity yield tangible benefit or merely repetitive noise?
+Parallel Reflections: Individual (checking self-justifications; one measurable beneficial output daily) · Institutional (ensuring compliance checklists do not mask ethical evasion; protecting principled dissent) · Societal (cultivating fair dealing over legalistic loopholes).
+MODEL-02 · Guarding Against Inward Degeneration (Maskh al-Nafs) & Protecting Conscience (inspired by Q 2:66; 5:60; 9:65–66; incorporating Dr. Farīd al-Anṣārī’s insight and Book 157 on "normalizing distortion" under TRANSFER):
+Self-Audit Prompt: Where has repeated exposure dulled my conscience (fiṭrah) or normalized contempt for truth and sacred values?
+Parallel Reflections: Individual (curating digital/media intake; restoring healthy moral vigilance) · Institutional (shielding media/work cultures from cynicism and normalized misconduct) · Societal (promoting dignified moral education free from coercion or shaming).
+MODEL-03 · Compass of Wholesomeness (Ṭayyib), Impurity (Rijs), and Necessity Calibration (inspired by Q 2:172–173; 5:3; 6:145; 7:157; upholding SC-01b/c):
+Self-Audit Prompt: Are my material, financial, and informational inputs wholesome (ṭayyib), free of suḥt/deception, and are exceptions strictly bounded by genuine necessity?
+Parallel Reflections: Individual (mindful consumption and active gratitude) · Institutional (supply-chain integrity and honest labeling) · Societal (scientifically grounded food security distinguishing permanent religious law from temporary medical guidance).
+5.2 The 30-Day Exploratory Protocol (H07) and Controlled Study Design [W, X, H]
+Mandatory Constitutional Notice: CANDIDATE / MODEL [W] · DESIGNED / NOT YET EXECUTED [X] · SAFETY GATE: CLOSED · FIELD EXECUTION GATE: CLOSED — Designed with 0 participants, 0 collected datasets, and 0 assumed improvement rates. Future empirical success or failure evaluates the human tool alone and never touches the integrity of the Qur’an (Non-Collapse Rule) (QIRD-C5.2-01–C5.2-05).
+Two Unfrozen Timeline Alternatives (one to be locked in external Pre-Registration prior to recruitment): (A) 7-day baseline (T0) + 23-day intervention (T1 at Day 30) + Day-60 follow-up (T2); or (B) 7-day baseline (T0) + 30-day full intervention (T1 at Day 37) + Day-67 follow-up (T2).
+Four Behavioral Metrics (M1–M4) under the Strict Denominator Rule: M1 (daily logging adherence), M2 (MODEL-01 intent integrity & fruitful output), M3 (MODEL-02 reducing exposure to normalizing distortion / 30-min media fast), M4 (MODEL-03 wholesome-input filter & necessity discipline). None measures faith or piety. The Denominator Rule strictly separates (a) missing logs, (b) observed lapses, and (c) no-trigger days (N/A, excluded from the denominator).
+Six Pre-Execution Integrity & Safety Requirements: (1) External Pre-Registration locking timeline, single Primary Outcome, Power Calculation, and MCID; (2) 1:1 Randomization against an active neutral control group (structured general reading or neutral logging) to isolate Expectancy/Hawthorne biases; (3) Blinded Evaluation; (4) Intention-to-Treat (ITT) analysis including dropouts; (5) No Cherry-Picking with binding commitment to publish null or negative outcomes; and (6) Independent IRB / Ethics Review plus Stop Rules mandating immediate withdrawal and referral if anxiety, religious/dietary scrupulosity, or excessive self-blame occurs.
+5.3 Five Interpretive Controls, Unified Master Register (89 Claims), and Nine Open Gates [N–H]
+Five controls govern the entire monograph (QIRD-C5.3-01–C5.3-05): (1) Textual Priority & Dual Isolation, (2) Non-Collapse Rule, (3) Bounded Context & TRANSFER, (4) Non-Reductionist Science & Manuscript Discipline (QC-036-04), and (5) Dual-Check Gate (internal textual/linguistic conformity + external silence/counter-example audit).
+Unified Master Claim Register Summary (89 Main-Text Claims · Units 01–18)
+
+Part / Division | Units | Claim IDs | Count | Cumulative | Core Audited Outcome (NotebookLM Reverse Audit)
+------------------------------------------------------------------------
+Foundation | 01 | QIRD-C0.1 – C0.5 | 5 | 5 | Series ID (Ep. 20 / 3B), tazkiyah-not-insult, QCROS, SC-01 notice, 9 open gates (PASS).
+Part I | 02–05 | QIRD-C1.1-01 – C1.4-04 | 19 | 24 | C01 (8/7/5), morphological isolation, two poles, C01-Aux, Tenfold Silence S-01–S-10 (PASS).
+Part II | 06–08 | QIRD-C2.1-01 – C2.3-05 | 15 | 39 | Exegesis, al-Jaṣṣāṣ/Qalʿajī, Muslim 2663, WHO 2026/CDC, Uri Rubin, SC-01a–d (PASS).
+Part III | 09–12 | QIRD-C3.1-01 – C3.4-05 | 19 | 58 | Lexicon (fiʿlīl/fiʿalah), reverse test (kh-z-n/kh-n-s/kh-y-r), 20-creature network, 4 codices (PASS).
+Part IV | 13–15 | QIRD-C4.1-01 – C4.3-06 | 16 | 74 | 5 arbitrations + Suspension Test, H05 laws + 4.2.5, 6 objections + 6 boundaries (PASS).
+Part V | 16–18 | QIRD-C5.1-01 – C5.3-05 | 15 | 89 | MODEL-01..03, H07 controlled design (NOT YET EXECUTED), 5 controls, 9 open gates (PASS).
+
+(Plus 3 closing register entries in Unit 19 = 92 total audited research entries — indexing scholarly work and evidentiary tiers, never claiming 92 closed dogmas.)
+The Nine Open Re-Testing & Audit Gates (5.3.3)
+FINAL DEFINITION: OPEN — Enduring covenant: permanence belongs to Revelation alone.
+FULL CORPUS MATCH AUDIT: OPEN — Pending final automated SafeQuranVerifier check across the compiled 27-unit edition.
+SOURCE VERIFICATION: OPEN — Pending direct retrieval of unextracted sections in Books 13 (Ch. 27), 21 (§1.13), 63, 64, 91, 157 (Q 2:168/5:60), 169-HUT, 81 (MOD-MATHANI), and one video transcript.
+PAGE-LEVEL CITATION AUDIT: OPEN — Pending direct print pagination for the five classical tafsirs, al-Shāfiʿī on Q 6:145, Lisān al-ʿArab / ʿUmdat al-Ḥuffāẓ (LEXICAL AUDIT: OPEN), Uri Rubin (IOS 1997 pp. 90–105 & BSOAS 2015 pp. 25–40), and individual Fiqh Academy pharmaceutical rulings.
+MANUSCRIPT IMAGE VERIFICATION: OPEN (QC-036-04) — Pending final visual sign-off by the author on the three 4× composite plates (following verified inspection of Cairo 5:3 & Imam 2:173), with zero facsimile images in public editions.
+QIRA'AT DETAIL AUDIT: OPEN — Pending primary chains and syntactic commentary from the ten canonical readings (especially Q 5:60 wa-ʿabada al-ṭāghūt).
+HADITH AUDIT: OPEN — Pending full isnād verification across the nine collections (Ṣaḥīḥ Muslim 2663, eschatological maskh, swine trade, predatory animals, and Jesus’s return).
+MATHANI PRE-REGISTERED TEST: OPEN — Pending randomized full-corpus extension beyond the three neutral roots (kh-z-n, kh-n-s, kh-y-r).
+H07 FIELD TRIAL: DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED — Pending all six pre-registration, IRB, randomization, and safety conditions.
+
+========================================================================
+Synthesis Conclusion (Unit 19)
+========================================================================
+Seven Major Findings (QIRD-C19-01 – QIRD-C19-03)
+Two-Pole Structural Clarity: C01 (8 occurrences / 7 verses / 5 surahs) separates punitive maskh from dietary rijs, with apes absent from Qur’anic dietary law.
+Textual Silence Integrity: Ten unspoken issues (S-01–S-10) are shielded from speculation, and the core textual nucleus survives the Suspension Test.
+Balanced Classical & Legal Calibration: Literal non-reproducing maskh coexists with maskh al-nafs; swine prohibition covers all edible parts under rijs, medical derivatives fall under iḍṭirār/istiḥālah, and non-Muslim property rights are legally protected (Qalʿajī, p. 830).
+Non-Reductionist Science & Scholarship: WHO (2026) and CDC T. solium data confirm grave epidemiological risk without reducing divine law to parasitology; Uri Rubin’s work confirms the non-racial nature of maskh warnings.
+Transparent Self-Correction: QIRD-KHINZIR-SC-01a/b/c/d publicly audits ten earlier books, retracting Q 5:60 alteration claims and refuting (kh-n-z + y-r) via neutral reverse testing.
+Material Codicological Proof (QC-036-04): Four Kufic codices explain the الخنز ير Zāy-gap calligraphically, document the 3 × 1 plural contrast in Q 5:60 (vertical alif in Imam p. 249 L2 vs. standard Kufic omission in Cairo/Topkapi/Sanaa), and show 100% internal consistency in Q 2:65/7:166.
+Systemic & Ethical Horizon: Four systemic laws (H05), refutation of six external objections (including digital mockery under Q 9:65–66), three non-collapsing models (H06), and an unexecuted controlled protocol (H07) turn contemplation into responsible self-purification.
+Author’s Closing Word
+Writing this twentieth episode proved the hardest test of methodological honesty in the entire series: it required publicly auditing ten of my own earlier books, checking bold claims directly against the four early Kufic manuscripts I spent months digitizing, and navigating polarized modern debates between sectarian hostility and radical revisionism. I leave this volume with a deeper conviction: the Qur’an possesses a moral majesty and legal coherence that needs neither forced etymologies nor apologetic exaggeration. The highest courage of a researcher is submitting personal interpretation to the authority of Text and evidence. Permanence belongs to the Book of God alone, never to human understanding (FINAL DEFINITION: OPEN). — Nasser Ibn Dawood, Casablanca, December 2026.
+Condensed Appendices A–E (Units 20–26)
+
+========================================================================
+Appendix A · Core Corpus (C01) & Four-Manuscript Coordinate Summary (Unit 20 · QC-036-04)
+========================================================================
+
+Verse (C01) | Pole | Cairo (Altıkulaç) | Imam (Tashkent) | Topkapi (UHD / Altıkulaç) | Sanaa (Altıkulaç) | Key Graphic Audit Finding (MS_AUDIT v0.3)
+------------------------------------------------------------------------
+Q 2:65 | 1 | p. 10 | p. 22 | Folio 11 [6a] (original parchment) | MISSING_HISTORICAL | khāsīn (Cairo/Topkapi) vs. khasiʾīn (Imam).
+Q 5:60 | 1 | [169a] L6 | pp. 248–249 (p. 249 L2) | Folio 146 [72b] L6 | p. 105 [50a] L5 | Connected bi-sharr/minhum (4/4); 3×1: Kufic والخنزير (3) vs. explicit alif والخنازير (Imam 4×).
+Q 7:166 | 1 | p. 276 | p. 359 | Folio 213 | p. 159 | 100% internal consistency & mirror contrast vs. Q 5:60 (khāsīn in 3 vs. khasiʾīn in Imam).
+Q 2:173 | 2 | PRESENT | pp. 56–57 (p. 56 L17 — Verified) | Folio 31 | EDGE_OF_LACUNA (p. 8 [3b]) | Unanimous singular الخنزير (no alif) with standard Zāy calligraphic gap.
+Q 5:3 | 2 | pp. 149–150 (Verified) | pp. 224–225 (p. 224 L3) | 1st half 132 [66b] (PRESENT); 2nd half 133 (STUCK) | MISSING_HISTORICAL (pp. 93–94) | Cairo directly verified (الخنز ير + ذ كيتم + ا ز لم); Topkapi preserves laḥm al-khinzīr.
+Q 6:145 | 2 | p. 225 | p. 310 | Folio 183 | p. 135 | Unanimous خنزير (no alif); Cairo uniquely writes ṭaʿm without alif vs. ṭāʿim in 3.
+Q 16:115 | 2 | PRESENT | p. 583 L5 | PRESENT | p. 277 | Unanimous singular الخنزير (no alif).
+
+========================================================================
+Appendix B · 20-Creature Series Comparative Matrix (TRANSFER — Unit 21)
+========================================================================
+Tier 1 (Cosmic Umbrella): (1) Dābbah (DBB-01, Book 159).
+Tier 2 (Intermediate Categories): (2) Livestock (ANAM-01, 165 — adjacent in Q 6:143–145); (3) Birds (TAYR-01, 167).
+Tier 3A (Within Livestock): (4) Cow (67 — adjacent in Q 2:65–73); (5) Ewe (140); (6) She-Camel (NAQA-01, 164/108); (13) Ram & Great Sacrifice (DHIBH-01, 166).
+Tier 3B (Distinct Named Creatures): (7–12) Ant (148), Bee (149), Fly (150), Spider (151), Hoopoe (152), Elephant (156); (14) Horses, Mules & Donkeys (KHAYL-01, 168); (15) Whale (HUT-01, 169 — Q 7:163 × 7:166); (16) Raven (GHURAB-01, 170); (17) Mosquito (BAUDA-01, 171); (18) Locusts, Lice & Frogs (JARAD-QAML-01, 172); (19) Dog (KALB-01, 173 — Q 5:3 × 5:4 & Q 7:176); (20) Apes & Swine (QIRD-KHINZIR-01 — Dual Boundary Pole: Punitive Maskh × Intrinsic Dietary Rijs).
+
+========================================================================
+Appendix C · Core Glossary & Blank H07 Worksheet Summary (Units 22–23)
+========================================================================
+Key Terms: Maskh (transformative punishment) · Rijs (ritual/moral impurity mandating avoidance) · Fisq (defiant transgression) · Iḍṭirār (life-preserving necessity dispensation) · Istiḥālah (complete chemical transformation) · Tadhkiyah (lawful slaughter of edible livestock—inapplicable to swine) · Taeniasis vs. Neurocysticercosis (NCC) (intestinal adult worm from undercooked pork vs. brain larval cysts via fecal-oral eggs) · Non-Collapse Rule · TRANSFER · QC-036-04.
+Blank H07 Daily Worksheet (DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED): Four weekly blocks (T0 Baseline Days 1–7 → MODEL-01 → MODEL-02 → MODEL-03 + T1 → T2 Follow-up) tracking [✔] Achieved / [✖] Lapse / [—] Missing / [N/A] No Trigger across M1–M4 with a mandatory daily STOP? safety check (0 participants, 0 results).
+
+========================================================================
+Appendix D · Four Approved Visual Plates & Covers Overview (Units 24–25)
+========================================================================
+All four 16:9 publication plates (audited PASS, strictly abstract Islamic geometry with zero animal depictions and zero manuscript facsimiles per QC-036-04) and both 2:3 (6×9 in, 300 DPI) covers (COVER_AR & COVER_EN) share the museum-grade QCROS palette (#121A26 midnight navy, #C59B27 heritage gold, #1E6B52 emerald, #7A2E2E burgundy, #FAF8F2 warm ivory):
+Plate 01 (Plate_01_Two_Poles_v2): Two-Pole Dissection & Corpus Isolation (C01 = 8/7/5 + methodological separation rule).
+
+Plate 02 (Plate_02_Silence_and_NonCollapse): Tenfold Textual Silence Matrix & Non-Collapse Layered Architecture.
+
+Plate 03 (Plate_03_Manuscripts_and_Mathani): Four Early Manuscripts Audit (QC-036-04) & Pre-Registered Reverse Counter-Test (kh-z-n, kh-n-s, kh-y-r).
+
+Plate 04 (Plate_04_Models_H07_and_Gates): Three Ethical Models (MODEL-01..03), 30-Day Protocol (DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED), and Nine Open Audit Gates (89 main-text claims + 3 closing entries = 92 entries).
+
+========================================================================
+Appendix E · 12-Slide Executive Deck (45 Minutes) & Classified Bibliography (Unit 26)
+========================================================================
+Executive Presentation Timing (3+3 + 9×4 + 3 = 45 min): (01) Opening & Tazkiyah-Not-Insult [3m] · (02) QCROS & Non-Collapse [3m] · (03) C01 Two Poles & Isolation [4m] · (04) Tenfold Silence Matrix [4m] · (05) Exegesis, al-Jaṣṣāṣ, Muslim 2663 & Non-Muslim Property Rights [4m] · (06) WHO 2026/CDC & Uri Rubin [4m] · (07) Self-Correction Log SC-01 [4m] · (08) Lexicon & Reverse Counter-Test [4m] · (09) Four-Manuscript Audit (3×1 & QC-036-04) [4m] · (10) Systemic Laws (H05) & Six Refuted Objections [4m] · (11) MODEL-01..03 & H07 (NOT YET EXECUTED) [4m] · (12) 92 Audited Entries & Nine Open Gates [3m].
+Classified Primary & Secondary Sources: Tanzil Qur’an Text (Uthmani v1.1) (CC BY 3.0); Digitized Four-Manuscript Project (Book 160); al-Jaṣṣāṣ (Aḥkām al-Qurʾān); al-Qurṭubī (al-Jāmiʿ, Issues 15, 19, 29); Ṣaḥīḥ Muslim (2663) & al-Nawawī; M. R. Qalʿajī (al-Mawsūʿah al-Fiqhiyyah al-Muyassarah, Vol. 1, 2000, p. 830); Islamic Fiqh Academy Journal (MWL, Issue 20, 2005, p. 89); WHO (Taeniasis and cysticercosis Fact Sheet, 24 Nov 2026); CDC (DPDx — Cysticercosis, 2019); Uri Rubin (IOS 1997, pp. 89–105; BSOAS 2015, pp. 25–40); Dr. Farīd al-Anṣārī (Maskh al-Nafs); Bassam Jarrar; Author’s Library (TRANSFER Reservoir: Books 5, 13, 15, 16, 19, 21, 48, 49, 60, 62–67, 81, 91, 157, 160, 165, 168–174).
+
+========================================================================
+Colophon & Back-Cover Copy
+========================================================================
+How can the Qur’anic passages mentioning Apes and Swine be read with scholarly rigor—free from sectarian generalization on one side, and from radical revisionist readings that erase literal meaning or dietary law on the other? In this twentieth volume (QIRD-KHINZIR-01) of the Lexicon of Operational Creatures in the Qur’an, Nasser Ibn Dawood applies the QCROS v1.6/v1.8 governance framework to the core corpus (8 lexical occurrences across 7 verses in 5 surahs). Separating punitive metamorphosis from dietary prohibition (rijs) and necessity dispensation, the study integrates classical jurisprudence (al-Jaṣṣāṣ, al-Qurṭubī, and non-Muslim property guarantees), rigorous epidemiological data (WHO 2026 & CDC on Taenia solium) without reductionism, comparative scholarship (Uri Rubin), and a direct codicological audit across four early Kufic manuscripts (Cairo, Imam, Topkapi, Sanaa) dismantling claims of alteration in Q 5:60. Crowned by a transparent Self-Correction Log (QIRD-KHINZIR-SC-01) auditing ten of the author's earlier books, this study builds non-collapsing ethical models above the textual nucleus under one enduring covenant: FINAL DEFINITION: OPEN.
+Edited and finalized conceptually in December 2026 (QIRD-KHINZIR-01 — v1.0). Open digital license: CC BY-SA 4.0 (prose, tables, plates) / MIT License (ASCII & worksheet templates). Official platforms: nasserhabitat.github.io/nasser-books-v2/ · [github.com/nasserhabitat/nasser-books-v2](https://github.com/nasserhabitat/nasser-books-v2).

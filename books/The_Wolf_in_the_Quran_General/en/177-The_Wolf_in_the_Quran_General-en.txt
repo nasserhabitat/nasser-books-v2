@@ -1,0 +1,65 @@
+Operational Creatures in the Qurʾān Series · Episode 22
+The Wolf in the Qurʾān (DHʾB-01)
+Condensed Conceptual Edition · Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models
+Nasser Ibn Dawood
+QCROS · FINAL DEFINITION: OPEN · PUBLICATION GATE: CLOSED · SAFETY GATE: CLOSED · H07: DESIGNED / NOT YET EXECUTED (0 participants) · B171-Q52: KEEP_ORIGINAL / MANUAL_REVIEW · QC-036-04 (0 facsimile manuscript images)
+Condensed Conceptual Edition
+The Wolf in the Qurʾān (DHʾB-01) — Condensed Conceptual Edition
+Scope & Governance Notice: This condensed English edition is a conceptual adaptation of `DHʾB-01` (Units 00–26 · Episode 22, file identifier DHB-01), not a word-for-word rendering of the Arabic monograph. `FINAL DEFINITION: OPEN`, `H07: DESIGNED / NOT YET EXECUTED` (0 participants · 0 measurements · 0 claimed outcomes), `B171-Q52: KEEP_ORIGINAL / MANUAL_REVIEW`, `SAFETY GATE: CLOSED`, `PUBLICATION GATE: CLOSED`, and `QC-036-04` (0 facsimile manuscript images) remain strictly unchanged.
+I. Global Knowledge Manifesto & Dual Licensing
+• Epistemic Charter (`QCROS` & `Non-Collapse Rule`): Permanence belongs to the Qurʾānic text [ن], not to human interpretation [ب], inference [س], hypothesis [ف], or operational models [و]. The failure of an applied model never invalidates the textual core, and citing a verse never promotes an applied model to scriptural certainty.
+• Open Access & Dual Licensing:
+• Analytical prose, tables, and specification cards: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) (Attribution–ShareAlike 4.0 International), preserving all governance stamps and [ح] validity boundaries.
+• ASCII diagrams, schemas, blank worksheets (`H07`), and `QCROS` structures: MIT License (open source), prohibiting attribution of unexecuted empirical results.
+• Third-party exclusions: The Uthmani reference text (quran-uthmani.txt, 6,236 numbered verses) remains under Tanzil terms; the 39 UNAVAILABLE_LOCALLY external references remain under their respective rights holders; 0 facsimile manuscript images are included (QC-036-04).
+• Official Channels: nasserhabitat.github.io/nasser-books-v2/ (https://nasserhabitat.github.io/nasser-books-v2/) · github.com/nasserhabitat/nasser-books-v2 (https://github.com/nasserhabitat/nasser-books-v2)
+II. Translator’s Note: The Bridge of Meaning
+Core Qurʾānic and methodological terms are retained in standard transliteration—including dhiʾb (ذئب), qamīṣ (قميص), dam kadhib (دم كذب), maʿādh Allāh (معاذ الله), C01, C01-Aux, QCROS, Non-Collapse Rule, and TRANSFER—so English glosses do not collapse textual evidence [ن] into exegetical reception or operational models [و].
+Per rule E2-U23-26-04, `DHʾB-01` is used across editorial prose and headings, while `DHB-01` is reserved for file names and technical paths.
+III. Executive Summary & Corpus Scope
+• Exclusive Core Corpus (`C01` · `3/3/1`): Exactly three direct occurrences of dhiʾb in three verses of a single sūrah—Sūrat Yūsuf (12:13, 12:14, 12:17)—tracing speech progression from a father’s expressed fear (12:13), to the brothers’ conditional assurance (12:14), to the brothers’ reported claim (12:17).
+• Immediate Narrative Frame (`C01-Aux`): Twelve contextual occurrences across eleven verses—including 12:18, which introduces the qamīṣ bearing dam kadhib—kept strictly outside the lexical headcount of dhiʾb.
+• Silence Matrix (`S-01` to `S-10`): Ten explicit boundaries of textual silence (such as whether a wolf was physically near the well, its species, the source of the false blood, or whether the qamīṣ remained intact in 12:18) are recorded as deliberate epistemic boundaries rather than filled by speculation.
+• Ledger Balance & `TRANSFER` Discipline: 65 tracked research entries inside the ledger (of varying verification statuses, not 65 independent proofs) and 68 excluded/indexed entries (including 26 TRANSFER, 21 XREF, and 11 transparent self-review cards DHʾB-SC-01a..k). Prior works operate strictly under TRANSFER (Core Reuse ≠ Result Reuse, Audit Transfer ≠ Result Transfer).
+• Audit Parity (`EDIT-02` Promoted Baseline): Aligned with the promoted EDIT-02 package (98/98 EXACT_MATCH in QC-040 v2.1 across both numeric and both modes; 32/32 TEXT_OK REF_OK across audited Uthmani partials), while keeping operational_pack/ (23, 25, 26.1, 26.5) strictly isolated from reader_edition/.
+IV. Two-Level Executive Map of DHʾB-01 (Units 00–26)
+Section
+Units
+Core Focus & Separation Status
+Front-Matter & Reader Guide
+External READER_GUIDE.md
+Scope notice, reading protocol, quick rules, and open-gate transparency (maintained outside the frozen archival snapshot).
+Part I · Architecture & Core Text
+Units 00–05 (EDIT-01)
+Architectural constitution, C01 (3/3/1) and C01-Aux, narrative speech shift, and the tenfold Silence Matrix (S-01..S-10).
+Part II · Reception, Lexicon & Network
+Units 06–12 (EDIT-01)
+Exegetical reception, lexical/morphological isolation (ذ و ب, ذ أ م, س ب ع, ف ر س), and MATHANI-NET comparison under TRANSFER.
+Part III · Arbitration & Applied Models
+Units 13–18 (EDIT-02)
+Claim arbitration (B03-R2 & B05-R1 harmonized in EDIT-02), H06 applied models (MODEL-01..03), and the unexecuted H07 30-day discrimination protocol design (SAFETY GATE: CLOSED).
+Part IV · Synthesis, Reader Appendices & Ops Pack
+Units 19–26 (v1.1 / EDIT-02)
+Synthesis (19–22), reader appendices in reader_edition/ (24 ASCII diagrams, 26 closing colophon & licensing), and isolated operational_pack/ (23 blank H07 worksheet, 25 cover/plate specs, 26 executive deck & archival status).
+V. Nine Governance Gates (7 OPEN + 2 CLOSED)
+1. FINAL DEFINITION: OPEN
+2. LEXICAL / PAGE-LEVEL CITATION AUDIT: OPEN
+3. SOURCE VERIFICATION: OPEN
+4. QIRA'AT DETAIL AUDIT: OPEN
+5. MANUSCRIPT IMAGE VERIFICATION: OPEN
+6. MATHANI PRE-REGISTERED TEST: OPEN
+7. H03: OPEN
+8. `PUBLICATION GATE: CLOSED`
+9. `SAFETY GATE: CLOSED` (H07: DESIGNED / NOT YET EXECUTED · 0 participants · 0 measurements · 0 success rates)
+QC-036-04 (0 facsimile manuscript images) · B171-Q52: KEEP_ORIGINAL / MANUAL_REVIEW · Non-Collapse Rule · TRANSFER · CC BY-SA 4.0 / MIT
+Primary Qurʾānic Verses in Original Uthmani Script (Sūrat Yūsuf 12:13–15, 17–18)
+C01-01 · Father's Fear (12:13)
+﴿قَالَ إِنِّى لَيَحْزُنُنِىٓ أَن تَذْهَبُوا۟ بِهِۦ وَأَخَافُ أَن يَأْكُلَهُ ٱلذِّئْبُ وَأَنتُمْ عَنْهُ غَـٰفِلُونَ﴾ [12:13]
+C01-02 · Brothers' Conditional Assurance (12:14)
+﴿قَالُوا۟ لَئِنْ أَكَلَهُ ٱلذِّئْبُ وَنَحْنُ عُصْبَةٌ إِنَّآ إِذًا لَّخَـٰسِرُونَ﴾ [12:14]
+Narrative Anchor · The Well & Revelation (12:15)
+﴿فَلَمَّا ذَهَبُوا۟ بِهِۦ وَأَجْمَعُوٓا۟ أَن يَجْعَلُوهُ فِى غَيَـٰبَتِ ٱلْجُبِّ ۚ وَأَوْحَيْنَآ إِلَيْهِ لَتُنَبِّئَنَّهُم بِأَمْرِهِمْ هَـٰذَا وَهُمْ لَا يَشْعُرُونَ﴾ [12:15]
+C01-03 · Brothers' Reported Claim (12:17)
+﴿قَالُوا۟ يَـٰٓأَبَانَآ إِنَّا ذَهَبْنَا نَسْتَبِقُ وَتَرَكْنَا يُوسُفَ عِندَ مَتَـٰعِنَا فَأَكَلَهُ ٱلذِّئْبُ ۖ وَمَآ أَنتَ بِمُؤْمِنٍ لَّنَا وَلَوْ كُنَّا صَـٰدِقِينَ﴾ [12:17]
+C01-Aux · The Qamīṣ Bearing Dam Kadhib (12:18)
+﴿وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٍ كَذِبٍ ۚ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا ۖ فَصَبْرٌ جَمِيلٌ ۖ وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ﴾ [12:18]

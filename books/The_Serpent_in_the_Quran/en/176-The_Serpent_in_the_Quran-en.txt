@@ -1,0 +1,113 @@
+The Serpent and the Viper in the Qur’an (THUʿBĀN-01)
+Condensed Conceptual English Edition — v1.0 (Episode 21 · Tier 3 — Division 3B)
+Series: Lexicon of Operational Creatures in the Qur’an (within Jurisprudence of the Qur’anic Tongue — Engineering of Revelation)
+Author & Scientific Supervision: Nasser Ibn Dawood
+Standard Qur’anic Text: quran-uthmani.txt (Tanzil Uthmani v1.1 — 6,236 verses in 114 surahs, CC BY 3.0)
+Constitutional Framework: QCROS v1.6 / v1.8 · Non-Collapse Rule · TRANSFER · Category Function ≠ Member Definition · External Accuracy ≠ Textual Selection Cause · Scientific Compatibility ≠ Scientific Prediction · Mathani Structural Similarity ≠ Semantic Identity · Dual-Check Gate
+Audited Scope: 27 Structural Units (00–26) · 92 Audited Research Entries (89 main-text claims + 3 closing entries)
+Licensing: Analytical prose, tables, and visual plates under CC BY-SA 4.0; ASCII diagrams, blank worksheets, and QCROS schemas under MIT License
+Constitutional Status: FINAL DEFINITION: OPEN · H07: DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED · MANUSCRIPT IMAGE VERIFICATION: OPEN (QC-036-04 enforced: 0 facsimile manuscript images in public edition) · PUBLICATION GATE: CLOSED
+
+========================================================================
+I. The Global Knowledge Manifesto
+========================================================================
+Knowledge is a universal right. The author firmly believes that wisdom should not be locked behind paywalls or language barriers.
+Global Access Policy: All books in this library are available for free in multiple digital formats (PDF, HTML, DOCX, TXT).
+Open Digital Library: Designed for open scholarship, digital archiving, and AI-assisted research across Arabic and English editions.
+Official Platforms: nasserhabitat.github.io/nasser-books-v2/ · GitHub: nasserhabitat/nasser-books-v2 · Philosophy Manifesto: nasserhabitat.github.io/nasser-books-v2/manifesto.html.
+
+========================================================================
+II. Translator’s Note: The Bridge of Meaning
+========================================================================
+This English edition is a condensed conceptual adaptation—not a word-for-word translation, but an extraction of essence. It presents the core architectural framework, corpus boundaries, codicological findings, counter-views, and ethical models of the 27-unit Arabic monograph (THUʿBĀN-01 — v1.0) in accessible English without duplicating exhaustive classical citations or full verbatim Arabic listings.
+For academic researchers, the complete Arabic edition remains the primary reference. This adaptation strictly preserves the epistemic discipline of QCROS v1.6/v1.8: a claim marked OPEN remains open; a CANDIDATE / MODEL remains a candidate; a RESISTED claim is never softened into consensus; and a CLOSED finding remains closed strictly within its declared textual or computational scope. Key Qur’anic terms—such as thuʿbān, ḥayyah, jānn, takhyīl, laqf, ifk, sīrah, and tazkiyah—are retained in transliteration where a single English gloss would prematurely compress their semantic field.
+
+========================================================================
+III. Executive Table of Contents (Two-Level Map)
+========================================================================
+Live Two-Level Navigation (Word Automated TOC):
+I. The Global Knowledge Manifesto	1
+II. Translator’s Note: The Bridge of Meaning	1
+III. Executive Table of Contents (Two-Level Map)	1
+IV. Reader’s Executive Guide: Core Thesis and Corpus Map	3
+V. Essence Extraction Across Parts 0–V (Units 00–18)	4
+Parts 0–I (Units 00–05): Architecture, C01, and Tenfold Silence	4
+Part II (Units 06–08): Exegesis, Counter-Views, and THUʿBĀN-SC-01	4
+Part III (Units 09–12): Lexicon, Reverse Test, Network, and Codices	4
+Parts IV–V (Units 13–18): Arbitration, H05, H06, H07, and Governance	4
+VI. Conclusion, Appendices Summary, and Colophon (Units 19–26)	5
+VII. Visual Synthesis Plates & Engineering Diagrams (QC-036-04)	6
+
+Architectural Map of the 27-Unit Complete Arabic Master:
+Reader’s Executive Guide: Core Thesis, C01 (5/5/5) Map, and Reading Paths
+Part 0 (Units 00–01): Frozen Architecture, Series Placement (Episode 21 · Tier 3B), QCROS v1.6/v1.8, Hypotheses H01–H08, and Nine Open Gates
+Part I (Units 02–05): Inductive Corpus (C01, C01-Aux, C01-Comp, C01-Iso), Dual-Pole & Triadic Distinction (Literal Transformation, Kinetic Simile, Visual Illusion), and Tenfold Silence Matrix (S-01–S-10)
+Part II (Units 06–08): Exegesis, Rhetoric, Readings of Talqafu, Scientific Boundaries, View & Counter-View (Ihab Hariri Parts I–II + ʿAṣā / Ghanam Enrichments), and Self-Critique Card (THUʿBĀN-SC-01a/b/c)
+Part III (Units 09–12): Lexical Audit, Reverse Counter-Test on (th-ʿ-b), 21-Creature Comparative Network (TRANSFER), Kufic Orthography (th-ʿ-b-n), and Four-Codex Audit Map (QC-036-04)
+Part IV (Units 13–15): Independent Arbitration (Non-Collapse Rule), Triadic Matrix of Truth, Appearance, and Support (H05), Refutation of Five Objections, and Six Prohibitive Boundaries
+Part V (Units 16–18): Three Parallel-Level Models (H06: MODEL-01..03), 30-Day Exploratory Protocol (H07), Master Register (89 Main Claims), and Nine Open Gates
+Synthesis Conclusion (Unit 19): Seven Major Findings, Closed-vs.-Open Balance (92 Total Entries), and Author’s Closing Word
+Technical Appendices (Units 20–26): Verified Corpus & Readings, 21-Creature Matrix, Bilingual Glossary, Blank H07 Worksheet, ASCII Diagrams (FIG-01..FIG-04), Visual Plate Blueprints (QC-036-04), 12-Slide Deck, and Classified Bibliography.
+
+========================================================================
+IV. Reader’s Executive Guide: Core Thesis and Corpus Map
+========================================================================
+How should the Qur’anic passages surrounding Moses’ staff be read without falling into alleged lexical contradiction, ontological confusion with Jinn creation, or symbolic erasure of the literal miracle? Positioned as Episode 21 in Tier 3B (under the Dābbah umbrella), THUʿBĀN-01 establishes that the Qur’anic discourse anchors a living proof against illusion, separating literal sensory transformation from kinetic simile and visual deception.
+
+Structural Layer | Audited Scope on quran-uthmani.txt | Governing Rule & Validity Bound [ح]
+------------------------------------------------------------------------
+Core Corpus (C01) | 5 occurrences across 5 verses in 5 surahs: thuʿbān mubīn (Q 7:107; 26:32), ḥayyah tasʿā (Q 20:20), kaʾannahā jānn (Q 27:10; 28:31) | Strict morphological isolation; FULL CORPUS MATCH AUDIT: OPEN prior to final assembly.
+Auxiliary & Comparative (C01-Aux / C01-Comp) | Staff preparation & return (Q 20:17–21), illusion vs. laqf (Q 20:65–70; 7:116–122; 26:43–48), Solomon’s staff (Q 34:14 in C01-Comp) | Separated from C01 counts; 34:14 serves structural comparison only.
+Isolated Zones (C01-Iso) | Other 5 occurrences of jānn (Q 15:27; 55:15, 39, 56, 74) and unrelated (ḥ-y-y / w-ḥ-y) derivatives | Statistical & ontological isolation (S-10 / ONTOLOGY OPEN).
+
+========================================================================
+V. Essence Extraction Across Parts 0–V (Units 00–18)
+========================================================================
+
+Parts 0–I (Units 00–05): Architecture, C01, and Tenfold Silence
+---------------------------------------------------------------
+Triadic Distinction: Literal transformation (fa-idhā hiya in Q 20:20, 7:107, 26:32), kinetic simile (tahtazzu kaʾannahā jānn in Q 27:10, 28:31), and visual illusion (yukhayyalu ilayhi in Q 20:66) are structurally distinct.
+Tenfold Silence Matrix (S-01–S-10): Biological species/color, material conversion mechanism, dimensions/timing, unspecified “other uses” (Q 20:18), temporal staging, sorcerers’ material technique, headcount/names, fate of swallowed cords, exact inner dread, and final ontological link to created Jinn all remain OPEN [ح].
+
+Part II (Units 06–08): Exegesis, Counter-Views, and THUʿBĀN-SC-01
+-----------------------------------------------------------------
+Exegetical & Rhetorical Harmony: Classical synthesis (Ibn ʿAbbās, Ibn Kathīr, Ibn Ḥajar, al-Zarkashī) and rhetorical contextualization (al-Sāmarraʾī) align ḥayyah (generic life in preparation), jānn (swift tremor in moments of dread), and thuʿbān mubīn (magnitude and clarity before Pharaoh), while preserving PAGE-LEVEL / HADITH / QIRA'AT: OPEN.
+View & Counter-View (Hariri Parts I–II + Enriched Reflection): The volume presents both the literal exegetical reading [ن، ب] and the enriched functional reading [س، و — CANDIDATE / MODEL]—incorporating Ihab Hariri’s two 2022 lectures (on al-Shuʿarāʾ and Ṭāhā) enriched by the author’s ʿAṣā / Ghanam (difficulty-to-insight) framing—while letting readers complete reflection by their own discernment.
+Self-Critique Card (THUʿBĀN-SC-01a/b/c): Explicitly retracts earlier symbolic denials of physical transformation under TRANSFER, reclassifies stored/active data analogies into CANDIDATE / MODEL [و] above the literal core, and guards S-05 and S-10.
+
+Part III (Units 09–12): Lexicon, Reverse Test, Network, and Codices
+-------------------------------------------------------------------
+Lexical & Reverse Counter-Test: Defines the seven key terms and tests (th-ʿ-b)’s alleged fluidity generalization against three neutral Qur’anic roots (sh-ʿ-b, b-ʿ-th, th-b-t), resulting in RESISTED [خ] and keeping MATHANI PRE-REGISTERED TEST: OPEN.
+21-Creature Network & Orthography: Maps Episode 21 against earlier volumes under TRANSFER (highlighting Dābbah, Jarad-Qaml, Qird-Khinzīr, Ḥūt, and Baʿūḍah), refutes the “erroneous added letter” claim by demonstrating standard Kufic consonantal economy (th-ʿ-b-n vs. al-Raḥmān), and maintains QC-036-04.
+
+Parts IV–V (Units 13–18): Arbitration, H05, H06, H07, and Governance
+--------------------------------------------------------------------
+Independent Arbitration & H05: Establishes the Triadic Matrix of Truth, Appearance, and Support (Moses’ staff × sorcerers’ cords × Solomon’s staff in Q 34:14), refutes five objections, codifies six prohibitive boundaries, and locks the 89-claim main register.
+Parallel-Level Models (H06) & H07 Protocol: Presents MODEL-01 (from passive leaning to living proof), MODEL-02 (deconstructing media/ideological illusion and answering fear with lā takhaf), and MODEL-03 (returning to sīrah ūlā and governing power) on independent parallel cards (Individual / Institution / Society) with no automatic causal arrows. The 30-day protocol (H07) remains DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED (0 participants, 0 assumed outcomes, 1:1 active control, M1–M4 with Denominator Rule, Pre-Registration, IRB, ITT, No Cherry-Picking).
+
+========================================================================
+VI. Conclusion, Appendices Summary, and Colophon (Units 19–26)
+========================================================================
+Seven Core Findings & 92 Total Entries: Combines the 89 main-text claims with 3 closing entries (THUʿBĀN-C19-01..03), keeping all nine verification gates open (FINAL DEFINITION: OPEN).
+Appendices A–G (Units 20–26): Verified corpus and talqafu reading variants (qira'at: OPEN); 21-creature comparative matrix; bilingual glossary and S-01–S-10; blank H07 worksheet and safety charter; 4 ASCII engineering diagrams (zero Mermaid); 4 non-figural 16:9 plate blueprints and 2:3 cover blueprints (QC-036-04); 12-slide / 45-minute executive deck; and classified bibliography.
+Colophon & Back-Cover Note: Edited in December 2026 under QCROS v1.6/v1.8 (THUʿBĀN-01 — v1.0, 27 units, 92 audited entries). Open licenses: CC BY-SA 4.0 (prose, tables, plates) / MIT (ASCII & worksheets). PUBLICATION GATE: CLOSED pending final author approval.
+
+========================================================================
+VII. Visual Synthesis Plates & Engineering Diagrams (QC-036-04)
+========================================================================
+All four visual synthesis plates (Plates 01–04, 16:9) and four architectural diagrams (FIG-01–FIG-04, 16:9) below have been stripped of platform watermarks and strictly follow the non-figural abstract geometric constitution with zero facsimile manuscript images (QC-036-04 enforced). Direct four-codex audit coordinates (40/40 witnesses PRESENT; 3×1 Kufic th-ʿ-b-n in Cairo/Topkapi/Sanaa vs. full vertical alif th-ʿ-b-ā-n in Imam p. 343 & p. 789) are archived internally with MANUSCRIPT IMAGE VERIFICATION: OPEN.
+Plate 01 · Core Corpus C01 (5/5/5), Three-Register Distinction & Morphological Isolation C01-Iso [N, I, S]
+
+Plate 02 · Tenfold Silence Matrix (S-01–S-10), Non-Collapse Rule & Balanced Viewpoints (SC-01a/b/c)
+
+Plate 03 · Triadic Matrix, Four-Codex Audit Map (QC-036-04: 0 Facsimiles) & Reverse Counter-Test (RESISTED)
+
+Plate 04 · Parallel Models (H06), Closed 30-Day Protocol (H07: SAFETY GATE: CLOSED) & Nine Open Gates (92 Entries)
+
+FIG-01 · Engineering Diagram 1: Core Corpus C01 (5/5/5) & Statistical Isolation Barrier (C01-Iso)
+
+FIG-02 · Engineering Diagram 2: QCROS v1.6/v1.8 Epistemic Hierarchy, Non-Collapse Barrier & Tenfold Silence
+
+FIG-03 · Engineering Diagram 3: Triadic Matrix (H05), Reverse Counter-Test & Early Kufic Orthography (th-ʿ-b-n)
+
+FIG-04 · Engineering Diagram 4: Parallel-Level Cards (H06) & Unexecuted 30-Day Protocol (H07)

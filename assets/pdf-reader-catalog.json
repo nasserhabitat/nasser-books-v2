@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-11-30",
   "summary": {
-    "ready": 328,
+    "ready": 350,
     "pending": 6
   },
   "editions": [
@@ -2674,6 +2674,182 @@
       "language": "en",
       "title": "The Bird in the Qur’an: Sunan of Suspension, Glorification, and Communal Order under QCROS v1.6",
       "status": "pending"
+    },
+    {
+      "number": 168,
+      "book_id": "Horses_Mules_and_Donkeys_in_the_Quran",
+      "language": "ar",
+      "title": "الخيل والبغال والحمير في القرآن الكريم: دراسة في التسخير والركوب والزينة والردع والأمثال",
+      "status": "ready",
+      "drive_id": "1a306bCKX5REgHqyB8p5fMIKix7huyixp"
+    },
+    {
+      "number": 168,
+      "book_id": "Horses_Mules_and_Donkeys_in_the_Quran",
+      "language": "en",
+      "title": "Horses, Mules, and Donkeys in the Qur’an: A Study of Taskhīr, Riding, Adornment, Deterrence, and Parables",
+      "status": "ready",
+      "drive_id": "1RXlWoQdboBwEzRVO4lqnyBF58iB6vNYB"
+    },
+    {
+      "number": 169,
+      "book_id": "Al_Hut_The_Whale_in_the_Quran",
+      "language": "ar",
+      "title": "الحوت في القرآن الكريم: هندسة الاحتواء المحيط، وآية السَّرَب عند مجمع البحرين، وسنن الابتلاء والنجاة",
+      "status": "ready",
+      "drive_id": "1GDhzBAFesrOQuGvIFkMLgEmnXUrlgFQ6"
+    },
+    {
+      "number": 169,
+      "book_id": "Al_Hut_The_Whale_in_the_Quran",
+      "language": "en",
+      "title": "Al-Ḥūt in the Qur’an: The Architecture of Encompassing Containment, the Sign of the Passage through the Sea (Saraban), and the Laws of Trial and Deliverance",
+      "status": "ready",
+      "drive_id": "13FK_WrxLXFzQkZQvVWltcCCPv9EzuIfl"
+    },
+    {
+      "number": 170,
+      "book_id": "The_Raven_in_the_Quran",
+      "language": "ar",
+      "title": "الغراب في القرآن الكريم: المبعوث الصامت، وهندسة المواراة والتعلّم بالملاحظة، وميزان البعث والإرسال",
+      "status": "ready",
+      "drive_id": "1Cw3ARtEe73xtN-W87DOJYaWUNaY3vEQU"
+    },
+    {
+      "number": 170,
+      "book_id": "The_Raven_in_the_Quran",
+      "language": "en",
+      "title": "The Raven in the Qur’an: The Silent Envoy, the Architecture of Concealment, Observational Learning, and the Balance of Baʿth and Irsāl",
+      "status": "ready",
+      "drive_id": "15JRgluOb6vgNnDCgVJLx_U-lwSEbPKqm"
+    },
+    {
+      "number": 171,
+      "book_id": "The_Mosquito_in_the_Quran",
+      "language": "ar",
+      "title": "البعوضة في القرآن الكريم: الميثاق الإبستمولوجي للأمثال الدقيقة، وهندسة الفرز بين الهدى والفسق، وحدود الاستئناس العلمي والتاريخي",
+      "status": "ready",
+      "drive_id": "1g4PDnKWcSB82N6Al4EO-oePdsHy8uVrm"
+    },
+    {
+      "number": 171,
+      "book_id": "The_Mosquito_in_the_Quran",
+      "language": "en",
+      "title": "The Mosquito in the Qur’an: The Epistemological Charter of Minute Parables, the Architecture of Guidance and Deviation, and the Boundaries of Science and Interpretation",
+      "status": "ready",
+      "drive_id": "1USFO30KBavropzzm5cJKfZp673HMFlVh"
+    },
+    {
+      "number": 172,
+      "book_id": "Locusts_Lice_and_Frogs_in_the_Quran",
+      "language": "ar",
+      "title": "الجراد والقُمَّل (مع الضفادع) في القرآن الكريم: هندسة الآيات المفصَّلات، وتفكيك الطغيان، ومشهد الانتشار يوم البعث",
+      "status": "ready",
+      "drive_id": "13ALRANpOnwojj5dPm4SYnAnig80B4Dg2"
+    },
+    {
+      "number": 172,
+      "book_id": "Locusts_Lice_and_Frogs_in_the_Quran",
+      "language": "en",
+      "title": "Locusts, Qummal, and Frogs in the Qur’an: The Architecture of Distinct Signs, the Dismantling of Tyranny, and the Scene of Dispersal at Resurrection",
+      "status": "ready",
+      "drive_id": "1G9L4ehs5DW2mO23WiLX0CGLzxM5ufN8j"
+    },
+    {
+      "number": 173,
+      "book_id": "The_Dog_in_the_Quran",
+      "language": "ar",
+      "title": "الكلب في القرآن الكريم: هندسة الصحبة والوصيد، ومثل اللهاث، وضوابط التعليم والانتفاع",
+      "status": "ready",
+      "drive_id": "1Uii2TrtKzEnqdbs2vXE_6QoKbGDQfKHB"
+    },
+    {
+      "number": 173,
+      "book_id": "The_Dog_in_the_Quran",
+      "language": "en",
+      "title": "The Dog in the Qur’an: The Architecture of Companionship and the Threshold, the Simile of Panting, and the Governance of Training and Benefit",
+      "status": "ready",
+      "drive_id": "1-uxgEd1K44dfOiyTiJcCCKX8FfAEUFNQ"
+    },
+    {
+      "number": 174,
+      "book_id": "The_Betrayal_of_Intellectual_Trust",
+      "language": "ar",
+      "title": "خيانة الأمانة المعرفية ونهاية عصر الوصاية: نحو «حجّ معرفي» و«ردم دستوري» يستعيد القلم والسنن والارتقاء",
+      "status": "ready",
+      "drive_id": "1j3ltI6q9xSvugmpprAernTc_Jp9pgDxn"
+    },
+    {
+      "number": 174,
+      "book_id": "The_Betrayal_of_Intellectual_Trust",
+      "language": "en",
+      "title": "The Betrayal of Intellectual Trust and the End of the Era of Guardianship: Toward a Cognitive Hajj and a Constitutional Rampart Reclaiming the Pen, Divine Laws (Sunan), and Civilizational Ascent",
+      "status": "ready",
+      "drive_id": "1now-PmkhdgINOxklCZLIseuXHWaoadhS"
+    },
+    {
+      "number": 175,
+      "book_id": "Apes_and_Swine_in_the_Quran",
+      "language": "ar",
+      "title": "القردة والخنازير في القرآن الكريم: هندسة المسخ والرجس، وضوابط التحريم الغذائي، وفكّ الاشتباك بين القراءة العينية والانحطاط السلوكي",
+      "status": "ready",
+      "drive_id": "1AffR4S2_UySwznvqJqBHyEy7WU61vLnc"
+    },
+    {
+      "number": 175,
+      "book_id": "Apes_and_Swine_in_the_Quran",
+      "language": "en",
+      "title": "Apes and Swine in the Qur’an: The Architecture of Metamorphosis and Impurity, Dietary Prohibition Governance, and Disentangling Literal Text from Moral Degeneration",
+      "status": "ready",
+      "drive_id": "1FCBuubQw8inZWztbuhm4ZzfNax9jcXAK"
+    },
+    {
+      "number": 176,
+      "book_id": "The_Serpent_in_the_Quran",
+      "language": "ar",
+      "title": "الثعبان والحية في القرآن الكريم: هندسة البرهان الحيّ وتفكيك التخييل السحري، وضبط التمايز بين العينية والتشبيه الحركي",
+      "status": "ready",
+      "drive_id": "1ylrN8GQwrjCj8-GlGkAuVWMIYVvTzCnV"
+    },
+    {
+      "number": 176,
+      "book_id": "The_Serpent_in_the_Quran",
+      "language": "en",
+      "title": "The Serpent and the Viper in the Qur’an (THUʿBĀN-01): The Architecture of Living Proof, Dismantling Magical Illusion, and Distinguishing Concrete Reality from Kinetic Simile",
+      "status": "ready",
+      "drive_id": "1rUmcOxDYVsoYZoqjQ3Ic2gDKSilKoiKb"
+    },
+    {
+      "number": 177,
+      "book_id": "The_Wolf_in_the_Quran_General",
+      "language": "ar",
+      "title": "الذئب في القرآن الكريم (طبعة القارئ العام الميسّرة): قراءة عربية مباشرة لآيات الذئب في سورة يوسف (12:13–18)",
+      "status": "ready",
+      "drive_id": "1Tg_cqirD6nRs2K2qcNf3A5HDaQol-U99"
+    },
+    {
+      "number": 177,
+      "book_id": "The_Wolf_in_the_Quran_General",
+      "language": "en",
+      "title": "The Wolf in the Qur’an (General Reader Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models",
+      "status": "ready",
+      "drive_id": "1lRg4M9Y1CILbQiv6xJnnxf-Hho5_kJMg"
+    },
+    {
+      "number": 178,
+      "book_id": "The_Wolf_in_the_Quran_Specialists",
+      "language": "ar",
+      "title": "الذئب في القرآن الكريم (طبعة المتخصصين — DHʾB-01): تحليل السياق السردي في سورة يوسف (12:13–18) وفصل النواة النصية عن الروايات والنماذج",
+      "status": "ready",
+      "drive_id": "1Grgyaxp6ndZhs7Rx2P5ZH95Llj6xN-xK"
+    },
+    {
+      "number": 178,
+      "book_id": "The_Wolf_in_the_Quran_Specialists",
+      "language": "en",
+      "title": "The Wolf in the Qur’an (Specialists Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models",
+      "status": "ready",
+      "drive_id": "10F717jZxo-wkDD786d9SpIQp4L-0fB-c"
     }
   ]
 }

@@ -1,0 +1,236 @@
+﻿Locusts, Qummal, and Frogs in the Qur’an
+The Architecture of Distinct Signs, the Dismantling of Tyranny, and the Scene of Dispersal at Resurrection
+NASSER IBN DAWOOD
+Lexicon of Operational Creatures in the Qur’an • Volume 18 • Section 3B
+Qur’anic Linguistic Jurisprudence — Architecture of Revelation
+Condensed Conceptual English Edition • 2026
+Review candidate v1.0 | Based on the frozen Arabic MASTER v0.3
+QCROS v1.6 • JARAD-QAML-01
+Final definition: OPEN • Publication authorization: pending
+
+
+
+
+Translator’s Note and Contents
+This condensed conceptual edition reorganizes the Arabic study for an English-speaking readership. It preserves the author’s argument and first-person voice, rather than translating every paragraph, table or repeated quotation. English renderings of Qur’anic passages are explanatory translations of meaning, not substitutes for the Arabic revelation. Qummal (القُمَّل) remains untranslated because its exclusive identification is unresolved.
+The source is JARAD-QAML-01_MASTER_v0.3.docx. Its SHA-256 is recorded at the end. The Arabic claim register and seven appendices remain the detailed research record. Manuscript images and unverified inherited numerical citations are not reproduced here.
+Contents
+Preface and method • 3–4
+Part I — Corpus, signs and resurrection • 5–8
+Part II — Exegesis, biology and hypotheses • 9–11
+Part III — Lexicon, Mathani and manuscripts • 12–15
+Part IV — Weighting, civilization and objections • 16–18
+Part V — Cognitive models, experiment and register • 19–21
+Conclusion and open gates • 22
+Glossary, sources and manifesto • 23–24
+
+
+Preface to the Non-Muslim Reader
+I invite readers of every conviction to examine this study as an inquiry into the language and organization of the Qur’an. My starting point is the Qur’an as revelation; I do not require a reader to share that conviction in order to examine the linguistic observations, the distinctions between evidence and hypothesis, or the limits of my conclusions.
+The creatures named in this book are not merely illustrations of a theory that I have already decided to prove. I begin with their textual presence. I then ask what relations the discourse establishes, what meanings the language permits, and what further interpretations require independent evidence.
+The story of Pharaoh’s people and the image of resurrection belong to different contexts. A shared creature does not make those contexts identical. Nor does an ecological explanation, a historical tradition or a psychological model exhaust the significance of a Qur’anic passage.
+I offer my reflections as human reasoning, open to correction. The reader may accept what the evidence supports, reject what it does not, and continue the inquiry. The stability I attribute to revelation must never be transferred automatically to my own interpretation.
+
+
+Introduction — The research method
+My central question is how the Qur’an employs a living creature within the architecture of a sign, an act of sending, or a simile without reducing its identity to its contextual function.
+I distinguish five dimensions: identity, signification, function, relation and transferability. A creature may participate in a sign without its name becoming a synonym for that sign. A relation observed in one passage does not automatically become a universal law.
+Under QCROS v1.6, I separate textual evidence [ن], clarification [ب], induction [ا], inference [س], hypothesis [ف], model [و], corroboration [م], testing [خ], and limits of validity [ح]. These categories prevent the collapse of a plausible explanation into a demonstrated fact.
+TRANSFER requires independent evidence when I move between corpora or earlier books. Mathani-Net examines relations and paired structures, but resemblance is not proof of identity. Mention order is not chronology, and chronology is not causality. Scientific compatibility is not historical verification.
+I retain counter-evidence and textual silence as integral parts of the investigation. A negative test can improve the method without undermining the text being studied.
+
+
+Part I — The direct corpus
+1.1 Complete direct inventory
+The direct corpus contains four occurrences in two verses: locusts twice, Qummal once and frogs once. The principal contexts are Al-A‘raf 130–137 and Al-Qamar 6–8. The direct lexical inventory is distinct from the still-open exhaustive audit of related roots and derivatives.
+Al-A‘raf 133: “So We sent upon them the flood, the locusts, the Qummal, the frogs and the blood, as distinct signs; yet they acted arrogantly and were a criminal people.”
+Al-Qamar 7: “With their eyes humbled, they emerge from the graves as though they were spreading locusts.”
+The first passage names three creatures within a fivefold enumeration. The second employs locusts in a simile. Neither passage supplies a taxonomic definition of Qummal. The two occurrences of locusts must therefore be examined independently before comparing their functions.
+The construction “We sent upon them” belongs to the context of the signs. Comparison with Al-An‘am 6 and 61 and Nuh 11 prevents me from assigning an invariably punitive meaning to every occurrence of sending with the same preposition.
+
+
+Distinct signs and the response to them
+1.2 Al-A‘raf 130–137
+The surrounding passage mentions years of hardship and diminished fruits, the attribution of good fortune to oneself and ill fortune to Moses and his companions, rejection of signs, the fivefold sending, arrogance, requests for relief, breach of commitment, drowning, and the inheritance of the oppressed.
+Al-A‘raf 130 connects hardship with the prospect of remembrance. Al-A‘raf 134–135 describes the request that Moses invoke his Lord and the subsequent breach when the affliction is removed. These relations are important without establishing a complete chronology for every individual sign.
+I read the flood, locusts, Qummal, frogs and blood as a fivefold textual matrix. The conjunctions establish enumeration; they do not establish a natural chain in which each element generates the next.
+The root f-ṣ-l (ف ص ل) invites comparison with Hud 1, Fussilat 3, Al-Isra 12 and Al-Tariq 13. Distinction, articulation and separation are relevant fields of inquiry. I do not close the meaning of “distinct signs” by assuming that each sign occupied a fixed interval or that the five events were necessarily simultaneous.
+The passage explicitly links the signs with a human response of arrogance. The precise physical mechanisms and durations remain outside what the text establishes.
+
+
+The image of resurrection
+1.3 Al-Qamar 6–8
+The discourse moves from the call to a dreadful thing to the emergence of human beings from the graves. Their eyes are humbled; they are likened to spreading locusts; they hasten toward the caller. The disbelievers describe the day as difficult.
+The simile supplies an image of emergence and dispersal. It does not transform human beings into insects, nor does it establish every feature of locust biology as a feature of resurrection.
+I compare the image with Al-Qari‘ah 4, where people are likened to scattered moths, and with other passages concerning emergence from graves, including Ya-Sin 51 and Al-Ma‘arij 43. These comparisons illuminate the imagery without collapsing distinct scenes into a single physical description.
+Dispersal is not synonymous with randomness, and randomness is not synonymous with absence of direction. The direction toward the caller belongs to the human subjects in Al-Qamar 8. It does not prove that every locust follows an identical path or that every local movement in the resurrection scene is coordinated.
+I therefore resist the inference that the simile itself establishes speed, simultaneous emergence, exact numbers or complete disorder.
+
+
+The tenfold boundary of textual silence
+1.4 What the text does not settle
+I record ten domains in which the direct text does not provide an exhaustive answer: the exclusive identity of Qummal; precise biological classification; numbers; durations; a closed chronology; natural causation; geographical selectivity; material mechanisms; the full extent of the simile; and the limits of generalizing the observed patterns.
+Silence is a boundary on my claims, not evidence that a particular historical or biological explanation is impossible. Nor do I infer a specific divine intention behind every omission.
+A report about seven days, a particular locality, or a specific organism may be examined as a report. Its repetition in several later works does not make it an additional Qur’anic statement. A scientific mechanism may be plausible without proving that it operated in the historical event.
+This boundary protects both the sensory reality of the narrative and the freedom of disciplined inquiry. I need not choose between an uncritical acceptance of every inherited detail and a reduction of the entire passage to abstract symbolism.
+The first part establishes the textual foundation. It leaves the lexical, historical and biological questions available for further testing.
+
+
+Part II — The exegetical inheritance
+2.1 Reports and their evidential status
+I examine the exegetical material associated with Al-Tabari, Al-Qurtubi and Ibn Ashur, alongside lexical reports. Their contributions preserve a range of interpretations of Qummal. I distinguish the transmitted wording from later editorial groupings and from my own weighting of the alternatives.
+Reports concerning the duration of afflictions, the land of Goshen, the hill of Ayn Shams, locusts consuming door nails, and other details belong to the supplementary narrative layer. They are not established by Al-A‘raf 133. Repeated transmission from a shared source does not multiply independent testimony.
+The source record also discusses legal questions concerning eating locusts and reports about the prohibition of killing frogs. I do not turn an exegetical quotation into a verified prophetic report without an independent hadith audit. The absence of a report from the material retrieved for this study is not proof of its absence from the entire tradition.
+The precise wording and attribution of several exegetical passages remain subject to source verification. The English edition does not manufacture missing page references or pronounce on unresolved chains of transmission.
+
+
+Biological possibility and ecological sequence
+2.2 A supporting, not governing, discipline
+Locust phase transformation offers a useful example of how environmental conditions and population interactions can alter behavior. The study distinguishes solitary and gregarious phases and considers the roles of crowding, rainfall and vegetation. It does not treat every grasshopper as harmless or every locust as necessarily swarming.
+Research associated with serotonin-mediated behavioral gregarization and with the aggregation pheromone 4-vinylanisole must be attributed to the relevant species and experimental conditions. Results concerning Schistocerca gregaria and Locusta migratoria cannot simply be merged into one universal mechanism.
+Frogs and the various organisms proposed for Qummal introduce further ecological possibilities. Their habitats, feeding patterns and responses differ. These differences matter when assessing candidate identifications.
+The ecological cascade associated with Greta Hort is considered as a comparative hypothesis, not as a reconstruction established by the Qur’an. A possible sequence of environmental disturbances cannot prove the historical order or exclusive cause of the five signs. Conversely, divine attribution of sending or relief does not by itself exclude material mechanisms.
+H03 remains open and bounded. Biological compatibility is corroboration, not historical demonstration.
+
+
+The eight research hypotheses
+2.3 A map rather than a verdict
+H01 — The fivefold signs and sending: context supported; precise articulation and ordering open.
+H02 — Independent identification of Qummal and frogs: final definition open, with conditional lexical weighting.
+H03 — Biological possibility and ecological sequence: open and bounded.
+H04 — Spreading locusts and resurrection: partially supported at the textual and relational levels; wider corpus and reading questions open.
+H05 — Arrogance, breach and the dismantling of inflated power: bounded hypothesis, not universal law.
+H06 — Three cognitive and operational models: candidate models only.
+H07 — Exploratory practical protocol: designed, not executed.
+H08 — Resistance and self-review: reductionist and exclusively symbolic readings are challenged (H08a); earlier writings require independent audit (H08b); disciplined reflection on recurring patterns remains bounded (H08c).
+I retain this map so that the reader can distinguish the strength of the evidence from the attractiveness of an interpretation. No hypothesis acquires a higher rank merely because it fits the overall architecture.
+
+
+Part III — Lexical and morphological inquiry
+3.1 Six editorial groups for Qummal
+The lexical material permits several proposed identifications. I organize them into six editorial groups: young locusts (daba); grain pests or weevils; humnaan or ticks; familiar lice; small dark creatures; and reports concerning fleas or beetles. These are not six mutually exclusive biological taxa, nor an exhaustive list of every possible interpretation.
+The roots j-r-d (ج ر د), q-m-l (ق م ل) and ḍ-f-d-ʿ (ض ف د ع) require independent investigation. Lexical associations of stripping or bareness may inform the study of locusts, but crop destruction is not expressly stated in the direct verse. The rarity of Qummal and frogs in the Qur’an does not itself establish a hidden technical meaning.
+A reported reading attributed to Al-Hasan al-Basri, وَالْقَمْلَ, differs in vocalization from the familiar Hafs form وَٱلْقُمَّلَ. I keep the reported reading separate from the canonical quotation and leave its detailed transmission audit open.
+Morphological compatibility does not settle zoological identity. A possible meaning is not necessarily the strongest meaning, and the strongest candidate is not necessarily the exclusive meaning.
+
+
+Mathani-Net and the resistant test
+3.2 From structural resemblance to testable inquiry
+I use Mathani-Net to examine paired relations at the level of discourse and to explore possible relations within lexical structures. The two levels must not be confused. A relation between two passages can be useful even when a proposed invariant meaning of a letter pair fails.
+The exploratory ten-root sample examines j-r-m, b-r-d, j-d-r, q-m-r, k-m-l, q-l-m, f-ṣ-m, w-ṣ-l, f-ḍ-l and z-kh-r-f. The sample is purposive and retrospective. It is not a prospectively registered, representative experiment.
+The test challenges the proposed invariance. For example, the root j-r-m cannot be reduced to a single description of criminality across every construction, and the language of separation and connection must be tested in its own contexts rather than assigned an invariant value in advance.
+I retain the negative result. Retrospective explanation is not predictive power. A future prospective test must specify the sample, predictions and failure conditions before examining the results.
+The exploratory result does not invalidate all structural comparison. It limits what I may claim about the particular hypothesis under examination.
+
+
+Comparative creatures and the transfer constraint
+3.3 A comparative network across the series
+The eighteen episodes of the Lexicon of Operational Creatures provide a comparative research horizon. I distinguish four analytical dimensions: a creature as a sign, as a medium, as the vehicle of a simile, and as an agent within a particular context. These dimensions are not necessarily mutually exclusive.
+The ant and the hoopoe invite comparison concerning awareness and reporting. The creature associated with Solomon’s death in Saba 14 reveals that death through the event described; I do not attribute the death itself to the creature. The birds in Al-Fil provide another comparative context, but the passage does not specify their size.
+The locusts in Al-A‘raf and Al-Qamar illustrate why the same creature may occupy different contextual roles. A comparison does not establish a common lexical definition or an identical causal mechanism.
+Earlier volumes are sources of questions, not independent proof of the conclusions of this volume. Where their exact wording has not been recovered, I keep the attribution provisional. TRANSFER prevents a result from becoming its own evidence through repeated publication.
+The comparison remains a research taxonomy, not a claim that the Qur’an itself classifies every creature according to these four analytical categories.
+
+
+Rasm, readings and manuscript witnesses
+3.4 Distinct layers of evidence
+I distinguish the consonantal written skeleton (rasm), consonantal pointing, vocalization, transmitted readings and semantic interpretation. A difference in the written representation of an alif does not necessarily establish a different reading; a compatible skeleton does not establish the transmission of a particular reading.
+The Arabic research record includes preliminary inspection of eight selected manuscript images: five from the Cairo witness and three from the Imam manuscript witness. They concern Al-A‘raf 133, Al-Qamar 7–8 and Al-‘Ankabut 14. Their digital page labels are not asserted to be original folio numbers.
+The comparison records local orthographic observations, including possible differences in the representation of alif in words such as the flood, frogs and graves. Faded or ambiguous writing is treated cautiously. The form خشعا must not be described as an omitted alif merely because another reported reading contains one.
+Distinguishable ink colors do not by themselves establish chronology or provenance. A modern reference transcription must also be distinguished from the manuscript image.
+The selected image inspection does not establish global manuscript verification. Detailed reading transmission and image rights remain open. I omit the manuscript reproductions from this condensed edition pending publication clearance.
+
+
+Part IV — Independent evidence weighting
+4.1 Conditional lexical preference
+I compare the six editorial groups through Qur’anic, lexical, morphological, reading-related, manuscript, contextual and biological considerations. I also examine the independence of sources and the strongest objections to each candidate. The criteria are qualitative; the study does not claim a calibrated statistical probability for each organism.
+The contextual and lexical assessment provisionally favors the groups associated with crop or grain pests and humnaan or ticks. Young locusts and familiar lice remain live alternatives; other reported organisms require further discrimination. The preference is conditional upon the available source record, not a definitive species identification.
+The conjunction of Qummal with locusts does not by itself prove that they belong to different biological orders. The earlier mention of diminished fruits does not prove that Qummal caused that loss. The reported reading cannot alone close the question.
+I distinguish four possibilities: a specific species, a related group, a functional generic name, and multiple organisms involved in an event. Evidence of multiple referents in an event does not establish a generic lexical meaning.
+Removing unverified narratives and the ecological cascade from the weighting does not license a final definition. The source and reading audits remain essential.
+
+
+Recurring patterns and the limits of power
+4.2 A civilizational reading
+The narrative in Al-A‘raf presents a community confronted with signs, yet responding with arrogance and subsequently breaking commitments. The passage also records the inheritance of people who had been oppressed. I examine the relation between power, recognition of vulnerability, responsibility and the response to relief.
+My hypothesis of dismantling inflated power through small creatures is a bounded interpretive model. It invites reflection on the fragility of systems that imagine themselves invulnerable. It is not an assertion that every divine judgment is mediated by small organisms.
+The flood, blood and drowning within the same narrative resist an exclusive small-creature explanation. Comparisons with Al-Fil and the story of Thamud must preserve their separate textual evidence. The size of the birds and the detailed resource structures of the societies cannot be inferred simply from the model.
+Other passages also resist a universal equation between hardship and punishment. Al-Anbiya 35 describes testing through evil and good; Al-Fajr 15–17 challenges simplistic judgments based on prosperity and restricted provision; Al-Anfal 25 warns of a trial not confined to wrongdoers.
+The civilizational model is an invitation to examine vulnerability and responsibility, not a warrant to diagnose the moral status of every afflicted population.
+
+
+Objections and the non-collapse rule
+4.3 The strongest opposing readings
+I consider the ecological explanation, the possibility of repeated or successive events, and the exclusively symbolic interpretation. The ecological hypothesis may illuminate possible mechanisms, but it does not establish the historical sequence. The narrative’s order of mention does not settle the order of events.
+An interpretation that removes the sensory creatures entirely encounters resistance from the explicit enumeration and the narrative context. This does not prohibit symbolic or ethical reflection alongside the sensory layer.
+I also examine a comparative case involving ba‘udah (بعوضة) in Al-Baqarah 26. A thematic association with trial or compensation is not proof that the word derives from the root ʿ-w-ḍ (ع و ض). A manuscript claim about a different written form requires direct verification. The meaning of “above it” remains a separate question. This comparison is a methodological test, not imported evidence for Qummal.
+My governing boundaries are that rasm is not reading, reading is not exclusive lexical meaning, lexical meaning is not precise biological classification, identity is not function, function is not model, and model is not law. A valid insight does not validate every argument used to reach it. Plurality of interpretations does not imply equality of evidence.
+
+
+Part V — Three cognitive models
+5.1 Human applications, not lexical definitions
+I distinguish remembrance, attribution of ill fortune, arrogance, breach of commitment, heedlessness and response to the caller as analytical concepts, not a fixed sequence of psychological stages.
+MODEL-01 — Breaking the illusion of invulnerability. I invite the reader to examine assumptions of control, acknowledge vulnerability and reconsider unjustified blame when faced with disruption.
+MODEL-02 — The compass of commitment after relief. I invite the reader to record commitments made under pressure and examine whether they are honored when that pressure subsides.
+MODEL-03 — Alertness to the direction of gathering. I invite the reader to reflect on direction, attention and purposeful action without treating the resurrection simile as a psychological diagnosis.
+Dispersal, scattering, randomness, coordination and direction remain distinct concepts. The models do not depend on resolving the identity of Qummal.
+Possible applications at individual, institutional and social levels require separate evidence. I do not claim that a model demonstrated at one level is automatically valid at another. No indicator measures faith or piety, and none of these proposals is a clinical intervention or religious obligation.
+
+
+A proposed practical protocol
+5.2 H07 — Designed, not executed
+I propose an exploratory controlled study of the three models, with voluntary adult participation, a comparison group, baseline and follow-up assessments, and safeguards for privacy and withdrawal. No participants have been recruited and no results are reported.
+Two scheduling options remain available: seven baseline days followed by twenty-three intervention days, or seven baseline days followed by thirty intervention days. Follow-up timing must be defined relative to the chosen design before recruitment.
+The proposed measures concern M1, completion of assigned activities; M2, attribution, acknowledgement and correction of responsibility; M3, fulfillment of commitments that have become due; and M4, goal-directed tasks and separately recorded distraction. Missing observations must be distinguished from observed noncompletion and from days without a relevant event.
+A future study must settle the primary outcome, sample size, allocation, missing-data rules, meaningful effect thresholds, safety stopping rules and ethical review before execution. Analysis should preserve original randomized allocation where applicable. Self-report and expectancy effects require attention.
+I offer this protocol for consideration, not as an obligation. Success would not prove revelation, and failure would not refute it. The field execution gate remains closed.
+
+
+The claim register and self-correction
+5.3 The research record
+The Arabic edition registers 83 entries: 79 initial claims and four final review entries. Registration is not equivalent to establishing 83 certain facts. The detailed register in Unit 18 retains the individual identifiers, evidential ranks, tests and limits; this condensed edition preserves its principal conclusions rather than reproducing all entries.
+I distinguish performed tests from designed and deferred tests. The direct lexical inventory, contextual comparisons, exploratory ten-root test and selected manuscript inspection are not interchangeable with the unperformed prospective Mathani test or the H07 field study.
+My self-review card JARAD-SC-01 corrects an earlier characterization of the locust image as a state of disorder without a clear aim. Al-Qamar 8 supplies direction for the human subjects. This correction does not establish a uniform trajectory for every individual. The audit of related passages in earlier books remains incomplete.
+The editorial verification of the Arabic master is likewise distinct from closure of its research questions. A literal quotation match does not establish every contextual inference or every historical attribution.
+I preserve the possibility of revision because a method that cannot record its own failures cannot reliably distinguish evidence from conviction.
+
+
+Conclusion — Nine open research gates
+The Qur’anic use of a creature may disclose a contextual function without exhausting its identity. The five signs in Al-A‘raf and the locust simile in Al-Qamar provide distinct structures for disciplined comparison. The human response to signs, relief and accountability invites ethical reflection without requiring a universal causal law.
+I retain the following research gates explicitly:
+1. FINAL DEFINITION — OPEN.
+2. SOURCE VERIFICATION — OPEN.
+3. FULL CORPUS MATCH AUDIT — OPEN for exhaustive related-root investigation.
+4. MANUSCRIPT IMAGE VERIFICATION — OPEN globally.
+5. QIRA’AT DETAIL AUDIT — OPEN.
+6. HADITH AUDIT — OPEN.
+7. MATHANI PRE-REGISTERED TEST — OPEN.
+8. JARAD-SC-01 AUDIT — OPEN.
+9. H07 — DESIGNED / NOT YET EXECUTED.
+These limits are part of the result, not defects to conceal. I invite the reader to continue the inquiry with independent evidence and to distinguish the permanence of the text from the revisability of human understanding.
+
+
+Bilingual glossary
+Qur’anic Linguistic Jurisprudence (فقه اللسان القرآني): the study of Qur’anic language and its contextual relations under disciplined evidential constraints.
+Architecture of Revelation (هندسة الوحي): the analytical study of structures and relations in revealed discourse.
+Operational Creatures (الكائنات التشغيلية): a research category for creatures examined through contextual roles, not a replacement for their lexical identities.
+Qummal (القُمَّل): the Qur’anic term in Al-A‘raf 133, retained without an exclusive zoological translation.
+Distinct Signs (آيات مفصّلات): a provisional English rendering preserving distinction without fixing temporal sequence.
+Mathani Network (شبكة المثاني): comparative analysis of paired and related structures.
+Textual Silence (السكوت النصي): the boundary of what a passage explicitly establishes.
+Evidence Weighting (الترجيح): conditional comparison of supporting and resistant evidence.
+Uthmanic Rasm (الرسم العثماني): the written orthographic layer, distinguished from pointing, vocalization and transmitted readings.
+TRANSFER: the non-circularity constraint requiring independent evidence across corpora.
+Non-Collapse Rule: the prohibition against merging distinct evidential and analytical levels.
+
+
+Selected sources and knowledge manifesto
+Primary source: the Qur’an, Arabic corpus quran-uthmani.txt (Tanzil Uthmani). Principal passages: Al-A‘raf 130–137 and Al-Qamar 6–8.
+Research source: Nasser Ibn Dawood, JARAD-QAML-01_MASTER_v0.3, Units 00–26; especially Units 06–13 and 18–23. The detailed bibliography is in Unit 26. The Arabic edition cites Al-Tabari, Al-Qurtubi, Ibn Ashur and Lisan al-Arab; exact outstanding attributions remain under source audit.
+Scientific references identified for verification in the source: Anstey et al., Science (2009), serotonin and behavioral gregarization; Guo et al., Nature (2020), 4-vinylanisole and aggregation; the ecological comparison associated with Greta Hort. These references are not presented as independently reverified in this translation.
+Global Knowledge Manifesto
+I offer knowledge as an open invitation to inquiry, criticism and responsible sharing. I distinguish the authority of revelation from the fallibility of my research. I welcome correction grounded in evidence and reject the monopolization of knowledge.
+Original authorial content is intended for CC BY-SA 4.0; third-party material retains its own rights. This review candidate does not authorize publication.
+Source SHA-256: bba217ea3d0af321be45456f8046784462406987773aa48ff86c96373ea9c819
+JARAD-QAML-01  •  1
+
