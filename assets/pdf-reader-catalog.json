@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-11-30",
   "summary": {
-    "ready": 352,
+    "ready": 360,
     "pending": 4
   },
   "editions": [
@@ -2852,6 +2852,70 @@
       "title": "The Wolf in the Qur’an (Specialists Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models",
       "status": "ready",
       "drive_id": "10F717jZxo-wkDD786d9SpIQp4L-0fB-c"
+    },
+    {
+      "number": 179,
+      "book_id": "The_Moths_in_the_Quran",
+      "language": "ar",
+      "title": "الفَراش في القرآن الكريم (FARASH-01): دراسة بنيوية وتشغيلية في منطوق سورة القارعة، وحدود السكوت النصي، والنماذج الإدراكية",
+      "status": "ready",
+      "drive_id": "1Bd9Apd624WHgpXRrkBEm8BjbULnVWg-T"
+    },
+    {
+      "number": 179,
+      "book_id": "The_Moths_in_the_Quran",
+      "language": "en",
+      "title": "The Moth in the Qur’an (FARASH-01): A Structural, Epistemic, and Operational Study of Surah Al-Qari’ah (101:1–11), the Boundaries of Textual Silence, and Parallel Cognitive Models",
+      "status": "ready",
+      "drive_id": "1UN26F1byKZoQFZ-Z0EhZWk6gyFmpnIq6"
+    },
+    {
+      "number": 180,
+      "book_id": "Creatures_of_the_Quran_Mirror_of_the_Self",
+      "language": "ar",
+      "title": "كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة)",
+      "status": "ready",
+      "drive_id": "1UM8Adl3yvs8KbtzZVrDuu6gjMzzboTVh"
+    },
+    {
+      "number": 180,
+      "book_id": "Creatures_of_the_Quran_Mirror_of_the_Self",
+      "language": "en",
+      "title": "Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures",
+      "status": "ready",
+      "drive_id": "13Rh1vEaE3OzIaM5GgBI7fgpt9Iea24co"
+    },
+    {
+      "number": 181,
+      "book_id": "Lexicon_of_Operational_Creatures_Finale",
+      "language": "ar",
+      "title": "معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية",
+      "status": "ready",
+      "drive_id": "1gKuuAFePBzgOqmadaVS5VPhF4Dm4tjcM"
+    },
+    {
+      "number": 181,
+      "book_id": "Lexicon_of_Operational_Creatures_Finale",
+      "language": "en",
+      "title": "The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger",
+      "status": "ready",
+      "drive_id": "1WwWsnQOQE-qWp1z1nOg3Zw41VWoo5Eqq"
+    },
+    {
+      "number": 182,
+      "book_id": "Quranic_Manuscripts_Criticism_and_Contemplation",
+      "language": "ar",
+      "title": "المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل: من تحرير الشاهد المادي وفرز الحقيقة والزيف إلى فقه اللسان والمثاني",
+      "status": "ready",
+      "drive_id": "1T4zUlC0ApsRG-IdZwHfvQUM_i39orF2z"
+    },
+    {
+      "number": 182,
+      "book_id": "Quranic_Manuscripts_Criticism_and_Contemplation",
+      "language": "en",
+      "title": "Qur’anic Manuscripts Between Scientific Criticism and Authentic Contemplation: From Establishing Material Evidence and Sifting Truth from Falsehood to the Jurisprudence of the Qur’anic Tongue and the Mathani System",
+      "status": "ready",
+      "drive_id": "1EBrtsnvngvbZCsvXohZ8FVTmsPEAMA-z"
     }
   ]
 }

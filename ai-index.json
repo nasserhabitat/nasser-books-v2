@@ -3,10 +3,10 @@
     "name": "مكتبة ناصر ابن داوود",
     "version": "2.0",
     "ai_compatible": true,
-    "last_updated": "2026-12-23",
-    "total_books_arabic": 178,
-    "total_books_english": 178,
-    "total_books": 356,
+    "last_updated": "2026-12-24",
+    "total_books_arabic": 182,
+    "total_books_english": 182,
+    "total_books": 364,
     "languages": [
       "ar",
       "en"
@@ -12907,6 +12907,249 @@
         "pdf_external": "https://drive.google.com/uc?export=download&id=10F717jZxo-wkDD786d9SpIQp4L-0fB-c"
       },
       "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/The_Wolf_in_the_Quran_Specialists/ar/The_Wolf_in_the_Quran_Specialists-ar-cover.png"
+    },
+    {
+      "id": "The_Moths_in_the_Quran",
+      "book_number": 179,
+      "titles": {
+        "ar": "الفَراش في القرآن الكريم (FARASH-01): دراسة بنيوية وتشغيلية في منطوق سورة القارعة، وحدود السكوت النصي، والنماذج الإدراكية",
+        "en": "The Moth in the Qur’an (FARASH-01): A Structural, Epistemic, and Operational Study of Surah Al-Qari’ah (101:1–11), the Boundaries of Textual Silence, and Parallel Cognitive Models"
+      },
+      "description": {
+        "ar": "الحلقة 23 في «معجم الكائنات التشغيلية في القرآن» (FARASH-01 v1.2 — QCROS v1.6/v1.8)؛ يدرس موضع «الفراش المبثوث» الفريد في سورة القارعة (101:4) داخل نصها المسوَّر (101:1–11)، مع العزل الإحصائي لمشتقات (ف ر ش) و(ب ث ث)، ومصفوفة السكوت النصي العُشارية (S-01..S-10)، والمراجعة الذاتية FARASH-SC-01.",
+        "en": "Volume 23 of the Encyclopedia of Operational Creatures in the Qur’an (FARASH-01 v1.2 — QCROS v1.6/v1.8). Investigates the sole creature-denoting occurrence of al-farāsh al-mabthūth in Sūrat al-Qāriʿah (101:4) within its walled text (101:1–11), isolating non-creature root forms, ten textual silence boundaries, entomological guardrails, and FARASH-SC-01 self-revision."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "الفراش في القرآن",
+          "معجم الكائنات التشغيلية",
+          "سورة القارعة",
+          "الفراش المبثوث",
+          "مصفوفة السكوت النصي",
+          "الانتشار والتوجيه",
+          "المراجعة الذاتية FARASH-SC-01",
+          "فقه اللسان القرآني",
+          "QCROS"
+        ],
+        "topics_en": [
+          "The Moth in the Quran",
+          "Al-Farash al-Mabthuth",
+          "Lexicon of Operational Creatures",
+          "Surat al-Qariah",
+          "Textual Silence Matrix",
+          "Dispersion and Direction",
+          "FARASH-SC-01 Self-Revision",
+          "Quranic linguistic jurisprudence",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "المسودة المعمارية الموحدة (FARASH-01 v1.2 — الحلقة 23) في 27 وحدة (00–26) وفق دستور QCROS v1.6/v1.8 مع حفظ البوابات الثماني المحمية وتفريغ ورقات مصحف القاهرة (6/6).",
+          "en": "Conceptual English Edition (FARASH-01 v1.2 — Volume 23, concise format) distilling all 27 units under QCROS v1.6/v1.8 while preserving all eight protected governance gates."
+        }
+      },
+      "ar": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/The_Moths_in_the_Quran/ar/179-The_Moths_in_the_Quran-ar.txt",
+        "cover": "books/The_Moths_in_the_Quran/ar/The_Moths_in_the_Quran-ar-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1bwyxn549cTEA9e-EulCwhaMMmYPUQL_3",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1Bd9Apd624WHgpXRrkBEm8BjbULnVWg-T"
+      },
+      "en": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/The_Moths_in_the_Quran/en/179-The_Moths_in_the_Quran-en.txt",
+        "cover": "books/The_Moths_in_the_Quran/en/The_Moths_in_the_Quran-en-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1xzLJfVLQqSt5U2JeyY80Vyp9ngdGiiyt",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1UN26F1byKZoQFZ-Z0EhZWk6gyFmpnIq6"
+      },
+      "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/The_Moths_in_the_Quran/ar/The_Moths_in_the_Quran-ar-cover.png"
+    },
+    {
+      "id": "Creatures_of_the_Quran_Mirror_of_the_Self",
+      "book_number": 180,
+      "titles": {
+        "ar": "كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة)",
+        "en": "Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures"
+      },
+      "description": {
+        "ar": "النسخة الموسّعة للقارئ العام من ختام سلسلة «معجم الكائنات في القرآن الكريم» (SERIES-FINALE-01-General)؛ تقدّم رحلة تدبّر وتزكية ميسّرة عبر كائنات القرآن (الهدهد، الذئب، البعوضة، الفراش، الكلب، العنكبوت، الثعبان، الجراد، الفيل، الحوت، الغراب، النملة) مزوّدة بعدّة التدبر وميزان القارئ المستقل.",
+        "en": "Expanded General Reader Finale of the Creatures in the Qur’an Series (SERIES-FINALE-01-General). Guides readers through an accessible journey of reflection and self-purification (tazkiyah) across the Qur’an’s living creatures—from the hoopoe and wolf to the whale, raven, and ant—equipped with practical tools for independent judgment."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "كائنات القرآن ومرآة النفس",
+          "رحلة تدبر وتزكية",
+          "معجم الكائنات التشغيلية",
+          "القارئ البصير والمستقل",
+          "قواعد التدبر العشر",
+          "الهدهد والذئب والحوت والنملة",
+          "التدبر الميسر",
+          "فقه اللسان القرآني"
+        ],
+        "topics_en": [
+          "Creatures of the Quran",
+          "Mirror of the Soul",
+          "Reflection and Purification (Tazkiyah)",
+          "General Reader Edition",
+          "Independent Reader Judgment",
+          "Lexicon of Operational Creatures",
+          "Quranic linguistic jurisprudence"
+        ],
+        "edition_notes": {
+          "ar": "نسخة القارئ العام الموسَّعة (الإصدار الثاني — SERIES-FINALE-01-General) من سلسلة معجم الكائنات في القرآن الكريم؛ تتضمن مدخلاً عملياً متدرجاً، ودليل المفسرين الخمسة، وميزان القارئ المستقل، وتمارين تدريبية اختيارية.",
+          "en": "Condensed Conceptual English Edition (Book 180) translating the core reflective architecture, evidence checklists, and spiritual mirrors of Creatures of the Qur’ān and the Mirror of the Soul."
+        }
+      },
+      "ar": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Creatures_of_the_Quran_Mirror_of_the_Self/ar/180-Creatures_of_the_Quran_Mirror_of_the_Self-ar.txt",
+        "cover": "books/Creatures_of_the_Quran_Mirror_of_the_Self/ar/Creatures_of_the_Quran_Mirror_of_the_Self-ar-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1ryhY-kgOHbiI0AJJNnEC5JSDdEHPOpPs",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1UM8Adl3yvs8KbtzZVrDuu6gjMzzboTVh"
+      },
+      "en": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Creatures_of_the_Quran_Mirror_of_the_Self/en/180-Creatures_of_the_Quran_Mirror_of_the_Self-en.txt",
+        "cover": "books/Creatures_of_the_Quran_Mirror_of_the_Self/en/Creatures_of_the_Quran_Mirror_of_the_Self-en-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1m35Plg5-WEI-EPNJIWKvhGHy9HlLpuCH",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=13Rh1vEaE3OzIaM5GgBI7fgpt9Iea24co"
+      },
+      "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/Creatures_of_the_Quran_Mirror_of_the_Self/ar/Creatures_of_the_Quran_Mirror_of_the_Self-ar-cover.png"
+    },
+    {
+      "id": "Lexicon_of_Operational_Creatures_Finale",
+      "book_number": 181,
+      "titles": {
+        "ar": "معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية",
+        "en": "The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger"
+      },
+      "description": {
+        "ar": "المجلد الختامي الجامع المكمِّل بعد الحلقات الـ 23 لسلسلة معجم الكائنات التشغيلية (SERIES-FINALE-01 — الإصدار العربي المنقّح الثاني)؛ يضم 92 دعوى فريدة محكّمة، والمستدرَك النصي للكائنات والأصناف التشريعية خارج الحلقات، ومصفوفة السكوت الموحدة، وأطلس المخطوطات الأربع البكر، والسجل الجامع للمراجعة الذاتية.",
+        "en": "Master Synthesis Volume concluding the 23-episode Lexicon of Operational Creatures in the Qur’an (SERIES-FINALE-01 — 92 audited unique claims). Integrates the complete corpus census, textual supplement of remaining named creatures and legal categories, unified silence matrix, Four-Codex Uthmanic atlas, and master self-correction ledger."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "معجم الكائنات التشغيلية",
+          "الكتاب الختامي الجامع",
+          "المستدرك النصي",
+          "أطلس المخطوطات الأربع",
+          "السجل الجامع للمراجعة الذاتية",
+          "مختبر المثاني",
+          "الهندسة السننية الكلية",
+          "فقه اللسان القرآني",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Lexicon of Operational Creatures",
+          "Series Finale Synthesis",
+          "Textual Supplement",
+          "Four-Codex Atlas",
+          "Master Self-Correction Ledger",
+          "Mathani Laboratory Evaluation",
+          "QCROS Constitution",
+          "Quranic linguistic jurisprudence"
+        ],
+        "edition_notes": {
+          "ar": "الإصدار العربي المنقّح الثاني (SERIES-FINALE-01 — المجلد الختامي الجامع بعد الحلقات 1–23)؛ 92 دعوى فريدة محكّمة وبروتوكول المطابقة العثمانية QC-040 v2.1 وقيد المخطوطات QC-036-04 والبوابات التسع المحمية.",
+          "en": "Condensed Conceptual English Edition (Book 181 — SERIES-FINALE-01) presenting the master operational architecture, supplement, four-codex atlas, and unified governance ledger."
+        }
+      },
+      "ar": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Lexicon_of_Operational_Creatures_Finale/ar/181-Lexicon_of_Operational_Creatures_Finale-ar.txt",
+        "cover": "books/Lexicon_of_Operational_Creatures_Finale/ar/Lexicon_of_Operational_Creatures_Finale-ar-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1_6UKvsRVLc3E1ZIKjfwSWg0pNogk73vh",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1gKuuAFePBzgOqmadaVS5VPhF4Dm4tjcM"
+      },
+      "en": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Lexicon_of_Operational_Creatures_Finale/en/181-Lexicon_of_Operational_Creatures_Finale-en.txt",
+        "cover": "books/Lexicon_of_Operational_Creatures_Finale/en/Lexicon_of_Operational_Creatures_Finale-en-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=15UjhB0zVOfh1sAGnfll-2R8YvFW0K6cO",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1WwWsnQOQE-qWp1z1nOg3Zw41VWoo5Eqq"
+      },
+      "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/Lexicon_of_Operational_Creatures_Finale/ar/Lexicon_of_Operational_Creatures_Finale-ar-cover.png"
+    },
+    {
+      "id": "Quranic_Manuscripts_Criticism_and_Contemplation",
+      "book_number": 182,
+      "titles": {
+        "ar": "المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل: من تحرير الشاهد المادي وفرز الحقيقة والزيف إلى فقه اللسان والمثاني",
+        "en": "Qur’anic Manuscripts Between Scientific Criticism and Authentic Contemplation: From Establishing Material Evidence and Sifting Truth from Falsehood to the Jurisprudence of the Qur’anic Tongue and the Mathani System"
+      },
+      "description": {
+        "ar": "دراسة منهجية شاملة (v1.3.1 — QCROS v1.8.1) في 3 أبواب (7 فصول) و4 ملاحق تطبيقية؛ تنقل المخطوطات القرآنية البكر من السجال التشكيكي والدفاع المتحفي الصامت إلى ثلاث وظائف: شاهد مادي حاسم (الكربون المشع، طرس صنعاء، التنقيط والهمزة)، ومصفاة بصرية للرسم العثماني الأصيل، وبوابة للتدبر عبر فقه اللسان ومعمل المثاني.",
+        "en": "A comprehensive methodological study (QCROS v1.8.1) in 3 parts (7 chapters) and 4 applied appendices. Bridges skeptical polemics and passive museum apologetics by restoring early Qur’anic manuscripts to three functions: objective material witness (C-14, Sanaa palimpsest, dotting, hamza), visual filter for authentic Uthmanic rasm, and gateway to tadabbur."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "المخطوطات القرآنية",
+          "النقد العلمي والتدبر الأصيل",
+          "الرسم العثماني الأصيل",
+          "طرس صنعاء والكربون المشع",
+          "مصحف القاهرة وطوب قابي والإمام",
+          "التنقيط والهمزة",
+          "المفتاح المخطوطي",
+          "فقه اللسان والمثاني",
+          "QCROS v1.8.1"
+        ],
+        "topics_en": [
+          "Quranic Manuscripts",
+          "Scientific Criticism and Contemplation",
+          "Authentic Uthmanic Rasm",
+          "Sanaa Palimpsest and Carbon-14",
+          "Cairo Topkapi and Tashkent Codices",
+          "Manuscript Key",
+          "Fiqh al-Lisan and Mathani",
+          "QCROS v1.8.1"
+        ],
+        "edition_notes": {
+          "ar": "الإصدار v1.3.1 (2026) وفق دستور QCROS v1.8.1؛ يضم ملخصاً ودليل القارئ ومقدمة منهجية و3 أبواب (7 فصول) وخاتمة و4 ملاحق تطبيقية (ترخيص النص CC BY-SA 4.0 والأدوات MIT).",
+          "en": "Condensed Conceptual English Edition (2026, based on Arabic v1.2.0 with v1.3.0 editorial alignments) under QCROS v1.8.1; text under CC BY-SA 4.0, code & scripts under MIT."
+        }
+      },
+      "ar": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/ar/182-Quranic_Manuscripts_Criticism_and_Contemplation-ar.txt",
+        "cover": "books/Quranic_Manuscripts_Criticism_and_Contemplation/ar/Quranic_Manuscripts_Criticism_and_Contemplation-ar-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1PEFxWxFu8Y4S-3gDi3rrdRGwUoyISrNK",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1T4zUlC0ApsRG-IdZwHfvQUM_i39orF2z"
+      },
+      "en": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/en/182-Quranic_Manuscripts_Criticism_and_Contemplation-en.txt",
+        "cover": "books/Quranic_Manuscripts_Criticism_and_Contemplation/en/Quranic_Manuscripts_Criticism_and_Contemplation-en-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1NG408ET1J8A-m6ITGmkdqKXpz8p7JlGw",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1EBrtsnvngvbZCsvXohZ8FVTmsPEAMA-z"
+      },
+      "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/ar/Quranic_Manuscripts_Criticism_and_Contemplation-ar-cover.png"
     }
   ]
 }

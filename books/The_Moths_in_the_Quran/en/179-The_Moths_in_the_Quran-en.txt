@@ -1,0 +1,352 @@
+The Moth in the Qur'an (FARASH-01)
+A Structural, Epistemic, and Operational Study of Surah Al-Qari'ah (101:1–11), the Boundaries of Textual Silence, and Parallel Cognitive Models
+Series: Encyclopedia of Operational Creatures in the Qur'an — Volume 23 (Tier 3 · Section 3b, under the umbrella of DBB-01)
+Edition: Conceptual English Edition (v1.2 — Arbitration Remediation & Authorial Voice Release, Concise Format <= 30 pages)
+Authorial Voice Attestation: I, Nasser Ibn Dawood, the writer, approve this conceptual draft within the internal arbitration workflow of `FARASH-01`, keeping all eight governance gates strictly unmodified. · Governing Constitution: QCROS v1.6 / v1.8
+Protected Gates (Unmodified): FINAL DEFINITION: OPEN · FULL CORPUS MATCH AUDIT: OPEN · PAGE-LEVEL & HADITH AUDIT: OPEN · MANUSCRIPT IMAGE VERIFICATION: PARTIAL / OPEN (CAIRO 6/6) · MATHANI PRE-REGISTERED TEST: OPEN · H07: DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED · PUBLICATION GATE: CLOSED · QC-036-04
+Preface · Book Summary and Reader's Guide
+1. Three-Minute Panoramic Overview
+This book investigates the sole creature-denoting occurrence of al-farash (moths / scattered flying insects) in the Qur'an — anchored in Surah Al-Qari'ah:
+*"The Day when people will be like scattered moths (ka-l-farashi l-mabthuth)" [Al-Qari'ah `101:4`] (1 occurrence in 1 verse within 1 surah; final programmatic verification against quran-uthmani.txt Tanzil v1.1 remains governed by FULL CORPUS MATCH AUDIT: OPEN)*.
+Across a unified architecture spanning 27 units (`00–26`) — Preface, Founding Introduction, Five Core Parts, Synthesis Conclusion, and Seven Technical Appendices — this conceptual English edition distills the complete Arabic arbitration draft into four tightly governed pillars:
+1. The Walled Text & Dual Isolation (`C01` vs. `C01-Aux`): Reads 101:4 strictly inside the four-movement architecture of Surah Al-Qari'ah (101:1–11), pairing scattered people (al-farash al-mabthuth, 101:4) with carded wool mountains (al-'ihn al-manfush, 101:5) as the prelude to the Scales of Weight (101:6–9) and the Blazing Fire (101:10–11). Five non-creature derivatives of the root (f-r-sh) (2:22, 6:142, 51:48, 55:54, 56:34), the semantic field (b-th-th) (7 forms), six non-creature homonyms in Lisan al-Arab, and the Resurrection simile of "scattered locusts" (54:6–8) are rigorously isolated under the rule: `Dispersion != Randomness != Absence of Direction`.
+2. Ten-Point Textual Silence Matrix (`S-01..S-10`) & Scientific Plausibility (`H03`): Separates explicit Qur'anic utterance [N] from textual silence [L] (species/color, cocoon metamorphosis, worldly lamp/fire in 101:4, neural light-orientation mechanisms, chronology vis-a-vis Surah Al-Qamar, the coccyx/primitive-streak linkage, and modern "butterfly effect" chaos theory). Peer-reviewed entomology (PMC10293237, PMC11557245, Boyes et al. 2021, Fabian et al. 2024, Lowe et al. 2013, Blackiston et al. 2008) corrects popular myths about cocoon "protein soup" and insect "suicide," strictly bound by: `External Accuracy != Textual Selection Cause`.
+3. Declared Self-Revision (`FARASH-SC-01`), Lexical/Mathani Testing & Cairo Manuscripts (`6/6`): Across my earlier volumes — I, Nasser Ibn Dawood, the writer (5, 16, 19, 21, 31, 49, 66, 172) — I subject every cross-reference to the `TRANSFER` rule (Previous Volume != Evidence for New Corpus) and `Anti-Double-Counting`. Under the `Non-Collapse Rule`, I explicitly retract any earlier phrasing suggesting that the sensory Resurrection, physical mountains, or eschatological Fire dissolve into pure psychological metaphor, reclassifying educational insights as `CANDIDATE / MODEL [M]`. It tests and rejects the phonetic split far + rash as morphological etymology (MATHANI PRE-REGISTERED TEST: OPEN), and documents diplomatic visual inspection of the Cairo Al-Mashhad al-Husayni Mushaf (6/6, including p. 2163 and p. 6 LACUNA) under `QC-036-04` (zero manuscript facsimiles in the public reader edition).
+4. Parallel Cognitive Models (`MODEL-01..03`), Unexecuted `H07` Protocol & Eight Gates: Offers three optional reflective models (reclaiming direction, resisting deceptive point-lights, building lasting weight of action) and a pre-registered 30-day behavioral study design (H07: DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED — 0 participants, 0 data, 0 results), closing with all eight governance gates transparently intact.
+2. Epistemic Key — The Ten QCROS v1.6 / v1.8 Tiers
+Square-bracket tags distinguish immutable Qur'anic text from revisable human analysis:
+• `[N]` (`[ن]` Text): Explicit Qur'anic utterance (Al-Qari'ah 101:1–11 and verified parallel verses).
+• `[B]` (`[ب]` Exegesis/Lexicon): Classical tafsirs, Arabic lexicons (Lisan al-Arab), and ten Qira'at.
+• `[I]` (`[ا]` Induction): Exhaustive lexical counts and statistical isolation (C01 vs. C01-Aux).
+• `[S]` (`[س]` Deduction/Sunan): Contextual structural laws derived within textual boundaries.
+• `[H]` (`[ف]` Hypothesis): Exploratory linguistic or Mathani propositions (never closed proof).
+• `[M]` (`[و]` Model): Optional cognitive/self-refinement models (Operational Model != Lexical Definition).
+• `[E]` (`[م]` External Corroboration): Entomology, optical studies, early manuscripts, and isolated hadith layer.
+• `[T]` (`[خ]` Testing/Falsification): Reverse tests, refutation of confusions, and pre-registered trial controls.
+• `[L]` (`[ح]` Scope Limit): Textual silence boundaries (S-01..S-10), guardrails, and institutional constraints.
+• `[R]` (`[ر]` Self-Revision): Transparent corrections to my prior works — I, Nasser Ibn Dawood, the writer (FARASH-SC-01a/b/c/d).
+Part 0 · Founding Architecture and Constitutional Charter (Units 00–01)
+0.1 Core Question and Corpus Isolation (C01 vs. C01-Aux) [N, I, L]
+FARASH-01 asks: What does the Qur'anic utterance in `101:4` actually establish about human dispersion on the Day of the Striking Calamity, and where must exegetical, biological, metaphorical, and rhetorical accretions stop?
+• Core Creature Corpus (`C01`): Al-Qari'ah 101:4 — yawma yakunu n-nasu ka-l-farashi l-mabthuth — read strictly inside the Walled Text (101:1–11).
+• Isolated Auxiliary Corpus (`C01-Aux` — never merged statistically with `C01`):
+1. Five non-creature forms of root (f-r-sh): firashan (2:22, earth as resting expanse), wa-farshan (6:142, small livestock/slaughter-cattle), farashnaha (51:48, We spread out the earth), furushin (55:54, lined furnishings of Paradise), wa-furushin (56:34, elevated couches).
+2. Seven attested forms of root (b-th-th) (including the unique passive participle al-mabthuth in 101:4).
+3. Structural contrast with "scattered locusts" (54:6–8) and Resurrection grave/rushing verses (36:51, 70:43, 22:7, 100:9, 14:43, 70:36).
+0.2 Constitutional Principles & Eight Research Axes (H01–H08) [L, R]
+Four non-negotiable constitutional rules govern the entire study:
+1. Textual Primacy: The Qur'an judges heritage, science, and models — never the reverse.
+2. Non-Collapse Rule: Metaphorical or cognitive models never dissolve sensory eschatological reality, nor does biological plausibility reduce a Resurrection simile to an entomology lesson.
+3. `TRANSFER` Constraint: Prior volumes in the series supply hypotheses and comparative questions only (Previous Volume != Evidence for New Corpus).
+4. Institutional Rights (`QC-036-04`): Zero facsimile manuscript photographs appear in the public reader edition; visual folio images remain strictly in the internal arbitration archive.
+The book organizes its inquiry across eight independent hypotheses (`H01–H08`): H01 morphological isolation; H02 contrast with locusts & exegetical core; H03 bounded biological plausibility; H04 lexicography, Mathani testing, series network, and manuscripts; H05 contextual sunan of lightness vs. weight; H06 parallel cognitive models (MODEL-01..03); H07 pre-registered unexecuted 30-day protocol; and H08 refutation of contemporary confusions & declared self-revision (FARASH-SC-01).
+Part I · The Qur'anic Text, Dual Isolation, and Textual Silence (Units 02–05)
+1.1 Dual Isolation of Root (f-r-sh) (Unit 02) [N, I, L]
+A threefold isolation protects Al-Qari'ah 101:4 from lexical conflation:
+• Morphological Isolation: Classical Arabic separates the collective noun farash (flying moths/insects, singular farashah) from firash (bed/expanse, 2:22), farsh (small livestock or spread furnishings, 6:142), the verb farashnaha (51:48), and the plural furush (55:54, 56:34).
+• Lexical Isolation: Non-creature usages recorded in Lisan al-Arab (thin bone chips of the skull, lock tongue, shallow sheet of water, iron bit-rings, dry froth) are strictly excluded from C01.
+• Terminological Isolation: Modern physics ("butterfly effect" / chaos theory) and motivational metaphors ("metamorphosis from cocoon") share only an accidental modern vernacular label and carry zero exegetical authority over 101:4.
+1.2 The Walled Text of Surah Al-Qari'ah (101:1–11) (Unit 03) [N, S, L]
+Reading 101:4 inside its complete eleven-verse enclosure reveals a four-movement dramatic architecture:
+1. Movement 1 (`101:1–3`) — Threefold Acoustic Shock: "The Striking Calamity! What is the Striking Calamity? And what will make you perceive what the Striking Calamity is?" Strips away ordinary worldly scale.
+2. Movement 2 (`101:4–5`) — Paired Collapse of Apparent Stability: Humanity loses collective coherence ("like scattered moths", 101:4), paired immediately with the disintegration of terrestrial permanence ("and the mountains will be like carded wool", 101:5). Crucially, 101:4 contains no mention of a worldly lamp or fire.
+3. Movement 3 (`101:6–9`) — Reversal of Scale from Lightness to Weight: The scene pivots abruptly via the consequential fa- from universal airborne lightness (101:4–5) to decisive moral gravity: "Then as for one whose scales are heavy — he will be in a pleasant life; and as for one whose scales are light — his refuge will be an abyss (Hawiyah)."
+4. Movement 4 (`101:10–11`) — Eschatological Closure: "And what will make you perceive what it is? A Blazing Fire (Narun Hamiyah)." This fire belongs exclusively to the recompense of light scales (101:8–11) and must not be retroactively folded into 101:4 as an implicit worldly flame.
+1.3 Semantic Field (b-th-th) and Structural Contrast with Surah Al-Qamar (54:6–8) (Unit 04) [N, S, T]
+The passive participle al-mabthuth appears only once in the Qur'an (101:4). Across its broader root (b-th-th) (2:164 "dispersed therein every moving creature"; 4:1 "dispersed from both of them many men and women"), the root denotes wide scattering and outward spreading — it does not inherently entail chaos or meaninglessness.
+Comparing Al-Qari'ah 101:4 with the closest Resurrection parallel — `Al-Qamar 54:6–8` ("Eyes humbled, they emerge from the graves as if they were scattered locusts [jaradun muntashir], racing ahead [muhti'in] toward the Caller") — yields a Fivefold Analytical Distinction (Dispersion x Scattering x Randomness x Coordination x Direction):
+• Al-Qari'ah `101:4` (Scattered Moths): Emphasizes shock, fragility, lightness, and breakup of ordinary human cohesion upon the Striking Calamity, without stating a directional target in verse 4 itself.
+• Al-Qamar `54:7–8` (Scattered Locusts): Immediately qualifies dense emergence from the graves (al-ajdath, cf. 36:51, 70:43) with `muhti'in ila d-da'i` (neck-stretched, fixed-gaze rushing toward the Caller; cf. 14:43, 70:36). Thus `Dispersion != Randomness != Absence of Direction`.
+• Prohibition of Unstated Chronology: The Qur'an does not state whether 101:4 precedes or follows 54:7–8; ordering them chronologically remains an exegetical hypothesis [H/B], not explicit text [N]. Nor may the agricultural devastation of the Egyptian plague of locusts (7:133) be imported into 54:7 or 101:4.
+1.4 The Ten-Point Textual Silence Matrix (S-01..S-10) (Unit 05) [N, T, L]
+Code
+Domain of Silence
+What the Text Establishes [N]
+What the Text Leaves Silent [L]
+Authorized Tier
+`S-01`
+Taxonomic species & color
+General collective noun al-farash (101:4)
+Specific Lepidoptera species, diurnal butterfly vs. nocturnal moth, or wing coloration
+[B, E] (U06–07)
+`S-02`
+Lifecycle & metamorphosis
+Flying, dispersed state only
+Egg, caterpillar, cocoon/chrysalis, tissue remodeling, pollination, lifespan, or "self-destruction"
+[M, T] (U07–08)
+`S-03`
+Worldly lamp/fire in 101:4
+Simile in 101:4; Narun Hamiyah in 101:11
+Any worldly fire or lamp inside 101:4 itself; 101:11 is specific recompense, not 101:4's cause
+[B, E] (U06)
+`S-04`
+Neural light-orientation
+Image of wide scattering (101:4)
+Optical/neurological mechanics (Dorsal-Light-Response, ALAN luminance thresholds)
+[E, T] (U07)
+`S-05`
+Chronology with 54:6–8
+Two Resurrection scenes in two surahs
+Temporal sequence between 101:4 and 54:7–8, or added notions like "homelessness"
+[S, T] (U04, U11)
+`S-06`
+Individual counts & paths
+Collective human state (101:4)
+Quantitative numbers, speeds, trajectories, or individual movement timing
+Permanent [L] (U15)
+`S-07`
+Duration between 101:4 & 101:5
+Shared temporal marker yawma ("The Day")
+Exact elapsed duration or interval separating human scattering and mountain disintegration
+[B, L] (U03, U13)
+`S-08`
+Physical form of Scales/Abyss
+Heavy vs. light scales; pleasant life vs. Abyss/Fire
+Physical geometry of the Scales or dimensions of Hawiyah (forbids both anthropomorphism & denial)
+[T, R, L] (U08, U13)
+`S-09`
+Coccyx & primitive streak
+Resurrection and reckoning in 101:1–11
+Any link between moths/cocoons and the coccyx hadith ('ajb adh-dhanab) or embryonic primitive streak
+[T] (U07–08)
+`S-10`
+"Butterfly effect" & C01-Aux
+Creature sense confined to 101:4
+Chaos theory, sensitive dependence on initial conditions, hurricanes, or non-creature (f-r-sh) forms
+[L, T] (U02, U09)
+Part II · Exegetical Core, Scientific Plausibility, and Self-Revision (Units 06–08)
+2.1 Exegetical, Rhetorical, and Hadith Core (Unit 06) [B, E, T, L]
+• Classical Exegetical Consensus (`[B]`): Early authorities — Qatadah, Ibn Zayd, al-Tabari, al-Zajjaj, al-Farra', and Ibn Manzur — concur that al-farash denotes familiar small winged insects (al-farash distinct from mosquitoes and flies, noted in everyday experience for swarming around lamps and fires), used rhetorically to depict vast numbers, fragility, agitation, and bewildered dispersal.
+• Anti-Double-Counting & Citation Gate: Repeated formulations across later tafsirs trace back to the same early reports and are counted once, not as independent proofs. Because direct print editions of al-Qurtubi, Ibn Kathir, al-Razi, Ibn 'Ashur, and the full chains of the "lamp/moth" and "coccyx" hadiths were not directly audited at page level in the notebook, `PAGE-LEVEL & HADITH AUDIT: OPEN` remains strictly locked.
+• Hadith Isolation: Prophetic parables comparing humanity's heedless rush toward Fire to moths plunging into a flame sit in the corroborated external/hadith tier [E] — illuminating moral urgency without altering the literal wording of 101:4 (S-03).
+2.2 Biological and Environmental Plausibility (H03) (Unit 07) [E, T, L]
+Within strict epistemic boundaries (External Accuracy != Textual Selection Cause; Scientific Compatibility != Scientific Prediction), modern entomology clarifies three widely misunderstood phenomena:
+1. Lepidoptera & Nocturnal Flight: Al-farash spans the order Lepidoptera (especially nocturnal moths in classical Arabic usage), characterized by fragile scale-covered wings and vast swarm densities.
+2. Light-Induced Disorientation — Not "Suicide":
+• Controlled laboratory experiments (`PMC10293237`, Jagerbrand et al., 2023) found no straight-line suicidal flight into light; instead, moths exhibited dose-dependent hopping, walking, and disrupted trajectories above luminance thresholds (60–80 cd/m^2).
+• Field and lab studies on pulsed artificial light at night (`PMC11557245`, 2024) recorded up to a `25.5`-fold increase in erratic, zigzagging flight under cool pulsed LED illumination; ecological reviews (`Boyes et al., 2021`) document severe disruption of nocturnal behavior by artificial light (ALAN).
+• High-speed motion-capture research (`Fabian et al., 2024`) explains why moths orbit point-light sources: they rely on the Dorsal-Light-Response (tilting their backs toward the brightest hemisphere — normally the open sky — to maintain level flight). A nearby artificial point-light hijacks this vestibular reflex, trapping the insect in chaotic banking loops — navigational disorientation, not intentional self-destruction.
+3. Refutation of the Cocoon "Protein Soup" Myth & Coccyx Analogy:
+• Micro-CT 3D imaging (`Lowe et al., 2013`) disproves the popular claim that caterpillars dissolve completely into an organless liquid "soup": the tracheal respiratory system persists intact and the gut remodels progressively.
+• Associative conditioning experiments (`Blackiston et al., 2008`) proved that neural memories formed in caterpillars survive metamorphosis into adult moths.
+• Consequently, equating a living, metabolizing pupa's imaginal discs with post-mortem human resurrection or the coccyx hadith ('ajb adh-dhanab / embryonic primitive streak) fails both scientifically and textually (S-02, S-09).
+4. The Deletion Test (`[T]`): Even if every contemporary optical or neurological theory were revised tomorrow, the Qur'anic simile in 101:4 remains completely intelligible, vivid, and intact.
+2.3 Critique of Four Contemporary Videos & Declared Self-Revision (FARASH-SC-01) (Unit 08) [T, R, L]
+Four widely circulated Arabic YouTube videos in the research corpus were adjudicated transparently:
+• `XvDWqhTP3G0` (Shaykh Kahlan al-Kharusi — Did the Qur'an refer to the Butterfly Effect?): Soundly rejects forcing modern chaos theory onto the Qur'an while warning against anti-teleological readings.
+• `-wUuhYo-Kcw` (Surah al-Rum & Butterfly Effect): Uses "butterfly effect" strictly as a modern metaphor for geopolitical ripple effects; unrelated to 101:4 (S-10).
+• `O6FS7rYmNPI` (Why did God compare us to moths?): Balanced homiletic reflection, though biological descriptions remain strictly external [E] rather than Qur'anic wording [N].
+• `ojJ-2kXgYv0` (Miracle of the Butterfly): Rejected on four grounds — importing cocoon metamorphosis (S-02), repeating the disproven "liquid soup" myth, calling pupation/light-attraction "suicide," and forcing an unverified analogy with the coccyx/primitive streak (S-09).
+Declared Self-Revision Card (FARASH-SC-01a/b/c/d — Subject to TRANSFER & Anti-Double-Counting)
+Code
+My Prior Works Audited (TRANSFER)
+Prior Formulation
+Adjudicated Verdict (QCROS)
+`FARASH-SC-01a`
+5-editing-tome2 (sec. 13.38, p. 276) + 21-the-universe (sec. 1.36, p. 86) — identical essay unified as 1 witness
+Correctly noted metamorphosis & pollination are "outside direct Qur'anic context," but described al-mabthuth as "aimless / without order."
+`SELF-AUDITED / UNIFIED`: Commends early isolation of metamorphosis (S-02); refines "aimless" via the Fivefold Distinction with 54:6–8.
+`FARASH-SC-01b`
+16-code (3.11.113), 19-from-letter, 49-jurisprudence-tome2 (4.122), 66-resurrection (PAGE-LEVEL: OPEN)
+Called to "transcend literal eschatological reading," stating "mountains are not solid rock" and "Fire is not only the Hereafter," reading scales as "scales of consciousness."
+`SELF-CORRECTED / RECLASSIFIED`: Under `Non-Collapse Rule`, explicitly retracts any negation of literal Resurrection, physical mountains, or Fire; preserves "dispersion of superficial minds" & "scales of value" strictly as `CANDIDATE / MODEL [M]` built above literal eschatology.
+`FARASH-SC-01c`
+5-editing-tome2 (13.27, p. 254) vs. 172-JARAD-QAML (1.3.2)
+Described locusts in 54:7 as "chaotic, without clear goal."
+`SELF-CORRECTED`: Upholds 172-JARAD-QAML's correction via 54:8 (muhti'in ila d-da'i): Dispersion != Randomness.
+`FARASH-SC-01d`
+31-malakoot2, 21-the-universe (2:22, 51:48, 2:164, 42:29)
+Cited firashan / farashnaha for planetary stability and baththa for creation's expanse.
+`ISOLATED IN C01-Aux`: Kept completely separate from 101:4 creature counts and semantics.
+Part III · Lexicography, Mathani Lab, Comparative Network, and Manuscripts (Units 09–12)
+3.1 Lexical Editing and Reverse Tests (Unit 09) [B, T, L]
+Analysis of Lisan al-Arab (Vol. 11, entry f-r-sh) confirms two disciplined boundaries:
+• Core Creature Sense: Farash (singular farashah) denotes light-bodied flying insects that scatter and swarm around lamps, linked semantically to light spreading/fluttering (tafarrasha t-ta'ir: a bird spreading and fluttering its wings close to the ground).
+• Isolation of Six Non-Creature Homonyms: (1) bedding/ground expanse, (2) small livestock (6:142), (3) thin bone splinters of the skull (farash al-ra's), (4) iron lock-tongue (farashat al-qufl), (5) thin sheet of shallow water (al-qalil min al-ma'), and (6) metal bridle plates / dried froth. Three reverse tests verify that shared consonantal skeletons (`f-r-sh`) in early unpointed scripts never collapse distinct vocalized words (`Script != Vocalization`).
+3.2 The Mathani Lab (MATHANI-NET): Testing far + rash (Unit 10) [H, T, L]
+Testing the exploratory phonetic decomposition `far + rash` (suggesting flight/escape farr + light scattering rashsh):
+• Morphological Verdict: Rejected as Arabic morphological etymology. f-r-r (fleeing) and r-sh-sh (sprinkling) are independent triliteral roots that do not compose (f-r-sh). Moreover, the kinetic notion of scattering is already explicitly supplied in 101:4 by al-mabthuth (b-th-th).
+• Five Pre-Registered Tests: Root-Isolation, Non-Circularity, Reverse-Symmetry (preventing arbitrary phonetic storytelling), Orthographic-Boundary (Cairo p. 2163 splits ka | lfirash, not far + rash), and Definition-Gate Independence. Status remains `MATHANI PRE-REGISTERED TEST: OPEN`.
+3.3 Comparative Series Network under TRANSFER (Unit 11) [N, B, S, T, L]
+Positioned as Volume 23 (Tier 3b) — an editorial rather than biological or Qur'anic taxonomy — FARASH-01 compares structurally with sibling volumes while enforcing `Previous Volume != Evidence for New Corpus` and `Category Function != Member Definition`:
+• Closest Peer — Locusts (`172-JARAD-QAML`, `54:7–8`): Both depict resurrected multitudes as flying insects, yet 101:4 focuses on stunned dispersion paired with disintegrating mountains, whereas 54:7–8 binds dense emergence to unified rushing toward the Caller (muhti'in), excluding 7:133's plague semantics.
+• Contrast with Worldly Parables — Mosquito (`171-BAUDA`, `2:26`), Fly (`150-The_Fly`, `22:73`), Spider (`151-THE_SPIDER`, `29:41`): All three are explicit worldly rhetorical parables (mathal) addressing epistemic arrogance, false-deity impotence, or fragile shelters — whereas 101:4 is a direct eschatological simile of human vulnerability before the Scales.
+• Contrast with Organized/Speaking/Umbrella Creatures: Ant (148, proactive collective shelter), Bee (149, innate revelation & healing), Hoopoe (152, strategic reconnaissance), Raven (170, silent instructor), Wolf (178, human speech pretext), Bird (167, aerial umbrella), and Dabbah (159, universal creature umbrella) each preserve strict surah-specific independence.
+3.4 Uthmani Orthography, Ten Qira'at, and Four-Manuscript Map (QC-036-04) (Unit 12) [N, B, E, I, L]
+Applying the Four Independent Digital Tools (quran-uthmani.txt, navigation indexes, visual folio photographs, and diplomatic transcription) and separating Rasm (unpointed skeleton) != Dabt (diacritics) != Qira'ah (oral transmission):
+• Ten Qira'at in Surah Al-Qari'ah (`101:1–11`): Source #84 confirms complete consensus across the Ten Readers on `ka-l-farashi l-mabthuth` (`101:4`). Attested performance variations elsewhere in the surah include imalah/taqlil on al-qari'ah (1–3), adraka (3, 10), 'ishatin (7), radiyatin (7), hawiyah (9); hamzah pause options for Hamzah on fa-amma / wa-amma (6, 8); ha' vowel/sakt on fahuwa (7) and hiyah (10); and al-Susi's major assimilation on fa-ummuhu (9). All deeper chain/manual verifications remain `QIRA'AT DETAIL AUDIT: OPEN`.
+• Cairo Al-Mashhad al-Husayni Mushaf (`6/6` Visually Inspected — `QC-036-04` Enforced):
+#
+Verse & Role
+Cairo Folio (Visual 6/6)
+Cairo Diplomatic Reading & Audit Finding
+Topkapi / Imam / Sana'a (Navigation Index Only — [PENDING_VISUAL_INSPECTION])
+:-:
+:---
+:---
+:---
+:---
+1
+`101:4` (`C01`)
+p. 2163 (12 lines, Kufic)
+`ka | lfirash` (lines 3–4, medial alif explicitly written, contrasting with defective al-qari'ah & mawazinuhu) + al-mabthuth; corrected index error (8).
+Topkapi p. 600 · Imam p. 1301 · Sana'a: out of extant range (`2:143–59:18`)
+2
+2:22 (C01-Aux)
+p. 6 (`LACUNA`)
+Physical loss & white repair paper covering right half of line 8; index spelling farshan must NOT be attributed to the manuscript.
+Topkapi p. 4 · Imam p. 10 · Sana'a: out of extant range
+3
+6:142 (C01-Aux)
+p. 445 (12 lines)
+`wa-farshan` (line 12, final alif clear; faint initial ink); corrected navigation-index typos.
+Topkapi p. 146 · Imam p. 309 · Sana'a p. 134 [64v]
+4
+51:48 (C01-Aux)
+p. 1850 (12 lines)
+`farashnaha` written defectively `frshnha` (line 11: first alif omitted, final ha alif retained), plus bi-ayyid with two ya's.
+Topkapi p. 522 · Imam p. 1126 · Sana'a p. 536 [261v]
+5
+55:54 (C01-Aux)
+p. 1892 (12 lines)
+`frsh` (line 2, bare unpointed skeleton) between 'ala and btaynha; noted defective alifs vs. index.
+Topkapi p. 533 · Imam p. 1149 · Sana'a p. 548 [267v]
+6
+56:34 (C01-Aux)
+p. 1899 (12 lines)
+`wfrsh` (line 9, bare unpointed skeleton matching 55:54), confirming `Rasm != Dabt`.
+Topkapi p. 535 · Imam p. 1153 · Sana'a p. 549 [268r]
+• Gate & Rights Lock: `MANUSCRIPT IMAGE VERIFICATION: PARTIAL / OPEN (CAIRO 6/6)` (Imam, Topkapi, and Sana'a remain [PENDING_VISUAL_INSPECTION] — navigation-index page numbers are never treated as visual proof). Under `QC-036-04`, zero facsimile images appear in this reader edition.
+Part IV · Independent Adjudication, Contextual Sunan, and Guardrails (Units 13–15)
+4.1 Conditional Adjudication of H01–H08 & Dual Non-Collapse (Unit 13) [N–L]
+Each axis is judged solely within its own domain while preserving `FINAL DEFINITION: OPEN`:
+• Conditionally Preferred: H01 (creature isolation in 101:4 + 5 isolated C01-Aux forms, pending FULL CORPUS MATCH AUDIT), H02 (exegetical consensus & contrast with 54:7–8, pending PAGE-LEVEL & HADITH AUDIT), and H05 (contextual sunan of lightness vs. weight [S]).
+• Verified External Support (`[E]`): H03 (optical disorientation & cocoon-myth refutation), strictly barred from becoming a textual cause.
+• Partially Verified / Open: H04 (Cairo 6/6 done; 3 manuscripts & Mathani reverse sample remain OPEN).
+• Candidate Model / Unexecuted: H06 (MODEL-01..03 strictly [M]), H07 (DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED), and H08 (SUPPORTED / BOUNDED).
+• Dual Application of `Non-Collapse Rule`: Blocks both (1) Sensory Eschatology -> Pure Metaphor (retracting FARASH-SC-01b phrasing) and (2) Eschatological Simile -> Pure Entomology (blocking biological reductionism).
+4.2 Four Contextual Sunan (H05) under TRANSFER (Unit 14) [N, S, L]
+Derived strictly from Al-Qari'ah 101:1–11 (with comparative lenses from volumes 111, 66, 91, 23, 19, 172 tagged [TRANSFER] and PAGE-LEVEL: OPEN):
+1. Twin Collapse of Apparent Stability (`101:4–5`): Both human social cohesion and mountain permanence dissolve simultaneously before ultimate reality.
+2. Reversal of Weight and Lightness (`101:4–9`): Universal airborne lightness gives way immediately to moral gravity; survival rests on the weight of truthful deeds, not worldly bulk.
+3. Structured Recompense (`101:9–11`): Light scales lead coherently — never arbitrarily — to Hawiyah and Narun Hamiyah, without collapsing eschatological Fire into 101:4 (S-03).
+4. Functional Polarity of Gathering (`101:4` vs. `54:7–8`): Revelation presents Resurrection under two complementary lenses — stunned scattering (101:4) and compelled directional convergence (54:7–8) — without inventing a chronological sequence (S-05).
+4.3 Refutation of Five Contemporary Confusions & Six Guardrails (H08) (Unit 15) [N, B, E, T, L]
+Five recurring confusions are dismantled with explicit source accountability:
+1. Butterfly Effect / Chaos Theory (XvDWqhTP3G0, -wUuhYo-Kcw): Accidental lexical overlap outside C01 (S-10).
+2. Cocoon Metamorphosis & Coccyx / Primitive Streak (ojJ-2kXgYv0, O6FS7rYmNPI): Violates S-02 & S-09 and contradicts Lowe 2013 & Blackiston 2008.
+3. Moth "Suicide" vs. Light Disorientation (ojJ-2kXgYv0 vs. PMC10293237, PMC11557245, Boyes 2021, Fabian 2024): Replaces dramatic anthropomorphism with Dorsal-Light-Response, while keeping classical lamp-swarming observations cleanly in [B] (S-03, S-04).
+4. Conflating `C01-Aux` & Lexical Homonyms with `C01`: Blocked by dual isolation (Units 02 & 09) and Rasm != Dabt.
+5. Closing Definition via `far + rash` or Earlier Books: Blocked by MATHANI-NET pre-registered tests (Unit 10) and TRANSFER (Unit 11).
+Six Permanent Guardrails: (1) No negation of sensory Resurrection, mountains, or Fire; (2) No chronological merging with 54:7–8; (3) No cocoon/coccyx/chaos-theory projection; (4) No C01-Aux conflation; (5) No tying Qur'anic truth to changeable scientific or phonetic theories; (6) No invented page numbers or forced gate closures.
+Part V · Parallel Cognitive Models, Protocol H07, and Governance (Units 16–18)
+5.1 Three Parallel Cognitive & Self-Refinement Models (MODEL-01..03 / H06) (Unit 16) [M, H, L]
+Built above literal eschatology — never as lexical definitions (Operational Model != Lexical Definition), never as unlicensed juristic mandates (No Unlicensed Fiqh Derivation), and presented across independent parallel levels (Individual · Institutional · Societal) with zero automatic causal arrows:
+Model ([M/H])
+Reflective Prompt
+Individual / Institutional / Societal Application
+Hard Guardrail ([L])
+`MODEL-01`: Reclaiming Direction from Dispersion
+Do I move by fragmented reactions or by an anchored priority?
+Ind.: Daily single anchored priority. Inst.: Align scattered initiatives to core mission. Soc.: Distinguish noise/busyness from purposeful resilience.
+Never equate "attention management" with the lexical meaning of al-farash or replace Resurrection awe.
+`MODEL-02`: Resisting Deceptive Point-Lights
+Which flashy point-lights hijack my compass away from steady guidance?
+Ind.: 60-second "reference-check pause" before reacting to viral stimuli. Inst.: Verification gates against hype-driven projects. Soc.: Cognitive immunity to sensationalism.
+Never claim 101:4 teaches Dorsal-Light-Response; never market as clinical ADHD/anxiety therapy (SAFETY GATE: CLOSED).
+`MODEL-03`: Scales of Awareness and Lasting Weight
+Am I producing weightless activity or truthful, enduring impact?
+Ind.: Prioritize depth and quality over busywork. Inst.: Measure durable value over performative paperwork. Soc.: Cultivate cumulative integrity and craftsmanship.
+Never dissolve eschatological Scales (101:6–9) or Fire (101:11) into psychological states (Non-Collapse Rule).
+5.2 Pre-Registered 30-Day Training Protocol (H07) (Unit 17) [M, T, L]
+• Mandatory Execution Notice: `H07: DESIGNED / NOT YET EXECUTED` · `SAFETY GATE: CLOSED` · `0` participants, `0` collected records, `0` hypothetical results. Any future empirical outcome tests only a human behavioral tool — never revelation (Non-Collapse Rule).
+• Safety & Ethics (`SAFETY GATE: CLOSED`): Restricted exclusively to healthy consenting adults (18+) following independent IRB approval. Strict Exclusion Criteria: clinical anxiety disorders, religious scrupulosity/OCD, severe depression, or morbid thanatophobia. Stop Rules: immediate unconditional withdrawal and clinical referral upon insomnia, acute self-reproach, or functional distress. Not medical or psychotherapeutic treatment.
+• Design & Bias Controls: Two unfrozen schedule options (Option A: 7-day baseline T0 + 23-day practice T1 + day-60 follow-up T2; Option B: 7 + 30 + day-67); four behavioral variables (M1 logging adherence, M2 priority stability, M3 60-second pause, M4 substantive task completion) scored strictly under the `Denominator Rule` separating [PASS], [FAIL], [MISSING] (counted in ITT), and [N/A] (excluded from denominator); plus pre-registration (Primary Outcome, Power, MCID), 1:1 randomization against an active neutral control (50%), blinded evaluation, Intention-to-Treat (ITT), No Cherry-Picking, and mandatory publication of null/negative outcomes.
+5.3 Five Guardrails, Central Claim Registry, and Eight Re-Testing Gates (Unit 18) [N–L]
+The complete book is anchored by Five Constitutional Guardrails — (1) Textual Primacy & Dual Isolation, (2) Non-Collapse Rule, (3) TRANSFER, (4) Anti-Double-Counting, and (5) QC-036-04 + Dual-Check Gate — indexing `92` audited claim IDs (`88` distinct non-overlapping claims) synchronized across Units 01–19 + Cairo 6/6 in v1.1 (reconciling Unit 18 & Unit 26 with PHASE_C_CLAIMS_AUDIT.tsv by incorporating Unit 11's 5 claims FARASH-C3.3-01..05, Unit 12's 6 claims FARASH-C3.4-01..06 integrating FARASH-U12-CAIRO-01..04, and Unit 19's 3 claims FARASH-C6-01..03).
+#
+Gate ID
+Current Locked State
+Arbitration Condition (Unmodified in v1.2)
+:-:
+:---
+:---
+:---
+1
+FINAL DEFINITION
+`OPEN`
+Permanent charter: immutability belongs to the Qur'anic text alone; human formulations stay open.
+2
+FULL CORPUS MATCH AUDIT
+`OPEN`
+Complete deterministic sweep across all 6,236 verses of quran-uthmani.txt (Tanzil v1.1) for all target roots (113/113 inline quotes audited in Phase A with 0 mismatches in v1.1; full corpus gate kept OPEN).
+3
+PAGE-LEVEL & HADITH AUDIT
+`OPEN`
+Direct print-page verification for classical tafsirs, unnumbered text books (16, 19, 49, 66), and full hadith isnad grading.
+4
+MANUSCRIPT IMAGE VERIFICATION
+`PARTIAL / OPEN (CAIRO 6/6)`
+Cairo 6/6 visually verified; Imam/Tashkent, Topkapi, and Sana'a remain [PENDING_VISUAL_INSPECTION] under QC-036-04.
+5
+MATHANI PRE-REGISTERED TEST
+`OPEN`
+Pre-registered neutral root sample testing far + rash under Mathani Structural Similarity != Semantic Identity.
+6
+H07 FIELD TRIAL
+`DESIGNED / NOT YET EXECUTED`
+Pre-registration, IRB, 1:1 active control, ITT, and Denominator Rule before recruiting Participant #1 (0 participants).
+7
+SAFETY GATE
+`CLOSED`
+Bars any clinical/therapeutic claim or enrollment of vulnerable clinical populations.
+8
+PUBLICATION GATE
+`CLOSED`
+Bars public release pending arbitration review of all preflight, quote, assertion, and layout reports.
+Conclusion & Concise Technical Appendices (Units 19–26)
+Conclusion · Balance of Closed vs. Open (Unit 19) [N–L]
+FARASH-01 establishes four unbreakable textual anchors: (1) creature farash occurs uniquely in Al-Qari'ah 101:4; (2) 101:4 operates inside the four-movement Walled Text culminating in the Scales and Fire (101:1–11); (3) five non-creature (f-r-sh) forms, (b-th-th) derivatives, and six lexical homonyms are isolated in C01-Aux; and (4) 101:4 remains structurally distinct from Al-Qamar 54:6–8. Everything outside those textual bounds — scientific mechanisms, cognitive models, pre-registered trials, and uninspected manuscripts — remains strictly tagged and open under the eight gates.
+Appendix 1 · Verified Qur'anic Corpus Reference (Unit 20) [N, I]
+• Core (`C01`): Al-Qari'ah 101:1–11 — specifically 101:4 (yawma yakunu n-nasu ka-l-farashi l-mabthuth), audited against quran-uthmani.txt (SHA-256: 6933e133...c5f; orthographic arbitration notes logged in FARASH_QUOTES_AUDIT.tsv without blind auto-replacement).
+• Isolated `(f-r-sh)` (`C01-Aux`): 2:22 (firashan), 6:142 (wa-farshan), 51:48 (farashnaha), 55:54 (furushin), 56:34 (wa-furushin).
+• Correlative `(b-th-th)` & Resurrection Parallels: 2:164, 4:1, 54:6–8, 36:51, 70:43, 22:7, 100:9, 14:43, 70:36.
+Appendix 2 · Compact Series Comparative Matrix (TRANSFER) (Unit 21) [N, S, L]
+• Tier 1 (Universal Umbrella): DBB-01 (159 Dabbah).
+• Tier 2 (Major Taxa): ANAM-01 (165 Livestock — lexical overlap only in 6:142), TAYR-01 (167 Birds — distinct from insects under Category Function != Member Definition).
+• Tier 3a (Livestock/Sacrifice): Cow (67), Ewe (140), She-Camel (164/108), Great Sacrifice (166).
+• Tier 3b (Named Creatures — Non-Livestock/Non-Bird): Ant (148), Bee (149), Fly (150), Spider (151), Hoopoe (152), Elephant (156), Horses/Mules/Donkeys (168), Whale (169), Raven (170), Mosquito (171), Locusts/Lice/Frogs (`172` — closest structural peer via `54:7–8`), Dog (173), Apes/Swine (175), Serpent (176), Wolf (178), and `FARASH-01` (Vol. `23` — this volume).
+Appendix 3 · Key Terms & Governance Cross-Reference (Unit 22) [N–L]
+Consolidates the project glossary (QCROS, Non-Collapse Rule, TRANSFER, Anti-Double-Counting, C01/C01-Aux, Walled Text, Fivefold Distinction, Dorsal-Light-Response, Rasm != Dabt, LACUNA, QC-036-04, Denominator Rule, FINAL DEFINITION: OPEN), cross-referenced verbatim to Table 1.4 (`S-01..S-10`) and Table 2.3 (`FARASH-SC-01a/b/c/d`).
+Appendix 4 · Blank H07 Field Worksheet & Safety Charter (Unit 23) [M, T, L]
+Status: DESIGNED / NOT YET EXECUTED · SAFETY GATE: CLOSED · 0 Participants.
+• Participant ID: [ _______ ] · Blinded Arm: [ Intervention / Active Control ] · Dates: T0 [____] · T1 [____] · T2 [____]
+• Weekly Tracking Grid (Blank): Week 1 (T0 Baseline — M1), Week 2 (MODEL-01 Direction — M2), Week 3 (MODEL-02 60s Reference-Check — M3), Week 4 (MODEL-03 Lasting Weight — M4). Codes: [PASS] / [FAIL] / [MISSING] / [N/A]. Mandatory exclusion of clinical anxiety, religious OCD, severe depression, and thanatophobia; unconditional immediate stop rules.
+Appendix 5 · Clean Structural ASCII Schematics (Unit 24) [N–L]
+(Standard ASCII only — zero Mermaid, zero missing-glyph boxes `U+25A1`, zero false causal arrows, zero figurative creature drawings.)
++============================================================================+
+|  SCHEMATIC A: CORPUS ISOLATION & FOURFOLD SURAH STRUCTURE [N, I, S, L]     |
++============================================================================+
+|  CORE (C01): Al-Qari'ah 101:4 (1 occurrence: ka-l-farashi l-mabthuth)      |
+|    [101:1-3 Shock] -> [101:4-5 Moths x Carded Wool]                        |
+|                    -> [101:6-9 Heavy vs. Light Scales]                     |
+|                    -> [101:10-11 Blazing Fire (recompense only)]           |
++------------------------ [ DUAL ISOLATION BARRIER ] ------------------------+
+|  ISOLATED (C01-Aux):                                                       |
+|   - 5 non-creature (f-r-sh) forms: 2:22, 6:142, 51:48, 55:54, 56:34        |
+|   - 7 (b-th-th) forms + Al-Qamar 54:6-8 (Locusts + muhti'in -> Caller)     |
+|   - 6 Lisan al-Arab homonyms + Butterfly Effect / Cocoon / Coccyx myths    |
++============================================================================+
+|  SCHEMATIC B: NON-COLLAPSE GUARDRAIL & EIGHT LOCKED GATES [T, L]           |
++============================================================================+
+|  OPEN (5): FINAL DEFINITION | FULL CORPUS AUDIT | PAGE/HADITH AUDIT |      |
+|            MANUSCRIPT VERIFICATION (PARTIAL: CAIRO 6/6) | MATHANI TEST     |
+|  CLOSED / UNEXECUTED (3): H07 (NOT EXECUTED) | SAFETY | PUBLICATION        |
+|  RIGHTS (QC-036-04): 0 manuscript facsimiles in reader edition.            |
++============================================================================+
+Appendix 6 · Visual Plate Compliance Summary (QC-036-04) (Unit 25) [L]
+Eight watermark-cleaned geometric plates (FIG_01..04 and Plate_01..04, 1376x768, stored in assets/clean/) passed visual inspection: 8/8 zero manuscript facsimile photos (`QC-036-04`), 8/8 zero missing-glyph boxes, 8/8 zero figurative creature drawings, and zero causal arrows between parallel models. (Two minor Arabic graphic typos in `Plate_01` and `Plate_03` are logged in `ASSETS_VISUAL_AUDIT_FARASH-01.tsv` for optional plate regeneration prior to public release.)
+Appendix 7 · Executive Brief, Source Categories, Back Cover & License (Unit 26) [N–L]
+• Verified Source Inventory (`94` NotebookLM sources): 13 FARASH-01 units & research brief; 5 digital Qur'anic/lexical/tafsir/Qira'at references (PAGE-LEVEL & HADITH AUDIT: OPEN); 3 peer-reviewed entomology studies (PMC10293237, PMC11557245, Boyes et al. 2021); 4 adjudicated YouTube videos; 8 governance/arbitration charters (81-governance-qcros); and 61 prior series volumes strictly under TRANSFER.
+• Back Cover Blurb: When reading Surah Al-Qari'ah (`101:4`), contemporary discourse often drifts toward two opposite extremes — projecting chaos theory, cocoon metamorphosis, or coccyx analogies onto the verse, or dissolving the sensory Resurrection and Scales into pure psychological metaphor. FARASH-01 restores disciplined equilibrium through the Walled Text, the Ten-Point Textual Silence Matrix, the Non-Collapse Rule, declared self-revision (`FARASH-SC-01`), and diplomatic inspection of Cairo (`6/6`) under `QC-036-04` — leaving all eight verification gates transparently intact because immutability belongs to the Qur'anic text alone.
+• Open Licensing (`PUBLICATION GATE: CLOSED`): Editorial prose, tables, and visual specifications under `CC BY-SA 4.0` (preserving QCROS tiers and gate notices); ASCII schematics, blank H07 worksheets, and QCROS structures under `MIT License`.

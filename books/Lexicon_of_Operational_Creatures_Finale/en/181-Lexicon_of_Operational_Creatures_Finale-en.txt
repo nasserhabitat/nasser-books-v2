@@ -1,0 +1,534 @@
+The Lexicon of Operational Creatures in the Qur’ān
+Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger
+Nasser Ibn Dawood
+Condensed English edition • 181
+
+I. The Global Knowledge Manifesto
+
+Knowledge is a universal right. The author firmly believes that wisdom should not be locked behind paywalls or language barriers.
+
+Global Access Policy
+
+All books in this library are available for free in multiple digital formats (PDF, HTML, DOCX, TXT).
+
+The Digital Library
+
+As of early 2026, the collection hosts 236 volumes (118 in Arabic and 118 in English), fully optimized for AI-assisted research and digital archiving.
+
+Official Platforms
+
+Main Website: nasserhabitat.github.io/nasser-books-v2/
+
+GitHub: nasserhabitat/nasser-books-v2
+
+This manifesto is reproduced here as supplied by the author for this condensed edition.
+
+II. Translator’s Note: The Bridge of Meaning
+
+This English edition is a condensed conceptual adaptation. It is not a word-for-word translation, but rather an "extraction of essence." It presents the core philosophical framework in accessible English, omitting the exhaustive linguistic debates and classical references found in the original Arabic text.
+
+For the academic researcher: The original Arabic version remains the primary source for comprehensive linguistic analysis, detailed exegesis (Tafsir), and the complete bibliography.
+
+This adaptation also preserves the methodological status of the Arabic edition. A claim marked OPEN remains open; a CANDIDATE remains a candidate; a RESISTED or STRONGLY RESISTED claim is not revived through simplification; and a CLOSED result remains closed only within its declared scope. The aim is clarity without scientific inflation.
+
+Key Qur’anic terms are sometimes retained in transliteration—such as nafs, tawaffī, barzakh, and baʿth—when a single English equivalent would prematurely narrow the field under study.
+
+Contents
+
+05   What makes a lexicon operational?
+
+06   A claim needs an address
+
+07   What the status words protect
+
+08   Counting without losing the subject
+
+09   A search result is a beginning
+
+10   What the supplement adds
+
+11   One word, two calves
+
+12   Who is responsible for the report?
+
+13   A register of textual silence
+
+14   How to read a commentary
+
+15   What biology can correct
+
+16   A sign and its witnesses
+
+17   What would make me retract this?
+
+18   Roots, sounds and the burden of proof
+
+19   Two senses of mathānī
+
+20   A network without circular proof
+
+21   Is the wolf unique?
+
+22   How to read the four-codex atlas
+
+23   A missing leaf and a divided word
+
+24   How far does verification reach?
+
+25   Six disputes, six decisions
+
+26   Six patterns of responsibility
+
+27   The ethics of a comparison
+
+28   Five paths from reading to conduct
+
+29   A study that has not taken place
+
+30   A reader’s route back to the evidence
+
+What makes a lexicon operational?
+
+The wolf in the story of Joseph never gets a hearing. Indeed, nothing in the account places a wolf at the scene of the brothers’ betrayal. Yet its name does real work. A father expresses a fear, his sons offer reassurance and later they borrow the very fear they had promised to put to rest (12:13–18).
+
+An alphabetical entry for “wolf” can tell us which animal the word names. It cannot by itself tell us what the brothers accomplish by using it. That second question is the starting point of this lexicon.
+
+An entry has more than one field
+
+For each occurrence I ask what the noun denotes, who uses it, what action is attributed to the creature and what the surrounding passage asks its audience to consider. I record separately any lesson I draw for human conduct.
+
+This concluding volume brings twenty-three studies into conversation. Some earlier interpretations emerge from the comparison with stronger support. Others need to be narrowed or withdrawn.
+
+Reading convention    —    Verse references identify surah and verse. Accounts of the passages are paraphrases. The Arabic edition supplies the detailed arguments and source records.
+
+A claim needs an address
+
+Suppose I write, “The hoopoe teaches a community how to verify reports.” A reader should be able to ask which part of this sentence comes from the account and which part belongs to me.
+
+Text   —   In 27:20–28 the bird reports what it has learned. Solomon announces a test and sends a letter.
+
+Interpretation   —   The order of the exchange matters. A report can merit attention before the hearer has decided whether to accept it.
+
+Proposal   —   An institution could separate receiving an allegation from investigating it. That arrangement is my application of the passage.
+
+Testable expectation   —   Whether the arrangement reduces mistaken decisions is a further question. It would require evidence about actual institutions.
+
+A proposal can fail even when the reading that inspired it is sound. Conversely, an efficient procedure cannot show that a verse originally meant to prescribe that procedure.
+
+Rule of revision    —    When evidence changes, identify the sentence it affects. A failed experiment calls for a revision to an empirical claim. It cannot rewrite the passage to which the researcher first turned for inspiration.
+
+What the status words protect
+
+The Arabic synthesis brings together 92 distinct claims for review. That number measures the size of the register. It tells us nothing about the proportion that survived criticism.
+
+OPEN   —   A question remains unsettled. The final definition of the project remains open in principle because an interpreter can be mistaken.
+
+CANDIDATE   —   A proposal is sufficiently clear to examine. It has yet to earn the standing of a general rule.
+
+RESISTED   —   Counterevidence puts pressure on the proposed reading. State the objection alongside the claim.
+
+STRONGLY RESISTED   —   The difficulty is substantial. A shorter edition must preserve the force of the objection.
+
+CLOSED   —   A specified inquiry or decision is complete within its recorded limits. A closed safety or publication gate means permission has not been granted.
+
+The same word can therefore signal completion of a count or a restriction on action. Read the noun beside it. “Inventory closed” cannot be shortened to “research complete.”
+
+Audit question    —    What evidence supported the decision? What alternatives were considered? What would justify reopening it?
+
+Counting without losing the subject
+
+A count is an answer to a question about a defined set. Three questions recur throughout the series. How often does the expression occur? In how many verses? Across how many surahs?
+
+Three results from the Arabic inventory
+
+Dābbah   ·   creatures that move   —   The inventory records 18 occurrences across 18 verses in 14 surahs, with 14 singular and 4 plural forms.
+
+Anʿām   ·   livestock   —   It records 32 occurrences in 30 verses across 22 surahs. Related forms referring to favour or blessing are kept separate.
+
+The root ṭ–y–r   —   The broader search gives 29 instances across 24 verses in 19 surahs. The study assigns 21 instances to living birds. Eight belong to other uses, including omens and fate.
+
+Notice what happens if the broad root count is presented as the number of living birds mentioned. The search may have returned exactly the right records and the published conclusion would still be wrong.
+
+Scope    —    These are the series’ reported figures under its own inclusion rules. The Arabic inventory identifies the records for a reader wishing to repeat the count.
+
+A search result is a beginning
+
+Consider the difference between the scattered moths in 101:4 and the earth spread out as a resting place in 2:22. A search that ignores short vowels can bring the relevant Arabic letter sequences into the same result set.
+
+How a false entry is born
+
+In the first passage, al-farāsh belongs to a comparison involving people on the Day of Judgment. In the second, firāshan belongs to a description of the earth made habitable. A shared written sequence does not make the second passage evidence about insects.
+
+The reverse error is possible too. A search confined to the spelling of a single dictionary form may miss a plural, a prefix attached to a word, or a creature designated in another way.
+
+A reproducible entry
+
+Keep the verse address and the form as printed in the reference text. In separate fields record the search form, the decision to include or exclude it and the reason. Preserve excluded examples. They are often the quickest way to see whether another researcher used the same definition.
+
+Verification    —    The series uses the Tanzil Uthmani text, version 1.1, as its digital reference. A simplified search key must never replace the wording of a quotation.
+
+What the supplement adds
+
+The twenty-three studies were organised around particular creatures or groups. That structure left significant expressions scattered across chapters. The supplement collects twenty-one terms that require attention in their own right.
+
+Different kinds of names
+
+Al-sabuʿ in 5:3 identifies a predatory animal in a rule concerning food. The verse has a reason to mention what has been eaten by a predator without naming a particular predator. A species list alone would hide the legal work the expression performs.
+
+Al-ḍaʾn and al-maʿz in 6:143 distinguish sheep and goats within an argument about prohibitions. Al-jawāriḥ in 5:4 concerns trained hunting animals. A term defined through training and use cuts across a simple catalogue of species.
+
+Al-budn in 22:36 and al-hady in pilgrimage passages bring sacrificial designation into the picture. A creature can acquire a description through its place in a rite.
+
+What was completed?    —    The project records a bounded lexical inventory for the series and its supplement. That achievement does not close the wider question of every possible allusion to animal life.
+
+One word, two calves
+
+The calf is a useful test of a reader’s willingness to abandon an elegant theory. In 11:69 and 51:26 Abraham brings food to guests. In 7:148 and 20:87–91 a community fashions a calf from ornaments and directs worship toward it.
+
+The first question is almost embarrassingly simple. What can the people in each passage do with the object before them? In one account a host offers it to visitors. In another, people produce it from their own possessions and are challenged about their allegiance.
+
+A correction to an earlier reading
+
+An earlier formulation in my work made the calf so nearly identical with unchecked appetite that it endangered the account of a fashioned object. That formulation was too strong. Desire may help a reader examine an attraction to what human hands have made. It does not supply a definition of the noun.
+
+The counterexample travels both ways
+
+An interpretation built on the episode of worship has to face the hospitality of Abraham. The existence of a meal does not explain the appeal of an idol either.
+
+Entry rule    —    Keep the common designation. Give each occurrence a separate account of its referent, action and place in the argument.
+
+Who is responsible for the report?
+
+The Qur’an can report a false statement with complete truthfulness. Confusing those two levels is enough to turn a false accusation into a supposed fact about an animal.
+
+The wolf   ·   12:13–18   —   Jacob fears a possibility. The brothers later advance it as an account of an event. Their use of the word belongs in a lexical inventory. Their accusation cannot establish predation.
+
+The birds   ·   12:36, 41   —   One prisoner describes a dream. Joseph interprets it. A dream image and its interpretation have different speakers and different relations to an event.
+
+The great fish   ·   37:142   —   The swallowing of Jonah is presented as part of the narrated event. The reader is not being asked to judge an excuse offered by another character.
+
+An editorial consequence
+
+A column headed “animal action” is insufficient unless it can also tell us whether the action was feared, alleged, seen in a dream, interpreted or narrated as having taken place.
+
+Test    —    Try deleting the words “the brothers claimed” from your summary of Joseph’s story. The resulting change of meaning shows why attribution belongs in the evidence itself.
+
+A register of textual silence
+
+Readers often remember an unusually complete scene. Some of its details may have arrived through commentary, illustration or repeated retelling. The register of silence asks which details the passage itself supplies.
+
+Ten places to check
+
+Identity   —   Species, breed or colour. Names of people or communities left unnamed.
+
+Setting   —   Numbers and durations. Exact geographical locations. Physical details of a scene or object.
+
+Explanations   —   An imposed sequence of natural causes. Additional narratives received from earlier traditions.
+
+Claims beyond the wording   —   Independent legal or medical explanations. Unstated motives or unseen processes. Claims of scientific anticipation that would foreclose other readings.
+
+These are prompts for examination. No entry means that further research is forbidden. It means a further source must be identified and assessed on its own merits.
+
+The sleepers’ story in 18:22 makes speculation about numbers part of the problem. A reader preoccupied with completing the count may miss the instruction about how to handle the disagreement.
+
+Two different sentences    —    “This passage does not identify the species” describes the evidence. “The creature had no particular species” is a new claim for which silence supplies no warrant.
+
+How to read a commentary
+
+Take the mosquito in 2:26. What does the phrase fa-mā fawqahā place above it? Greater size is one answer. A greater degree of the very smallness under discussion is another.
+
+A check on attribution
+
+In his discussion of this phrase, Ibn Kathīr records the latter explanation from al-Kisāʾī and Abū ʿUbaydah. He associates the reading of greater size with Qatādah and identifies it as Ibn Jarīr al-Ṭabarī’s choice. He then gives a supporting illustration.
+
+A researcher who searches only for Qatādah’s name will also find reports about the occasion of the verse. Those reports address another question. A name on the same page is insufficient evidence of a particular attribution.
+
+A method for comparison
+
+Give each explanation its own line. Record who advances it, who transmits it, what reason is offered and whether the commentator expresses a preference. Consult al-Ṭabarī directly before turning a later description of his position into a quotation from his work.
+
+Keep the disagreement visible    —    A compact translation can report why a reading seems strong without inventing agreement among the commentators.
+
+What biology can correct
+
+A question about silk is different from a question about shelter. The comparison in 29:41 concerns those who take protectors apart from God. It directs the reader to the spider’s house. The strength of an individual strand cannot, on its own, decide the point of the comparison.
+
+Three appropriate uses of observation
+
+First, observation can expose a factual mistake made by an interpreter. An argument that requires every silk fibre to be mechanically feeble should be checked against evidence about silk.
+
+Second, it can enlarge the reader’s understanding of a scene. The study of swarming may sharpen a reader’s image of locusts in 54:7.
+
+Third, it can identify a question left open by the wording. Research into the movement of insects near artificial lights concerns particular conditions. The scattered moths of 101:4 do not supply a description of those conditions.
+
+The limit
+
+Neither a laboratory observation nor a recent explanatory model establishes why a particular comparison was chosen. That argument must return to the passage.
+
+Correction rule    —    If an empirical theory changes, revise the part of the commentary that depended upon it. First make sure you know which sentence that was.
+
+A sign and its witnesses
+
+In 7:116 the magicians act upon the spectators’ perception. In 20:66 Moses sees the ropes and staffs as though they were moving. The narrative distinguishes this appearance from what follows when Moses obeys the command concerning his staff.
+
+Three descriptions worth separating
+
+At 20:20 the emphasis falls on a living serpent in motion. At 7:107 the description brings a manifest serpent before Pharaoh. At 27:10 the movement is expressed through comparison. The syntax matters before a reader reaches for zoological distinctions.
+
+A natural account of deceptive movement may illuminate the human art displayed by the magicians. It does not follow that the answering sign has been explained by the same art.
+
+A second test
+
+The sequence of signs in 7:133–135 leads into promises and their breach. A reconstruction of environmental conditions may generate questions. It cannot replace the human decisions the passage explicitly records.
+
+Independent judgments    —    Keep separate what an observer perceived, what the narrative affirms and what a modern investigator proposes as a possible process. Each belongs to a different inquiry.
+
+What would make me retract this?
+
+A register of corrections has little value if it contains only the polished sentence that survived. A useful record preserves enough of the rejected argument for a reader to understand its appeal.
+
+Three entries in miniature
+
+The calf   —   Earlier reach: an identification with desire. Counterexample: the calf offered to guests. Revision: distinguish the object in each scene before drawing a moral analogy.
+
+The wolf   —   Earlier temptation: treat the accusation as evidence of aggression. Counterevidence: the distribution of speakers in 12:13–18. Revision: record the allegation as an act of human speech.
+
+The moth   —   Proposed extension: make attraction to light the mechanism of the comparison. Limit: 101:4 mentions scattering. Revision: retain the observable image and mark any additional application separately.
+
+Only the first example is presented here as a personal retraction. The others show how the same discipline works on tempting inferences.
+
+Minimal record    —    Preserve the earlier wording, the objection, the revised wording and the evidence that would justify another change. A later reader should be able to reconstruct the decision.
+
+Roots, sounds and the burden of proof
+
+A recurrent pair of consonants can be intriguing. The danger comes when an interpreter has already decided what a word must mean and then divides it into pieces that appear to deliver precisely that answer.
+
+A test from the she-camel
+
+The proposed use of the consonants n and q in nāqah must face the structure of its Arabic root, n–w–q. One cannot silently discard a weak middle radical and then treat the remaining pair as a complete historical explanation.
+
+The series compares other roots that share the proposed sounds. Among the controls are forms associated with deficiency, breaking an agreement and pecking. A rule broad enough to absorb any of these by changing its meaning after the fact predicts very little.
+
+What evidence could help?
+
+State the meaning in advance. Decide which positions count, whether order matters and which forms are excluded. Ask another reader to apply the rule to words that did not suggest it in the first place.
+
+Burden of proof    —    A memorable association can help a reader remember a word. Its usefulness as a mnemonic does not establish its history or its lexical meaning.
+
+Two senses of mathānī
+
+The project uses mathānī as a working term for forms of pairing and recurrence. Its internal distinction between small-scale and large-scale pairings matters more than any single English gloss.
+
+Sound segments
+
+The small-scale proposal seeks stable meanings in short sound sequences. Across nine counter-tests in the series, the proposed divisions encounter resistant examples. The study rejects the move from these divisions to a general morphological law.
+
+A local echo may still deserve description. Its status is exploratory. A local possibility cannot quietly restore a rejected universal claim.
+
+Whole contexts
+
+At the larger scale we can compare, for example, the motion of the crowds in 54:7–8 and 101:4. The two passages independently supply the images under discussion. A reader can inspect both, observe the resemblance and point out the differences.
+
+The larger comparison stands or falls on those passages. It gains nothing from a speculative division of either creature’s name.
+
+Decision    —    The contextual comparison can be supported while the sound law fails. The wider preregistered test remains OPEN. A successful reading of two passages cannot stand in for that test.
+
+A network without circular proof
+
+A lexicon can connect two entries without making them synonyms. The connection might involve the same speaker, a similar motion, a shared legal setting or a contrast between two kinds of testimony.
+
+Three edges in the network
+
+Hoopoe and wolf   —   Both names occur in episodes about news. The hoopoe is a source of information. The wolf is the object of a human accusation.
+
+Moths and locusts   —   Both comparisons concern people at resurrection. The texts draw different attention to scattering and directed movement.
+
+Raven and ant   —   The raven teaches through an observed act. The ant gives a warning in speech. The human recipients face different demands.
+
+A safeguard
+
+Write the account of each passage before drawing a line between them. If the entire explanation of the wolf comes from the hoopoe and the explanation of the hoopoe comes from the wolf, the line has swallowed both entries.
+
+Delete the line. Can a reader still recover the principal action and the relevant speaker from each passage? If so, the comparison has somewhere to begin.
+
+Scope    —    The series can use a body of evidence already established in an earlier volume. Citing its own interpretation twice adds no independent witness.
+
+Is the wolf unique?
+
+The Arabic study records three occurrences of the wolf in Joseph’s story, at 12:13, 14 and 17. The father anticipates a danger. The brothers reply to that fear. They later claim that the feared event has occurred.
+
+The sequence is striking. The word remains recognisable while the human speech act changes. What would be needed to call this pattern unique?
+
+Choose the comparison before the search
+
+A claim about a repeated spelling needs a set of comparable spellings. A claim about an absent creature accused by human speakers needs a set of narrative episodes. Neither set can answer the other question by default.
+
+Write down how many repetitions are required, whether the passages must belong to one surah, and whether the same shift from fear to denial to allegation is required. Changing those conditions after seeing the alternatives makes uniqueness easier to obtain.
+
+What survives now
+
+The three passages support a close reading of this particular sequence. The larger survey has a different evidential burden.
+
+OPEN    —    The uniqueness claim awaits a defined comparison across the relevant corpus. The narrative insight remains useful without the superlative.
+
+How to read the four-codex atlas
+
+The atlas brings together material catalogued under Cairo, the Imam or Tashkent designation, Topkapı and Sanaa. A catalogue label helps retrieve a witness. Establishing the history and attribution of a particular reproduction requires separate work.
+
+The layers of a page
+
+Rasm   —   The written framework of a word. An alif may be written out in one witness where another uses a shorter spelling.
+
+Marks and readings   —   Dots and vowel signs must be described separately from the framework. A claim about a transmitted reading needs the relevant reading tradition.
+
+The physical witness   —   Record the folio, side, line, damage, restoration and the limits of what can be seen.
+
+The digital copy   —   Record the file and image number. The number assigned by a PDF viewer may differ from the folio number printed in a catalogue.
+
+The reader edition reproduces no manuscript photographs. A verbal description is an aid to locating evidence. It cannot give a reader the experience of inspecting the image.
+
+Working rule    —    If the page cannot be examined, record that limitation. An unavailable witness supplies no observation for either side of a dispute.
+
+A missing leaf and a divided word
+
+Two cases show why a manuscript atlas needs negative entries as well as successful identifications.
+
+The mosquito at 2:26
+
+The Arabic atlas reports that the available Sanaa sequence does not preserve the relevant opening portion. It also flags later restoration in the opening material of the Topkapı copy. A later leaf may tell us something important about the history of repair. Its date matters to a claim about an earlier hand.
+
+A table should distinguish “unavailable here,” “present on a restored leaf” and “examined on the relevant original material.” A single empty cell would hide those differences.
+
+The wolf at 12:14
+
+The atlas records a line division within the word in the Sanaa witness. A transcription made from one line alone can therefore produce the appearance of a missing segment. The next line is part of the evidence.
+
+What the cases establish
+
+A damaged opening, a restored page and a line break call for different explanations. None by itself establishes a change in the recited text.
+
+Follow the record    —    For precise image locations and the qualifications attached to individual observations, consult Unit 12 of the Arabic synthesis and its cited volume records.
+
+How far does verification reach?
+
+A digital comparison, a visual inspection and an inquiry into a transmitted reading have different objects. A report becomes misleading the moment a success in one column is copied into the other two.
+
+The record at this stage
+
+The project’s later local review reports direct inspection of eleven selected manuscript images. It also reports comparisons using data for six transmitted narrations associated with three readers, ʿĀṣim, Nāfiʿ and Abū ʿAmr. These figures describe that review. They do not measure the full extent of the manuscript tradition.
+
+A reading and a narration of that reading are different units. Six narrations must not be advertised as six complete reading traditions. The remaining paths, individual attributions and details of transmission still need specialist checking.
+
+One question to leave open
+
+The relationship between a particular printed reproduction and the original to which it has been attributed needs documentary confirmation. A familiar shelf label cannot provide that confirmation on its own.
+
+PARTIAL / OPEN    —    Preserve the distinction between the images inspected and the rest of the material. No claim about all four witnesses at every location follows from this sample.
+
+Six disputes, six decisions
+
+The Arabic synthesis keeps several questions apart because winning an argument in one field does not settle a dispute in another.
+
+1   Creature and symbol   —   Begin with the creature or object identified in the account. A moral analogy needs an argument of its own.
+
+2   Sign and ordinary process   —   Observation can illuminate an ordinary process. It cannot decide in advance how a narrated sign must be read.
+
+3   Punishment and identity   —   A judgment concerning specified conduct gives no warrant for converting animal imagery into a hereditary accusation.
+
+4   One name, several roles   —   The dog at the cave, the panting comparison and the broader class of trained hunting animals call for distinct entries.
+
+5   Smallness and significance   —   The scale of a mosquito cannot measure the importance of an example. Read the response it elicits.
+
+6   Report and responsibility   —   The truth of a narrative includes the fact that someone lied. The speaker’s allegation remains attributable to the speaker.
+
+Method    —    For each decision, preserve the strongest objection and the kind of observation that could change the conclusion. A single confidence rating for the whole book would conceal these distinctions.
+
+Six patterns of responsibility
+
+The synthesis proposes six recurring patterns of guidance. Their value depends on whether the reader can trace them back to the passages from which they were drawn.
+
+Community and gathering   —   Read 6:38 beside the scenes of gathering in 54:6–8 and 101:4. The comparisons do not erase the distinct subjects of the passages.
+
+Use and accountability   —   Transport, warmth and food in 16:5–8 raise questions about responsibility for what has been placed at human disposal.
+
+Ritual and provision   —   In 22:36–37 sacrifice links devotion with food that reaches other people.
+
+Power and scale   —   The mosquito, the fly and the birds of surah 105 challenge different assumptions about what counts as powerful.
+
+Care and restraint   —   Read the treatment of animals in 4:119 and 5:3 within their respective arguments before deriving a wider ethical claim.
+
+Death and dignity   —   The raven in 5:31 brings a human failure into view through the simple act of scratching the earth.
+
+Boundary    —    The project offers these patterns as an interpretive synthesis. They are neither six new dictionary meanings nor automatic laws of human behaviour.
+
+The ethics of a comparison
+
+A striking comparison can make an excellent instrument of self-deception. I may read a warning about the misuse of knowledge and immediately think of a person I dislike.
+
+What has been selected?
+
+In 62:5 the donkey carrying volumes illuminates a failure to carry out a responsibility. The burden is visible. The obligation is unfulfilled. The comparison becomes less precise if I turn it into a general insult about intelligence.
+
+In 31:19 the subject is the manner of walking and the moderation of the voice. The same creature enters another argument. Moving an evaluative word from one passage into every use of the animal’s name destroys information.
+
+A more serious boundary
+
+The episodes concerning transgression and transformation in 2:65, 5:60 and 7:163–166 must be read with attention to whom the passage identifies and why. The series rejects using these accounts to attach animal names to an ethnic or religious population.
+
+The duty of justice in 5:8 presses hardest when the reader already feels hostility.
+
+Practical test    —    Before applying a comparison to someone else, identify the precise conduct under discussion. What in your own conduct could be examined by the same measure?
+
+Five paths from reading to conduct
+
+The companion reader arranges the material into five paths. Each is a proposal for practice. None has acquired empirical support merely by being placed beside a verse.
+
+1   Reports and discernment   —   The hoopoe, wolf and mosquito invite scrutiny of a messenger, an allegation and an example a listener may dismiss too quickly.
+
+2   Attention and stability   —   The moth, dog and spider prompt different questions about drift, persistent appetite and misplaced reliance.
+
+3   Courage and perception   —   The serpent, signs confronting Pharaoh, elephant and fly invite a comparison between appearances and power.
+
+4   Return and learning   —   Jonah’s ordeal and the raven’s lesson open questions about admitting fault, accepting care and learning from an unexpected source.
+
+5   Stewardship and fairness   —   Livestock, the she-camel, sacrifice and the ant direct attention to turns, provision and those exposed to unintended harm.
+
+Three scales of application
+
+Checking a rumour is an individual act. A second reviewer is an institutional arrangement. A public correction affects a community. A claim that one of these works needs evidence at the scale at which it is made.
+
+A study that has not taken place
+
+The proposed study carries the identifier H07. Its forms are blank. There have been no participants, no measurements and no demonstrated improvements. The voluntary reading calendar in Book 180 is a separate educational exercise.
+
+Two alternatives in the design
+
+A   Thirty days in total   —   Seven days of baseline observation, then twenty-three days of practice. Assessment on day 30 and proposed follow-up on day 60.
+
+B   Thirty days of practice   —   Seven days of baseline observation, then thirty days of practice. Assessment on day 37 and proposed follow-up on day 67.
+
+The alternatives change what “thirty days” means. A future team would have to select and register one version before enrolment.
+
+What might be observed?
+
+The four proposed areas concern checking reports, pausing before distraction, responding to mistakes or misuse of resources, and maintaining balance without harm. Each needs a clear definition and a rule for missing observations. No measure of behaviour can establish a person’s faith.
+
+DESIGNED / NOT YET EXECUTED    —    The safety gate remains CLOSED. This outline authorises no recruitment or intervention. Any future study requires independent review and safeguards, including the freedom to withdraw.
+
+A reader’s route back to the evidence
+
+This book ends with a way to challenge it. Choose the claim that seemed most persuasive on first reading. Find its address in the Arabic edition and try to write a better objection than the one I offered.
+
+Where to look in the Arabic volume
+
+Units 00–05   —   Definitions, counts, the twenty-one-term supplement, attribution of speech and the register of textual silence.
+
+Units 06–12   —   Commentaries, natural science, corrections, roots, mathānī, the comparative network and the four-codex atlas.
+
+Units 13–19   —   Independent judgments, six patterns of guidance, ethical limits, five applications, H07 and the concluding argument.
+
+Units 20–26   —   Audit procedures, cross-references, terminology, field materials, diagrams and the bibliography and its limits.
+
+Source verification, detailed readings, manuscript coverage, the broader comparison tests and the final definition remain open to the extent specified in the Arabic register. The publication gate remains CLOSED. This condensed text confers no release approval.
+
+Closing principle    —    I can ask a reader to respect the authority of revelation while inviting that same reader to correct my understanding of it. The second invitation gives practical meaning to the first.

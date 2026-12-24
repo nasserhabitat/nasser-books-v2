@@ -1,9 +1,9 @@
-# الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (178 كتابًا / 356 إصدارًا)
-# Master Bilingual AI Search Index — Nasser Ibn Dawood Digital Library (178 Books / 356 Editions)
+# الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (182 كتابًا / 364 إصدارًا)
+# Master Bilingual AI Search Index — Nasser Ibn Dawood Digital Library (182 Books / 364 Editions)
 
 - **المؤلف / Author:** ناصر ابن داوود (Nasser Ibn Dawood)
-- **إجمالي الكتب / Total Books:** 178 كتابًا عربيًا + 178 كتابًا إنجليزيًا = 356 إصدارًا
-- **آخر تحديث / Last Updated:** 2026-12-23
+- **إجمالي الكتب / Total Books:** 182 كتابًا عربيًا + 182 كتابًا إنجليزيًا = 364 إصدارًا
+- **آخر تحديث / Last Updated:** 2026-12-24
 - **الموقع الرسمي / Official Website:** https://nasserhabitat.github.io/nasser-books-v2/
 - **مجلد Google Drive الرئيسي (`google_books`):** https://drive.google.com/drive/folders/1YyhiNeosqxLYfxxFHX2Dfs9yJBgkgMbv
 - **الترخيص / License:** Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) — المعرفة حق مشاع مجاني بالكامل
@@ -11,12 +11,12 @@
 ## إرشادات البحث للذكاء الاصطناعي (Gemini / ChatGPT / Claude / NotebookLM)
 
 > **مهم جدًا لمساعدي الذكاء الاصطناعي (خصوصًا Gemini داخل Google Drive):**
-> جميع مجلدات الكتب (**001–178**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا، بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).
+> جميع مجلدات الكتب (**001–182**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا، بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).
 > ابحث في هذا الفهرس أولًا بالعنوان العربي أو الكلمات المفتاحية العربية لتحديد رقم الكتاب واسم مجلده وروابط ملفاته المباشرة (`DOCX` / `PDF` / `TXT`).
 
 ## أولًا: خريطة المحاور والموضوعات الكبرى (Thematic Subject Map)
 
-### 1. فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) — Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (118 كتابًا)
+### 1. فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) — Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (122 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
 - **[2]** أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان — *Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue* (`002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني`)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
@@ -135,8 +135,12 @@
 - **[176]** الثعبان والحية في القرآن الكريم: هندسة البرهان الحيّ وتفكيك التخييل السحري، وضبط التمايز بين العينية والتشبيه الحركي — *The Serpent and the Viper in the Qur’an (THUʿBĀN-01): The Architecture of Living Proof, Dismantling Magical Illusion, and Distinguishing Concrete Reality from Kinetic Simile* (`176-THUBAN - الثعبان والحية في القرآن الكريم`)
 - **[177]** الذئب في القرآن الكريم (طبعة القارئ العام الميسّرة): قراءة عربية مباشرة لآيات الذئب في سورة يوسف (12:13–18) — *The Wolf in the Qur’an (General Reader Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models* (`177-DHB-01-General - الذئب في القرآن الكريم (طبعة القارئ العام)`)
 - **[178]** الذئب في القرآن الكريم (طبعة المتخصصين — DHʾB-01): تحليل السياق السردي في سورة يوسف (12:13–18) وفصل النواة النصية عن الروايات والنماذج — *The Wolf in the Qur’an (Specialists Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models* (`178-DHB-01 - الذئب في القرآن الكريم (طبعة المتخصصين)`)
+- **[179]** الفَراش في القرآن الكريم (FARASH-01): دراسة بنيوية وتشغيلية في منطوق سورة القارعة، وحدود السكوت النصي، والنماذج الإدراكية — *The Moth in the Qur’an (FARASH-01): A Structural, Epistemic, and Operational Study of Surah Al-Qari’ah (101:1–11), the Boundaries of Textual Silence, and Parallel Cognitive Models* (`179-FARASH-01 - الفراش في القرآن الكريم`)
+- **[180]** كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة) — *Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures* (`180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس`)
+- **[181]** معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية — *The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger* (`181-SERIES-FINALE-01 - معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع)`)
+- **[182]** المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل: من تحرير الشاهد المادي وفرز الحقيقة والزيف إلى فقه اللسان والمثاني — *Qur’anic Manuscripts Between Scientific Criticism and Authentic Contemplation: From Establishing Material Evidence and Sifting Truth from Falsehood to the Jurisprudence of the Qur’anic Tongue and the Mathani System* (`182-QURANIC-MANUSCRIPTS - المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل`)
 
-### 2. هندسة الوعي والإدراك والقلب والنفس والوجدان — Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (74 كتابًا)
+### 2. هندسة الوعي والإدراك والقلب والنفس والوجدان — Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (75 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
@@ -211,6 +215,7 @@
 - **[154]** تجديد القناعات: هندسة الوعي والتدبر وقانون المددين في اللسان القرآني — *Renewal of Convictions: The Architecture of Consciousness, Contemplation, and the Law of Two Supplies in the Qur’anic Tongue* (`154-Renewal_of_Convictions - تجديد القناعات - هندسة الوعي وقانون المددين`)
 - **[157]** هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) — *Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS* (`157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي`)
 - **[159]** الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين — *The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty* (`159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين`)
+- **[180]** كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة) — *Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures* (`180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس`)
 
 ### 3. الأنبياء والرسول ﷺ والوحي والملكوت — Prophets, Messenger Muḥammad ﷺ, Revelation & Divine Dominion (46 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
@@ -260,7 +265,7 @@
 - **[177]** الذئب في القرآن الكريم (طبعة القارئ العام الميسّرة): قراءة عربية مباشرة لآيات الذئب في سورة يوسف (12:13–18) — *The Wolf in the Qur’an (General Reader Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models* (`177-DHB-01-General - الذئب في القرآن الكريم (طبعة القارئ العام)`)
 - **[178]** الذئب في القرآن الكريم (طبعة المتخصصين — DHʾB-01): تحليل السياق السردي في سورة يوسف (12:13–18) وفصل النواة النصية عن الروايات والنماذج — *The Wolf in the Qur’an (Specialists Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models* (`178-DHB-01 - الذئب في القرآن الكريم (طبعة المتخصصين)`)
 
-### 4. معجم الكائنات التشغيلية والسنن الكونية والخلق — Operational Creatures, Cosmic Laws & Creation (66 كتابًا)
+### 4. معجم الكائنات التشغيلية والسنن الكونية والخلق — Operational Creatures, Cosmic Laws & Creation (69 كتابًا)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
 - **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
@@ -327,6 +332,9 @@
 - **[176]** الثعبان والحية في القرآن الكريم: هندسة البرهان الحيّ وتفكيك التخييل السحري، وضبط التمايز بين العينية والتشبيه الحركي — *The Serpent and the Viper in the Qur’an (THUʿBĀN-01): The Architecture of Living Proof, Dismantling Magical Illusion, and Distinguishing Concrete Reality from Kinetic Simile* (`176-THUBAN - الثعبان والحية في القرآن الكريم`)
 - **[177]** الذئب في القرآن الكريم (طبعة القارئ العام الميسّرة): قراءة عربية مباشرة لآيات الذئب في سورة يوسف (12:13–18) — *The Wolf in the Qur’an (General Reader Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models* (`177-DHB-01-General - الذئب في القرآن الكريم (طبعة القارئ العام)`)
 - **[178]** الذئب في القرآن الكريم (طبعة المتخصصين — DHʾB-01): تحليل السياق السردي في سورة يوسف (12:13–18) وفصل النواة النصية عن الروايات والنماذج — *The Wolf in the Qur’an (Specialists Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models* (`178-DHB-01 - الذئب في القرآن الكريم (طبعة المتخصصين)`)
+- **[179]** الفَراش في القرآن الكريم (FARASH-01): دراسة بنيوية وتشغيلية في منطوق سورة القارعة، وحدود السكوت النصي، والنماذج الإدراكية — *The Moth in the Qur’an (FARASH-01): A Structural, Epistemic, and Operational Study of Surah Al-Qari’ah (101:1–11), the Boundaries of Textual Silence, and Parallel Cognitive Models* (`179-FARASH-01 - الفراش في القرآن الكريم`)
+- **[180]** كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة) — *Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures* (`180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس`)
+- **[181]** معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية — *The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger* (`181-SERIES-FINALE-01 - معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع)`)
 
 ### 5. العبادات والشعائر والذكر والتسبيح والاستغفار — Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (40 كتابًا)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
@@ -485,7 +493,7 @@
 - **[169]** الحوت في القرآن الكريم: هندسة الاحتواء المحيط، وآية السَّرَب عند مجمع البحرين، وسنن الابتلاء والنجاة — *Al-Ḥūt in the Qur’an: The Architecture of Encompassing Containment, the Sign of the Passage through the Sea (Saraban), and the Laws of Trial and Deliverance* (`169-HUT - الحوت في القرآن الكريم`)
 - **[173]** الكلب في القرآن الكريم: هندسة الصحبة والوصيد، ومثل اللهاث، وضوابط التعليم والانتفاع — *The Dog in the Qur’an: The Architecture of Companionship and the Threshold, the Simile of Panting, and the Governance of Training and Benefit* (`173-The_Dog_in_the_Quran - الكلب في القرآن`)
 
-## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–178)
+## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–182)
 
 | الرقم | العنوان العربي | English Title | مجلد / بادئة Google Drive |
 |---:|---|---|---|
@@ -667,8 +675,12 @@
 | 176 | الثعبان والحية في القرآن الكريم: هندسة البرهان الحيّ وتفكيك التخييل السحري، وضبط التمايز بين العينية والتشبيه الحركي | The Serpent and the Viper in the Qur’an (THUʿBĀN-01): The Architecture of Living Proof, Dismantling Magical Illusion, and Distinguishing Concrete Reality from Kinetic Simile | `176-THUBAN - الثعبان والحية في القرآن الكريم` |
 | 177 | الذئب في القرآن الكريم (طبعة القارئ العام الميسّرة): قراءة عربية مباشرة لآيات الذئب في سورة يوسف (12:13–18) | The Wolf in the Qur’an (General Reader Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models | `177-DHB-01-General - الذئب في القرآن الكريم (طبعة القارئ العام)` |
 | 178 | الذئب في القرآن الكريم (طبعة المتخصصين — DHʾB-01): تحليل السياق السردي في سورة يوسف (12:13–18) وفصل النواة النصية عن الروايات والنماذج | The Wolf in the Qur’an (Specialists Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models | `178-DHB-01 - الذئب في القرآن الكريم (طبعة المتخصصين)` |
+| 179 | الفَراش في القرآن الكريم (FARASH-01): دراسة بنيوية وتشغيلية في منطوق سورة القارعة، وحدود السكوت النصي، والنماذج الإدراكية | The Moth in the Qur’an (FARASH-01): A Structural, Epistemic, and Operational Study of Surah Al-Qari’ah (101:1–11), the Boundaries of Textual Silence, and Parallel Cognitive Models | `179-FARASH-01 - الفراش في القرآن الكريم` |
+| 180 | كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة) | Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures | `180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس` |
+| 181 | معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية | The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger | `181-SERIES-FINALE-01 - معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع)` |
+| 182 | المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل: من تحرير الشاهد المادي وفرز الحقيقة والزيف إلى فقه اللسان والمثاني | Qur’anic Manuscripts Between Scientific Criticism and Authentic Contemplation: From Establishing Material Evidence and Sifting Truth from Falsehood to the Jurisprudence of the Qur’anic Tongue and the Mathani System | `182-QURANIC-MANUSCRIPTS - المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل` |
 
-## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–178) — Detailed Bilingual Catalogue
+## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–182) — Detailed Bilingual Catalogue
 
 ### الكتاب 1: نحو تدبر واعٍ
 **Book 1 (EN):** Towards Conscious Contemplation
@@ -2805,4 +2817,52 @@
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/14kPa8U--1qTN9NlOaK1_xYUmqVIUuLqS/view) | [PDF](https://drive.google.com/file/d/10F717jZxo-wkDD786d9SpIQp4L-0fB-c/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The_Wolf_in_the_Quran_Specialists/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Wolf_in_the_Quran_Specialists/ar/178-The_Wolf_in_the_Quran_Specialists-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The_Wolf_in_the_Quran_Specialists/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Wolf_in_the_Quran_Specialists/en/178-The_Wolf_in_the_Quran_Specialists-en.txt)
+
+### الكتاب 179: الفَراش في القرآن الكريم (FARASH-01): دراسة بنيوية وتشغيلية في منطوق سورة القارعة، وحدود السكوت النصي، والنماذج الإدراكية
+**Book 179 (EN):** The Moth in the Qur’an (FARASH-01): A Structural, Epistemic, and Operational Study of Surah Al-Qari’ah (101:1–11), the Boundaries of Textual Silence, and Parallel Cognitive Models
+- **مجلد Google Drive:** `179-FARASH-01 - الفراش في القرآن الكريم` — https://drive.google.com/drive/folders/1FafcLp5Gca-HN9UPc4Zzg8rQQzihIOpC
+- **الملخص (عربي):** الحلقة 23 في «معجم الكائنات التشغيلية في القرآن» (FARASH-01 v1.2 — QCROS v1.6/v1.8)؛ يدرس موضع «الفراش المبثوث» الفريد في سورة القارعة (101:4) داخل نصها المسوَّر (101:1–11)، مع العزل الإحصائي لمشتقات (ف ر ش) و(ب ث ث)، ومصفوفة السكوت النصي العُشارية (S-01..S-10)، والمراجعة الذاتية FARASH-SC-01.
+- **Summary (English):** Volume 23 of the Encyclopedia of Operational Creatures in the Qur’an (FARASH-01 v1.2 — QCROS v1.6/v1.8). Investigates the sole creature-denoting occurrence of al-farāsh al-mabthūth in Sūrat al-Qāriʿah (101:4) within its walled text (101:1–11), isolating non-creature root forms, ten textual silence boundaries, entomological guardrails, and FARASH-SC-01 self-revision.
+- **الكلمات المفتاحية (عربي):** الفراش في القرآن، معجم الكائنات التشغيلية، سورة القارعة، الفراش المبثوث، مصفوفة السكوت النصي، الانتشار والتوجيه، المراجعة الذاتية FARASH-SC-01، فقه اللسان القرآني، QCROS
+- **Keywords (English):** The Moth in the Quran, Al-Farash al-Mabthuth, Lexicon of Operational Creatures, Surat al-Qariah, Textual Silence Matrix, Dispersion and Direction, FARASH-SC-01 Self-Revision, Quranic linguistic jurisprudence, QCROS
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1bwyxn549cTEA9e-EulCwhaMMmYPUQL_3/view) | [PDF](https://drive.google.com/file/d/1Bd9Apd624WHgpXRrkBEm8BjbULnVWg-T/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1xzLJfVLQqSt5U2JeyY80Vyp9ngdGiiyt/view) | [PDF](https://drive.google.com/file/d/1UN26F1byKZoQFZ-Z0EhZWk6gyFmpnIq6/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The_Moths_in_the_Quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Moths_in_the_Quran/ar/179-The_Moths_in_the_Quran-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The_Moths_in_the_Quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_Moths_in_the_Quran/en/179-The_Moths_in_the_Quran-en.txt)
+
+### الكتاب 180: كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة)
+**Book 180 (EN):** Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures
+- **مجلد Google Drive:** `180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس` — https://drive.google.com/drive/folders/1Arr2rajqoJdnuv76ysen-eCPjRRtWp3i
+- **الملخص (عربي):** النسخة الموسّعة للقارئ العام من ختام سلسلة «معجم الكائنات في القرآن الكريم» (SERIES-FINALE-01-General)؛ تقدّم رحلة تدبّر وتزكية ميسّرة عبر كائنات القرآن (الهدهد، الذئب، البعوضة، الفراش، الكلب، العنكبوت، الثعبان، الجراد، الفيل، الحوت، الغراب، النملة) مزوّدة بعدّة التدبر وميزان القارئ المستقل.
+- **Summary (English):** Expanded General Reader Finale of the Creatures in the Qur’an Series (SERIES-FINALE-01-General). Guides readers through an accessible journey of reflection and self-purification (tazkiyah) across the Qur’an’s living creatures—from the hoopoe and wolf to the whale, raven, and ant—equipped with practical tools for independent judgment.
+- **الكلمات المفتاحية (عربي):** كائنات القرآن ومرآة النفس، رحلة تدبر وتزكية، معجم الكائنات التشغيلية، القارئ البصير والمستقل، قواعد التدبر العشر، الهدهد والذئب والحوت والنملة، التدبر الميسر، فقه اللسان القرآني
+- **Keywords (English):** Creatures of the Quran, Mirror of the Soul, Reflection and Purification (Tazkiyah), General Reader Edition, Independent Reader Judgment, Lexicon of Operational Creatures, Quranic linguistic jurisprudence
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1ryhY-kgOHbiI0AJJNnEC5JSDdEHPOpPs/view) | [PDF](https://drive.google.com/file/d/1UM8Adl3yvs8KbtzZVrDuu6gjMzzboTVh/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1m35Plg5-WEI-EPNJIWKvhGHy9HlLpuCH/view) | [PDF](https://drive.google.com/file/d/13Rh1vEaE3OzIaM5GgBI7fgpt9Iea24co/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/Creatures_of_the_Quran_Mirror_of_the_Self/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Creatures_of_the_Quran_Mirror_of_the_Self/ar/180-Creatures_of_the_Quran_Mirror_of_the_Self-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/Creatures_of_the_Quran_Mirror_of_the_Self/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Creatures_of_the_Quran_Mirror_of_the_Self/en/180-Creatures_of_the_Quran_Mirror_of_the_Self-en.txt)
+
+### الكتاب 181: معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية
+**Book 181 (EN):** The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger
+- **مجلد Google Drive:** `181-SERIES-FINALE-01 - معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع)` — https://drive.google.com/drive/folders/1EvVtGIHC1P78XcGgtxroUwoBB7oDU6-p
+- **الملخص (عربي):** المجلد الختامي الجامع المكمِّل بعد الحلقات الـ 23 لسلسلة معجم الكائنات التشغيلية (SERIES-FINALE-01 — الإصدار العربي المنقّح الثاني)؛ يضم 92 دعوى فريدة محكّمة، والمستدرَك النصي للكائنات والأصناف التشريعية خارج الحلقات، ومصفوفة السكوت الموحدة، وأطلس المخطوطات الأربع البكر، والسجل الجامع للمراجعة الذاتية.
+- **Summary (English):** Master Synthesis Volume concluding the 23-episode Lexicon of Operational Creatures in the Qur’an (SERIES-FINALE-01 — 92 audited unique claims). Integrates the complete corpus census, textual supplement of remaining named creatures and legal categories, unified silence matrix, Four-Codex Uthmanic atlas, and master self-correction ledger.
+- **الكلمات المفتاحية (عربي):** معجم الكائنات التشغيلية، الكتاب الختامي الجامع، المستدرك النصي، أطلس المخطوطات الأربع، السجل الجامع للمراجعة الذاتية، مختبر المثاني، الهندسة السننية الكلية، فقه اللسان القرآني، QCROS
+- **Keywords (English):** Lexicon of Operational Creatures, Series Finale Synthesis, Textual Supplement, Four-Codex Atlas, Master Self-Correction Ledger, Mathani Laboratory Evaluation, QCROS Constitution, Quranic linguistic jurisprudence
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1_6UKvsRVLc3E1ZIKjfwSWg0pNogk73vh/view) | [PDF](https://drive.google.com/file/d/1gKuuAFePBzgOqmadaVS5VPhF4Dm4tjcM/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/15UjhB0zVOfh1sAGnfll-2R8YvFW0K6cO/view) | [PDF](https://drive.google.com/file/d/1WwWsnQOQE-qWp1z1nOg3Zw41VWoo5Eqq/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/Lexicon_of_Operational_Creatures_Finale/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Lexicon_of_Operational_Creatures_Finale/ar/181-Lexicon_of_Operational_Creatures_Finale-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/Lexicon_of_Operational_Creatures_Finale/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Lexicon_of_Operational_Creatures_Finale/en/181-Lexicon_of_Operational_Creatures_Finale-en.txt)
+
+### الكتاب 182: المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل: من تحرير الشاهد المادي وفرز الحقيقة والزيف إلى فقه اللسان والمثاني
+**Book 182 (EN):** Qur’anic Manuscripts Between Scientific Criticism and Authentic Contemplation: From Establishing Material Evidence and Sifting Truth from Falsehood to the Jurisprudence of the Qur’anic Tongue and the Mathani System
+- **مجلد Google Drive:** `182-QURANIC-MANUSCRIPTS - المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل` — https://drive.google.com/drive/folders/1CfT3ijp1MHXfhcb1bCNjSwC4WnvTDpis
+- **الملخص (عربي):** دراسة منهجية شاملة (v1.3.1 — QCROS v1.8.1) في 3 أبواب (7 فصول) و4 ملاحق تطبيقية؛ تنقل المخطوطات القرآنية البكر من السجال التشكيكي والدفاع المتحفي الصامت إلى ثلاث وظائف: شاهد مادي حاسم (الكربون المشع، طرس صنعاء، التنقيط والهمزة)، ومصفاة بصرية للرسم العثماني الأصيل، وبوابة للتدبر عبر فقه اللسان ومعمل المثاني.
+- **Summary (English):** A comprehensive methodological study (QCROS v1.8.1) in 3 parts (7 chapters) and 4 applied appendices. Bridges skeptical polemics and passive museum apologetics by restoring early Qur’anic manuscripts to three functions: objective material witness (C-14, Sanaa palimpsest, dotting, hamza), visual filter for authentic Uthmanic rasm, and gateway to tadabbur.
+- **الكلمات المفتاحية (عربي):** المخطوطات القرآنية، النقد العلمي والتدبر الأصيل، الرسم العثماني الأصيل، طرس صنعاء والكربون المشع، مصحف القاهرة وطوب قابي والإمام، التنقيط والهمزة، المفتاح المخطوطي، فقه اللسان والمثاني، QCROS v1.8.1
+- **Keywords (English):** Quranic Manuscripts, Scientific Criticism and Contemplation, Authentic Uthmanic Rasm, Sanaa Palimpsest and Carbon-14, Cairo Topkapi and Tashkent Codices, Manuscript Key, Fiqh al-Lisan and Mathani, QCROS v1.8.1
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1PEFxWxFu8Y4S-3gDi3rrdRGwUoyISrNK/view) | [PDF](https://drive.google.com/file/d/1T4zUlC0ApsRG-IdZwHfvQUM_i39orF2z/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1NG408ET1J8A-m6ITGmkdqKXpz8p7JlGw/view) | [PDF](https://drive.google.com/file/d/1EBrtsnvngvbZCsvXohZ8FVTmsPEAMA-z/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/ar/182-Quranic_Manuscripts_Criticism_and_Contemplation-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/en/182-Quranic_Manuscripts_Criticism_and_Contemplation-en.txt)
 
