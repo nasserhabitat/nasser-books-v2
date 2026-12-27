@@ -1,9 +1,9 @@
-# الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (182 كتابًا / 364 إصدارًا)
-# Master Bilingual AI Search Index — Nasser Ibn Dawood Digital Library (182 Books / 364 Editions)
+# الفهرس الجامع لمكتبة ناصر ابن داوود الرقمية (185 كتابًا / 370 إصدارًا)
+# Master Bilingual AI Search Index — Nasser Ibn Dawood Digital Library (185 Books / 370 Editions)
 
 - **المؤلف / Author:** ناصر ابن داوود (Nasser Ibn Dawood)
-- **إجمالي الكتب / Total Books:** 182 كتابًا عربيًا + 182 كتابًا إنجليزيًا = 364 إصدارًا
-- **آخر تحديث / Last Updated:** 2026-12-24
+- **إجمالي الكتب / Total Books:** 185 كتابًا عربيًا + 185 كتابًا إنجليزيًا = 370 إصدارًا
+- **آخر تحديث / Last Updated:** 2026-12-27
 - **الموقع الرسمي / Official Website:** https://nasserhabitat.github.io/nasser-books-v2/
 - **مجلد Google Drive الرئيسي (`google_books`):** https://drive.google.com/drive/folders/1YyhiNeosqxLYfxxFHX2Dfs9yJBgkgMbv
 - **الترخيص / License:** Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) — المعرفة حق مشاع مجاني بالكامل
@@ -11,12 +11,12 @@
 ## إرشادات البحث للذكاء الاصطناعي (Gemini / ChatGPT / Claude / NotebookLM)
 
 > **مهم جدًا لمساعدي الذكاء الاصطناعي (خصوصًا Gemini داخل Google Drive):**
-> جميع مجلدات الكتب (**001–182**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا، بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).
+> جميع مجلدات الكتب (**001–185**) موحّدة الآن داخل مجلد واحد (`google_books`) بأسماء ثنائية اللغة مرقّمة تسلسليًا، بينما تستخدم الملفات الداخلية بادئة رقمية وإنجليزية (`ar`/`en`).
 > ابحث في هذا الفهرس أولًا بالعنوان العربي أو الكلمات المفتاحية العربية لتحديد رقم الكتاب واسم مجلده وروابط ملفاته المباشرة (`DOCX` / `PDF` / `TXT`).
 
 ## أولًا: خريطة المحاور والموضوعات الكبرى (Thematic Subject Map)
 
-### 1. فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) — Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (122 كتابًا)
+### 1. فقه اللسان القرآني والمنهجية ونظام المثاني وبروتوكول التحقيق (QCROS) — Qur'anic Linguistic Jurisprudence, Methodology, Mathānī & QCROS (125 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
 - **[2]** أنوار البيان في رسم المصحف العثماني: الكشف عن أسرار اللسان — *Anwar Al-Bayan in the Drawing of the Ottoman Quran: Unveiling the Secrets of the Tongue* (`002-anwar-al-bayan - أنوار البيان في رسم المصحف العثماني`)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
@@ -139,8 +139,11 @@
 - **[180]** كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة) — *Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures* (`180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس`)
 - **[181]** معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية — *The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger* (`181-SERIES-FINALE-01 - معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع)`)
 - **[182]** المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل: من تحرير الشاهد المادي وفرز الحقيقة والزيف إلى فقه اللسان والمثاني — *Qur’anic Manuscripts Between Scientific Criticism and Authentic Contemplation: From Establishing Material Evidence and Sifting Truth from Falsehood to the Jurisprudence of the Qur’anic Tongue and the Mathani System* (`182-QURANIC-MANUSCRIPTS - المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل`)
+- **[183]** الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون — *At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos* (`183-At_Tur_in_the_Quran`)
+- **[184]** معنى الجزية في القرآن الكريم: دراسة لسانية بنيوية ومقارنة منهجية بين التفسير الموروث والقراءات المعاصرة — *The Meaning of Jizya in the Qur’an: A Structural Linguistic and Methodological Study Between Classical Exegesis and Contemporary Readings* (`184-Meaning_of_Jizya_in_the_Quran`)
+- **[185]** عالم الصوت الخفي في القرآن الكريم: من فيزياء الموجة وبلاغة الجرس إلى هندسة الوحي وتشغيل الوعي — *The Hidden World of Sound in the Qur’an: From Wave Physics and Acoustic Eloquence to the Architecture of Revelation and the Operation of Consciousness* (`185-Hidden_World_of_Sound_in_the_Quran`)
 
-### 2. هندسة الوعي والإدراك والقلب والنفس والوجدان — Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (75 كتابًا)
+### 2. هندسة الوعي والإدراك والقلب والنفس والوجدان — Architecture of Consciousness, Cognition, Heart, Nafs & Conscience (76 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
@@ -216,8 +219,9 @@
 - **[157]** هندسة الإغواء الشيطاني وآليات تحصين الوعي: دراسة في فقه اللسان القرآني وبنية النفس والمنظومات المضللة وفق بروتوكول التحقيق (QCROS) — *Engineering Satanic Enticement and Mechanisms of Consciousness Fortification: A Study in Qur’anic Tongue Jurisprudence, the Structure of the Self, and Misleading Systems Under QCROS* (`157-Engineering_Satanic_Enticement_Consciousness_Fortification - هندسة الإغواء الشيطاني وآليات تحصين الوعي`)
 - **[159]** الدابة في القرآن الكريم: من هندسة الحياة والحركة والأمم إلى حدود المعرفة وهندسة اليقين — *The Creature (Dābbah) in the Qur’an: From the Architecture of Life, Movement, and Communities to the Boundaries of Knowledge and Certainty* (`159-The_Creature_Dabbah_in_the_Quran - الدابة في القرآن الكريم - هندسة الحياة واليقين`)
 - **[180]** كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة) — *Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures* (`180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس`)
+- **[183]** الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون — *At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos* (`183-At_Tur_in_the_Quran`)
 
-### 3. الأنبياء والرسول ﷺ والوحي والملكوت — Prophets, Messenger Muḥammad ﷺ, Revelation & Divine Dominion (46 كتابًا)
+### 3. الأنبياء والرسول ﷺ والوحي والملكوت — Prophets, Messenger Muḥammad ﷺ, Revelation & Divine Dominion (47 كتابًا)
 - **[1]** نحو تدبر واعٍ — *Towards Conscious Contemplation* (`001-conscious-contemplation - نحو تدبر واعٍ`)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
@@ -264,8 +268,9 @@
 - **[176]** الثعبان والحية في القرآن الكريم: هندسة البرهان الحيّ وتفكيك التخييل السحري، وضبط التمايز بين العينية والتشبيه الحركي — *The Serpent and the Viper in the Qur’an (THUʿBĀN-01): The Architecture of Living Proof, Dismantling Magical Illusion, and Distinguishing Concrete Reality from Kinetic Simile* (`176-THUBAN - الثعبان والحية في القرآن الكريم`)
 - **[177]** الذئب في القرآن الكريم (طبعة القارئ العام الميسّرة): قراءة عربية مباشرة لآيات الذئب في سورة يوسف (12:13–18) — *The Wolf in the Qur’an (General Reader Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models* (`177-DHB-01-General - الذئب في القرآن الكريم (طبعة القارئ العام)`)
 - **[178]** الذئب في القرآن الكريم (طبعة المتخصصين — DHʾB-01): تحليل السياق السردي في سورة يوسف (12:13–18) وفصل النواة النصية عن الروايات والنماذج — *The Wolf in the Qur’an (Specialists Edition — DHʾB-01): Narrative Framing in Sūrat Yūsuf (12:13–18), Epistemic Boundaries, and Operational Models* (`178-DHB-01 - الذئب في القرآن الكريم (طبعة المتخصصين)`)
+- **[183]** الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون — *At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos* (`183-At_Tur_in_the_Quran`)
 
-### 4. معجم الكائنات التشغيلية والسنن الكونية والخلق — Operational Creatures, Cosmic Laws & Creation (69 كتابًا)
+### 4. معجم الكائنات التشغيلية والسنن الكونية والخلق — Operational Creatures, Cosmic Laws & Creation (71 كتابًا)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
 - **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
@@ -335,8 +340,10 @@
 - **[179]** الفَراش في القرآن الكريم (FARASH-01): دراسة بنيوية وتشغيلية في منطوق سورة القارعة، وحدود السكوت النصي، والنماذج الإدراكية — *The Moth in the Qur’an (FARASH-01): A Structural, Epistemic, and Operational Study of Surah Al-Qari’ah (101:1–11), the Boundaries of Textual Silence, and Parallel Cognitive Models* (`179-FARASH-01 - الفراش في القرآن الكريم`)
 - **[180]** كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة) — *Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures* (`180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس`)
 - **[181]** معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية — *The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger* (`181-SERIES-FINALE-01 - معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع)`)
+- **[183]** الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون — *At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos* (`183-At_Tur_in_the_Quran`)
+- **[185]** عالم الصوت الخفي في القرآن الكريم: من فيزياء الموجة وبلاغة الجرس إلى هندسة الوحي وتشغيل الوعي — *The Hidden World of Sound in the Qur’an: From Wave Physics and Acoustic Eloquence to the Architecture of Revelation and the Operation of Consciousness* (`185-Hidden_World_of_Sound_in_the_Quran`)
 
-### 5. العبادات والشعائر والذكر والتسبيح والاستغفار — Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (40 كتابًا)
+### 5. العبادات والشعائر والذكر والتسبيح والاستغفار — Worship, Rituals, Dhikr, Tasbīḥ & Istighfār (42 كتابًا)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
 - **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
@@ -377,6 +384,8 @@
 - **[166]** الكبش والفداء في مشهد الذبح العظيم: دراسة بنيوية وتشغيلية في فقه الذبح والنحر والهدي والفداء — *The Ram and the Ransom in the Scene of the Mighty Sacrifice: A Structural and Operational Study in Dhabḥ, Naḥr, Hady, and Fidāʾ* (`166-DHIBH-الكبش-والذبح-العظيم`)
 - **[167]** الطير في القرآن الكريم: سنن الإمساك والتسبيح والأممية، وهندسة المنطق والإرسال والبلاغ — *The Bird in the Qur’an: Sunan of Suspension, Glorification, and Communal Order under QCROS v1.6* (`167-The_Bird_in_the_Quran - الطير في القرآن`)
 - **[174]** خيانة الأمانة المعرفية ونهاية عصر الوصاية: نحو «حجّ معرفي» و«ردم دستوري» يستعيد القلم والسنن والارتقاء — *The Betrayal of Intellectual Trust and the End of the Era of Guardianship: Toward a Cognitive Hajj and a Constitutional Rampart Reclaiming the Pen, Divine Laws (Sunan), and Civilizational Ascent* (`174-The_Betrayal_of_Intellectual - خيانة الأمانة المعرفية ونهاية عصر الوصاية`)
+- **[183]** الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون — *At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos* (`183-At_Tur_in_the_Quran`)
+- **[185]** عالم الصوت الخفي في القرآن الكريم: من فيزياء الموجة وبلاغة الجرس إلى هندسة الوحي وتشغيل الوعي — *The Hidden World of Sound in the Qur’an: From Wave Physics and Acoustic Eloquence to the Architecture of Revelation and the Operation of Consciousness* (`185-Hidden_World_of_Sound_in_the_Quran`)
 
 ### 6. التشريع والأحكام والأسرة والاقتصاد والربا والميراث — Jurisprudence, Rulings, Family, Economics, Ribā & Inheritance (38 كتابًا)
 - **[15]** الدم — *Blood - the code of existence that we neglected* (`015-blood - الدم`)
@@ -418,7 +427,7 @@
 - **[148]** وادي النمل وهندسة الاستخلاف في القرآن الكريم: مفهوم «النملة» بين الكائن البيولوجي والوظيفة التشغيلية، وتدبّر معنى «القول» في ضوء السنن الإلهية — *The Valley of the Ants and the Engineering of Stewardship in the Qur’an: The “Ant” between Biological Identity and Operational Meaning* (`148-Valley_of_the_Ants - وادي النمل وهندسة الاستخلاف في القرآن الكريم`)
 - **[149]** هندسة الوحي الفطري ومسارات الاستخلاف في القرآن الكريم: مفهوم «النحل» بين الكائن الحي، وشبكات الإنتاج المعرفي، ومدرسة الشفاء المقطّر — *The Engineering of Innate Revelation and Pathways of Stewardship in the Qur’an: The Bee between Biological Life, Knowledge-Production Networks, and the School of Distilled Healing* (`149-The_Bee_Innate_Revelation_and_Stewardship - النحل - هندسة الوحي الفطري ومسارات الاستخلاف`)
 
-### 7. هندسة الجزاء والموت والانبعاث والآخرة والسنن التاريخية — Recompense Engineering, Death, Resurrection, Hereafter & Historical Sunan (45 كتابًا)
+### 7. هندسة الجزاء والموت والانبعاث والآخرة والسنن التاريخية — Recompense Engineering, Death, Resurrection, Hereafter & Historical Sunan (46 كتابًا)
 - **[3]** تغيير المفاهيم — *Changing the Concepts* (`003-changing-the-concepts - تغيير المفاهيم`)
 - **[4]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 1 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 1* (`004-editing-the-quranic-terminology-tome1 - تحرير المصطلح القرآني - المجلد 1`)
 - **[5]** تحرير المصطلح القرآني: دراسة تطبيقية في فقه اللسان القرآني - المجلد 2 — *Clarifying the Qur'anic Terminology: An Applied Study in the Jurisprudence of the Qur'anic Tongue - Tome 2* (`005-editing-the-quranic-terminology-tome2 - تحرير المصطلح القرآني - المجلد 2`)
@@ -464,8 +473,9 @@
 - **[170]** الغراب في القرآن الكريم: المبعوث الصامت، وهندسة المواراة والتعلّم بالملاحظة، وميزان البعث والإرسال — *The Raven in the Qur’an: The Silent Envoy, the Architecture of Concealment, Observational Learning, and the Balance of Baʿth and Irsāl* (`170-THE_RAVEN_IN_THE QUR_AN - الغراب في القرآن`)
 - **[172]** الجراد والقُمَّل (مع الضفادع) في القرآن الكريم: هندسة الآيات المفصَّلات، وتفكيك الطغيان، ومشهد الانتشار يوم البعث — *Locusts, Qummal, and Frogs in the Qur’an: The Architecture of Distinct Signs, the Dismantling of Tyranny, and the Scene of Dispersal at Resurrection* (`172-JARAD-QAML - الجراد والقمل والضفادع في القرآن الكريم`)
 - **[174]** خيانة الأمانة المعرفية ونهاية عصر الوصاية: نحو «حجّ معرفي» و«ردم دستوري» يستعيد القلم والسنن والارتقاء — *The Betrayal of Intellectual Trust and the End of the Era of Guardianship: Toward a Cognitive Hajj and a Constitutional Rampart Reclaiming the Pen, Divine Laws (Sunan), and Civilizational Ascent* (`174-The_Betrayal_of_Intellectual - خيانة الأمانة المعرفية ونهاية عصر الوصاية`)
+- **[184]** معنى الجزية في القرآن الكريم: دراسة لسانية بنيوية ومقارنة منهجية بين التفسير الموروث والقراءات المعاصرة — *The Meaning of Jizya in the Qur’an: A Structural Linguistic and Methodological Study Between Classical Exegesis and Contemporary Readings* (`184-Meaning_of_Jizya_in_the_Quran`)
 
-### 8. تدبر السور القرآنية والأسماء الحسنى — Contemplation of Qur'anic Sūrahs & Divine Names (26 كتابًا)
+### 8. تدبر السور القرآنية والأسماء الحسنى — Contemplation of Qur'anic Sūrahs & Divine Names (27 كتابًا)
 - **[14]** الأسماء الحسنى الوظيفية في القرآن الكريم: دراسة توقيفية تحليلية لدلالات التدبير الإلهي — *The Functional Beautiful Names in the Holy Quran: An Analytical Discretionary Study of the Connotations of Divine Management* (`014-names-in-the-holy - الأسماء الحسنى الوظيفية في القرآن الكريم`)
 - **[29]** كتاب الإنسان والاستخلاف — *The Book of Human and Stewardship* (`029-human - كتاب الإنسان والاستخلاف`)
 - **[37]**  مرايا الكهف: الهندسة القرآنية لقانون الفتن ومسار الاستخلاف  — *Mirrors of the Cave - A Conceptual Journey into the Soul, Language, and the Sanctuary of the Word * (`037-cave - مرايا الكهف - الهندسة القرآنية لقانون الفتن`)
@@ -492,8 +502,9 @@
 - **[168]** الخيل والبغال والحمير في القرآن الكريم: دراسة في التسخير والركوب والزينة والردع والأمثال — *Horses, Mules, and Donkeys in the Qur’an: A Study of Taskhīr, Riding, Adornment, Deterrence, and Parables* (`168-KHAYL-01_English_Meaning_Abridged - الخيل والبغال والحمير في القرآن`)
 - **[169]** الحوت في القرآن الكريم: هندسة الاحتواء المحيط، وآية السَّرَب عند مجمع البحرين، وسنن الابتلاء والنجاة — *Al-Ḥūt in the Qur’an: The Architecture of Encompassing Containment, the Sign of the Passage through the Sea (Saraban), and the Laws of Trial and Deliverance* (`169-HUT - الحوت في القرآن الكريم`)
 - **[173]** الكلب في القرآن الكريم: هندسة الصحبة والوصيد، ومثل اللهاث، وضوابط التعليم والانتفاع — *The Dog in the Qur’an: The Architecture of Companionship and the Threshold, the Simile of Panting, and the Governance of Training and Benefit* (`173-The_Dog_in_the_Quran - الكلب في القرآن`)
+- **[183]** الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون — *At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos* (`183-At_Tur_in_the_Quran`)
 
-## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–182)
+## ثانيًا: جدول الربط السريع بين العناوين العربية ومجلدات/ملفات Google Drive الإنجليزية (1–185)
 
 | الرقم | العنوان العربي | English Title | مجلد / بادئة Google Drive |
 |---:|---|---|---|
@@ -679,8 +690,11 @@
 | 180 | كائنات القرآن ومرآة النفس: رحلة تدبّر وتزكية في آيات الكائنات الحيّة (نسخة القارئ العام الموسَّعة) | Creatures of the Qur’ān and the Mirror of the Soul: A Journey of Reflection and Purification Through Verses of Living Creatures | `180-SERIES-FINALE-01-General - كائنات القرآن ومرآة النفس` |
 | 181 | معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع المكمِّل): الهندسة الكلية، والمستدرَك النصي، وأطلس المخطوطات، والسجل الجامع للمراجعة الذاتية | The Lexicon of Operational Creatures in the Qur’ān (Master Finale — SERIES-FINALE-01): Master Architecture, Textual Supplement, Four-Codex Atlas & Self-Correction Ledger | `181-SERIES-FINALE-01 - معجم الكائنات التشغيلية في القرآن الكريم (الكتاب الختامي الجامع)` |
 | 182 | المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل: من تحرير الشاهد المادي وفرز الحقيقة والزيف إلى فقه اللسان والمثاني | Qur’anic Manuscripts Between Scientific Criticism and Authentic Contemplation: From Establishing Material Evidence and Sifting Truth from Falsehood to the Jurisprudence of the Qur’anic Tongue and the Mathani System | `182-QURANIC-MANUSCRIPTS - المخطوطات القرآنية بين النقد العلمي والتدبر الأصيل` |
+| 183 | الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون | At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos | `183-At_Tur_in_the_Quran-ar/en` |
+| 184 | معنى الجزية في القرآن الكريم: دراسة لسانية بنيوية ومقارنة منهجية بين التفسير الموروث والقراءات المعاصرة | The Meaning of Jizya in the Qur’an: A Structural Linguistic and Methodological Study Between Classical Exegesis and Contemporary Readings | `184-Meaning_of_Jizya_in_the_Quran-ar/en` |
+| 185 | عالم الصوت الخفي في القرآن الكريم: من فيزياء الموجة وبلاغة الجرس إلى هندسة الوحي وتشغيل الوعي | The Hidden World of Sound in the Qur’an: From Wave Physics and Acoustic Eloquence to the Architecture of Revelation and the Operation of Consciousness | `185-Hidden_World_of_Sound_in_the_Quran-ar/en` |
 
-## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–182) — Detailed Bilingual Catalogue
+## ثالثًا: البطاقة التفصيلية لجميع الكتب (1–185) — Detailed Bilingual Catalogue
 
 ### الكتاب 1: نحو تدبر واعٍ
 **Book 1 (EN):** Towards Conscious Contemplation
@@ -2865,4 +2879,40 @@
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1NG408ET1J8A-m6ITGmkdqKXpz8p7JlGw/view) | [PDF](https://drive.google.com/file/d/1EBrtsnvngvbZCsvXohZ8FVTmsPEAMA-z/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/ar/182-Quranic_Manuscripts_Criticism_and_Contemplation-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/en/182-Quranic_Manuscripts_Criticism_and_Contemplation-en.txt)
+
+### الكتاب 183: الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون
+**Book 183 (EN):** At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos
+- **بادئة الملفات في Google Drive:** `183-At_Tur_in_the_Quran-ar.*` / `183-At_Tur_in_the_Quran-en.*`
+- **الملخص (عربي):** دراسة بنيوية ولسانية ومنهجية شاملة لسورة الطور وتجليات «الطور» في القرآن الكريم (183-AT-TUR v1.1 — QCROS v1.8.1)؛ تتبع جذر (ط-و-ر) في مواضعه الأحد عشر، وخماسية القسم في مطلع السورة، وتساؤلات «أم» الخمس عشرة في الحجاج العقلي، وتجربة موسى عليه السلام والصعق، مع استدراك تحكيمي للأطروحات المخطوطية واللسانية المقاومة.
+- **Summary (English):** Condensed Conceptual English Edition (183-AT-TUR v1.1-EN | QCROS v1.8.1). A structural, linguistic, and epistemic study of Sūrat al-Ṭūr and the eleven Qur’anic occurrences of root ṭ-w-r, analyzing the fivefold opening oath, the fifteen rhetorical ‘am’ interrogatives, the Mosaic Sinai encounter, and disciplined adjudication of counter-theses.
+- **الكلمات المفتاحية (عربي):** الطور في القرآن، سورة الطور، فقه اللسان القرآني، هندسة الوعي، جذر ط-و-ر، خماسية القسم القرآني، الحجاج العقلي وتساؤلات أم، تجربة موسى عليه السلام، QCROS
+- **Keywords (English):** At-Tur in the Quran, Surah At-Tur, Quranic linguistic jurisprudence, Consciousness Engineering, Root t-w-r, Fivefold Oath, Rational Argumentation, Prophet Moses at Sinai, QCROS
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/170-ZfRilscA3-CaJ1kzkMZIJjQ_g_tVh/view) | [PDF](https://drive.google.com/file/d/1AgB1gmSnmThak2wfu7H_aP18tnVBE3P_/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1fhB_X82wgMZtAGAUv4Pi8IFlpf2Wf4MO/view) | [PDF](https://drive.google.com/file/d/1oQPaf9ZntAfWunvT68t8sS0HiP9S2xeM/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/At_Tur_in_the_Quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/At_Tur_in_the_Quran/ar/183-At_Tur_in_the_Quran-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/At_Tur_in_the_Quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/At_Tur_in_the_Quran/en/183-At_Tur_in_the_Quran-en.txt)
+
+### الكتاب 184: معنى الجزية في القرآن الكريم: دراسة لسانية بنيوية ومقارنة منهجية بين التفسير الموروث والقراءات المعاصرة
+**Book 184 (EN):** The Meaning of Jizya in the Qur’an: A Structural Linguistic and Methodological Study Between Classical Exegesis and Contemporary Readings
+- **بادئة الملفات في Google Drive:** `184-Meaning_of_Jizya_in_the_Quran-ar.*` / `184-Meaning_of_Jizya_in_the_Quran-en.*`
+- **الملخص (عربي):** دراسة لسانية بنيوية ومقارنة منهجية محكّمة لآية التوبة (29) ومفهوم «الجزية» في القرآن الكريم (184-JIZYA-01 v1.3 — QCROS v1.8.1 — JZY-CORE v1.0)؛ تميّز بدقة بين المعنى القرآني النظامي والتطبيق الإداري التاريخي، وتفحص خمسة تيارات قرائية معاصرة ومصفوفة السكوت النصي عبر أكثر من 48 مصدراً، تحت مبدأ FINAL DEFINITION: OPEN.
+- **Summary (English):** Condensed Conceptual English Edition (184-JIZYA-01-EN | QCROS v1.8.1 | JZY-CORE v1.0). A structural linguistic and comparative methodological study of Q. 9:29 separating the systemic Qur’anic meaning of jizyah from historical administrative practices across classical tafsīr and five contemporary currents under FINAL DEFINITION: OPEN.
+- **الكلمات المفتاحية (عربي):** معنى الجزية في القرآن، سورة التوبة الآية 29، فقه اللسان القرآني، معجم الجزاء JZY-CORE، التفسير الموروث والقراءات المعاصرة، مصفوفة السكوت النصي، التطبيق الإداري التاريخي، QCROS
+- **Keywords (English):** Meaning of Jizya in the Quran, Surah At-Tawbah 9:29, Quranic linguistic jurisprudence, Lexicon of Recompense (JZY-CORE), Classical Exegesis vs Contemporary Readings, Textual Silence Matrix, Historical Administration, QCROS
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1SHBEAv_9S9sXxNzPfgCEEervjk6Py2K-/view) | [PDF](https://drive.google.com/file/d/1pnHNSU28Xw6UxgGRhuUG_5OdvA_E_Dam/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1yLAF77Y6D3KzZdwiJpmZMC0x2Yd6i0-G/view) | [PDF](https://drive.google.com/file/d/1JPMiqKNRFrAjxxd3ZuljUGfnj6jgFXWL/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/Meaning_of_Jizya_in_the_Quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Meaning_of_Jizya_in_the_Quran/ar/184-Meaning_of_Jizya_in_the_Quran-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/Meaning_of_Jizya_in_the_Quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Meaning_of_Jizya_in_the_Quran/en/184-Meaning_of_Jizya_in_the_Quran-en.txt)
+
+### الكتاب 185: عالم الصوت الخفي في القرآن الكريم: من فيزياء الموجة وبلاغة الجرس إلى هندسة الوحي وتشغيل الوعي
+**Book 185 (EN):** The Hidden World of Sound in the Qur’an: From Wave Physics and Acoustic Eloquence to the Architecture of Revelation and the Operation of Consciousness
+- **بادئة الملفات في Google Drive:** `185-Hidden_World_of_Sound_in_the_Quran-ar.*` / `185-Hidden_World_of_Sound_in_the_Quran-en.*`
+- **الملخص (عربي):** مشروع تدبر وبحث استكشافي في البعد الصوتي للقرآن الكريم بوصفه «قولاً ثقيلاً» و«ذكراً مُحدَثاً» (185-SAWT-01 — QCROS)؛ يضم استقراءً آلياً لـ 821 آية و23 لفظاً صوتياً و13 موضعاً للصيحة و809 مداخل للمثاني الحرفية، مع الفصل الدستوري بين الموجة الفيزيائية وعالم الأمر الإلهي، وأصالة الدرس الصوتي العربي عبر 43 مصدراً موثقاً.
+- **Summary (English):** Condensed Conceptual English Edition (185-SAWT-01-EN). An exploratory Qur’anic study of revelation as ‘heavy speech’ (qawl thaqīl) across five parts and twelve chapters, integrating a 23-term acoustic lexicon, all 13 occurrences of al-ṣayḥah, hearing-before-sight concordances, wave-physics boundaries, cosmic tasbīḥ, and five QCROS arbitration cards.
+- **الكلمات المفتاحية (عربي):** عالم الصوت الخفي في القرآن، فيزياء الموجة والصوت، القول الثقيل والذكر المحدث، الصيحة في القرآن، أسبقية السمع على البصر، المثاني الحرفية والفاصلة، الكون المسبح والأصوات العبادية، أصالة الدرس الصوتي العربي، QCROS
+- **Keywords (English):** Hidden World of Sound in the Quran, Wave Physics and Acoustic Eloquence, Al-Sayhah in the Quran, Priority of Hearing Over Sight, Mathani and Acoustic Architecture, Cosmic Tasbih, Arabic Phonetic Heritage, QCROS
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1BVcLQawXNdgzL3B1afBpd0TFF387LYtQ/view) | [PDF](https://drive.google.com/file/d/1o41740dj1XuCNgGzdAtCqNTgXgPHUv__/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1neJwnlRX2vu1ex9caJwTo5elgT95YqsE/view) | [PDF](https://drive.google.com/file/d/1Ix8mdoEkJ3zcrutuoPWAohR9jXiXPWRQ/view)
+- **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/Hidden_World_of_Sound_in_the_Quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Hidden_World_of_Sound_in_the_Quran/ar/185-Hidden_World_of_Sound_in_the_Quran-ar.txt)
+- **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/Hidden_World_of_Sound_in_the_Quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/Hidden_World_of_Sound_in_the_Quran/en/185-Hidden_World_of_Sound_in_the_Quran-en.txt)
 

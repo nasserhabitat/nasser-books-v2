@@ -1,0 +1,355 @@
+Volume 184 (184-JIZYA-01-EN)  ·  Condensed Conceptual Adaptation  ·  December 2026
+QCROS v1.8.1  ·  JZY-CORE v1.0  ·  FINAL DEFINITION: OPEN
+THE MEANING OF JIZYA IN THE QUR’AN
+A Structural Linguistic and Methodological Study Between Classical Exegesis and Contemporary Readings — Condensed English Conceptual Edition
+
+Publication Field | Verified Specification
+Author | Nasser Ibn Dawood
+Series & Volume ID | Fiqh of the Qur’anic Tongue (Fiqh al-Lisān al-Qur’ānī) — Book 184 (184-JIZYA-01-EN)
+Arabic Source Edition | Maʿnā al-Jizyah fī al-Qur’ān al-Karīm (v1.2, 25,857 words, 71 pages, December 2026)
+Governance & Lexicon | QCROS v1.8.1 (5 Filters: G/R/L, S, Q, X, I)  ·  Lexicon of Recompense (JZY-CORE v1.0)
+Corpus Verification | CORPUS-GATE: CLOSED (6,236 verses) · ORTHO-GATE: 279/279 (100.00%) · HISTORICAL-GATE: OPEN / BOUNDED
+Epistemic Status | FINAL DEFINITION: OPEN — Permanence belongs to the Divine Text alone, never to human interpretation.
+License & Open Access | Creative Commons CC BY-SA 4.0 · Free Digital Library: https://nasserhabitat.github.io/nasser-books-v2/
+
+I. The Global Knowledge Manifesto
+Knowledge is a universal right. The author firmly believes that wisdom should not be locked behind paywalls or language barriers.
+Global Access Policy: All books in this library are available for free in multiple digital formats (PDF, HTML, DOCX, TXT).
+The Digital Library: As of early 2026, the collection hosts 236 volumes (118 in Arabic and 118 in English), fully optimized for AI-assisted research and digital archiving.
+Official Platforms: Main Website: nasserhabitat.github.io/nasser-books-v2/  |  GitHub: nasserhabitat/nasser-books-v2
+This manifesto is reproduced here as supplied by the author for this condensed edition.
+
+II. Translator’s Note: The Bridge of Meaning
+This English edition is a condensed conceptual adaptation. It is not a word-for-word translation, but rather an "extraction of essence." It presents the core philosophical framework in accessible English, omitting the exhaustive linguistic debates and classical references found in the original Arabic text.
+For the academic researcher: The original Arabic version remains the primary source for comprehensive linguistic analysis, detailed exegesis (Tafsir), and the complete bibliography.
+This adaptation also preserves the methodological status of the Arabic edition. A claim marked OPEN remains open; a CANDIDATE remains a candidate; a RESISTED or STRONGLY RESISTED claim is not revived through simplification; and a CLOSED result remains closed only within its declared scope. The aim is clarity without scientific inflation.
+Key Qur’anic terms are sometimes retained in transliteration—such as nafs, tawaffī, barzakh, and baʿth—when a single English equivalent would prematurely narrow the field under study. In this volume, the same restraint applies to jizyah, jazāʾ, ṣāghirūn, ʿan yad, qitāl, kharāj, and fayʾ.
+
+FRONT MATTER · EXECUTIVE ORIENTATION
+
+Executive Summary & Reader’s Guide
+
+How to navigate this condensed edition and read its QCROS epistemic markers
+Few verses in the Qur’an have accumulated as much historical weight, juristic polemic, political instrumentalization, extremist abuse, and external critique as Sūrat al-Tawbah (9:29)—the sole verse in the entire 6,236-verse scripture in which the term al-jizyah and the phrase ʿan yad occur. Across my research program in the Fiqh of the Qur’anic Tongue, I diagnose this recurring crisis through a five-stage chain of cognitive distortion:
+
+The Five-Stage Chain of Conceptual Distortion
+Conceptual Distortion  →  Disrupted Reading  →  Methodological Confusion  →  Distorted Consciousness  →  Deviated Conduct
+When a systemic Qur’anic concept is collapsed into a later imperial tax custom, two opposite extremes feed on the exact same error: hyper-literalist militants attempt to revive medieval subjugation rituals in the twenty-first century, while external polemicists cite those very rituals to indict the Qur’an itself and dismiss every serious re-examination as mere apologetics.
+
+In this book, I refuse both apologetic whitewashing of historical excesses and undisciplined contemporary speculation that severs Qur’anic words from their roots and immediate context. Instead, I lay out competing viewpoints with documentary fairness—drawing on more than 48 sources (classical fiscal treatises, peer-reviewed academic studies, 23 contemporary video lectures organized into 22 analytical cards, and 9 foundational volumes from my digital library)—and submit every hypothesis, including an early reading that appeared in two of my own previous books, to automated full-corpus verification and the strict five-filter arbitration of QCROS v1.8.1.
+
+1. Recommended Reading Pathways
+
+Reader Profile | Recommended Pathway | Primary Takeaway
+General Reader | Introduction → Ch. 1 Summary → Ch. 4 → Ch. 5 | The 8-point Textual Silence Matrix, the 12-hypothesis arbitration verdict, the proposed open definition, and the link to equal citizenship.
+Observer of Contemporary Debates | Chapter 2 (Five Streams & MATRIX-01) → Chapter 4 (4.1) | A balanced 'opinion and counter-opinion' map of 23 contemporary voices—from traditionalists and modernists to legal-penal theorists and external critics.
+Qur’anic Linguistics Researcher | Introduction (Governance) → Chapter 3 → Self-Correction Card (JIZYA-SC-01) | Full-corpus statistics for (j-z-y) [118], (ṣ-gh-r) [13], ʿan yad [1], and Book-formulas [18 / 8 / 31], plus transparent methodological self-correction.
+Historian & Legal/Civic Scholar | Chapter 1 → Chapter 5 → Contractual Comparison Appendix | The century-long overlap between jizyah and kharāj (resolved in 121 AH / 738 CE) and the structural contrast between the Charter of Medina and the late 'Pact of ʿUmar'.
+
+2. Key to QCROS v1.8.1 Epistemic Tags & Commitments
+
+To prevent any confusion between what the Divine Text explicitly states and what human scholarship infers or constructs, every major claim in the Arabic original—and throughout this condensed edition—is governed by explicit epistemic ranks and four binding rules:
+
+Symbol | Epistemic Rank | Operational Meaning in This Volume
+[N] | Direct Textual Datum | Explicit wording or morphological fact verified verbatim against the standard Uthmanic Qur’an (quran-uthmani.txt).
+[B] | Verified Lexical Core | Root-level semantic core proven across exhaustive corpus occurrences (e.g., JZY-CORE v1.0).
+[I] | Statistical Induction | Complete automated occurrence count (e.g., 118 occurrences of j-z-y; 13 of ṣ-gh-r).
+[S] / [W] | Systemic / Structural Result | Coherent contextual deduction within the 'Walled Text' (Q. 9:1–35) or structural synthesis.
+[F] | Open Hypothesis | A plausible reading or interpretive candidate that remains under test and is never elevated to dogma.
+[H] | Methodological Rule | A governing constraint validated within its declared scope (e.g., Non-Collapse Rule, TRANSFER).
+[M] | Operational / Historical Model | A human administrative practice, classical juristic opinion, or historical treaty—distinct from Revelation.
+[X] / [R] | Counter-Test / Rejected | Self-audit under counter-evidence ([X]) or a claim formally rejected ([R]) by lexical or textual contradiction.
+
+• 1. Non-Collapse Rule: No human hypothesis [F] or historical model [M] may override explicit textual data [N]; conversely, retracting or correcting a human reading never touches the infallibility of Revelation.
+• 2. Anti-Circularity & Self-Audit (TRANSFER): When an earlier claim repeats across several of my own prior books, it counts as a single self-testimony subject to transparent public audit (JIZYA-SC-01).
+• 3. Four Declared Verification Gates: CORPUS-GATE (root statistics), ORTHO-GATE (279/279 Uthmanic quotes), and FIRST-PERSON-AUDIT (0 violations) are CLOSED — VERIFIED; HISTORICAL-GATE (chain-of-transmission and early manuscript verification of treaties) remains explicitly OPEN / BOUNDED for future editions.
+• 4. FINAL DEFINITION: OPEN: Each chapter closes with a space for your own discernment. My aim is not to hand you a closed creed, but a transparent balance of evidence.
+FOUNDATIONAL INTRODUCTION
+
+The Problem of Q. 9:29, the Walled Text, and the Matrix of Textual Silence
+
+Isolating what the Qur’an actually says from what centuries of history projected onto it
+
+1. The 'Walled Text' and the Absence of the Basmalah in Sūrat al-Tawbah [N, S, H]
+
+In the Fiqh of the Qur’anic Tongue, severing a single verse from its immediate textual enclosure is the first mechanism of interpretive distortion. Before analyzing a single word of Q. 9:29, I anchor the verse inside its 'Walled Text' (al-Naṣṣ al-Musawwar): the surrounding unit (Q. 9:28–35) and the opening charter of Sūrat al-Tawbah (Q. 9:1–15).
+
+The Focal Verse — Sūrat al-Tawbah (9:29) [N]
+"Fight [qātilū] those who do not believe in God nor in the Last Day, and do not hold unlawful what God and His Messenger have made unlawful, and do not abide by the system/religion of truth—from among those who were given the Book [mina alladhīna ūtū al-kitāb]—until they give al-jizyah ʿan yad while they are ṣāghirūn."
+Notice the immediate sequel (Q. 9:30–34): the passage moves straight into exposing ideological and clerical absolutism—taking rabbis and monks as lords besides God, obstructing God’s path, and devouring people’s wealth unjustly.
+
+Sūrat al-Tawbah (Barāʾah) is uniquely the only chapter in the Qur’an that opens without the Basmalah ('In the Name of God, the Most Compassionate, the Most Merciful'). As I established in my volume The Basmalah: A Covenant of Life and an Epistemic Method, this omission rests on two complementary pillars rather than a contradiction: first, the Uthmanic compilation record (reported by ʿUthmān ibn ʿAffān) linking al-Anfāl and Barāʾah in thematic continuity without inserting a divider unconfirmed by instruction; second, the contextual wisdom noted by ʿAlī ibn Abī Ṭālib—that the Basmalah proclaims universal peace and security, whereas Barāʾah opens with a formal disavowal of treaty-breakers and active belligerents (Q. 9:1).
+Crucially, this wartime disavowal does not authorize aggression against peaceful non-Muslims. Three explicit constitutional safeguards inside the opening thirteen verses of Sūrat al-Tawbah itself foreclose any such reading [N, S]:
+• Fulfillment of Treaties with the Peaceful (Q. 9:4): Those who honored their pacts and lent no aid against the community are explicitly exempted: 'Complete for them their treaty until their term.'
+• Absolute Safe-Conduct for Seekers of Protection (Q. 9:6): Even a belligerent polytheist who seeks asylum to hear the message must be granted protection and escorted safely to a place of security—proving that combat is never for coerced belief.
+• Causation of Combat in Treachery and First Aggression (Q. 9:13): The Qur’an states the exact legal cause: 'Will you not fight a people who broke their oaths, plotted to expel the Messenger, and began attacking you the first time?'
+
+2. The Eight-Point Matrix of Textual Silence in Q. 9:29 [N, H]
+
+Before listening to classical jurists or modern commentators, QCROS requires a preventive discipline: mapping what the text intentionally left unsaid. Under the Non-Collapse Rule, any historical report, juristic custom, or speculative guess used to fill a zone of textual silence cannot rise above rank [M/F] and may never be presented as the literal wording of Revelation.
+
+# | Zone of Textual Silence in Q. 9:29 | What External Readings Projected Into It | Binding Rank After Isolation [H]
+1 | Absence of 'money / dinar / dirham' | Defining jizyah exclusively as a fixed cash poll tax (1, 2, or 4 dinars). | Historical administrative practice [M], not literal wording [N].
+2 | Absence of 'Islamic State / Dār al-Islām' | Locking the verse into medieval imperial conquest taxation. | Historical-political projection [M].
+3 | Absence of the three-way choice ('or believe') | The slogan 'Islam, jizyah, or the sword'—the verse does NOT say 'until they believe or give jizyah'. | External narrative tested in Ch. 2 & 3 [S, F].
+4 | Absence of physical or symbolic humiliation rituals | Reports of standing while paying, seated collector, slapping the neck, seizing beards, dress/mount codes. | REJECTED [R] — imperial supremacy customs alien to Revelation.
+5 | Absence of 'in exchange for protection / military exemption' | Apologetic/juristic rationale framing jizyah as defense fee. | Valid historical-purposive rationale [S, M], not explicit wording in 9:29.
+6 | Absence of fixed amount or annual recurrence | Mandatory annual per-capita head tax (capitation). | Variable administrative arrangement [M] (proven by varied early treaties).
+7 | Absence of blanket inclusion of all People of the Book | Erasing partitive min ('from among') and the four conjunctive traits to target peaceful civilians. | Direct violation of textual structure [N].
+8 | Double Hapax Legomenon (al-jizyah = 1; ʿan yad = 1) | Dogmatic certainty on a single narrow idiom for ʿan yad (cash, hand-to-hand, endorsement, or past crimes). | Rarity (1/6,236) mandates restraint and FINAL DEFINITION: OPEN [N, H].
+
+3. Governance Architecture: QCROS v1.8.1 & JZY-CORE v1.0 [B, H]
+
+Every interpretive hypothesis in this study (JIZYA-H01 through JIZYA-H12) passes sequentially through five non-compensatory filters (Rule GATE-G1—strength in one filter never excuses failure in another): (1) Possibility Gates G/R/L (orthography, canonical readings, and Arabic linguistics); (2) Internal Context S (Q. 9:1–35); (3) Qur’anic Network Q (118 occurrences of j-z-y, 13 of ṣ-gh-r, plus q-t-l and y-d-y); (4) Counter-Evidence Test X (testing against resisting verses); and (5) Evidentiary Independence I (applying TRANSFER to prevent circular self-citation). These five filters rest on the lexical foundation established in my Lexicon of Recompense (Book 87), JZY-CORE v1.0 [B]: Recompense (jazāʾ) ≠ Punishment (ʿuqūbah). Rather, jazāʾ denotes a neutral relational correspondence between a prior deed, state, or commitment and its fitting outcome or discharge.
+
+Space for the Reader’s Discernment
+Pause over the Eight-Point Matrix of Textual Silence before moving to Chapter 1: how many elements that generations assumed were 'explicit Qur’anic commands' in Q. 9:29 turn out to be completely absent from its thirty-one Arabic words? Yet conversely, how do we prevent ourselves from replacing an imperial projection with a modern projection that is equally detached from the text? That balance is our task across the four chapters ahead.
+
+CHAPTER ONE · STAGE OF DECONSTRUCTION
+
+Classical Exegesis and Historical Administration Under the Microscope of the Text
+
+Uncovering the internal conflict within Islamic heritage and the century-long evolution of jizyah and kharāj
+Before reconstructing the Qur’anic meaning of jizyah, I must examine the historical and juristic layers deposited over Q. 9:29 across fourteen centuries. Superficial attitudes toward classical heritage fall into two symmetrical traps: either sanctifying medieval juristic manuals as identical to the Qur’an, or demonizing the entire classical tradition as a monolithic system of cruelty. Close scrutiny of early fiscal works—Abū Yūsuf’s Kitāb al-Kharāj (d. 182 AH), Abū ʿUbayd’s Kitāb al-Amwāl (d. 224 AH), Ibn Qayyim al-Jawziyyah’s Aḥkām Ahl al-Dhimmah (d. 751 AH), and modern historical theses on early Islamic finance—reveals two startling truths: the classical tradition was deeply divided within itself over ṣaghār, and the fiscal term jizyah did not crystallize as a fixed poll tax until more than a century after the Hijrah [I, M, H].
+
+1.1. The Internal Fault Line in Classical Exegesis: Humiliation vs. Legal Sovereignty [M, S]
+
+Al-Māwardī’s famous definition in al-Aḥkām al-Sulṭāniyyah inadvertently exposes the unresolved tension inside classical jurisprudence: jizyah is taken either 'as recompense for their disbelief, collected with humiliation (ṣaghāran), or as recompense for our protection, collected with gentleness (rifqan).' How can a single act simultaneously constitute humiliating punishment for belief and gentle compensation for security? Examining the corpus exposes two rival lines inside the tradition itself:
+
+A. The Ritualized Humiliation & Imperial Supremacy Line [M, R]
+
+• Degrading Collection Rituals: Filling the silence of Q. 9:29, certain later exegetes and jurists transmitted procedures requiring the payer to stand while the collector sat (attributed to ʿIkrimah), or even harsher accounts of shoving, striking the jaw, or pulling the beard (recorded in Ibn Abī Ḥātim, al-Juwaynī’s Nihāyat al-Maṭlab, al-Shammākhī, and lamented as abandoned by al-Ālūsī in the nineteenth century).
+• The Late 'Pact of ʿUmar' (al-Shurūṭ al-ʿUmariyyah): Preserved by Ibn al-Qayyim via ʿAbd al-Raḥmān ibn Ghanm, these later stipulations imposed dress codes, restrictions on mounts and dwellings, bans on repairing churches or displaying crosses, and compulsory three-day hospitality for travelers.
+• The Three-Way Conquest Formula: Classical commentaries such as Ibn Kathīr and al-Ṭabarī tied Q. 9:29 to year 9 AH expansionism, solidifying the 'Islam, jizyah, or war' triad—an outlook echoed even in twentieth-century oral exegesis such as Shaykh Muḥammad Mutawallī al-Shaʿrāwī’s view that ṣāghirūn means paying 'in brokenness, standing before a seated collector so Islam retains the upper hand.'
+
+B. The Legal Sovereignty, Compassion & Anti-Humiliation Line [M, S]
+
+• Imām al-Shāfiʿī (al-Umm): Defined ṣaghār purely in terms of legal jurisdiction: 'that the public laws of Islam apply to them'—civic submission to the law of the state, not bodily degradation.
+• Chief Judge Abū Yūsuf (Kitāb al-Kharāj, to Hārūn al-Rashīd): Issued an explicit prohibition against abuse: 'No one among the protected people (ahl al-dhimmah) may be beaten in collecting jizyah, nor made to stand in the sun, nor subjected to any bodily hardship; rather, they must be treated with gentleness.'
+• ʿAlī ibn Abī Ṭālib’s Directive to Tax Collectors: Warned his governors: 'Never sell their winter or summer clothing, nor the food they eat, nor a beast they work with; never strike any one of them a single lash for a dirham, nor make him stand on his feet to extract a dirham... for God only commanded us to take what is surplus (al-ʿafw).'
+• Classical Juristic Refutation of Humiliation: Abū ʿUbaydah Maʿmar ibn al-Muthannā explained ʿan yad simply as complying reluctantly under defeat, while Abū Isḥāq Aṭfayyish rejected beard-pulling and neck-striking as utterly baseless, never practiced by the Prophet, and directly contrary to the Prophetic warning 'Whoever harms a dhimmī has harmed me.' Imām al-Qarāfī (al-Furūq) went further, ruling that the covenant forbids harming them even by a harsh word or backbiting.
+This internal clash settles our first deconstructive finding: physical humiliation and discriminatory dress codes are never Qur’anic text [N]; they are imperial accretions resisted by major classical jurists who anchored themselves in Q. 60:8 ('God does not forbid you from dealing kindly and justly with those who have not fought you in religion nor expelled you from your homes') [N, S, H].
+
+1.2. The Century-Long Overlap Between Jizyah, Kharāj, and Fayʾ (9 AH – 121 AH – 1869 CE) [I, M]
+
+Later textbooks cleanly separate jizyah (head tax) from kharāj (land tax), summarized in Ibn al-Qayyim’s epigram: 'Kharāj is the jizyah of the land, just as jizyah is the kharāj of persons.' Yet historical examination of the earliest strata proves that for over a hundred years, Arab administrators used the two terms interchangeably [I, M]:
+• Prophetic Era Overlap: In the earliest report of the Najrān treaty (10 AH) by ʿUrwah ibn al-Zubayr (d. 93 AH), the community’s tribute is called kharāj, not jizyah. Likewise, ʿUrwah’s early account of the Aylah treaty omits the term jizyah and its figure, whereas the later historian al-Wāqidī (d. 207 AH) inserted '300 dinars' over a century later.
+• Rightly Guided & Umayyad Usage: ʿUmar ibn al-Khaṭṭāb converted conquered lands into communal state trust (fayʾ) rather than dividing them as spoils, and early tribute combined lump-sum cash and food rations. Even Caliph ʿUmar ibn ʿAbd al-ʿAzīz (99–101 AH) wrote to his governor: 'The people of jizyah are three: a landowner who pays his jizyah from his land, an artisan from his earnings, and a merchant from his trade'—calling land tax jizyah! Conversely, Khurasani converts complained that 20,000 new Muslims were still charged 'kharāj,' meaning the poll tax.
+• The Formal Administrative Split (121 AH / 738 CE): Only during the fiscal reforms of the Umayyad governor of Khurasan, Naṣr ibn Sayyār in 121 AH (738 CE), was the formal distinction institutionalized: lifting the head tax (jizyah) off 30,000 Muslims (who had been taxed unjustly since al-Ḥajjāj ibn Yūsuf’s precedent in Iraq) while levying land tax (kharāj) uniformly on Muslim and non-Muslim landowners alike.
+
+Historical Era | Administrative Reality | Terminological Usage (Jizyah vs. Kharāj)
+Prophetic Era (9–11 AH) | Flexible, negotiated peace treaties (cash or textiles, individual or collective) tailored to local economic capacity. | Complete overlap; Najrān’s tribute is termed kharāj in the earliest report.
+Rightly Guided Caliphate (11–40 AH) | Lump-sum tribute plus rations, later graduated cash tiers under ʿUmar; land placed in communal trust (fayʾ); exemptions, welfare stipends, and refunds upon inability to protect. | Continued functional overlap; accounts attributing a rigid early split to ʿUmar stem mostly from late Umayyad/early Abbasid narrators.
+Umayyad Era (41–132 AH) | Treasury crisis as mass conversions reduced tax revenue; al-Ḥajjāj’s deviation; ʿUmar II’s reforms; Naṣr ibn Sayyār’s decisive 121 AH (738 CE) reform. | Formal administrative split: kharāj = land tax (all); jizyah = head tax (non-Muslims only).
+Abbasid & Classical Era | Systematization by legal schools (Abū Yūsuf, Abū ʿUbayd, al-Māwardī, Ibn al-Qayyim) into standardized dhimmah manuals. | Textbook formula stabilizes: 'Kharāj is the jizyah of land; jizyah is the kharāj of persons.'
+Modern Era (1855 / 1869 CE) | Formal abolition of jizyah under Ottoman Tanzimat reforms, replaced by universal civic taxation and citizenship frameworks. | Historical imperial tax model expires; transition to modern nation-state citizenship.
+
+1.3. Prophetic & Early Caliphal Precedents: Contract, Defense, and Welfare [M, S]
+
+Five concrete historical precedents demonstrate that early Islamic governance operated jizyah as a contingent contractual defense-and-civic arrangement, not a perpetual penalty on conscience:
+• 1. Economic Tailoring & Religious Freedom: In Yemen, Muʿādh ibn Jabal accepted one dinar or equivalent local cloth (maʿāfir) from able-bodied adult males; the Najrān charter guaranteed 'no bishop shall be removed from his see, nor monk from his monastery, nor priest from his priesthood... neither wronging nor wronged'; the Ḥaḍramawt charter pledged collective Muslim defense of the clan’s property.
+• 2. Total Exemption of Non-Combatants & Social Welfare: ʿUmar instructed commanders: 'Do not levy jizyah on women or children, only on those upon whom the razor has passed [able-bodied adult men].' Seeing an elderly Jewish man begging, ʿUmar exempted him and granted him a treasury stipend: 'We have not treated you justly if we consumed your youth and then take jizyah in your old age.' ʿUmar II issued identical welfare directives for aged or impoverished dhimmīs in Basra.
+• 3. Immediate Refund Upon Inability to Protect (Abū ʿUbaydah): When massive Byzantine armies advanced on Syria and Abū ʿUbaydah ibn al-Jarrāḥ feared he could not defend the treaty cities (such as Homs and Damascus), he ordered governors to refund every coin collected, declaring: 'We have returned your wealth because you stipulated that we protect you, and we are currently unable to do so.'
+• 4. Abolishing the Name or the Fee Upon Shared Defense (Taghlib & Armenia): When the Christian Arab tribe of Banū Taghlib resented the label 'jizyah,' ʿUmar prioritized the underlying objective over the term and agreed to an alternative civic contribution without stigma. Similarly, Muʿāwiyah’s 653 CE treaty with the Armenians exempted them from jizyah in exchange for fielding 15,000 cavalry for mutual defense.
+• 5. Documentary Honesty on Deviations (HISTORICAL-GATE): QCROS forbids cherry-picking only bright episodes. History also records political abuses: al-Ḥajjāj taxing Muslim converts, al-Walīd ibn Yazīd expelling Cypriot Christians (reversed by Yazīd ibn al-Walīd after juristic outcry), and al-Walīd ibn ʿAbd al-Malik seizing St. John’s church (restored by ʿUmar II). These abuses—and scholarly condemnation of them—cement the golden rule separating the Qur’anic standard from imperial power politics [S, H].
+
+Space for the Reader’s Discernment
+If the historical administrative form of jizyah evolved across centuries and expired with pre-modern empires, how have contemporary thinkers—traditionalists, reformists, legal-penal theorists, symbolic readers, and external critics—reread Q. 9:29 today? Chapter 2 maps all five contemporary streams side by side.
+
+CHAPTER TWO · COMPARATIVE MAPPING
+
+The Five Contemporary Interpretive Streams (MATRIX-01)
+
+Documenting 'Opinion and Counter-Opinion' across 23 contemporary video sources and modern scholarship before arbitration
+A serious Qur’anic study cannot deconstruct classical heritage while ignoring the heated contemporary arena. My method here is documentary fairness prior to arbitration: presenting all five major contemporary streams—drawn from 23 recorded video lectures catalogued into 22 analytical cards (SRC-01 through SRC-22) alongside key modern books—before testing every hypothesis in Chapters 3 and 4 [I, H].
+
+2.1. Stream I: Traditional Juristic & Contemporary Apologetic Readings (SRC-11 to SRC-17)
+
+Far from monolithic, this stream splits into three distinct sub-lines [I, M]:
+• Traditionalist-Absolutist Line (SRC-11 al-Shaʿrāwī; SRC-16 Salafī Absolutism): Maintains the classical triad (Islam, jizyah, or war). Al-Shaʿrāwī reads ʿan yad as ability, personal delivery without a proxy, and Muslim favor, while explicitly reading ṣāghirūn as paying 'in brokenness, standing before a seated collector.' SRC-16 justifies combat after warning by pure submission ('we hear and obey') and by analogy to forcibly stopping someone walking into Hellfire.
+• Linguistic-Apologetic Debate Line (SRC-12 ʿAbdullāh Rushdī; SRC-13 Ibrāhīm al-Khūlī; SRC-17 Interfaith Debate): Counters ISIS and polemicists via Arabic morphology: qātilū (Form III, mutual combat) presupposes an active battle between comparable forces, restricted by Q. 2:190 ('fight those who fight you and do not transgress') and Ibn Taymiyyah’s rule—excluding peaceful civilians. SRC-17 also invokes Biblical tribute (Deuteronomy 20, Romans 13, 'Render unto Caesar') as a dialectical counter-argument.
+• Juristic-Purposive Line (SRC-14 ʿUthmān al-Khamīs; SRC-15 Basṭ Podcast; Munqidh al-Saqqār): Distinguishes jizyah (person) from kharāj (land), highlights ʿUmar’s purposive adjustment for Banū Taghlib, and grounds jizyah in al-Shāfiʿī’s 'application of general law' and humanitarian protection.
+Initial QCROS Diagnostic: While the Form III morphological defense and purposive compassion are well-grounded, the absolutist line violates the Textual Silence Matrix (humiliation rituals) and collides directly with Q. 2:256 ('No compulsion in religion') [N, S, H].
+
+2.2. Stream II: Historical-Political & Equal Citizenship Approaches (SRC-02 to SRC-05, Huwaydī, Abū al-Khayr)
+
+• Ḥasan Farḥān al-Mālikī (SRC-02): Restricts Q. 9:29 to a specific late-Prophetic hostile coalition ('the Grand Alliance' of Meccan opponents, hypocrites of Masjid al-Ḍirār, and Byzantine-allied Ghassānids before Tabūk). He stresses partitive min ('from among') and distinguishes 'those given the Book' (alladhīna ūtū al-kitāb, claiming it is always pejorative) from 'those to whom We gave the Book' (ātaynāhum), treating jizyah as a temporary penalty on conspirators and advocating a return to the Charter of Medina.
+• Muḥammad Shaḥrūr (SRC-03): Separates religion (which grants no coercive political legitimacy to anyone) from civil temporal authority. He classifies Q. 9:28–29 under 'Prophetic historical narratives' (al-qaṣaṣ al-muḥammadī)—bounded historical episodes yielding no perpetual legislation in a modern world of nation-states and diverse global faiths.
+• ʿAlī Manṣūr Kayyālī (SRC-04): Forcefully rejects contemporary calls to levy jizyah as 'unlawful human legislation,' noting that modern states and police protect all citizens regardless of faith (citing Britain’s multi-faith civic offices). He contrasts 'the Qur’anic Muhammad' of mercy with 'Hadith-era conquest reports,' though he over-narrows jihād strictly to intellectual effort (Q. 25:52).
+• Fahmī Huwaydī, ʿAlī Abū al-Khayr & Muḥammad al-Masīḥ (SRC-05): Huwaydī (Citizens, Not Dhimmīs) charts the transition from historical dhimmah to equal citizenship; Abū al-Khayr separates the Qur’anic political sanction for treaty-breach from later juristic head-tax customs revived by ISIS; al-Masīḥ views jizyah sociologically as an imperial state-building tax borrowed from ancient Near Eastern codes.
+Initial QCROS Diagnostic: Strong on Sūrat al-Tawbah’s context, partitive min, and the Charter of Medina; however, al-Mālikī’s claim that ūtū al-kitāb is always pejorative fails CORPUS-GATE (e.g., Q. 5:5, 4:131), Shaḥrūr’s exclusion of legislative force faces SCOPE-G1 hurdles, and Kayyālī bypasses direct linguistic analysis of Q. 9:29 [I, S, H].
+
+2.3. Stream III: Legal-Penal Readings — 'Jizyah as Criminal Justice' (SRC-06 to SRC-10, SRC-18, SRC-19)
+
+Widely circulated across contemporary platforms, this stream moves Q. 9:29 entirely from religious warfare to universal criminal law through four arguments [I, F]:
+• 1. The Missing 'Or' Argument: ʿAdnān al-Rifāʿī (SRC-06), Yāsir al-ʿUdayrqāwī (SRC-07), Rashīd Abū Amīn (SRC-08), SRC-09, and Ḥusayn al-Khalīl (SRC-10) converge on a sharp structural observation: if jizyah were an alternative to accepting Islam, the verse would say 'until they believe or give jizyah.' Its absence proves jizyah is a singular end—not an alternative to faith.
+• 2. Cumulative Behavioral Criminality: The four traits linked by 'and' describe violent lawbreakers, organized gangs, traffickers, or oppressive regimes who recognize no moral accountability.
+• 3. Broadening 'Those Given the Book' to Include Muslims: Distinguishing alladhīna ūtū al-kitāb (all three scriptural communities, including Muslims, citing Q. 4:131) from ahl al-kitāb (Jews and Christians).
+• 4. Penal & Economic Redefinitions: Defining jizyah (weight fiʿlah from j-z-y) as mandatory judicial punishment or war reparations (citing Germany, Japan, and Iraq in SRC-08), distinct from ransom (fidāʾ) and expiation (kaffārah) in SRC-07, and reading ʿan yad as 'by force' or 'for what their hands perpetrated.' A neighboring variant (SRC-19) stretches jizyah to cover every state fiscal duty—zakāh, taxes, military-exemption fees, and court fines—while al-Khafājī (SRC-18) links dīn al-ḥaqq to public statutory law.
+Initial QCROS Diagnostic: The missing-'or' observation is textually potent; yet this stream collides with four walls: (1) collapsing jazāʾ = criminal punishment against JZY-CORE v1.0; (2) SRC-07’s passive rendering of active yuʿṭū fails canonical reading gate R; (3) detaching Q. 9:29 from its immediate sequel Q. 9:30–31 (Jews, Christians, rabbis, and monks) fails Context S; and (4) SRC-19 erases the Qur’an’s lexical boundaries between zakāh, kaffārah, fidāʾ, and jizyah [N, B, S, H].
+
+2.4. Stream IV: Symbolic-Institutional & Pure Intellectual Combat Readings (SRC-01, SRC-20, SRC-21)
+
+• Maḥmūd Muḥammad Bakkār (SRC-01): Begins with a sharp critique of missing words ('Islamic state,' 'cash,' 'protection') in Q. 9:29, then pivots to atomic letter-symbolism: decomposing ṣ-gh-r into ṣād (hunting/catching) + ghayn (obscurity) + rāʾ (vision), equating ṣāghirūn with 'attentive listening' (iṣghāʾ), ʿan yad with institutional endorsement, qātilū with rigorous institutional debate, and re-encoding 'the Last Day,' 'Messenger,' 'People of the Book,' and Solomon’s jinn into non-historical sociopolitical metaphors.
+• Moral-Killing & Polysemy Variants (SRC-20, SRC-21): SRC-20 links Q. 9:29 to Q. 9:28 (disruption around the Sacred Mosque) while reading Q. 9:5 ('slay the polytheists') purely as 'killing their ideology'; SRC-21 uses lexical polysemy to allow qātilū to cover both intellectual struggle and defensive warfare.
+• Early Intellectual-Combat & Word-Diminution Display (Preview of JIZYA-SC-01): An early perspective reviewed in two of my own prior books (Changing the Concepts 37.3; Editing Qur’anic Terminology Vol. 2, 8.3) construed Q. 9:29 as intellectual debate with atheists, jizyah as 'sufficiency of Qur’anic knowledge,' and ṣāghirūn as 'diminishing words to their bare roots.' Chapter 3 subjects this early display to formal, transparent self-correction.
+Initial QCROS Diagnostic: Automated CORPUS-GATE data for root (ṣ-gh-r) (13 verses total: 7 size/quantity, 6 collapse of arrogance) leaves zero Qur’anic evidence for either 'attentive listening' or 'diminishing words to roots,' collapsing both in Filters L and X [N, I, R].
+
+2.5. Stream V: External Polemical Critique (SRC-22 — Sāmī al-Dheeb / Min Waḥy al-Ṣabāḥ)
+
+Most Arabic studies ignore this stream, yet it provides the clearest diagnostic proof of our thesis. Collecting over 70 classical and modern commentaries, SRC-22 focuses exclusively on the harshest humiliation reports (al-Ālūsī’s neck-striking and beard-pulling, Ibn al-Qayyim’s Pact of ʿUmar, al-Shaʿrāwī’s 'brokenness') and places them beside ISIS’s 'covenant of security' for the Christians of Raqqa and fringe sectarian tweets demanding jizyah from Shiʿah. Concluding that jizyah is intrinsic imperial extortion never abrogated from the Qur’an, it dismisses every apologetic or reformist reading as 'patching' and alleges a contradiction between Q. 9:29 and Q. 4:90 [M, F].
+Initial QCROS Diagnostic: SRC-22 unwittingly confirms our core equation: hyper-literalist imperial exegesis is the shared fuel powering both ISIS terrorism and external anti-Qur’anic polemics. Methodologically, it collapses under ORTHO-G1 and the Non-Collapse Rule by equating medieval human commentaries with the Divine Text while selectively erasing Abū Yūsuf, al-Shāfiʿī, ʿAlī, ʿUmar, and the Textual Silence Matrix [N, S, H].
+
+2.6. Condensed Comparative Matrix of the Five Streams (MATRIX-01 Summary)
+
+Stream & Sources | Core Definition of Jizyah | Reading of Ṣāghirūn & Qātilū | Principal Strength | Primary Vulnerability (QCROS)
+Stream I: Traditional & Apologetic
+(SRC-11–17; al-Saqqār) | Head tax for protection, military exemption, or spared life. | Split: bodily brokenness (SRC-11) vs. rule of law & Form III mutual combat (SRC-12, 17). | Preserves Form III combat restraint & historical compassion. | Humiliation rituals breach Textual Silence; compulsion clashes with Q. 2:256.
+Stream II: Historical & Citizenship
+(SRC-02–05; Huwaydī; Abū al-Khayr) | Temporary penalty on hostile coalition (SRC-02) or expired historical episode (SRC-03). | Political subjugation of conspirators; military defense of Medina; modern equality. | Restores Q. 9 context, partitive min, and Charter of Medina. | Over-generalizing ūtū al-kitāb as pejorative (SRC-02); bypassing text analysis (SRC-04).
+Stream III: Legal-Penal
+(SRC-06–10, 18, 19) | Mandatory judicial penalty or war reparations for violent crimes (or all state taxes in SRC-19). | Humiliation in police/court custody; law-enforcement pursuit of armed gangs. | Exposes missing 'or believe' and conjunctive traits. | Collapses jazāʾ = punishment; misreads active yuʿṭū; ignores Q. 9:30–31 (Filter S).
+Stream IV: Symbolic & Intellectual
+(SRC-01, 20, 21; early SC-01b) | Institutional recompense (SRC-01) or cognitive sufficiency. | Attentive listening via letter-atomism (SRC-01) or root-diminution; non-violent debate. | Sharp diagnosis of words absent from Q. 9:29. | Zero corpus support for (ṣ-gh-r) = listening/diminution; violates Q. 5:32 & Sūrah 9.
+Stream V: External Polemical
+(SRC-22; polemical critiques) | Intrinsic imperial extortion ('khāwah') & subjugation. | Deliberate physical/psychological degradation; offensive conquest. | Exposes how medieval literalism fuels ISIS & hostility. | Conflates human tafsir with Revelation (ORTHO-G1); ignores counter-tradition.
+
+Space for the Reader’s Discernment
+How can thirty-one Arabic words generate five radically incompatible worlds—from 'extortion and beard-pulling' to 'attentive listening,' and from 'a sectarian poll tax' to 'anti-narcotics law enforcement'? The answer is clear: most readings leap to verdicts before completing an exhaustive corpus audit. In Chapter 3, we let the verified numbers of the Qur’an itself speak.
+
+CHAPTER THREE · STRUCTURAL LINGUISTICS & SELF-AUDIT
+
+Full-Corpus Root Analysis (CORPUS-GATE) and the Self-Correction Card (JIZYA-SC-01)
+
+Testing every competing claim against all 6,236 verses of the Uthmanic Qur’an and JZY-CORE v1.0
+Here lies the structural heart of this study. Every interpretation—classical, contemporary, and even early formulations from my own prior books—now stands before an impartial tribunal: the closed automated corpus audit of quran-uthmani.txt (CORPUS-GATE: CLOSED — VERIFIED) and the lexical laws of JZY-CORE v1.0 [N, B, H].
+
+3.1. Root (j-z-y) [118 Occurrences] and the Lexical Core JZY-CORE v1.0 [N, B, I, H]
+
+Most misreadings—whether classical fiscalism or modern criminal-law theories—stumble at the first step by assuming al-jizyah means either 'a cash poll tax' or 'a criminal punishment.' Automated extraction across all 6,236 verses confirms exactly 118 occurrences of root (j-z-y) across 109 unique verses (89 Meccan, 29 Medinan), with 39 morphologically similar non-cognates strictly isolated (j-z-ʾ [3], j-z-ʿ [2], r-j-z [10], ḥ-j-z [2], ʿ-j-z [22]): 70 imperfect verbs (including jussive yujza 4:123 and Form III nujāzī 34:17), 4 perfect verbs, 42 verbal nouns (jazāʾ), 1 active participle (jāzin 31:33), and 1 unique fiʿlah noun—al-jizyah (Q. 9:29) [N, I].
+Testing all 118 occurrences immediately falsifies the equation jazāʾ = punishment: the Qur’an deploys the root for positive rewards of the righteous and negative outcomes of wrongdoers alike, uniting both poles within a single verse (Q. 53:31: 'that He may recompense those who did evil for what they did, and recompense those who did good with the best'). Four governing laws from my Lexicon of Recompense follow [B, H]:
+• 1. JZY-CORE v1.0 [B]: Jazāʾ is a relational correspondence in which an outcome or discharge stands opposite a prior deed, state, or obligation according to the measure defined by context.
+• 2. Non-Reduction Law (Jazāʾ ≠ Punishment) [H]: Positive or negative polarity resides in the prior act and context, never inherently inside the root.
+• 3. Separation of Relation from Outcome (Jazāʾ ≠ ʿIqāb ≠ ʿAdhāb) [H]: Jazāʾ asks 'what corresponds?'; ʿiqāb is a consequential punitive branch; ʿadhāb is an inflicted punitive state. Q. 9:29 deliberately avoided 'until they are punished or tormented,' selecting instead the root of corresponding performance.
+• 4. The Pivotal Discharge Usage (Q. 2:48, 2:123; cf. 31:33) [N, I]: In 'Fear a Day when no soul shall avail/discharge anything on behalf of another soul (lā tajzī nafsun ʿan nafsin shayʾan),' the root reveals a crucial structural dimension: performance, sufficiency, and discharging an obligation on behalf of a referent.
+Morphologically, al-jizyah sits on the Arabic pattern fiʿlah (signifying a specific mode, form, or manner of action, like jilsah or qismah) and serves as the direct object of the active-voice verb yuʿṭū ('until they give') [N, S]. This active-voice construction strikes two distortions at once: it refutes Stream III’s attempt (SRC-07) to read yuʿṭū passively as 'until they are forced to undergo punishment' (criminals do not actively 'give' prison or execution; combatants under settlement actively render a compensatory/sovereign discharge), and it refutes locking the term into a single permanent cash coin, leaving the material form of the settlement open to political and contractual reality [S, W].
+
+3.2. Qatl vs. Qitāl and the Transparent Self-Correction Card (JIZYA-SC-01) [N, X, H]
+
+The opening imperative qātilū ('fight') stands on Form III (fāʿala), denoting mutual engagement between two opposing parties—not unilateral slaughter (qatl). Hence the Qur’an’s overarching war law is strictly defensive reciprocity: 'Fight in the way of God those who fight you, and do not transgress' (Q. 2:190), anchored in the cosmic sanctity of life (Q. 5:32: killing one innocent soul equals killing all humanity). Likewise, the Qur’an contains zero occurrences of the word 'sword,' and the so-called 'Sword Verse' (Q. 9:5) is a situational mandate bounded by treaty-breach (Q. 9:4, 9:13) and immediate asylum for peaceful seekers (Q. 9:6) [N, S, H].
+Yet methodological honesty under QCROS and the TRANSFER rule (preventing inflated self-citation, modeled on GHURAB-SC-01b in my book The Raven in the Qur’an) compels me to audit an early interpretive display that appeared in two of my earlier works—Changing the Concepts (Section 37.3) and Editing Qur’anic Terminology, Vol. 2 (Section 8.3)—counted here as a single self-testimony. That early display portrayed Q. 9:29 as pure intellectual debate against atheists, assigned 'those given the Book' to Muslims conducting the debate, defined jizyah as 'receiving sufficiency of Qur’anic knowledge,' and glossed ṣāghirūn as 'reducing words to their bare unvoweled roots.' Applying CORPUS-GATE and QCROS yields the following public self-correction [N, B, X, H]:
+
+ID | Reviewed Works (Single TRANSFER Unit) | Prior Claim Audited | Arbitration Verdict | Decisive Qur’anic & Corpus Basis
+JIZYA-SC-01a | Changing the Concepts (37.2, 37.4); Editing Terminology Vol. 2 (8.2, 8.4); Engineering Consciousness (Ch. 4) | Great intellectual jihād by the Qur’an (25:52); supremacy of 'No compulsion' (2:256); metaphorical extension of qatl to halting harmful paths; dismantling 'Sword Verse' abrogation. | PRESERVED [N, S, W] | Firmly anchored in Q. 25:52, 2:256, and 9:4–6; preserved without allowing it to erase physical combat where context establishes it.
+JIZYA-SC-01b | Changing the Concepts (37.3); Editing Terminology Vol. 2 (8.3) | Restricting qātilū in 9:29 to pure intellectual debate; making Muslims the subject of ūtū al-kitāb; reading jizyah as cognitive sufficiency and ṣāghirūn as word-root diminution. | SELF-CORRECTED / RETRACTED [R] | 1) GHURAB-SC-01b (Q. 5:32) affirms literal physical killing and blocks erasure.
+2) Sūrah 9 is an explicit wartime-treaty context (9:1–36).
+3) CORPUS-GATE shows 0/13 verses for 'word diminution'.
+4) Syntactically, min alladhīna ūtū al-kitāb specifies the fought party, not the fighters.
+JIZYA-SC-01c | Editing Terminology Vol. 2 (1.3) | Isolating the juristic phrase 'ḍarb al-jizyah' (imposing jizyah) from physical beating. | PRESERVED / BOUNDED [I, H] | Lexically sound in Arabic; bounded by Textual Silence since the verb ḍaraba does not appear in Q. 9:29 at all.
+
+3.3. Exhaustive Audit of Root (ṣ-gh-r) [13 Verses] and the Unique Hapax ʿan yad [1 Verse] [N, I, B]
+
+Automated extraction across all 6,236 verses reveals that root (ṣ-gh-r) appears exactly 13 times (10 Meccan, 3 Medinan) and divides cleanly into exactly two semantic fields—leaving no third field whatsoever [N, I]:
+• Field 1 — Size, Quantity, or Childhood (7 verses): Small debt (2:282), small expenditure (9:121), childhood upbringing (17:24), small deeds recorded (18:49), everything small and great inscribed (54:53), and smaller than an atom’s weight (10:61, 34:3).
+• Field 2 — Collapse of Arrogance, Supremacy & Defiant Power (6 verses): Disgrace befalling scheming criminals (6:124, ṣaghār); Iblīs’s expulsion explicitly contrasting arrogance with ṣaghār: 'It is not for you to act arrogantly (tatakabbara) therein, so get out; indeed you are among al-ṣāghirīn' (7:13); Pharaoh’s defeated magicians (7:119); the political-carceral threat against Joseph (12:32); Solomon’s military-diplomatic warning to break royal defiance (27:37, where adhillah and ṣāghirūn are conjoined, proving semantic distinctness rather than redundancy); and Q. 9:29 (ṣāghirūn).
+This 13-verse census delivers a triple verdict under Counter-Test X [N, B, R]: (1) Bakkār’s 'attentive listening' (JIZYA-H01) collapses because Arabic separates root ṣ-gh-r from ṣ-gh-w (Q. 66:4, 6:113); (2) 'word-diminution' (JIZYA-SC-01b) collapses with 0/13 witnesses; and (3) ritualized bodily humiliation (JIZYA-H07) collapses because Q. 7:13 establishes ṣaghār as the exact structural antonym of arrogant defiance (takabbur)—meaning the end of armed haughtiness and submission to public law and justice (precisely al-Shāfiʿī’s juristic insight), with zero ritual abuse.
+Equally decisive is the automated audit of ʿan yad: it is a unique hapax legomenon (1/6,236)—the only verse in the Qur’an pairing the preposition ʿan with any form of yad ('hand'). Whenever the Qur’an denotes criminal causality ('for what their hands earned/sent forth'), it deploys an entirely different prepositional formula with bi-: bi-mā kasabat aydī (2 verses: 30:41, 42:30) and bi-mā qaddamat aydī (8 verses), alongside bayna yaday/aydī (40 verses) [N, I]. This weakens Stream III’s reading 'for what their hands perpetrated' (SRC-08, 09) and bounds the valid linguistic candidates in Filter L to two complementary senses: (a) 'from capacity/ability' (consistent with indefinite yad and exempting the indigent), and (b) 'by direct acknowledgment and open-handed compliance after defeat.' Because ʿan yad occurs only once, QCROS prohibits dogmatic closure and keeps FINAL DEFINITION: OPEN [N, S, F, H].
+
+3.4. The Four Conditions, Book-Formulas [18 vs. 8 vs. 31], and Reconciliation with Q. 2:256 [N, I, S]
+
+Who exactly is addressed by Q. 9:29? The verse builds a double syntactic barrier against indiscriminate targeting: four behavioral traits conjoined by 'and' (moral-eschatological recklessness, violation of divine prohibitions, defiance of truth and covenantal law) restricted by partitive min ('from among those given the Book'), whose immediate sequel (9:30–34) identifies the clerical and political factions obstructing justice. Automated comparison of the three Book-formulas resolves both Stream II and Stream III claims:
+
+Qur’anic Formula | Total | Meccan / Medinan | Direct Counter-Test Verdict (Filter X)
+alladhīna ūtū al-kitāb
+('those given the Book') | 18
+(+3 'a portion') | 2 / 16 | 1) Refutes al-Mālikī (SRC-02): appears in positive/coexistence verses (Q. 5:5 twice—food & marriage; 4:131; 74:31 certainty).
+2) Weakens Stream III (SRC-06–09): Q. 4:131 ('those given the Book before you and you') syntactically separates Muslims via 'and you,' and 5:5, 5:57, 74:31, 9:30–31 distinguish them from the final community.
+alladhīna ātaynāhum al-kitāb
+('those to whom We gave the Book') | 8 | 5 / 3 | Predominantly Meccan; frequently highlights recognition of truth (2:121, 6:20, 28:52, 29:47), without turning ūtū al-kitāb into a uniformly pejorative label.
+ahl al-kitāb
+('People of the Book') | 31 | 1 / 30 | Overwhelmingly Medinan (12 direct vocatives, 19 references); explicitly encompasses both praised upright communities (3:113, 3:199) and censured factions.
+
+When all verified pieces interlock—(1) Sūrah 9’s wartime-disavowal frame, (2) Form III defensive combat (qātilū), (3) partitive min plus four conjunctive conditions, and (4) the remarkable absence of 'until they believe'—the alleged contradiction between Q. 9:29 and Q. 2:256 ('No compulsion in religion') or Q. 60:8 completely dissolves. The absence of 'or believe' becomes an internal Qur’anic proof that legitimate combat ends not with forced conversion, but with halting aggression and establishing a lawful, compensatory settlement while leaving conscience completely free [N, W, H].
+
+Space for the Reader’s Discernment
+Observe the surgical power of thirteen verses of root (ṣ-gh-r) paired with JZY-CORE v1.0: in a single stroke, the corpus dismantles both medieval humiliation rituals and modern symbolic overreaches, while turning the missing 'or believe' into an internal safeguard of religious freedom. Chapter 4 formalizes all twelve hypotheses in the master QCROS arbitration table.
+
+CHAPTER FOUR · METHODOLOGICAL ARBITRATION & RECONSTRUCTION
+
+QCROS Arbitration of the Twelve Hypotheses and the Open Systemic Definition
+
+Separating verified Qur’anic proof [A/B] from bounded open questions [C/D] and rejected claims [R]
+Under QCROS v1.8.1, verdicts never emerge from rhetorical appeal or ideological preference. Every hypothesis registered in HYPOTHESIS_REGISTRY (JIZYA-H01 through JIZYA-H12) is graded transparently across all five filters (G/R/L → S → Q → X → I) and sorted into Ranks A (textually verified), B (strongly supported in scope), C/D (bounded open / weak), or R (rejected by counter-evidence or structural flaw) [H].
+
+4.1. Master QCROS Arbitration Table (JIZYA-H01 to JIZYA-H12)
+
+ID | Hypothesis & Source | G/R/L | S | Q | X | I | Rank | Verdict & Rationale
+H01 | Ṣāghirūn = attentive listening via letter-atomism; qātilū = debate (SRC-01). | Fail | Fail | Fail | Fail | Pass | R | REJECTED [R]: ṣ-gh-r ≠ ṣ-gh-w; 0/13 corpus matches; violates Sūrah 9 context.
+H02 | Q. 9:29 targets a hostile late-Prophetic coalition via partitive min, not peaceful civilians (SRC-02). | Pass | Pass | Part | Part | Pass | B/C | PARTIALLY SUPPORTED [S, F]: partitive min & coalition context hold; pejorative generalization of ūtū al-kitāb fails Q. 5:5.
+H03 | Q. 9:28–29 are expired Prophetic narratives with no lasting law (SRC-03). | Pass | Part | Part | Unk | Pass | C/D | BOUNDED OPEN [F]: right on expiry of imperial form; total legislative exclusion faces SCOPE-G1 limits.
+H04 | Absence of 'or believe' proves jizyah is an end to combat, not forced conversion (SRC-06–10). | Pass | Pass | Pass | Pass | Pass | A | VERIFIED TEXTUAL [N, W]: exact textual fact refuting the coercion triad and harmonizing with Q. 2:256.
+H05 | Alladhīna ūtū al-kitāb includes Muslims; verse is general criminal law (SRC-06–09, 18, 19). | Part | Fail | Fail | Fail | Pass | R/D | REJECTED CONTEXTUALLY [R]: 18-verse audit, Q. 4:131 ('before you and you'), and Q. 9:30–31 refute inclusion.
+H06 | Yuʿṭū al-jizyah ʿan yad = forced criminal punishment for past crimes (SRC-06–09). | Fail | Fail | Fail | Fail | Pass | R | REJECTED [R]: collapses jazāʾ = punishment; misreads active yuʿṭū; ʿan yad ≠ bi-mā kasabat aydī.
+H07 | Three-way coercion triad with ritualized humiliation to assert Muslim supremacy (SRC-11, 16, 22). | Fail | Fail | Fail | Fail | Pass | R | REJECTED [R]: breaches Textual Silence Matrix; contradicts Q. 2:256, 60:8, and Abū Yūsuf / ʿAlī / al-Shāfiʿī.
+H08 | Form III qātilū restricts combat to active belligerents, not peaceful civilians (SRC-12, 13, 17). | Pass | Pass | Pass | Pass | Pass | A/B | SUPPORTED [N, B, S]: Form III reciprocity plus Q. 2:190 & 9:13 bar aggression against non-combatants.
+H09 | Jizyah was a historical defense/exemption tax (distinct from kharāj) superseded by citizenship (SRC-14, 15, Huwaydī). | Pass | Pass | Pass | Pass | Pass | B | SUPPORTED HISTORICAL [M, S]: verified by Abū ʿUbaydah, Taghlib, Armenia, and 121 AH split as administrative model.
+H10 | Jizyah is an umbrella for all state fiscal duties including zakāh and fees (SRC-19). | Fail | Fail | Fail | Fail | Pass | R | REJECTED [R]: violates Qur’anic non-synonymy separating zakāh, kaffārah, fidāʾ, and jizyah.
+H11 | Combat in Sūrah 9 is purely intellectual; jizyah = knowledge; ṣāghirūn = word-diminution (SRC-20 + early SC-01b). | Fail | Fail | Fail | Fail | Pass | R | SELF-CORRECTED [X, R]: formally retracted via JIZYA-SC-01b under GHURAB-SC-01b (Q. 5:32) & CORPUS-GATE.
+H12 | Structural Model (JZY-CORE + QCROS): compensatory/sovereign discharge ending belligerent defiance without humiliation or coercion. | Pass | Pass | Pass | Pass | Pass | A/B | ADOPTED OPEN MODEL [N, B, W, H]: passes all five filters while maintaining FINAL DEFINITION: OPEN.
+
+4.2. Tripartite Sorting & Proposed Open Systemic Definition of Q. 9:29 [N, B, W, H]
+
+• Established by Qur’anic Proof [A/B]: Root (j-z-y) [118] follows JZY-CORE v1.0 (jazāʾ ≠ punishment) including compensatory discharge (2:48, 53:31); Sūrah 9 is a wartime-disavowal frame; qātilū is Form III defensive reciprocity (2:190); missing 'or believe' plus partitive min refute religious coercion and sectarian generalization; and ṣāghirūn [13] denotes the collapse of arrogant armed defiance before public law (7:13), completely free of bodily humiliation.
+• Bounded Open Questions [C/D]: Pinpointing the exact idiomatic nuance of the unique hapax ʿan yad between 'from financial/practical capacity' and 'by direct open-handed compliance,' and mapping how the contractual principle translates across diverse political eras (from Prophetic treaties to modern international reparations or equal civic taxation).
+• Rejected / Self-Corrected [R]: Physical humiliation rituals and the coercion triad (H07), atomic-letter 'listening' (H01), 'word-diminution & cognitive sufficiency' (H11 / JIZYA-SC-01b), criminal-law projection onto Muslims with passive yuʿṭū (H05–H06), and absorbing zakāh into jizyah (H10).
+
+Proposed Open Systemic Definition of Q. 9:29 (FINAL DEFINITION: OPEN) [N, B, W, H]
+Sūrat al-Tawbah (9:29) is a sovereign wartime directive issued within an active conflict and treaty-disavowal context. It commands mutual combat (qātilū) against a specific belligerent, treaty-breaking faction combining four behavioral violations (restricted by partitive min among those given the Book—never peaceful civilians), not to coerce their religious belief (proven by the absence of 'or believe' and harmony with Q. 2:256), but to halt their aggression until they render—out of capacity and direct, open-handed compliance (ʿan yad)—a binding compensatory/sovereign discharge (al-jizyah: a specific mode of corresponding performance under JZY-CORE v1.0) that terminates hostilities, ends their defiant arrogance, and brings them under public law and justice (wa-hum ṣāghirūn), without bodily humiliation or violation of freedom of conscience.
+
+4.3. Verification Gates Status (Transparency Record)
+
+Verification Gate | Audited Scope | Status (Arabic v1.2 / EN Condensed)
+CORPUS-GATE | Automated counts: (j-z-y) 118, (ṣ-gh-r) 13, ʿan yad 1, Book-formulas 18/8/31 against 6,236 verses. | CLOSED — VERIFIED
+ORTHO-GATE | 100.00% verbatim Uthmanic orthography verification (279/279 quotes in Arabic edition). | CLOSED — VERIFIED
+FIRST-PERSON-AUDIT | Direct authorial first-person voice throughout main chapters (0 third-person self-references). | CLOSED — VERIFIED
+HISTORICAL-GATE | Detailed isnād and early-manuscript verification of classical treaties & Pact of ʿUmar. | OPEN / BOUNDED (for future v1.1+ research)
+
+CHAPTER FIVE · METHODOLOGICAL IMPACT & CONCLUSION
+
+From Imperial Subjugation to the Charter of Medina and Equal Citizenship
+
+Operationalizing Qur’anic justice, freedom of conscience, and shared civic belonging in the modern world
+
+5.1. Breaking the Destructive Binary [S, W]
+
+This study has demonstrated that the crisis surrounding Q. 9:29 is not a flaw in the Qur’an, but the predictable harvest of conceptual distortion. When hyper-literalist readings embedded imperial humiliation rituals and a coercive triad into the verse, they spawned two warring twins fed by the same root error: extremist militants (such as ISIS) reviving medieval dhimmah subjugation to extort and enslave peaceful neighbors, and external polemicists (SRC-22) celebrating those very literalist manuals as the sole 'authentic' reading of Islam. Activating QCROS and JZY-CORE v1.0 closes both doors simultaneously—vindicating the Qur’an’s freedom from bodily degradation and coerced belief, while equally rejecting undisciplined readings that dissolve Arabic roots.
+
+5.2. The Charter of Medina (Ṣaḥīfat al-Madīnah) and Equal Citizenship [M, S, W]
+
+As I detailed in Engineering Qur’anic Consciousness Between Guidance and Authority, Islam’s very first constitutional document—the Charter of Medina (1 AH)—did not establish a closed theocracy dividing residents into masters and humiliated subordinates. It launched a structural revolution from tribal bloodlines to an open horizontal civic covenant anchored in shared territory, defense, and justice:
+• The Sphere of Creed (Free Guidance — Q. 2:256): 'The Jews have their religion and the Muslims have their religion'—complete freedom of conscience and worship outside executive coercion.
+• The Sphere of Contract (Equal Citizenship): 'The Jews of Banū ʿAwf are one community (ummah) alongside the believers... mutual aid against whoever wars against the people of this Charter... the Jews bear their expenses and the Muslims bear their expenses'—full civic partnership with zero jizyah.
+• The Sphere of Justice (Qisṭ & Sanctity of Life — Q. 5:8, 5:32, 17:70): Independent adjudication grounded in human dignity ('We have honored the children of Adam') and the inviolability of blood.
+Consequently, equal citizenship in the modern civil state—where citizens of all faiths contribute equally through public taxation and national defense while enjoying full legal equality—is neither a rupture with the Qur’an nor a suspension of Q. 9:29. Rather, it is the highest purposive realization of the Charter of Medina, of ʿUmar’s adjustment for Banū Taghlib, and of the Qur’an’s overarching mandates of kindness, justice, and freedom of conscience (Q. 2:256, 5:32, 60:8) [N, S, H].
+
+5.3. Condensed Comparative Appendix: Four Historical Contractual Models [I, M, H]
+
+Placing the four historical models side by side reveals immediately why presenting the late 'Pact of ʿUmar' (Column 4) as 'the eternal Qur’anic decree' distorts both history and scripture:
+
+Criterion | 1. Charter of Medina (1 AH) | 2. Prophetic Treaties (Najrān, Yemen, Ḥaḍramawt — 9–10 AH) | 3. Covenant of Īliyāʾ (Jerusalem, 15 AH) & Taghlib | 4. Late 'Pact of ʿUmar' (Ibn Ghanm / Ibn al-Qayyim)
+Contractual Basis | Horizontal civic citizenship on shared land ('one ummah alongside believers'). | Negotiated regional peace treaties outside Medina. | Sovereign security guarantee upon peaceful surrender; purposive flexibility. | Late restrictive formula phrased as self-imposed social disabilities.
+Religious Freedom | Absolute ('to Jews their religion, to Muslims theirs'). | Explicitly protected (bishops, monks, priests & rights untouched). | Churches & crosses guaranteed; no coercion in religion. | Severely restricted (bans on building/repairing churches & public symbols).
+Fiscal & Defense Duty | Shared expenses & joint defense of Medina; NO jizyah. | Varied flexible dues (1 dinar/cloth in Yemen; garments in Najrān); Muslim defense. | Graduated by ability; exemptions & stipends; refunded by Abū ʿUbaydah; renamed for Taghlib. | Continued tax plus extra unscriptural duties (forced 3-day hospitality).
+Humiliation Rituals | Zero ('neither wronged nor aided against'). | Zero ('neither wronging nor wronged'). | Zero (ʿUmar forbade whips/abuse; funded elderly welfare). | Prominent (distinctive dress, mounts, and visible subordination).
+QCROS Evaluation | Reference Operational Model [M, W] aligned with Q. 2:256 & 60:8. | Flexible Prophetic administration [M]; disproves fixed tax mold. | Purposive caliphal model [M] proving defense-linked rationale. | Contingent imperial layer; REJECTED [R] as Qur’anic text.
+
+5.4. Closing Research Recommendations & Colophon
+
+• 1. Advancing HISTORICAL-GATE: Future editions (v1.1+) should deepen isnād criticism and papyrological comparison of early first-century AH fiscal documents and the Pact of ʿUmar.
+• 2. Normalizing Governed Self-Correction: Contemporary Qur’anic researchers should audit their own earlier hypotheses against full-corpus digital texts and explicit filters rather than defending initial intuitions.
+• 3. Reforming Public & Educational Discourse: Embedding the constitutional distinction between 'systemic Qur’anic guidance' and 'contingent imperial administration' in curricula inoculates youth against both extremist radicalization and polemical cynicism.
+
+Colophon & Open Access Notice
+This condensed English adaptation (184-JIZYA-01-EN) distills the conceptual, historical, linguistic, and methodological core of the full Arabic edition (v1.2, 25,857 words). I place this human scholarly effort before you open to scrutiny, critique, and further refinement (FINAL DEFINITION: OPEN), praying that God grants us clarity and justice in understanding His Book.
+Nasser Ibn Dawood — Casablanca, December 2026
+184-JIZYA-01-EN  ·  QCROS v1.8.1  ·  JZY-CORE v1.0  ·  CC BY-SA 4.0  ·  https://nasserhabitat.github.io/nasser-books-v2/

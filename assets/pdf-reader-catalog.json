@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-11-30",
   "summary": {
-    "ready": 360,
+    "ready": 366,
     "pending": 4
   },
   "editions": [
@@ -2916,6 +2916,54 @@
       "title": "Qur’anic Manuscripts Between Scientific Criticism and Authentic Contemplation: From Establishing Material Evidence and Sifting Truth from Falsehood to the Jurisprudence of the Qur’anic Tongue and the Mathani System",
       "status": "ready",
       "drive_id": "1EBrtsnvngvbZCsvXohZ8FVTmsPEAMA-z"
+    },
+    {
+      "number": 183,
+      "book_id": "At_Tur_in_the_Quran",
+      "language": "ar",
+      "title": "الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون",
+      "status": "ready",
+      "drive_id": "1AgB1gmSnmThak2wfu7H_aP18tnVBE3P_"
+    },
+    {
+      "number": 183,
+      "book_id": "At_Tur_in_the_Quran",
+      "language": "en",
+      "title": "At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos",
+      "status": "ready",
+      "drive_id": "1oQPaf9ZntAfWunvT68t8sS0HiP9S2xeM"
+    },
+    {
+      "number": 184,
+      "book_id": "Meaning_of_Jizya_in_the_Quran",
+      "language": "ar",
+      "title": "معنى الجزية في القرآن الكريم: دراسة لسانية بنيوية ومقارنة منهجية بين التفسير الموروث والقراءات المعاصرة",
+      "status": "ready",
+      "drive_id": "1pnHNSU28Xw6UxgGRhuUG_5OdvA_E_Dam"
+    },
+    {
+      "number": 184,
+      "book_id": "Meaning_of_Jizya_in_the_Quran",
+      "language": "en",
+      "title": "The Meaning of Jizya in the Qur’an: A Structural Linguistic and Methodological Study Between Classical Exegesis and Contemporary Readings",
+      "status": "ready",
+      "drive_id": "1JPMiqKNRFrAjxxd3ZuljUGfnj6jgFXWL"
+    },
+    {
+      "number": 185,
+      "book_id": "Hidden_World_of_Sound_in_the_Quran",
+      "language": "ar",
+      "title": "عالم الصوت الخفي في القرآن الكريم: من فيزياء الموجة وبلاغة الجرس إلى هندسة الوحي وتشغيل الوعي",
+      "status": "ready",
+      "drive_id": "1o41740dj1XuCNgGzdAtCqNTgXgPHUv__"
+    },
+    {
+      "number": 185,
+      "book_id": "Hidden_World_of_Sound_in_the_Quran",
+      "language": "en",
+      "title": "The Hidden World of Sound in the Qur’an: From Wave Physics and Acoustic Eloquence to the Architecture of Revelation and the Operation of Consciousness",
+      "status": "ready",
+      "drive_id": "1Ix8mdoEkJ3zcrutuoPWAohR9jXiXPWRQ"
     }
   ]
 }

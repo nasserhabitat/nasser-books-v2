@@ -1,0 +1,555 @@
+﻿Volume 185 (185-SAWT-01-EN) · Condensed English Conceptual Edition · December 2026
+
+Author: Nasser Ibn Dawood
+
+The Hidden World of Sound in the Qur’an
+
+NASSER IBN DAWOOD   /   DIGITAL LIBRARY
+
+From Wave Physics and Acoustic Eloquence to the Architecture of Revelation and the Operation of Consciousness
+
+Condensed English Conceptual Edition · First edition, December 2026
+
+Fiqh al-Lisān al-Qurʾānī · A study of how the Qur’an uses language
+
+I. The Global Knowledge Manifesto
+
+Knowledge is a universal right. The author believes that readers should be able to study a work regardless of their language or ability to pay. The library makes its books available for free in multiple digital formats.
+
+A reader testing an argument should also be able to retrace it. For this reason, the compact tables retain verse references, and the source notes point back to the studies, recordings and indexes used in the Arabic edition.
+
+Visit the digital library https://nasserhabitat.github.io/nasser-books-v2/
+
+II. A note on this adaptation
+
+This edition follows the five parts and twelve chapters of the 80-page Arabic book. It condenses the linguistic debates, classical commentary and concordances. It retains the examples that allow readers to distinguish a textual observation from an interpretation and to test a claim against a counterexample.
+
+Four Arabic terms guide the inquiry. Ṣawt can denote a voice or sound. Ṣayḥah brings the particular force of a cry into view. Samʿ denotes hearing. Tasbīḥ names the act of glorifying God. The chapters return to these terms in different settings, where a single English gloss may be too narrow.
+
+How to follow a claim
+
+Begin with the verse. Compare the author’s explanation with at least one other passage. Then ask what observation could change the explanation. For example, does every cry destroy its hearers? Read the last row on page 8 before deciding. The five arbitration cards preserve that habit of returning to the evidence.
+
+Reading convention. Qur’anic passages are identified by surah and verse. English summaries and short glosses convey an interpretation of the Arabic. The Arabic text remains the reference for wording and counts.
+
+Open the Arabic companion edition https://drive.google.com/file/d/1_zl4-w74Ai2cPPuftf0i73ZEsYpaDHA2/view
+
+Contents and reader’s guide
+
+THE FIVE PARTS   /   SELECT A TITLE TO NAVIGATE
+
+Preface · From static text to living speech · p. 4
+
+I    Linguistic foundations · Chapters 1–2 · p. 4
+
+Chapter 2 · Letter pairs, cadence and script · p. 5
+
+II   The lexical map · Chapters 3–5 · p. 6
+
+Chapters 4–5 · The ladder of sound and the thirteen cries · p. 7
+
+III  The physics of sound · Chapters 6–8 · p. 9
+
+Chapter 8 · Divine command and the Hour · p. 10
+
+IV  Devotional sound and cosmic harmony · Chapters 9–10 · p. 11
+
+V   Voices in history and Arabic phonetics · Chapters 11–12 · p. 12
+
+Conclusion · From physical hearing to conscious listening · p. 13
+
+Compact matrix · Entries 1–23 · p. 14
+
+Indexes, source notes and credits · p. 16
+
+The QCROS protocol
+
+Tag	Arabic	Kind of evidence	Question for the reader
+
+[N]	[ن]	Qur’anic text	Which Arabic verse underlies the claim?
+
+[B]	[ب]	Language and context	What does the expression mean here?
+
+[S]	[س]	Recurring pattern	Where does the pattern recur?
+
+[W]	[و]	Proposed model	What comparison is being suggested?
+
+[H]	[ح]	Limits of inference	Where does the evidence end?
+
+[X]	[خ]	Test or counterexample	What would narrow or defeat the claim?
+
+A tag identifies the kind of reasoning. A verdict reports the outcome. A verified count holds within its search rule. A proposed model remains open. A rejected claim conflicts with evidence. An unsubstantiated claim lacks adequate support.
+
+A key to the spelling
+
+A macron marks a long vowel (ā, ī, ū). The signs ʿ and ʾ distinguish ʿayn and hamzah. The letters ṣ and ḥ distinguish ṣād and ḥāʾ from sīn and hāʾ. The pairs sh, kh and dh each stand for one Arabic consonant. Short forms in the tables may omit grammatical endings.
+
+Preface · From static text to living speech
+
+Between the hidden call and the weighty word
+
+Listen to someone recite the opening of Sūrat Maryam. Whose voice fills the room? The reciter’s. Whose call was private? Zechariah’s (19:3) [N]. A listener hears one voice and understands the circumstances of another. The scene asks us to distinguish the sound we hear from the act the words describe.
+
+The Qur’an speaks of a weighty word (73:5) and of a renewed reminder (21:2). Whisper the passage and its address loses none of its weight. A meter can register the change in delivery. It cannot weigh the obligation a listener perceives [B][H].
+
+What the author means by research tadhkiyah
+
+Qur’an 5:3 addresses food and refers to animals properly slaughtered before they die [N][B]. The author borrows the image of tadhkiyah for a research practice [W]. Examine inherited claims, identify what supports them and retain only what survives scrutiny. This analogy is the author’s contribution.
+
+Three rules guide the book. A failed explanation counts against the model. Compatibility alone cannot establish what a verse intends. Credit earlier insights and make corrections visible [X].
+
+PART I   /   LINGUISTIC FOUNDATIONS
+
+Chapter 1 · The sound of a letter
+
+The clear Arabic tongue of 26:195 and the detailed articulation of the Book in 11:1 frame the author’s method. He asks what the choice of one word contributes in its setting. The assumption that apparent synonyms merit separate study guides the inquiry. A corpus search alone cannot establish it.
+
+Ibn Jinnī’s work on the relation between wording and meaning invites a listening experiment. Compare the clustered sounds of yaṣṭarikhūn, a cry for help in 35:37, with the recurring s and l sounds of Salsabīl in 76:18. In 7:38, the doubled d in iddārakū accompanies a scene of successive groups gathering. The sounds can be described [B]. Their felt urgency or ease belongs to interpretation [W].
+
+Three sibilants
+
+Sīn is a voiceless plain sibilant. Ṣād is a voiceless emphatic sibilant. Zāy is voiced [B]. The author associates them respectively with flow, containment and a shift in motion [W]. Test the proposal against the contrast between ṣawt (sound) and ṣamt (silence). A shared initial letter cannot settle the meaning of either word [H].
+
+The contrast extends to ṣayḥah (cry) and ṣākhkhah (deafening event) on one side and ṣumm (deaf) on the other. The author reads the shape of ṣād as an image of enclosure. This visual analogy cannot determine the meaning of al-Ṣamad (112:2) or the opening letter of Sūrat Ṣād (38:1) [W][H].
+
+Chapter 2 · Letter pairs, cadence and script
+
+The Mathānī proposal
+
+Classical discussions of letter permutations and Georges Bohas’s work on matrices and etymons inform the author’s MATHANI-NET model. It asks whether a pair of letters suggests a direction of meaning. The test begins with the word in its verse and returns to that context after the comparison [W][X].
+
+The search counts letters in order within one written word. Other letters may intervene. Normalization removes vocalization and pause marks while retaining affixes. A word can belong to more than one category.
+
+Pair	Entries	Proposed reading [W]	Example in context [N]
+
+ṣ–ḥ  ص–ح	105	Containment and vitality	al-ṣayḥah, 11:67 · ṣuḥuf, 80:13
+
+ʿ–z  ع–ز	53	Depth and force	ʿazzanī, 38:23
+
+q–r  ق–ر	229	Gathering and return	al-qāriʿah, 101:1
+
+dh–k  ذ–ك	139	Attention and focus	dhakkaytum, 5:3
+
+s–b  س–ب	242	Flow and connection	sabīl, 16:125
+
+The five groups yield 768 entries. Another 41 come from sibilants in the sound lexicon. The 809 category entries represent 805 distinct normalized forms. Inverting a pair provides a comparison, as in ḥ–ṣ in ḥaṣḥaṣa (12:51). It does not supply a dictionary definition.
+
+A second check compares the order s–b in sabīl with b–s in bussat (56:5). The latter describes mountains being crushed. The comparison can suggest a question about how motion is described. It cannot turn every reversal into an opposite meaning.
+
+A test in writing and recitation
+
+Compare the spellings in 2:247 and 7:69 and the reading signs in 52:37. Distinguish written letters from transmitted readings. One digital transcription cannot establish all recitational variants. Nor should the form in 52:37 be confused with yasṭurūn in 68:1 [H].
+
+In 2:1 the reader names the letters Alif, Lām and Mīm separately. In 94:1 and 105:1 the interrogative prefix joins lam. A similar outline after stripping marks can conceal distinct readings. This illustrates why recitation matters. It cannot establish a historical sequence between writing and speech.
+
+Listening to the endings of Sūrat al-Ḍuḥā
+
+Study 14 used Praat and Adobe Audition to examine duration, frequency and energy in a recorded recitation. The measurements describe that sample [H]. Hear the change from long vowel endings to taqhar, tanhar and fa-ḥaddith in 93:9–11 when pausing. The author reads that change alongside the turn from consolation to ethical responsibility [W].
+
+Part I · QCROS arbitration card
+
+Question	Evidence	Verdict and limit
+
+Letters and meaning	Articulation and contextual contrasts	[B] Features described. [W] Semantic associations proposed.
+
+Ordered pairs	768 pair entries and 41 sibilant entries	[X] 805 distinct forms. Counts cannot prove a semantic model.
+
+Cadence	Recitation sample, study 14	[H] Performance-specific measurements.
+
+Script and voice	2:1, 94:1 and 105:1	[B] Distinct readings. Historical priority remains outside the test.
+
+Early manuscripts serve as historical witnesses. Their written forms can suggest questions for comparison with recitation. A reconstructed visual resemblance alone cannot displace an established reading [H].
+
+PART II   /   THE LEXICAL MAP
+
+Chapter 3 · Sound, hearing and sight
+
+An early list omitted aṣwātahum, their voices, in 49:3. The corrected inventory of ṣ-w-t contains eight occurrences in five verses across five form categories. Attached particles and case endings do not create new categories here [X].
+
+Verse	Forms in context	Count	Setting
+
+17:64	bi-ṣawtika	1	A voice used to incite
+
+20:108	al-aṣwāt	1	Voices lowered at the gathering
+
+31:19	ṣawtika, al-aṣwāt, la-ṣawtu	3	Moderation in walking and speaking
+
+49:2	aṣwātakum, ṣawti	2	Voices in the Prophet’s presence
+
+49:3	aṣwātahum	1	Lowered voices and reverence
+
+Two different questions about order
+
+In ten divine descriptions, the hearing term precedes the sight term. Four pairs are definite and six indefinite. None reverses the order. The contrasting groups in 11:24 and the human being in 76:2 fall outside this count [B][X].
+
+A broader search finds 37 candidate verses. The first hearing term precedes the first sight term in 29, and sight comes first in eight. In 2:20 sight occurs earlier in the verse, yet hearing leads the later pair. In 10:67 the relevant sight word describes daylight. Sorting by clause or sense would answer a different question [H].
+
+In 32:12 the speakers put seeing before hearing. In 19:38 hearing comes first, also in a scene of return to God. Neither a universal reversal in the Hereafter nor a timetable of sensory development follows [X].
+
+Chapter 4 · Explicit and contextual sounds
+
+The recurring sequence of hearing, sight and hearts in 16:78, 23:78 and 67:23 invites an ethical question. What does it mean to listen well? Compare hearing and reasoning in 25:44 with the attentive witness in 50:37. Noise becomes a tactic for obstructing attention in 41:26 [N][S].
+
+A whisper, a call and a cry
+
+Hams, a whisper in 20:108, gives a quiet measure of a vast gathering. Nidāʾ can describe a private call (19:3). Ṣarrah marks an outcry of surprise (51:29). Read the sounds of rage and exhalation in 25:12 alongside the breathing described in 11:106 [B].
+
+Maryam 19:62 contrasts idle speech with peace. The author reads the terror heard from afar in 25:12 alongside the absence of hearing in 21:100 [W]. The comparison offers a way of reading two scenes. The verses do not establish a universal acoustic sequence [H].
+
+Al-rājifah and al-rādifah (79:6–7) evoke upheaval and succession. Compare al-rajfah in 7:78 and 7:91 with al-ṣayḥah in 11:67 and 11:94. These related narratives do not identify a tectonic mechanism [H].
+
+The ladder of sound
+
+In 52:38 the question about a ladder on which people listen challenges a claim to privileged knowledge [B]. The image suggests a scale of sounds to the author [W]. There is no evidence here for a lost profession of cosmic listeners [X]. The description of an attentive ear in 9:61 offers a different perspective on listening as an act of care.
+
+Naming a sound and naming an action
+
+The word al-ṭāriq prompts a question in 86:1–3. The passage supplies its own identification in the image of a piercing star. The association with knocking may guide a reader’s imagination. It supplies no recording of a celestial sound [H]. The distinction matters whenever a familiar sound word appears in an unfamiliar setting.
+
+Chapter 5 · Thirteen occurrences of ṣayḥah
+
+Seven occurrences are definite and six indefinite. Five of the six speak of a single cry. The sixth refers to every cry in 63:4. The table on the next page preserves the order of the Arabic concordance.
+
+Read the final entry first. People who take every cry as a threat can be frightened before anything strikes them. This use puts a limit on any definition of ṣayḥah that requires physical destruction [X][H].
+
+The thirteen cries · Comparative index
+
+CHAPTER 5   /   CONTINUED
+
+Verse	Form	Verb or frame	People or setting
+
+11:67	Definite	wa-akhadha	Thamūd, left motionless
+
+11:94	Definite	wa-akhadhat	Madyan, left motionless
+
+15:73	Definite	fa-akhadhat-hum	Lot’s people at sunrise
+
+15:83	Definite	fa-akhadhat-hum	People of al-Ḥijr in the morning
+
+23:41	Definite	fa-akhadhat-hum	A denying generation turned to debris
+
+29:40	Definite	akhadhat-hu	A survey of punishments
+
+36:29	One cry	in kānat illā	Townspeople fall silent
+
+36:49	One cry	taʾkhudhuhum	Overtaken while disputing
+
+36:53	One cry	in kānat illā	All brought forth
+
+38:15	One cry	mā yanẓuru	No respite
+
+50:42	Definite	yasmaʿūna	The Day of Emergence
+
+54:31	One cry	arsalnā	Thamūd reduced to broken brush
+
+63:4	Every cry	yaḥsabūna	Fear among the hypocrites
+
+Agreement, timing and inference
+
+Hūd 11:67 and 11:94 differ in verbal agreement. Al-Qurṭubī relates the masculine form in 11:67 to the sense of ṣiyāḥ, a masculine noun. The feminine form agrees with ṣayḥah. Agreement cannot measure the severity of punishment [B][H].
+
+The two accounts in al-Ḥijr distinguish sunrise from morning. Compare 15:65 and 11:65 for the surrounding narratives. The verses give no clock times or relative chronology between the two events. They do not name Gabriel as the source of the cry.
+
+In 38:15 the word fawāq evokes the brief interval between milkings in one traditional explanation. The verse gives no measured duration. Compare the fear of every cry in 63:4 [B].
+
+Part II · QCROS arbitration card
+
+Question	Finding	Limit
+
+ṣ-w-t	8 uses, 5 verses, 5 categories	[X] Defined grouping
+
+Word order	10 divine pairs. Broader sample 29/8	[H] First occurrence only in the wider sample
+
+ṣayḥah	7 definite + 6 indefinite	[X] 63:4 tests the definition
+
+Ladder	Rhetorical challenge	[W] Analogy. [H] No historical guild established
+
+Part III · The physics of sound
+
+Chapter 6 · Waves, speed and the medium
+
+A tuning fork sets nearby air in motion. As alternating compressions and rarefactions travel outward, air particles oscillate locally. In fluids, ordinary sound travels as a longitudinal pressure wave. Solids also support shear waves. Propagation depends on the properties of the medium [W].
+
+Medium or layer	Illustrative speed	Conditions and limits
+
+Dry air	343 m/s	At 20 °C, about 1,235 km/h
+
+Fresh water	1,482 m/s	At 20 °C, about 4.32 times the air value
+
+Seawater	About 1,500 m/s	Temperature, salinity and pressure matter
+
+Some rocks	3–6 km/s	Compressional seismic waves (P waves)
+
+Base of mantle	About 13.69 km/s	P waves in the PREM Earth model
+
+Three claims tested
+
+Does sound overtake light in water? At a refractive index of 1.333, light travels at about 225,000 km/s in water, roughly 152,000 times the fresh-water sound speed above. Absorption and scattering affect visibility. The useful range of sonar depends on the medium, frequency and conditions [X].
+
+Can sound travel through empty space? A mechanical wave needs matter. Space has regions of very low density, as well as regions containing gas and plasma. Hūd 11:7 offers no measurement of the material filling present-day space [H].
+
+Does infrasound travel dramatically faster in air? Under comparable ordinary conditions, changing pitch changes wavelength while speed remains approximately constant. Longer waves can diffract around obstacles. Transmission still depends on the obstacle and the medium [X].
+
+Chapter 7 · Frequency, resonance and evidence
+
+Frequency counts cycles per second. The often-cited human range of 20 Hz to 20 kHz varies with the listener and sound level. Sensitivity is often high around 2–5 kHz. The labels infrasound and ultrasound describe frequencies below and above those approximate limits.
+
+Bats and some cetaceans use ultrasound. An animal’s hearing range differs from the signals it emits. Medical ultrasound imaging may use 1–10 MHz. A Mach number compares a speed with the local sound speed. A shock front involves abrupt pressure changes and has no assigned band on this frequency scale [H].
+
+Resonance and the limits of inference
+
+CHAPTER 7   /   CONTINUED
+
+A cavity can respond strongly near one of its resonant frequencies. The response depends on its geometry, damping and the source. Seven hertz is an example of infrasound. No measurement connects 7 Hz to the event described in the account of Thamūd. The proposed physical mechanism is unsubstantiated [X][H]. See source 16 for the claim under review.
+
+Six images of force
+
+The author compares mountains, iron, fire, water, wind and the cry [W]. Iron can cut rock, fire can soften iron, and water can extinguish a fire. Each step changes the kind of interaction. The sequence cannot be used to rank physical forces.
+
+The wind in 69:7 lasts seven nights and eight days. A single cry overtakes the townspeople in 36:29. The contrast concerns narrative description. One cry is a count, not a measured duration [H].
+
+Chapter 8 · Divine command and the Hour
+
+The command kun fa-yakūn in 36:82 expresses divine agency. The Day of Emergence in 50:42 is a different scene. Neither passage specifies a wave speed. The distinction between the observable world and divine command sets a limit on acoustic explanations [B][H].
+
+Five expressions bring different features of the Hour into view. In 39:68 the blowing of the Trumpet and the collapse of those affected are related but distinguishable. Compare the verb in 52:45. Moses’ collapse in 7:143 provides a lexical parallel in another setting. Al-Qāriʿah (101:1–3) names the overwhelming event, al-Ṣākhkhah (80:33) evokes its deafening impact, and 50:42 describes the cry heard on the Day of Emergence.
+
+The language of blowing also appears in accounts of life and creation (15:29 and 3:49). Context distinguishes these accounts from the blowing of the Trumpet. Psychological analogies may prompt reflection without replacing the reality of the Hour affirmed in the text [W][H].
+
+Part III · QCROS arbitration card
+
+Question	Finding	Verdict and limit
+
+Wave speeds	Conditions and units stated	[X] Three popular claims rejected
+
+Resonance	No measurement of the event	[H] 7 Hz explanation unsubstantiated
+
+Six images	Different kinds of interaction	[W] Author’s analogy only
+
+The Hour	Five expressions in context	[B] Distinct meanings. [H] No physical mechanism assigned
+
+The practical test of this reading is conduct. A person may give thanks by speaking, by recognizing a gift inwardly, or by using it responsibly. The call to David’s household to work in gratitude (34:13) keeps action within the scope of worship [B].
+
+Part IV · Devotional sound and harmony
+
+Chapter 9 · Glorification, David and stillness
+
+Al-Isrāʾ 17:44 affirms universal glorification while drawing attention to what human beings do not understand. In 36:40 the verb describes motion in an orbit. The shared root invites the author to compare ordered motion with tasbīḥ [W]. The two uses retain their distinct meanings [B].
+
+The mountains and birds join David in glorification (21:79 and 34:10). The passages give no acoustic mechanism that could be reproduced by training the voice. Sakīnah in 48:4 concerns tranquillity in believers’ hearts. The times of glorification appear in 20:130. Comparisons with timelessness or zero-point energy belong to poetic imagery alone [H].
+
+Chapter 10 · Six devotional acts and four tests
+
+Tasbīḥ glorifies, ḥamd praises and shukr gives thanks. Istighfār seeks forgiveness, dhikr remembers and duʿāʾ petitions. Some acts may be voiced, carried inwardly or expressed in conduct. The author proposes a daily triad of consciousness: clearing resentment at night, recognizing grace at dawn and putting gratitude into action by day [W].
+
+1   Must the six acts form a hierarchy?
+
+The importance of remembrance in 29:45 and the connection between supplication and worship in 40:60 challenge a fixed ordering with these two acts at the bottom. The proposed ranking has no demonstrated acoustic basis [X].
+
+2   Was praise absent from earlier prophetic teaching?
+
+Noah is instructed to give praise (23:28). Abraham voices praise (14:39), as do David and Solomon (27:15). Commands to glorify with praise recur in 20:130, 40:55, 50:39, 52:48, 15:98 and 110:3. These examples refute the exclusion of earlier prophets [N][X].
+
+3   Can worship be assigned a physical speed?
+
+Hypersonic describes motion at roughly five times the local sound speed or more. It supplies no test of prayer. Divine nearness in 2:186 is not a question of wave travel. Neither a metaphor of electrical shock nor the language of healing in 17:82 establishes a medical treatment [H].
+
+4   What limits the analogy of harmony?
+
+A shared act of glorification does not imply identity between Creator and creation. The distinction expressed in 42:11 governs this reading [N][H].
+
+The practical test of this reading is conduct. A person may give thanks by speaking, by recognizing a gift inwardly, or by using it responsibly. The call to David’s household to work in gratitude (34:13) keeps action within the scope of worship [B].
+
+Part IV · QCROS arbitration card
+
+Question	Evidence	Decision
+
+Glorification	17:44 and David’s story	[H] No measured mechanism
+
+Devotional hierarchy	29:45 and 40:60	[X] Fixed ranking rejected
+
+Earlier praise	23:28, 14:39, 27:15	[X] Exclusion rejected
+
+Healing and harmony	17:82 and 42:11	[H] No clinical inference or fusion of Creator and creation
+
+PART V   /   VOICES IN HISTORY
+
+Chapter 11 · Speech in five narratives
+
+Adam learns names (2:31) and joins in a confession of wrong (7:23). A name makes recognition possible. Confession shows another use of language, the acceptance of responsibility.
+
+God speaks to Moses (4:164). Faced with his mission, Moses recognizes Aaron’s greater eloquence (28:34). Speech here includes the humility to ask for another voice.
+
+David and Solomon give thanks for knowledge. Solomon describes understanding the speech of birds (27:15–16), and a written message carries his address beyond his immediate audience (27:30).
+
+Jonah calls from darkness in 21:87. His appeal brings together confession and glorification. Mary’s vow of silence in 19:26 offers a striking contrast. In 3:45 the annunciation names Jesus, and 3:46 describes his speaking in the cradle. The naming and the act of speaking have distinct roles.
+
+Can a personal name determine a life?
+
+A contemporary proposal treats the sound of a personal name as a fixed account of character and destiny. The naming of John in 19:7 and Jesus in 3:45 gives no general procedure for reading someone’s future from letters [X]. See recording 29 for the claim under review.
+
+The emphasis on striving in 53:39 and the relation between collective change and inner change in 13:11 raise separate questions of responsibility. Choosing a name with care can express goodwill. It provides no warrant for predicting a child’s character [H].
+
+These narratives invite reflection on the work of a voice: to name, confess, ask for help, give thanks and address another. The comparison leaves the persons and their particular circumstances intact.
+
+Read the examples once more in reverse. What can a listener learn about Mary from her silence, or about Moses from his request for Aaron’s help? Each story makes room for a response other than simply raising one’s own voice.
+
+Chapter 12 · Arabic phonetics and recitation
+
+Concern for the accurate recitation of the Qur’an helped sustain close attention to articulation. The development of Arabic phonetics can be traced through the questions that scholars asked about speech.
+
+Scholar	Work	Question explored
+
+Al-Khalīl ibn Aḥmad	Kitāb al-ʿAyn	How can articulation organize a lexicon?
+
+Sībawayh	Al-Kitāb	How do adjacent sounds affect articulation?
+
+Ibn Jinnī	Sirr Ṣināʿat al-Iʿrāb	How is sound formed and related to words?
+
+Ibn Sīnā	Asbāb Ḥudūth al-Ḥurūf	What roles do the organs of speech play?
+
+The comparison of Arabic and Indian traditions attributed to Firth and Bergsträsser reaches this edition through Zawāwī and Bīrsh (2023, source 24). That study also reports al-Saʿrān’s reservations about claims of borrowing. The original item dated 1944 was not consulted. Similar descriptions alone cannot establish a path of transmission or exclude contact [H].
+
+Part V · QCROS arbitration card
+
+Question	Finding	Verdict
+
+Names and destiny	Particular acts of naming	[X] General prediction rejected
+
+History of phonetics	A documented tradition of inquiry	[H] Priority and borrowing require distinct evidence
+
+Conclusion · From hearing to conscious listening
+
+The letter index groups 809 entries into 805 distinct forms. The grouping is reproducible. The proposed meanings of letter pairs remain open to challenge. The eight uses of ṣ-w-t and thirteen occurrences of ṣayḥah show how counts can sharpen a question. Hearing comes first in 29 of 37 candidate verses, with a separate pattern in ten divine descriptions.
+
+Physics gives conditions under which a wave travels. It supplies no measurement of divine command. The devotional triad offers a practice to try. The history of phonetics shows what sustained listening can teach about articulation.
+
+The book joins three pursuits: the study of sound, the examination of evidence and the exploration of connections between scripture, the world and the self. Al-Zumar 39:18 brings them back to the listener who attends to speech and follows the best of it [N].
+
+The practical question is simple. When a claim sounds persuasive, can we still hear the verse that qualifies it? That question is the link between the listener’s responsibility and the scholar’s work.
+
+Appendix 1 · The sound matrix
+
+ENTRIES 01–12   /   WORDS AND CONTEXTS
+
+The Arabic matrix brings together expressions that name sounds and passages that invite a comparison through context. Read the verse first [N], identify the lexical relation [B], then test the proposed comparison [W] within its limits [H].
+
+No.	Term	Root	Witnesses	Reading guide
+
+1	Ṣawt	ṣ-w-t	31:19, 49:3	Voice and restraint
+
+2	Ṣayḥah	ṣ-y-ḥ	11:67, 11:94, 54:31, 50:42	Punishment or resurrection
+
+3	Nafkh fī al-ṣūr / nafīr	n-f-kh / ṣ-w-r / n-f-r	39:68, 17:6	Trumpet / numerical strength
+
+4	Zalzalah	z-l-z-l	33:11, 22:1	Upheaval in two settings
+
+5	Ṣaʿq / ṣāʿiqah	ṣ-ʿ-q	39:68, 7:143	Collapse and its contexts
+
+6	Qāriʿah	q-r-ʿ	101:1	Name of the event
+
+7	Ṣākhkhah	ṣ-kh-kh	80:33	Deafening impact
+
+8	Hams	h-m-s	20:108	Whisper
+
+9	Rājifah	r-j-f	79:6	Contextual imagery
+
+10	Rādifah	r-d-f	79:7	What follows
+
+11	Rajfah	r-j-f	7:78	Trembling
+
+12	Ṣarrah	ṣ-r-r	51:29	Outcry of surprise
+
+Three distinctions in the first twelve entries
+
+In entry 2 the primary witnesses illustrate two settings. Compare the additional case of fear in 63:4 on page 8. This cross-reference is outside the matrix count.
+
+Entry 3 preserves the grouping of the Arabic worksheet. Blowing into the Trumpet in 39:68 and numerical strength in 17:6 differ in wording and sense. The second verse cannot establish a sound of the Trumpet.
+
+Entries 9–11 concern contextual imagery rather than direct names of sounds. Neither the frequency of an oscillation nor the physical source of a disturbance can be recovered from these terms alone.
+
+A worked comparison
+
+At 20:108, entry 8 yields a whisper in a scene of lowered voices. The same verse also contributes to the count of aṣwāt on page 6. An occurrence can therefore answer two different research questions while retaining one address in the verse index.
+
+Appendix 1 · The sound matrix
+
+ENTRIES 13–23   /   HEARING, SPEECH AND DEVOTION
+
+No.	Term	Root	Witnesses	Reading guide
+
+13	Taghayyuẓ / zafīr	gh-y-ẓ / z-f-r	25:12, 21:100	Rage and exhalation
+
+14	Nidāʾ	n-d-y	21:87, 21:83, 19:52	Calls in different settings
+
+15	Samʿ / yastamiʿūna	s-m-ʿ	52:38, 9:61	Listening and receptivity
+
+16	Qawl / kun	q-w-l / k-w-n	36:82	Word of command
+
+17	Qurʾān / qirāʾah	q-r-ʾ	7:204, 39:23	Recitation and response
+
+18	Tasbīḥ	s-b-ḥ	17:44, 21:87	Glorification
+
+19	Ḥamd	ḥ-m-d	1:2, 110:3	Praise
+
+20	Shukr	sh-k-r	14:7	Gratitude in action
+
+21	Istighfār	gh-f-r	71:28, 40:7	Seeking forgiveness
+
+22	Dhikr	dh-k-r	94:4	Mention and remembrance
+
+23	Duʿāʾ	d-ʿ-w	25:77	Supplication
+
+How to read the totals
+
+The 23 entries contain 38 references to 36 distinct verses. The repeated witnesses are 39:68 and 21:87. Job’s call in 21:83, Jonah’s call in 21:87 and the address to Moses in 19:52 illustrate why a single English gloss cannot exhaust entry 14.
+
+The verb in 52:38 and the image of an ear in 9:61 bear on listening in different ways. The second is a contextual witness. Likewise, 94:4 concerns the raising of someone’s mention. It cannot be treated as a measurement of audible remembrance.
+
+A separate lexical search returned 404 matches in 357 verses under the project’s specified search patterns. It counts neither all derivatives of each root nor only the selected examples printed here [X][H].
+
+Two ways to use a witness
+
+In 21:87, Jonah calls out and glorifies God within the same passage. The verse belongs to both entry 14 and entry 18. In 39:68 the blowing of the Trumpet and the collapse that follows appear together, linking entries 3 and 5. These overlaps explain why adding the rows gives a larger total than counting distinct verses.
+
+Reference notes and Arabic companion
+
+Appendices 2 and 3 · Where to check the evidence
+
+The Arabic companion places the matrix on pp. 55–60, the letter-pair index and comparative study of the thirteen cries on pp. 61–72, and the verse index and sources on pp. 73–80. This adaptation gives the pair totals on p. 5 and the cry index on p. 8.
+
+The 80-page Arabic edition indexes 821 verses from 96 surahs. Its 147 full citations represent 117 distinct verses. It contains 38 tables and five diagrams. The Arabic build passed 14 unit tests. Those tests do not certify English interpretations.
+
+The bibliography has 43 entries: 12 author materials, 12 scholarly and scientific works, 16 video links and three internal records. Item 28 summarizes 27. Items 37 and 39 share an answer. Separate links can represent the same evidence.
+
+Selected sources · Arabic bibliography numbers
+
+14 · Āyah ʿAlī Nāṣir Muḥammad, verse endings in al-Ḍuḥā, JUBH 34(7), 2026, pp. 19–33. https://doi.org/10.29196/jubh.v34i7.6674
+
+16 · Nāṣir Aḥmad Sanah, physics of sound and the cry, Ḥirāʾ 66, 2018. Claim reviewed. https://hiragate.com/14801/
+
+23 · Iqbāl Ḥamad, history of phonetic study, Al-Saeed 3(1), 2019, pp. 63–74. https://alsaeeduni.edu.ye/en/images/magazine/4/R5.pdf#page=1
+
+24 · Līnā Zawāwī and Riḍā Bīrsh, Arabic phonetic studies, 2023, pp. 66–84. https://asjp.cerist.dz/en/article/242166
+
+Recordings · Selected transcript windows
+
+The links open at the first relevant automatic caption. End times mark the next caption boundary. These references identify claims under discussion.
+
+26 · Amīn Ṣabrī, sequence of forces, 31:09–31:29 and 31:50–32:01. https://www.youtube.com/watch?v=61ogAH113KY&t=1869s
+
+27 · Amīn Ṣabrī, proposed ranking, 29:37–29:48. https://www.youtube.com/watch?v=NX3-lwcCfOo&t=1777s
+
+27 · Praise in earlier prophetic teaching, 1:29:00–1:29:39. https://www.youtube.com/watch?v=NX3-lwcCfOo&t=5340s
+
+29 · Amīn Ṣabrī, personal names, 00:19–00:52 and 05:36–05:46. https://www.youtube.com/watch?v=f2eJ7XDBkvU&t=19s
+
+Author and credits
+
+Nasser Ibn Dawood studies Qur’anic language, semantic systems and manuscripts. This adaptation belongs to the Nasser Ibn Dawood Digital Library. For reuse of the author’s material and software, consult the respective notices supplied by the rights holders.
+
+Acoustics · Speed of sound and the properties of a medium (OpenStax). https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound
+
+Earth structure · P-wave speeds and the PREM model (Purdue). https://web.ics.purdue.edu/~nowack/geos557/lecture9-dir/lecture9.htm
+
+Corpus reference · Tanzil Quran Text, Uthmani 1.1, 6,236 verses. Source terms. https://tanzil.net/docs/Text_License

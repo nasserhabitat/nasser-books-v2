@@ -3,10 +3,10 @@
     "name": "مكتبة ناصر ابن داوود",
     "version": "2.0",
     "ai_compatible": true,
-    "last_updated": "2026-12-24",
-    "total_books_arabic": 182,
-    "total_books_english": 182,
-    "total_books": 364,
+    "last_updated": "2026-12-27",
+    "total_books_arabic": 185,
+    "total_books_english": 185,
+    "total_books": 370,
     "languages": [
       "ar",
       "en"
@@ -13150,6 +13150,189 @@
         "pdf_external": "https://drive.google.com/uc?export=download&id=1EBrtsnvngvbZCsvXohZ8FVTmsPEAMA-z"
       },
       "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/Quranic_Manuscripts_Criticism_and_Contemplation/ar/Quranic_Manuscripts_Criticism_and_Contemplation-ar-cover.png"
+    },
+    {
+      "id": "At_Tur_in_the_Quran",
+      "book_number": 183,
+      "titles": {
+        "ar": "الطور في القرآن: من فقه اللسان وهندسة الوعي إلى آفاق النظم والكون",
+        "en": "At-Tur in the Qur’an: From Linguistic Jurisprudence and Consciousness Engineering to Horizons of Coherence and Cosmos"
+      },
+      "description": {
+        "ar": "دراسة بنيوية ولسانية ومنهجية شاملة لسورة الطور وتجليات «الطور» في القرآن الكريم (183-AT-TUR v1.1 — QCROS v1.8.1)؛ تتبع جذر (ط-و-ر) في مواضعه الأحد عشر، وخماسية القسم في مطلع السورة، وتساؤلات «أم» الخمس عشرة في الحجاج العقلي، وتجربة موسى عليه السلام والصعق، مع استدراك تحكيمي للأطروحات المخطوطية واللسانية المقاومة.",
+        "en": "Condensed Conceptual English Edition (183-AT-TUR v1.1-EN | QCROS v1.8.1). A structural, linguistic, and epistemic study of Sūrat al-Ṭūr and the eleven Qur’anic occurrences of root ṭ-w-r, analyzing the fivefold opening oath, the fifteen rhetorical ‘am’ interrogatives, the Mosaic Sinai encounter, and disciplined adjudication of counter-theses."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "الطور في القرآن",
+          "سورة الطور",
+          "فقه اللسان القرآني",
+          "هندسة الوعي",
+          "جذر ط-و-ر",
+          "خماسية القسم القرآني",
+          "الحجاج العقلي وتساؤلات أم",
+          "تجربة موسى عليه السلام",
+          "QCROS"
+        ],
+        "topics_en": [
+          "At-Tur in the Quran",
+          "Surah At-Tur",
+          "Quranic linguistic jurisprudence",
+          "Consciousness Engineering",
+          "Root t-w-r",
+          "Fivefold Oath",
+          "Rational Argumentation",
+          "Prophet Moses at Sinai",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "الإصدار الطباعي المعتمد (183-AT-TUR v1.1 — PASS-2 — QCROS v1.8.1) مزوّد بملخص تنفيذي ودليل قارئ وخمس لوحات بصرية متجهة، وفهرس إحصائي ومعجمي وصوتي محقّق (ط-و-ر 11، أم 15، الفواصل 49)، وبطاقة مراجعة ذاتية.",
+          "en": "Condensed Conceptual English Edition (v1.1-EN | QCROS v1.8.1) preserving every epistemic tier (OPEN, CANDIDATE, RESISTED, CLOSED) and core Qur’anic terminology across all five parts and four appendices."
+        }
+      },
+      "ar": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/At_Tur_in_the_Quran/ar/183-At_Tur_in_the_Quran-ar.txt",
+        "cover": "books/At_Tur_in_the_Quran/ar/At_Tur_in_the_Quran-ar-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=170-ZfRilscA3-CaJ1kzkMZIJjQ_g_tVh",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1AgB1gmSnmThak2wfu7H_aP18tnVBE3P_"
+      },
+      "en": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/At_Tur_in_the_Quran/en/183-At_Tur_in_the_Quran-en.txt",
+        "cover": "books/At_Tur_in_the_Quran/en/At_Tur_in_the_Quran-en-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1fhB_X82wgMZtAGAUv4Pi8IFlpf2Wf4MO",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1oQPaf9ZntAfWunvT68t8sS0HiP9S2xeM"
+      },
+      "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/At_Tur_in_the_Quran/ar/At_Tur_in_the_Quran-ar-cover.png"
+    },
+    {
+      "id": "Meaning_of_Jizya_in_the_Quran",
+      "book_number": 184,
+      "titles": {
+        "ar": "معنى الجزية في القرآن الكريم: دراسة لسانية بنيوية ومقارنة منهجية بين التفسير الموروث والقراءات المعاصرة",
+        "en": "The Meaning of Jizya in the Qur’an: A Structural Linguistic and Methodological Study Between Classical Exegesis and Contemporary Readings"
+      },
+      "description": {
+        "ar": "دراسة لسانية بنيوية ومقارنة منهجية محكّمة لآية التوبة (29) ومفهوم «الجزية» في القرآن الكريم (184-JIZYA-01 v1.3 — QCROS v1.8.1 — JZY-CORE v1.0)؛ تميّز بدقة بين المعنى القرآني النظامي والتطبيق الإداري التاريخي، وتفحص خمسة تيارات قرائية معاصرة ومصفوفة السكوت النصي عبر أكثر من 48 مصدراً، تحت مبدأ FINAL DEFINITION: OPEN.",
+        "en": "Condensed Conceptual English Edition (184-JIZYA-01-EN | QCROS v1.8.1 | JZY-CORE v1.0). A structural linguistic and comparative methodological study of Q. 9:29 separating the systemic Qur’anic meaning of jizyah from historical administrative practices across classical tafsīr and five contemporary currents under FINAL DEFINITION: OPEN."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "معنى الجزية في القرآن",
+          "سورة التوبة الآية 29",
+          "فقه اللسان القرآني",
+          "معجم الجزاء JZY-CORE",
+          "التفسير الموروث والقراءات المعاصرة",
+          "مصفوفة السكوت النصي",
+          "التطبيق الإداري التاريخي",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Meaning of Jizya in the Quran",
+          "Surah At-Tawbah 9:29",
+          "Quranic linguistic jurisprudence",
+          "Lexicon of Recompense (JZY-CORE)",
+          "Classical Exegesis vs Contemporary Readings",
+          "Textual Silence Matrix",
+          "Historical Administration",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "الإصدار النهائي المعتمد (184-JIZYA-01 v1.3 — QCROS v1.8.1 — JZY-CORE v1.0)؛ يتألف من تمهيد إرشادي و6 وحدات متن و5 ملاحق توثيقية مبنية على +48 مصدراً، بمطابقة حرفية 100% للآيات (CORPUS-GATE: CLOSED) وقاعدة FINAL DEFINITION: OPEN.",
+          "en": "Condensed Conceptual English Edition (184-JIZYA-01-EN) distilling the 71-page Arabic study with full preservation of the five QCROS v1.8.1 filters, JZY-CORE v1.0 lexicon, and verification gates."
+        }
+      },
+      "ar": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Meaning_of_Jizya_in_the_Quran/ar/184-Meaning_of_Jizya_in_the_Quran-ar.txt",
+        "cover": "books/Meaning_of_Jizya_in_the_Quran/ar/Meaning_of_Jizya_in_the_Quran-ar-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1SHBEAv_9S9sXxNzPfgCEEervjk6Py2K-",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1pnHNSU28Xw6UxgGRhuUG_5OdvA_E_Dam"
+      },
+      "en": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Meaning_of_Jizya_in_the_Quran/en/184-Meaning_of_Jizya_in_the_Quran-en.txt",
+        "cover": "books/Meaning_of_Jizya_in_the_Quran/en/Meaning_of_Jizya_in_the_Quran-en-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1yLAF77Y6D3KzZdwiJpmZMC0x2Yd6i0-G",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1JPMiqKNRFrAjxxd3ZuljUGfnj6jgFXWL"
+      },
+      "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/Meaning_of_Jizya_in_the_Quran/ar/Meaning_of_Jizya_in_the_Quran-ar-cover.png"
+    },
+    {
+      "id": "Hidden_World_of_Sound_in_the_Quran",
+      "book_number": 185,
+      "titles": {
+        "ar": "عالم الصوت الخفي في القرآن الكريم: من فيزياء الموجة وبلاغة الجرس إلى هندسة الوحي وتشغيل الوعي",
+        "en": "The Hidden World of Sound in the Qur’an: From Wave Physics and Acoustic Eloquence to the Architecture of Revelation and the Operation of Consciousness"
+      },
+      "description": {
+        "ar": "مشروع تدبر وبحث استكشافي في البعد الصوتي للقرآن الكريم بوصفه «قولاً ثقيلاً» و«ذكراً مُحدَثاً» (185-SAWT-01 — QCROS)؛ يضم استقراءً آلياً لـ 821 آية و23 لفظاً صوتياً و13 موضعاً للصيحة و809 مداخل للمثاني الحرفية، مع الفصل الدستوري بين الموجة الفيزيائية وعالم الأمر الإلهي، وأصالة الدرس الصوتي العربي عبر 43 مصدراً موثقاً.",
+        "en": "Condensed Conceptual English Edition (185-SAWT-01-EN). An exploratory Qur’anic study of revelation as ‘heavy speech’ (qawl thaqīl) across five parts and twelve chapters, integrating a 23-term acoustic lexicon, all 13 occurrences of al-ṣayḥah, hearing-before-sight concordances, wave-physics boundaries, cosmic tasbīḥ, and five QCROS arbitration cards."
+      },
+      "metadata": {
+        "author": "ناصر ابن داوود",
+        "category": "quranic_studies",
+        "language_ar": "arabic",
+        "language_en": "english",
+        "ai_accessible": true,
+        "structured_data": true,
+        "source_status": "author_supplied",
+        "pages_ar": null,
+        "pages_en": null,
+        "topics_ar": [
+          "عالم الصوت الخفي في القرآن",
+          "فيزياء الموجة والصوت",
+          "القول الثقيل والذكر المحدث",
+          "الصيحة في القرآن",
+          "أسبقية السمع على البصر",
+          "المثاني الحرفية والفاصلة",
+          "الكون المسبح والأصوات العبادية",
+          "أصالة الدرس الصوتي العربي",
+          "QCROS"
+        ],
+        "topics_en": [
+          "Hidden World of Sound in the Quran",
+          "Wave Physics and Acoustic Eloquence",
+          "Al-Sayhah in the Quran",
+          "Priority of Hearing Over Sight",
+          "Mathani and Acoustic Architecture",
+          "Cosmic Tasbih",
+          "Arabic Phonetic Heritage",
+          "QCROS"
+        ],
+        "edition_notes": {
+          "ar": "الإصدار الكامل الموثق (185-SAWT-01 — 5 أبواب و12 فصلاً) مدعوم باستقراء آلي لـ 6,236 آية مقابل Tanzil 1.1، ومصفوفة مقارنة لـ 23 لفظاً صوتياً و13 موضعاً للصيحة و43 مصدراً مرجعياً فريداً، مع بروتوكول التحكيم الإبستمولوجي QCROS.",
+          "en": "Condensed Conceptual English Edition (185-SAWT-01-EN, December 2026) distilling all five parts, twelve chapters, compact concordance tables, and five arbitration cards while keeping the Arabic edition as primary reference."
+        }
+      },
+      "ar": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Hidden_World_of_Sound_in_the_Quran/ar/185-Hidden_World_of_Sound_in_the_Quran-ar.txt",
+        "cover": "books/Hidden_World_of_Sound_in_the_Quran/ar/Hidden_World_of_Sound_in_the_Quran-ar-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1BVcLQawXNdgzL3B1afBpd0TFF387LYtQ",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1o41740dj1XuCNgGzdAtCqNTgXgPHUv__"
+      },
+      "en": {
+        "txt_direct": "https://nasserhabitat.github.io/nasser-books-v2/books/Hidden_World_of_Sound_in_the_Quran/en/185-Hidden_World_of_Sound_in_the_Quran-en.txt",
+        "cover": "books/Hidden_World_of_Sound_in_the_Quran/en/Hidden_World_of_Sound_in_the_Quran-en-cover.png",
+        "docx": "https://drive.google.com/uc?export=download&id=1neJwnlRX2vu1ex9caJwTo5elgT95YqsE",
+        "pdf_external": "https://drive.google.com/uc?export=download&id=1Ix8mdoEkJ3zcrutuoPWAohR9jXiXPWRQ"
+      },
+      "cover_image": "https://nasserhabitat.github.io/nasser-books-v2/books/Hidden_World_of_Sound_in_the_Quran/ar/Hidden_World_of_Sound_in_the_Quran-ar-cover.png"
     }
   ]
 }
