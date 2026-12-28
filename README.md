@@ -7,6 +7,8 @@
 [زيارة الموقع الرسمي](https://nasserhabitat.github.io/nasser-books-v2/) · [جميع الكتب](https://nasserhabitat.github.io/nasser-books-v2/books.html) · [الفهرس التفصيلي](https://nasserhabitat.github.io/nasser-books-v2/books-index.html) · [البحث الداخلي](https://nasserhabitat.github.io/nasser-books-v2/search.html) · [قارئ PDF](https://nasserhabitat.github.io/nasser-books-v2/reader.html) · [الفهرس الشامل للذكاء الاصطناعي](https://nasserhabitat.github.io/nasser-books-v2/index_books.md)
 
 > **آخر تحديث:** `2026-12-27` · **الرصيد الحالي:** **185 كتابًا (370 إصدارًا بالعربية والإنجليزية)** · **قارئ PDF المدمج:** `366` إصدارًا جاهزًا (`4` قيد التجهيز) · **الترخيص:** `CC BY-SA 4.0` (مجاني بالكامل — المعرفة حق مشاع).
+>
+> **🔄 مكتبة حيّة تُحدَّث على مدار الساعة:** تُراجع كتب المكتبة وتُثرى باستمرار؛ فكلما برزت معلومة أو فكرة جديدة تُضاف مباشرةً إلى ملفات الكتب في [مستودع Google Drive الرسمي](https://drive.google.com/drive/folders/1YyhiNeosqxLYfxxFHX2Dfs9yJBgkgMbv)، مما يضمن للقراء والباحثين الحصول دائماً على أحدث نسخة منقّحة عبر روابط التحميل المباشرة.
 
 ---
 

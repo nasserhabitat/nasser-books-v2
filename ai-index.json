@@ -32,6 +32,12 @@
         "docx",
         "pdf"
       ]
+    },
+    "living_updates_policy": {
+      "continuous_updates": true,
+      "master_repository": "https://drive.google.com/drive/folders/1YyhiNeosqxLYfxxFHX2Dfs9yJBgkgMbv",
+      "note_ar": "مكتبة حيّة تُحدَّث على مدار الساعة: كلما برزت معلومة أو فكرة جديدة تُضاف مباشرةً إلى ملفات الكتب في Google Drive، لذلك تضمن روابط Google Drive المباشرة الحصول على أحدث نسخة منقّحة دائماً.",
+      "note_en": "Living Library continuously updated around the clock: whenever new insights or ideas emerge, they are added directly to the master book files on Google Drive, so downloading via the Google Drive links always provides the latest revised edition."
     }
   },
   "last_updated": "2026-11-30",
