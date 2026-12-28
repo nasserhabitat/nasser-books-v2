@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-28",
   "summary": {
-    "ready": 366,
-    "pending": 4
+    "ready": 370,
+    "pending": 0
   },
   "editions": [
     {
@@ -1115,7 +1115,7 @@
       "language": "ar",
       "title": "المجلد الأول - الدين الخالص (معمارية الروح والتوجه)",
       "status": "ready",
-      "drive_id": "1qVOu9cIJH4NR9YvVE8x87sOa5uPTxAfk"
+      "drive_id": "1zwgSuWSr6-yLIhEPz32_v0UOpTL_R-gR"
     },
     {
       "number": 70,
@@ -1123,7 +1123,7 @@
       "language": "en",
       "title": "Pure Religion: The Architecture of the Spirit and Orientation",
       "status": "ready",
-      "drive_id": "1z0HRIxbLaUJLVAvGdFX5weanNbdzxx4_"
+      "drive_id": "1shCU5tjuznjo-8HqC75i0taPq2GdoBb3"
     },
     {
       "number": 71,
@@ -1131,7 +1131,7 @@
       "language": "ar",
       "title": "المجلد الثاني - الدين القيم (معمارية الوعي والميزان)",
       "status": "ready",
-      "drive_id": "1JgbUve8M-7zyY_gWO2bE8ExFvBYBQdHb"
+      "drive_id": "1G8K78h8RXq05Amc-_iIv7zRUkARm4_kr"
     },
     {
       "number": 71,
@@ -1139,7 +1139,7 @@
       "language": "en",
       "title": "The Upright and Sustaining Religion: The Architecture of Awareness and Balance",
       "status": "ready",
-      "drive_id": "1bOXg3_d3l0awVOjaGHQFefwp_TuckpIF"
+      "drive_id": "19iWCfGj4uqlO88jLV9yhZ-J89ucuoCWZ"
     },
     {
       "number": 72,
@@ -1147,7 +1147,7 @@
       "language": "ar",
       "title": "المجلد الثالث - دين الحق (معمارية السنن والعمران)",
       "status": "ready",
-      "drive_id": "1B-HITrCU1_wL_ju_SBsA1V6O8JX0qJZb"
+      "drive_id": "1wp4dygk23wFXHRuh4qKTbfnCRxEyjWgc"
     },
     {
       "number": 72,
@@ -1155,7 +1155,7 @@
       "language": "en",
       "title": "The Religion of Truth: The Architecture of Divine Laws and Civilization",
       "status": "ready",
-      "drive_id": "10HgSxAy1enWzKoK0EyzRAWWZ314VA7HG"
+      "drive_id": "1XtXE41b5ky-CQh2WhVmOFTEnFU6-wSUV"
     },
     {
       "number": 73,
@@ -1163,7 +1163,7 @@
       "language": "ar",
       "title": "المنظومة الثلاثية للاستخلاف: من الهدى إلى العمران",
       "status": "ready",
-      "drive_id": "1H2-phSl0udqZKMsOjUJWS8JKzMu7Phtn"
+      "drive_id": "1zLLEEjAaarjWMa1UNIqY5ZZMpjxiv60A"
     },
     {
       "number": 73,
@@ -1171,7 +1171,7 @@
       "language": "en",
       "title": "The Qur’anic Stewardship Encyclopedia: From Human Nature to Civilizational Responsibility",
       "status": "ready",
-      "drive_id": "1mbKoFFQwQS7lYGguq_EBJYl1iYg47L_O"
+      "drive_id": "1OZkshCfkMTzoZsnoGHG01IgJyFd7tFap"
     },
     {
       "number": 74,
@@ -1179,7 +1179,7 @@
       "language": "ar",
       "title": "القراءة البنائية لآيات التعدد والقوامة في سورة النساء",
       "status": "ready",
-      "drive_id": "1qdaOclYh_Me2TU2pAgAvmHoHiuoZsYMD"
+      "drive_id": "1RLjd5y5xUdUq1an7JFifY3DfU6869NaM"
     },
     {
       "number": 74,
@@ -1187,7 +1187,7 @@
       "language": "en",
       "title": "A Structural Reading of the Verses on Polygamy and Qiwamah in Surah An-Nisa",
       "status": "ready",
-      "drive_id": "1IwH8HG8Y6Ayhp04s3DyfwcAeioiv0wry"
+      "drive_id": "16oHt3D_LsGFc3S0O8fcTn2qyeaIsYs4t"
     },
     {
       "number": 75,
@@ -1195,7 +1195,7 @@
       "language": "ar",
       "title": "هندسة الوعي والوجود: السماء والأرض في فقه اللسان القرآني",
       "status": "ready",
-      "drive_id": "1H6aDm-x1eLz09xYMp8jTc5vJVsf-xYyt"
+      "drive_id": "1Z92jtYndwh1Wt32NTZ5awLVzsry-hQpW"
     },
     {
       "number": 75,
@@ -1203,7 +1203,7 @@
       "language": "en",
       "title": "Engineering Consciousness and Existence",
       "status": "ready",
-      "drive_id": "1fh-wJquUeBaf32FuEs4ezjluL8VmHWtx"
+      "drive_id": "1-taPTbnuM55iAbz3QCRJb3nmMkfRA7ju"
     },
     {
       "number": 76,
@@ -1211,7 +1211,7 @@
       "language": "ar",
       "title": "كتاب هندسة الوعي والعمران: ثنائية السماء والأرض في فقه اللسان القرآني",
       "status": "ready",
-      "drive_id": "1lVZHiWnaeLKk1fLjXjNFkFIMgu9zu2KA"
+      "drive_id": "1VH6uaueDG5ofEpdjnceJ2T8K__nwE-et"
     },
     {
       "number": 76,
@@ -1219,7 +1219,7 @@
       "language": "en",
       "title": "Engineering Consciousness and Umran",
       "status": "ready",
-      "drive_id": "1-jlChe04fhEYhT-zLGRJRiZ20biPsVUT"
+      "drive_id": "1zkSeds8koJI0v2KoYFcw57bc51wz0UUM"
     },
     {
       "number": 77,
@@ -1227,7 +1227,7 @@
       "language": "ar",
       "title": "هندسة الوجود والردع الكوني: تفكيك البنية الفيزيائية للأشهر الحرم ونظام المثاني",
       "status": "ready",
-      "drive_id": "156PTq4w2dJ8znaBeynvgq0o5UW3OM_EO"
+      "drive_id": "1Y3VgNtQJ_SamFgffweiv_7raMZCrRd5L"
     },
     {
       "number": 77,
@@ -1235,7 +1235,7 @@
       "language": "en",
       "title": "Engineering Existence and Cosmic Restraint",
       "status": "ready",
-      "drive_id": "1K87CMZEyhzporJrplMQ76nDHlHYkKeDQ"
+      "drive_id": "1y2GCPCxWyzll5zlOH_lGo5sQIXKhIKj3"
     },
     {
       "number": 78,
@@ -1243,7 +1243,7 @@
       "language": "ar",
       "title": "هندسة الحضور والحوكمة المعرفية",
       "status": "ready",
-      "drive_id": "1PvU8SpvQf82YBECryBL7BqA41vGF-fuQ"
+      "drive_id": "1rWO-i6FHQCoQZxpFuH3lCOHhWXv8LckO"
     },
     {
       "number": 78,
@@ -1251,7 +1251,7 @@
       "language": "en",
       "title": "ENGINEERING PRESENCE AND EPISTEMIC GOVERNANCE",
       "status": "ready",
-      "drive_id": "1GXZa5INCHqMgw8yC4FOLIZMsp11Aoz5C"
+      "drive_id": "1UsJP51FUHkAHzSB1PZ882c5bG1RtcJpK"
     },
     {
       "number": 79,
@@ -1259,7 +1259,7 @@
       "language": "ar",
       "title": "هندسة الوعي القرآني بين الهداية والسلطة: قراءة بنيوية في النموذج المحمدي",
       "status": "ready",
-      "drive_id": "1B6mN66_MF8rtDJrsOc0jn_rNMKJBxWPZ"
+      "drive_id": "1z58kNYH-7FpyDKl_M3xDBBV5xxyJ8OAg"
     },
     {
       "number": 79,
@@ -1267,7 +1267,7 @@
       "language": "en",
       "title": "Engineering Qur’anic Consciousness: Between Guidance and Authority",
       "status": "ready",
-      "drive_id": "1aZZVrIyc05DZN9D13RezADmfylb6qRF6"
+      "drive_id": "1v4Cf5RJrXGwjVoza-HpakxduKrncpGP1"
     },
     {
       "number": 80,
@@ -1275,7 +1275,7 @@
       "language": "ar",
       "title": "فقه العلم واللسان القرآني: نحو هندسة الوعي المعرفي",
       "status": "ready",
-      "drive_id": "1q8XXBR5jdoWVrfS_ckTXBhyO2NHU6J4c"
+      "drive_id": "1Sxmi3eWbUiJJFGLySFltyBj6MkXgzCQP"
     },
     {
       "number": 80,
@@ -1283,7 +1283,7 @@
       "language": "en",
       "title": "Fiqh al-Ilm wal Lisan al-Qur'ani: Towards the Engineering of Cognitive Consciousness",
       "status": "ready",
-      "drive_id": "1VtkaeHbI4JUMTAIMqIs-XP-Ujgf6kXBL"
+      "drive_id": "19ztv36SDN5UZXgpNPPoSQwrd5nV7xusa"
     },
     {
       "number": 81,
@@ -1291,7 +1291,7 @@
       "language": "ar",
       "title": "QCROS V1.2 — الدستور المعياري الموحد لحوكمة إنتاج المعرفة القرآنية",
       "status": "ready",
-      "drive_id": "1nU2UtC7zh7yOgJCyIejWk7jMAZa9kxjH"
+      "drive_id": "1vHQHboNgJZMkQZglzHl1_Abmj05srcbH"
     },
     {
       "number": 81,
@@ -1299,7 +1299,7 @@
       "language": "en",
       "title": "QCROS — Governance of Qur’anic Knowledge Production",
       "status": "ready",
-      "drive_id": "195moDVlTKyTEti6bmXnk1HaeaYyeeSSK"
+      "drive_id": "1jc34L-67ycAoWUgS4PxDQjdSHN75nEsf"
     },
     {
       "number": 82,
@@ -1307,7 +1307,7 @@
       "language": "ar",
       "title": "رحلة إلى معرفة الله",
       "status": "ready",
-      "drive_id": "1di3DfwNHy7ZWW_LdIRIcniI37-ZebbYL"
+      "drive_id": "1vRSsIs8NumUD1Fl0WooEc8xvM3cMXpgo"
     },
     {
       "number": 82,
@@ -1315,7 +1315,7 @@
       "language": "en",
       "title": "JOURNEY TO KNOWING GOD",
       "status": "ready",
-      "drive_id": "1fx4zllgRva5EPU2QsxbBM6N-tcb2635c"
+      "drive_id": "1a-MaHxYQY_SyCVMGmJKe6HbR86oAk_I0"
     },
     {
       "number": 83,
@@ -1323,7 +1323,7 @@
       "language": "ar",
       "title": "القبلة في القرآن الكريم",
       "status": "ready",
-      "drive_id": "13Yi8Hq75S285zQACeT-5cKxc9wkPDXcG"
+      "drive_id": "1Wf--UpWSBf-zMT_Nk_koBXUiiShSF50C"
     },
     {
       "number": 83,
@@ -1331,7 +1331,7 @@
       "language": "en",
       "title": "QIBLAH IN THE QUR’AN",
       "status": "ready",
-      "drive_id": "1yGeEnVwDShpjn_e6z1LIKfpNrh-Ci41H"
+      "drive_id": "1BgzTuVPDhXk40TxY_N2a9N-vbOhf9qVm"
     },
     {
       "number": 84,
@@ -1339,7 +1339,7 @@
       "language": "ar",
       "title": "كرامة المرأة في القرآن",
       "status": "ready",
-      "drive_id": "1e-IceMBMx02N2lKA-4JslOSHO8LxVUWW"
+      "drive_id": "1461EOiUkd9f02ZZdHVNCm03Vinb2iHx4"
     },
     {
       "number": 84,
@@ -1347,7 +1347,7 @@
       "language": "en",
       "title": "The Dignity of Women in the Qur’an",
       "status": "ready",
-      "drive_id": "1kbXrDmBwyLy5WSDtqltFhF0c1rmkcIeF"
+      "drive_id": "1KY6cLCP3cL9kL_Ju_9x3PEDvnBM2rHZc"
     },
     {
       "number": 85,
@@ -1355,7 +1355,7 @@
       "language": "ar",
       "title": "الحرام في القرآن الكريم",
       "status": "ready",
-      "drive_id": "1Ud07mlYkESRMhwOq0kIMQVrUrm6xXORi"
+      "drive_id": "1BY3Qdk88M-4LCXEA4cNzbGzh5bPvcT-F"
     },
     {
       "number": 85,
@@ -1363,7 +1363,7 @@
       "language": "en",
       "title": "The Forbidden in the Qur’an",
       "status": "ready",
-      "drive_id": "1Cl9-RhK77FUBQ-FR1Q2vUeeugHT_jd4S"
+      "drive_id": "1jmp8NORSFy0G9mIar3Obpg2OrLSmw7J3"
     },
     {
       "number": 86,
@@ -1371,7 +1371,7 @@
       "language": "ar",
       "title": "الموسوعة المعرفية الكبرى: من تيه الظنون إلى بصر الحديد",
       "status": "ready",
-      "drive_id": "13RyqwbTFwOtcWsJFjkTu9suZwcng2HlR"
+      "drive_id": "1K_IcrMTaBcpILVKvpB-9gcYdJ2Wq4vUC"
     },
     {
       "number": 86,
@@ -1379,7 +1379,7 @@
       "language": "en",
       "title": "The Great Encyclopedia of Knowledge",
       "status": "ready",
-      "drive_id": "12ljL49PV8QeTcbQtGHpUnPpLqfwUfug2"
+      "drive_id": "12ykWmisst4PM_5d1HtJQpr1WCNOF-_Xb"
     },
     {
       "number": 87,
@@ -1387,7 +1387,7 @@
       "language": "ar",
       "title": "موسوعة هندسة الجزاء في القرآن — المجلد الأول: معجم الجزاء",
       "status": "ready",
-      "drive_id": "14ujdgr6Pd0paPI5rh6vGeQzyNM9qTn1X"
+      "drive_id": "1fWW3Oy5uvBlK-QZNMGFXW3emytWxz98a"
     },
     {
       "number": 87,
@@ -1395,7 +1395,7 @@
       "language": "en",
       "title": "Quranic Penalty Engineering — The Lexical Control Layer (Volume I)",
       "status": "ready",
-      "drive_id": "1PeQGSjJmHp4cPq2H-YGLRQQuY9kl-AUK"
+      "drive_id": "1V2yHm7fOkR8M4rHrqyIrrtpl5q-iWhMP"
     },
     {
       "number": 88,
@@ -1403,7 +1403,7 @@
       "language": "ar",
       "title": "موسوعة هندسة الجزاء في القرآن — المجلد الثاني: هندسة الابتلاء",
       "status": "ready",
-      "drive_id": "1VqDbJiZidhLW9-fXSPHqfsnF9Mxgaa6X"
+      "drive_id": "1pruf1tVT3BH1SnoQBoNvfIpOE05D2P7Q"
     },
     {
       "number": 88,
@@ -1411,7 +1411,7 @@
       "language": "en",
       "title": "The Engineering of Affliction: The Operator's Manual for the Quranic Human",
       "status": "ready",
-      "drive_id": "1ieAo0oPlTBPptit6sZIcb03cmKux0fLD"
+      "drive_id": "1HeKfOf4YiDeqXuqpxL6Neuk-lfK12mb2"
     },
     {
       "number": 89,
@@ -1419,7 +1419,7 @@
       "language": "ar",
       "title": "موسوعة هندسة الجزاء في القرآن — المجلد الثالث: هندسة الأثر والسنن",
       "status": "ready",
-      "drive_id": "1y30ob3kjPSYF1fsvfgYUp_NiPjxO4Mfl"
+      "drive_id": "1eLCN0LmbbscePmSPmEJZ4xSMRQCvidg7"
     },
     {
       "number": 89,
@@ -1427,7 +1427,7 @@
       "language": "en",
       "title": "The Engineering of Recompense in the Quran — Volume III: Impact and Divine Laws (Sunan)",
       "status": "ready",
-      "drive_id": "1sTct0rJux_ZDipBLAAXud0q70yffUGMi"
+      "drive_id": "1dKNkgPkH-bWn3zgSW342eDX9Jx2TXOW6"
     },
     {
       "number": 90,
@@ -1435,7 +1435,7 @@
       "language": "ar",
       "title": "موسوعة هندسة الجزاء في القرآن — المجلد الرابع: ميزان الجزاء",
       "status": "ready",
-      "drive_id": "1St1LGlBC0OzIX56qU0-Je4PE7nfeJYox"
+      "drive_id": "1Xgi15OU3I-dXT0aCQ1-2DH_Ya8Qa4l36"
     },
     {
       "number": 90,
@@ -1443,7 +1443,7 @@
       "language": "en",
       "title": "The Engineering of Recompense in the Qur’an — Volume IV: The Measure of Recompense",
       "status": "ready",
-      "drive_id": "1wnLN09RfK9oa5vbkBF-gkukHyBlVMYWn"
+      "drive_id": "1i1V5gDsIUf47_9zAS9MGCQbpLm49-ylX"
     },
     {
       "number": 91,
@@ -1451,7 +1451,7 @@
       "language": "ar",
       "title": "هندسة الجزاء في القرآن — المجلد الخامس: هندسة الحجب والعذاب",
       "status": "ready",
-      "drive_id": "1V2GedtUuLHSpJ16KP-qCweqlWSsOrXW7"
+      "drive_id": "1Lj7PmF8HFt5-sLW97qfk5zoOltYDhFMk"
     },
     {
       "number": 91,
@@ -1459,7 +1459,7 @@
       "language": "en",
       "title": "The Engineering of Veiling and ʿAdhāb — Volume V",
       "status": "ready",
-      "drive_id": "1AIVblawY8u702cDpgjyvSPN9hm2IalCs"
+      "drive_id": "1lD-Q9Qjj4FmFhBAeY-5aAh-PojS-Hhlc"
     },
     {
       "number": 92,
@@ -1467,7 +1467,7 @@
       "language": "ar",
       "title": "موسوعة هندسة الجزاء في القرآن — المجلد السادس: الجنة والنار بين الحضور والمآل",
       "status": "ready",
-      "drive_id": "1PJfWhwf_tNf2mogRbzAsRCBFZ6PcT5QQ"
+      "drive_id": "1NFS8N7jzGeugve049fQBmR1bH0TV8yBz"
     },
     {
       "number": 92,
@@ -1475,7 +1475,7 @@
       "language": "en",
       "title": "The Architecture of Recompense in the Qur’an — Volume VI: Paradise and Fire",
       "status": "ready",
-      "drive_id": "123awoiRt8SPK-PL5aso3whPetzOis0xk"
+      "drive_id": "1pfYwDvBfPk6wjM1cYwLL3vu5TCOBK-0N"
     },
     {
       "number": 93,
@@ -1483,7 +1483,7 @@
       "language": "ar",
       "title": "موسوعة هندسة الجزاء في القرآن — المجلد السابع: الرجوع والتوبة واستعادة الميزان",
       "status": "ready",
-      "drive_id": "1VaJpQEPoy4yyKB-bkNnKlUSOQoOwGbgb"
+      "drive_id": "1_EA3tHwfv0azSRZMpcXSyT2_JSEaOdVZ"
     },
     {
       "number": 93,
@@ -1491,7 +1491,7 @@
       "language": "en",
       "title": "The Engineering of Recompense in the Qur’an — Volume VII: Return, Repentance, and the Restoration of Balance",
       "status": "ready",
-      "drive_id": "1V03r6kxZdLOZMObZqNLYhD4q00PwLgk9"
+      "drive_id": "1eD5PPgoACMXJ6s5we8HunjZJ2E70pJPa"
     },
     {
       "number": 94,
@@ -1499,7 +1499,7 @@
       "language": "ar",
       "title": "موسوعة هندسة الجزاء في القرآن — المجلد الثامن: هندسة العلاقات في منظومة الجزاء",
       "status": "ready",
-      "drive_id": "1tuTGdtd-ydFqeGXa3BEBx51y5TkRNygy"
+      "drive_id": "1F7zrNO2HCiL6WQbkNaHz0w-DIZ6_Bnh7"
     },
     {
       "number": 94,
@@ -1507,7 +1507,7 @@
       "language": "en",
       "title": "The Engineering of Recompense in the Qur’an — Volume VIII: The Engineering of Relations",
       "status": "ready",
-      "drive_id": "1izsLL4UPVGN2Vha866e_QeUd5dgMo_EW"
+      "drive_id": "1WT_B5BJyQfus1te-tfnVnz18fUVKHrXl"
     },
     {
       "number": 95,
@@ -1515,7 +1515,7 @@
       "language": "ar",
       "title": "الخمر في القرآن: بين التحريم المادي والتغطية الإدراكية",
       "status": "ready",
-      "drive_id": "1YhsgLby8AfqzsEj9NpcU_y-XlqPLsiAu"
+      "drive_id": "10JJGzVtAsfqg9WhGIAdFUDKIDiYPqggv"
     },
     {
       "number": 95,
@@ -1523,7 +1523,7 @@
       "language": "en",
       "title": "Wine in the Quran: Between Material Prohibition and Perceptual Covering",
       "status": "ready",
-      "drive_id": "14pMrJA9mcphu9xD_ZHfsFoZPC4jdF-Lb"
+      "drive_id": "1vBTbo-tX3mZj7_PoVEo2_l_BQQLHkBsb"
     },
     {
       "number": 96,
@@ -1531,7 +1531,7 @@
       "language": "ar",
       "title": "الربا في القرآن والنظام المصرفي المعاصر — المجلد الأول",
       "status": "ready",
-      "drive_id": "1SJMS7VP4tNSu57wzht9jvAOoq1kFhaBH"
+      "drive_id": "1jDuERljSdrnEIt0Ueyg3qkYs5x28_wkm"
     },
     {
       "number": 96,
@@ -1539,7 +1539,7 @@
       "language": "en",
       "title": "Riba in the Qur’an and the Contemporary Banking System — Volume I",
       "status": "ready",
-      "drive_id": "1L3hpB-5Is0otj6GIKQQv0R_c4wGSHFES"
+      "drive_id": "17jmHGIEeVX9E8ACKR7pAlk5V_YA0MVJW"
     },
     {
       "number": 97,
@@ -1547,7 +1547,7 @@
       "language": "ar",
       "title": "الربا في القرآن والنظام المصرفي المعاصر — المجلد الثاني: البنك التقليدي والبنك الإسلامي كمختبرين",
       "status": "ready",
-      "drive_id": "1NMIWBcjuVHy-6z5cj54o7_kcEtP9zQqB"
+      "drive_id": "1DqO4t-maRiWSXgWKM7JSJa6KmXzrfCfb"
     },
     {
       "number": 97,
@@ -1555,7 +1555,7 @@
       "language": "en",
       "title": "Riba in the Qur’an and the Contemporary Banking System — Volume II",
       "status": "ready",
-      "drive_id": "10UAacGlE6NWEFvYi_Wp3dLrKaOJhPyiv"
+      "drive_id": "144Ra63YWq63jn_9HEpTThNuau1LR_A7p"
     },
     {
       "number": 98,
@@ -1563,7 +1563,7 @@
       "language": "ar",
       "title": "الظل في القرآن الكريم",
       "status": "ready",
-      "drive_id": "10-AsTkEMbwiXTprJP975hGJFHsLjq3cq"
+      "drive_id": "1dbYLyxsoVp45yeUsl9i3tNb6hA42fLsq"
     },
     {
       "number": 98,
@@ -1571,7 +1571,7 @@
       "language": "en",
       "title": "Shadow in the Qur’an",
       "status": "ready",
-      "drive_id": "1baEe4d-uznpxS1ZHskFjpcpeX5P5pvIG"
+      "drive_id": "1HEyHJ4qnU1gyKVQgVr6mK4GNf4WZY8Cw"
     },
     {
       "number": 99,
@@ -1579,7 +1579,7 @@
       "language": "ar",
       "title": "دورة الوعي والعذاب الأدنى",
       "status": "ready",
-      "drive_id": "1iNX3VBmwCPjjwkQdaHQflTUZ76gTljnr"
+      "drive_id": "1sulMIjUJvWBiP0vs4Ooirgd8x08-D8wE"
     },
     {
       "number": 99,
@@ -1587,7 +1587,7 @@
       "language": "en",
       "title": "The Cycle of Awareness and the Lesser Punishment",
       "status": "ready",
-      "drive_id": "1U5BwwOH1WJoHhkZAG_MhsL2tc8xReuOy"
+      "drive_id": "1hay09s8kE6e-5eGMPRgSS9xbQndQ14SK"
     },
     {
       "number": 100,
@@ -1595,7 +1595,7 @@
       "language": "ar",
       "title": "القلب في القرآن",
       "status": "ready",
-      "drive_id": "1OkKApogY5WjLa41q-DY0z3EQYd5ghHCQ"
+      "drive_id": "1tdLqW1bKd4X9R4Uyg15Jk-wrnm-acSVX"
     },
     {
       "number": 100,
@@ -1603,7 +1603,7 @@
       "language": "en",
       "title": "The Heart in the Qur'an",
       "status": "ready",
-      "drive_id": "1wEDXea0kAIY3jO-BuAwJleMNJxh4-Wmd"
+      "drive_id": "12TKJGlXgqH-whC9cX8mTsYX1awlGgheR"
     },
     {
       "number": 101,
@@ -1611,7 +1611,7 @@
       "language": "ar",
       "title": "معمارية الكرامة",
       "status": "ready",
-      "drive_id": "1weNIK0T5iScaE10kyNulTUq-bAkDET0Z"
+      "drive_id": "1H0SntgeRYMLWOxgaaGn26RreI3-2maL0"
     },
     {
       "number": 101,
@@ -1619,7 +1619,7 @@
       "language": "en",
       "title": "The Architecture of Karamah",
       "status": "ready",
-      "drive_id": "15GveUD8-DDelxuTAr9R8BmZehfhOZbok"
+      "drive_id": "13hGwYabRjhGH4gc7aveeoy8nWBjprL_m"
     },
     {
       "number": 102,
@@ -1627,7 +1627,7 @@
       "language": "ar",
       "title": "سلسلة هندسة النصر — المجلد الأول: QCROS — حوكمة إنتاج المعرفة القرآنية",
       "status": "ready",
-      "drive_id": "1tXhaCv4cNy-SUQGWW9kdoSeTnUi0r84J"
+      "drive_id": "1YZ1uaNbQ5iP8uIvRAhWhPgg5pCQ4GnRK"
     },
     {
       "number": 102,
@@ -1635,7 +1635,7 @@
       "language": "en",
       "title": "The Victory Engineering Series — Volume One: QCROS",
       "status": "ready",
-      "drive_id": "1UMXDddymtOMRsGde9L-pm64eZ1N3_FvR"
+      "drive_id": "13EH5RL2oA3KAAWbKPmROjynBdu4pA1zY"
     },
     {
       "number": 103,
@@ -1643,7 +1643,7 @@
       "language": "ar",
       "title": "سلسلة هندسة النصر — المجلد الثاني: هندسة النصرة",
       "status": "ready",
-      "drive_id": "12S5Rz6Y3pYxkNc14pThNxUJjjtrjZyML"
+      "drive_id": "1NZeKsnIkIU9AJYn1TDRpHdfZZFv951H5"
     },
     {
       "number": 103,
@@ -1651,7 +1651,7 @@
       "language": "en",
       "title": "The Victory Engineering Series — Volume Two: Nusrah Engineering",
       "status": "ready",
-      "drive_id": "10fZlUaza0ifyDKbg4sCkoopW2rcwAvBV"
+      "drive_id": "1YLM2WJN0oh50VF_Fhp1PfSJmaTnpcxbc"
     },
     {
       "number": 104,
@@ -1659,7 +1659,7 @@
       "language": "ar",
       "title": "النظام المحفوظ",
       "status": "ready",
-      "drive_id": "1T6luM70fUjrjKMnHvBY0yzg5vqthhHyM"
+      "drive_id": "1KoN6-RvkskD1l6rM0fmp6Jn5H1THF-KQ"
     },
     {
       "number": 104,
@@ -1667,7 +1667,7 @@
       "language": "en",
       "title": "THE PRESERVED SYSTEM",
       "status": "ready",
-      "drive_id": "1hf5J66ubx-myti-ELDDiVMbIf-Ptamtq"
+      "drive_id": "13wQo27an0CTo5FWhg4A9_xzgdKRJS0kb"
     },
     {
       "number": 105,
@@ -1675,7 +1675,7 @@
       "language": "ar",
       "title": "سورة التكوير: قراءة بنيوية في هندسة الوعي والكون",
       "status": "ready",
-      "drive_id": "1-obb6OoJ2nLQDJd1wsWd0q7XZy_QphFk"
+      "drive_id": "1g30hkgehJuulsyQIXZMJ2YPh7zDce8GB"
     },
     {
       "number": 105,
@@ -1683,7 +1683,7 @@
       "language": "en",
       "title": "Surah Al-Takwir: A Structural Reading in the Engineering of Consciousness and the Cosmos",
       "status": "ready",
-      "drive_id": "1HQJTIFUVxBOZf78YXKM8kVC4n6O3GCwx"
+      "drive_id": "1LkCYQzMmHLZpreE6f8s6VHHUtKLR2XaH"
     },
     {
       "number": 106,
@@ -1691,7 +1691,7 @@
       "language": "ar",
       "title": "الموت والميتة والأموات والموتى في القرآن",
       "status": "ready",
-      "drive_id": "17KZyjEeAkHodomPFGE6Qy7ylRfafuGIm"
+      "drive_id": "10UcPTFxesFcOyKznx_h2WAnGMOEm_rF2"
     },
     {
       "number": 106,
@@ -1699,7 +1699,7 @@
       "language": "en",
       "title": "DEATH AND THE QUR’ANIC VOCABULARY OF THE DEAD",
       "status": "ready",
-      "drive_id": "1yP9WYd1Pz2yUCVbxzTzj30MXK7ZaAurT"
+      "drive_id": "1DiIUC7J8w-ReOPrPVdE7DJP20I2fxeBi"
     },
     {
       "number": 107,
@@ -1707,7 +1707,7 @@
       "language": "ar",
       "title": "معمارية الملكوت",
       "status": "ready",
-      "drive_id": "1oi3JQf1eitPrPBB9-2nddYWhV4Wdb5MT"
+      "drive_id": "1L-MgHLhvk8DJn-5dUkSjaaprzN8gI9GO"
     },
     {
       "number": 107,
@@ -1715,7 +1715,7 @@
       "language": "en",
       "title": "ARCHITECTURE OF THE KINGDOM",
       "status": "ready",
-      "drive_id": "1HhFjk-iOmpS0cbHrDsg8LXzDvhiyPxsI"
+      "drive_id": "1a73msstkEivFeR5SxzfJcy6yfzB-xAG9"
     },
     {
       "number": 108,
@@ -1723,7 +1723,7 @@
       "language": "ar",
       "title": "معنى الإبل في القرآن",
       "status": "ready",
-      "drive_id": "1bcYMZsk9dsRT64zvtvHvRm0-b7Qv5R7i"
+      "drive_id": "162LXqiqYdCo_XDzfDqcovNS_I5dlW__E"
     },
     {
       "number": 108,
@@ -1731,7 +1731,7 @@
       "language": "en",
       "title": "The Meaning of Ibil in the Qur’an",
       "status": "ready",
-      "drive_id": "1sWtCiSDM7RceiX9BxuKBXIUutp_UNElj"
+      "drive_id": "13w96bB2eJiQeDpIK3WNIYbVd8uQ3wYjq"
     },
     {
       "number": 109,
@@ -1739,7 +1739,7 @@
       "language": "ar",
       "title": "هندسة التدبر القرآني — آدم نموذجًا",
       "status": "ready",
-      "drive_id": "1vlzihJho9BQgSEG0is-crAXOAAlovPPA"
+      "drive_id": "1x0d9ZX9wrlpXRnlyXovQ9Ox9iRmw1cMA"
     },
     {
       "number": 109,
@@ -1747,7 +1747,7 @@
       "language": "en",
       "title": "Engineering Quranic Contemplation — Adam as a Case Study",
       "status": "ready",
-      "drive_id": "1K1BT1l7eG_jhz1E4lDa4MqOBP5gl6jSg"
+      "drive_id": "1ZLw6f7ixMl3De3d4ePajW04fc37M9vyp"
     },
     {
       "number": 110,
@@ -1755,7 +1755,7 @@
       "language": "ar",
       "title": "هندسة السماوات في القرآن",
       "status": "ready",
-      "drive_id": "1HF4olChxaUTfM3IDvylexT5HUHytThYG"
+      "drive_id": "1uk_Sdmb8EOJAc9GBaRPiAFdCECxpEIDY"
     },
     {
       "number": 110,
@@ -1763,7 +1763,7 @@
       "language": "en",
       "title": "The Architecture of the Heavens in the Qur'an",
       "status": "ready",
-      "drive_id": "1m9PrCh_p1MBx-YpXYlzZmuoMYGfgv9KO"
+      "drive_id": "1yAOUeEIu8BYYNF0acBYgox4Clhxsr7w1"
     },
     {
       "number": 111,
@@ -1771,7 +1771,7 @@
       "language": "ar",
       "title": "هندسة المكر وسنن الإبادة الذاتية في النظام القرآني",
       "status": "ready",
-      "drive_id": "1fHusTJp47lDm896QVXm7ZHGald1AB5z5"
+      "drive_id": "1MZfT1OYxrA-WsQhw1S6ig7KmeHG1dTBz"
     },
     {
       "number": 111,
@@ -1779,7 +1779,7 @@
       "language": "en",
       "title": "Engineering of Deception and Self-Eradication Sunnah in the Quranic System",
       "status": "ready",
-      "drive_id": "12TaSjQvTOvm6TSktO0Zcgx3v2zPYzydV"
+      "drive_id": "1UpYinbF8lhZjNeFNFvojAkRWgmVqa0du"
     },
     {
       "number": 112,
@@ -1787,7 +1787,7 @@
       "language": "ar",
       "title": "هندسة الوجود والارتقاء: تحرير مصطلحي \"الدنيا\" و\"الآخرة\" في البنية القرآنية",
       "status": "ready",
-      "drive_id": "1ZFrSib0MP0sID6KvlrJljWMxOYXn7_GF"
+      "drive_id": "1brYDkPI9alD-46dNZLT4cwn8wv7lZ544"
     },
     {
       "number": 112,
@@ -1795,7 +1795,7 @@
       "language": "en",
       "title": "Existence & Ascent Engineering",
       "status": "ready",
-      "drive_id": "1h2hQqW4_eEH3tNof-G0c5nvz80A49gin"
+      "drive_id": "1dFwhwAZEyA38c1jUoG6UJueJt5HMjaY3"
     },
     {
       "number": 113,
@@ -2138,16 +2138,30 @@
       "book_id": "The-Beautiful-Names-in-Quranic-Part-II",
       "language": "ar",
       "title": "الأسماء الحسنى في اللسان القرآني — الجزء الثاني",
-      "status": "pending",
-      "drive_id": null
+      "status": "ready",
+      "drive_id": "1S6m-bp8CuqdmuKGOnPGRyxWH2RfMcROu",
+      "pdf_available": true,
+      "available": true,
+      "pdf_url": "https://drive.google.com/uc?export=download&id=1S6m-bp8CuqdmuKGOnPGRyxWH2RfMcROu",
+      "pdf_direct": "https://drive.google.com/uc?export=download&id=1S6m-bp8CuqdmuKGOnPGRyxWH2RfMcROu",
+      "pdf_external": "https://drive.google.com/uc?export=download&id=1S6m-bp8CuqdmuKGOnPGRyxWH2RfMcROu",
+      "preview_url": "https://drive.google.com/file/d/1S6m-bp8CuqdmuKGOnPGRyxWH2RfMcROu/preview",
+      "view_url": "https://drive.google.com/file/d/1S6m-bp8CuqdmuKGOnPGRyxWH2RfMcROu/view"
     },
     {
       "number": 134,
       "book_id": "The-Beautiful-Names-in-Quranic-Part-II",
       "language": "en",
       "title": "The Beautiful Names in Qur’anic Discourse — Part II",
-      "status": "pending",
-      "drive_id": null
+      "status": "ready",
+      "drive_id": "1ETNknwDO1C0W_49wNlT7a0o8YhVPt5cT",
+      "pdf_available": true,
+      "available": true,
+      "pdf_url": "https://drive.google.com/uc?export=download&id=1ETNknwDO1C0W_49wNlT7a0o8YhVPt5cT",
+      "pdf_direct": "https://drive.google.com/uc?export=download&id=1ETNknwDO1C0W_49wNlT7a0o8YhVPt5cT",
+      "pdf_external": "https://drive.google.com/uc?export=download&id=1ETNknwDO1C0W_49wNlT7a0o8YhVPt5cT",
+      "preview_url": "https://drive.google.com/file/d/1ETNknwDO1C0W_49wNlT7a0o8YhVPt5cT/preview",
+      "view_url": "https://drive.google.com/file/d/1ETNknwDO1C0W_49wNlT7a0o8YhVPt5cT/view"
     },
     {
       "number": 135,
@@ -2234,16 +2248,30 @@
       "book_id": "The_measure_of_stewardship_in_surah_sad",
       "language": "ar",
       "title": "نبأ الخصم وميزان الاستخلاف في سورة «ص» — مفهوم «النعجة» بين أنثى الضأن والأرض الناعجة وحاضنة الأفكار والتأويلات",
-      "status": "pending",
-      "drive_id": null
+      "status": "ready",
+      "drive_id": "1dKJIDcTfi3AukS-BFOdM2gA8LSh9pI1D",
+      "pdf_available": true,
+      "available": true,
+      "pdf_url": "https://drive.google.com/uc?export=download&id=1dKJIDcTfi3AukS-BFOdM2gA8LSh9pI1D",
+      "pdf_direct": "https://drive.google.com/uc?export=download&id=1dKJIDcTfi3AukS-BFOdM2gA8LSh9pI1D",
+      "pdf_external": "https://drive.google.com/uc?export=download&id=1dKJIDcTfi3AukS-BFOdM2gA8LSh9pI1D",
+      "preview_url": "https://drive.google.com/file/d/1dKJIDcTfi3AukS-BFOdM2gA8LSh9pI1D/preview",
+      "view_url": "https://drive.google.com/file/d/1dKJIDcTfi3AukS-BFOdM2gA8LSh9pI1D/view"
     },
     {
       "number": 140,
       "book_id": "The_measure_of_stewardship_in_surah_sad",
       "language": "en",
       "title": "The Disputants’ Account and the Measure of Stewardship in Surah Sad — The Concept of al-Naʿjah: From the Ewe to Productive Land and the Incubator of Ideas and Interpretations",
-      "status": "pending",
-      "drive_id": null
+      "status": "ready",
+      "drive_id": "1oEha4cflxSric9_U2NQ22ohtuNLn4TdH",
+      "pdf_available": true,
+      "available": true,
+      "pdf_url": "https://drive.google.com/uc?export=download&id=1oEha4cflxSric9_U2NQ22ohtuNLn4TdH",
+      "pdf_direct": "https://drive.google.com/uc?export=download&id=1oEha4cflxSric9_U2NQ22ohtuNLn4TdH",
+      "pdf_external": "https://drive.google.com/uc?export=download&id=1oEha4cflxSric9_U2NQ22ohtuNLn4TdH",
+      "preview_url": "https://drive.google.com/file/d/1oEha4cflxSric9_U2NQ22ohtuNLn4TdH/preview",
+      "view_url": "https://drive.google.com/file/d/1oEha4cflxSric9_U2NQ22ohtuNLn4TdH/view"
     },
     {
       "number": 141,

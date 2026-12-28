@@ -895,7 +895,7 @@
 - **Summary (English):** An in-depth study of the spirit in the Holy Quran and its role in perception and consciousness
 - **الكلمات المفتاحية (عربي):** الروح، عالم الأمر، الإدراك، الوعي، القرآن الكريم، التدبر، الفطرة، النفس، القلب، العقل، البصيرة، الإشراق، المعرفة، الفهم، التأمل، البحث الروحي، الوجود، الخلق، التكوين، الفيض الإلهي
 - **Keywords (English):** Spirit, Soul, Consciousness, Quran, Contemplation, Purification, Heart, Core-Heart, Insight, Cosmos, Divine Commands, The Command World, The Creation World, Revelation, Inspiration, Divine Law, Divine Decree and Destiny, Night of Decree, Gnosis, Ibn Arabi, Knowledge, Certainty, Serenity, Silence, Secrecy, Remembrance, Memory, Symbolic Anatomy, Quranic Linguistic Jurisprudence, Jinn, Humans, Human Duality, Reality Creation, The Symbolic Tree, Inner Struggle, Story of Adam, Quranic Geometry, Reprogramming, Mind and Heart, Spiritual Energy, Thought and Feeling, Nation, Community, Inner Change, Return to the Self, Inner Journey, Existence, Oneness, Meaning, From Letter to Consciousness, From Soul to Cosmos, From Thought to Consciousness, The Soul's Journey in the Mirrors of Quranic Perception, The Architecture of Quranic Consciousness, Complete Consciousness, The Return of the Letter to Purified Being, Completing the Circle, From the Soul to God
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1vffDhNH8ueEDgKF1iJhBQH5uRKm7RoD6/view) | [PDF](https://drive.google.com/file/d/1AKUAeYHs_cB-U58WAPUSmmqMdarIgiRj/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1I31RQ0_2AR6ntjyuG5qRqN5iZQYecwp-/view) | [PDF](https://drive.google.com/file/d/1AKUAeYHs_cB-U58WAPUSmmqMdarIgiRj/view)
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1okZ8UTwT999GqQ462j-DN8iaREquEL2x/view) | [PDF](https://drive.google.com/file/d/1GduNKYyfF_jfYEVKKqJxw1CCtUbqarfd/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/the-spirit/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/the-spirit/ar/17-the-spirit-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/the-spirit/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/the-spirit/en/17-the-spirit-en.txt)
@@ -907,7 +907,7 @@
 - **Summary (English):** An analytical study of numbers in the Holy Quran and their legislative and cosmic implications
 - **الكلمات المفتاحية (عربي):** الأعداد، الكم والكيف، الوعي، التشريع، القرآن الكريم، المنهج العددي، الدلالات الرقمية، الإحصاء، النظام العددي، الرقم سبعة، الرقم تسعة عشر، الأعداد الأولية، الرياضيات القرآنية، الإعجاز العددي، التحليل الكمي، التحليل النوعي، الرموز العددية، السنن الكونية، القوانين الإلهية
 - **Keywords (English):** Numbers in the Quran, Jurisprudence of Numbers, Numerical Consciousness, Qualitative Number, Quantitative Number, Elucidation and Balance, Quantity and Quality, Apparent and Hidden, Numerical Symbolism, Speaking Existence, Divine Balance, Legislation and Creation, Number as Spiritual Consciousness, Witnessing and Counting, Cosmic System, Language of Revelation, Large Numbers, Humanity and the Mirror of Balance, The Hour and the Moment of Unveiling, Return to the Center, Letter and Number, Enumeration and Comprehension, Quranic Linguistic Analysis, Contextual and Teleological Reading, Existential and Spiritual Meditation, Disciplined Contemplation, Jurisprudence of Language and Number, System and Consciousness, Spiritual Rhythms, Jurisprudence of Balance, Organizing Worship, Regulating Relationships, Establishing Recompense, Cultivating Time Consciousness, Geometry of Creation, Cosmic Time, Ranks of Manifestation, Light and System, Jurisprudence of Existence, Layers of Creation, The Throne and Its Bearers, Collective Consciousness, From Individual to Community, Community and Nation, Order and Harmony, Relationship and Integration, Shared Human Experience, From Counting to Witnessing, Numerical Stations, Journey to God, Remembrance and Witnessing, Annihilation and Permanence, Cosmic Sound, Mirror of the Balance, The One and The Unique, Two and Duality, Three and Pillars, Four and Directions, Five and the Unseen-Manifest, Six and Gradualism, Seven and Completion, Eight and Expansion, Nine and the Threshold, Ten and Perfection, Twelve and Community, Nineteen and Trial, Forty and Maturity, Seventy and Mercy, One Thousand and Eternity, Numerical Inimitability, Quranic Subtleties, Thematic Exegesis, Quranic Contemplation, Philosophy of Number, Numbers in Islam, Symbolism in the Quran, Existence and Creation, Numerology, Islamic Spirituality, Esoteric Dimension of the Quran
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/174J_5To6m4vQGn7mt7RBLRvhFE7YDA0a/view) | [PDF](https://drive.google.com/file/d/1_4iL8F_KH5bSdrYIyvI5eCxDZ8UssEwl/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1DtvDoEL8kcd5J-y-E4SA9tTh8C4sCF-L/view) | [PDF](https://drive.google.com/file/d/1_4iL8F_KH5bSdrYIyvI5eCxDZ8UssEwl/view)
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1xMgfgpfhNEFtRlpQecmKg3vy0LyIwo8P/view) | [PDF](https://drive.google.com/file/d/1mHvcxgXoZcXO_C_NDBAxIvoQWT-skghN/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/numbers-as-legislation/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/numbers-as-legislation/ar/18-numbers-as-legislation-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/numbers-as-legislation/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/numbers-as-legislation/en/18-numbers-as-legislation-en.txt)
@@ -919,7 +919,7 @@
 - **Summary (English):** The human journey in the mirror of the Qur'an Between the soul, the spirit, and the statement - a symbolic reading of the jurisprudence of the Quranic language
 - **الكلمات المفتاحية (عربي):** الحرف، الوعي، رحلة الإنسان، النفس، الروح، البيان، القراءة الرمزية، فقه اللسان القرآني، التدبر، المعرفة، البصيرة، الإدراك، الفهم، التأمل، الرمز، الدلالة، المعنى، البعد الإنساني، البعد الكوني
 - **Keywords (English):** Soul, Consciousness, Spirit, Quran, Interpretation, Contemplation, Letter, Meaning, Purification, Heart, Core-Heart, Human Entity, Existence, Destiny, Barzakh, Paradise, Hell, Divine Laws, Revelation, Understanding, Personal Understanding, Spiritual Journey, Return Inwards, Self-Awareness, Cosmos, Quranic Language, Deep Structure, Dualities, Disjointed Letters, Dynamic Meaning, Quranic Linguistic Jurisprudence, Prophets, Intellectual Stations, Cosmic Play, Light, Shadow, Mask, Illusion, Remembrance, The Path, Piety, Vicegerency, The Perfect Human, Quranic Anthropology, Death, Resurrection, Reckoning, Balance, Witnessing, Heart Purification, Obedience, Submission, Righteous Deeds, The Luminous House, Social Light, Inner Light, Silent Prayer, Uprightness, Psychological Laws, Cosmic Laws, Unity, Quranic Architecture, The Seven Oft-Repeated, Ottoman Script, Manuscripts, Theory of Linguistic Zero, Imagery and Intonation, Self-Clarification, Context, Higher Objectives, Intellect, Reality, New Methodology, Structural Inimitability, Textual Interconnectedness, Quranic Names, Letter Analysis, Binary Roots, Letter Pairs, Deconstructing Words, Foreign Words, Original Meaning, Semantic Energy, Dynamics of Existence, Hidden System, Total Unity, The Great Quran, Healing, Mercy, Criterion, Spiritual Reception, Collective Consciousness, Civilizational Witnessing, Intellectual Crisis, Interconnective Method, Cinematic Reading, Continuous Revelation, Heart Preparation, Mental Preparation, Practical Preparation
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1xNFrqZjsypDd1IqW7yEbc-m72zhNVTyG/view) | [PDF](https://drive.google.com/file/d/1qdBl4FRtrUkomGObePr6qKY6Y6Qdct6H/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1zcEMFs5aVQ-gEsNQLKYeX_T2LEMr4jpv/view) | [PDF](https://drive.google.com/file/d/1qdBl4FRtrUkomGObePr6qKY6Y6Qdct6H/view)
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1qPinSDjqsMxJczXDePyYFfjhTqm-IATW/view) | [PDF](https://drive.google.com/file/d/1u0JS2WHY-qzOGMBmMf9HdmqGT66sipqI/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/from-the-letter-to-consciousness/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/from-the-letter-to-consciousness/ar/19-from-the-letter-to-consciousness-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/from-the-letter-to-consciousness/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/from-the-letter-to-consciousness/en/19-from-the-letter-to-consciousness-en.txt)
@@ -931,7 +931,7 @@
 - **Summary (English):** From the Cosmic Order to Human Consciousness
 - **الكلمات المفتاحية (عربي):** ثالوث الوعي، التسبيح، الحمد، الشكر، النظام الكوني، الوعي الإنساني، القرآن الكريم، التدبر، الفهم، البصيرة، الإدراك، المعرفة، العبادة، المنهج، الرحلة، التكامل، الترابط، النظام، التوازن
 - **Keywords (English):** Glorification, Praise, Gratitude, Quranic Consciousness, Quranic Linguistic Jurisprudence, Cosmic System, Consciousness Programming, Cosmic Operating System, Effusion and Expansion, Gratitude as the Law of Increase, Disbelief and Ingratitude, Vision and the Electrifying Shock, Divine Support and Existential Update, Muhammad and Ahmad, Overarching Concepts, Divine Laws, Cycle of Cosmic Consciousness, Practical Activation, Daily Consciousness, Remembrance and Movement, Science and Sufism, Ibn Arabi, Reformation, Life Methodology, Cosmic Code, Conscious Servitude
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Mqiefxnbhdmt4fz_h1XOEvDXHhyi5AYl/view) | [PDF](https://drive.google.com/file/d/1GZmBrOshDqi2bOiJT18u0ZF8pJ-XouNb/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Y03ZAKLFw4iveM0FGe1wYW9t7WrePQ_-/view) | [PDF](https://drive.google.com/file/d/1GZmBrOshDqi2bOiJT18u0ZF8pJ-XouNb/view)
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1A9ExAEKWeH1BRD7NMVssx7QLNZb-41lM/view) | [PDF](https://drive.google.com/file/d/1zRPEPuL7gdC46YYIMiSXMCmjGSZ3124C/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/the-quranic-consciousness-trinity-project/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/the-quranic-consciousness-trinity-project/ar/20-the-quranic-consciousness-trinity-project-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/the-quranic-consciousness-trinity-project/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/the-quranic-consciousness-trinity-project/en/20-the-quranic-consciousness-trinity-project-en.txt)
@@ -943,7 +943,7 @@
 - **Summary (English):** ALL BEINGS SPEAK WITH THE VOICE OF GOD
 - **الكلمات المفتاحية (عربي):** الكون، الكتاب الحي، الموجودات، لسان الله، القرآن الكريم، التدبر، الفهم، البصيرة، الإدراك، المعرفة، الخلق، التكوين، النظام، التوازن، الإعجاز، الآيات، الدلائل، البراهين، الحكمة، المشيئة
 - **Keywords (English):** Cosmic contemplation of the Quran, Symbolism in the Quran, Cosmic Consciousness, Quranic Linguistic Jurisprudence, The Soul, Spirit and Cosmos, Speaking Entities, Stars and Guidance, Livestock and Blessings, The Seven Heavens and Consciousness, Light and the Heart, Symbolic Interpretation, Existence and Perception, Animal Symbolism, Intellect and Contemplation, Quranic Parables, Symbolic Eating and Drinking, Ascension and Heaven, Gates of Heaven, Symbolic Splitting of the Moon, Quranic Contemplation Methodology, Analysis of Dualities, Symbolic Deconstruction, Quran and Modern Consciousness, Quranic Spirituality, Islam and Sufism, Quran and Existential Philosophy, Quran and Spiritual Psychology, Nasser Ibn Dawood Library
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1TjMyEw6kY8QDNQBnctdSt_bLa90DSgQF/view) | [PDF](https://drive.google.com/file/d/1PmIKdoRkn0iIJZNmjTnRBIeS7oufaY9Z/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/16BI66-yii2zIe2WE9_D8Li4rKAibKTY4/view) | [PDF](https://drive.google.com/file/d/1PmIKdoRkn0iIJZNmjTnRBIeS7oufaY9Z/view)
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1x7DS9GeJppRm0fjpfeubrevWXBoCGyIl/view) | [PDF](https://drive.google.com/file/d/1FNkEgRLOPW-WfX8sL2H7svz4yNwUTZ20/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/the-universe/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/the-universe/ar/21-the-universe-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/the-universe/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/the-universe/en/21-the-universe-en.txt)
@@ -967,7 +967,7 @@
 - **Summary (English):** Towards a Unity of Geometry and Meaning
 - **الكلمات المفتاحية (عربي):** السبع المثاني، البنية اللغوية، البنية العددية، الهندسة الإلهية، القرآن الكريم، المثاني، الأزواج الحرفية، النظام الثنائي، فقه اللسان القرآني، فقه الترتيب، الحروف المقطعة، التناظر البنائي، المعنى الحركي، الوحدة القرآنية، الإعجاز العددي، السبع الطوال، الفاتحة، دوائر القرآن، الحواميم، التدبر البنيوي، التحليل الحرفي، الاستقراء القرآني، الوحي، التثنية، الترتيب المصحفي، الهندسة الكلية
 - **Keywords (English):** Quran, Practical Preparation, The Seven Mathani, Quranic Linguistic Structure, Quranic Numerical Structure, Divine Design, Quranic Paradigm, Surah Pairs, Binary System, Quranic Philology, Hermeneutical Methodology, Disjointed Letters, Paired Symmetry, Kinetic Semantics, Structural Unity, Numerical Miracle, Mathematical Miracle, Al-Fatihah, Quranic Architecture, Al-Hawameem, Structural Exegesis, Linguistic-Numerical Integration, Quranic Coherence, Revelation, Dualistic System, Quranic Fabric, Geometric Exegesis
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1PWUnGUEXz_-QkCPMEsjbuRW3JvCtXLoa/view) | [PDF](https://drive.google.com/file/d/1yHWJTLsModUU_Yr5XNhEU4AXzCKVX-3H/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1G6U4WyXko1EnvVnyERaZCVPHcqubld4d/view) | [PDF](https://drive.google.com/file/d/1yHWJTLsModUU_Yr5XNhEU4AXzCKVX-3H/view)
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1ngSXNGFvYrxCkHIOptNQuhRKr3wql3AX/view) | [PDF](https://drive.google.com/file/d/1_oBA1fBJFfzt87X7SKTT8crEWhv5Pz9p/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/the-seven-mathani/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/the-seven-mathani/ar/23-the-seven-mathani-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/the-seven-mathani/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/the-seven-mathani/en/23-the-seven-mathani-en.txt)
@@ -1183,7 +1183,7 @@
 - **Summary (English):**  YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment - A Contemporary Quranic Framework of Consciousness 
 - **الكلمات المفتاحية (عربي):** الوعي القرآني، تفسير سورة يوسف، اليقظة الروحية، التحول الداخلي، علم النفس القرآني، الفساد والسلطة في القرآن، الرمزية السياسية في القرآن، التحليل البنيوي للقرآن، نموذج يوسف، إدارة الأزمات في الإسلام، الصبر والتمكين، سيميائية القرآن، التدبر العميق، الإصلاح المعرفي الإسلامي، أخلاقيات الحكم في القرآن، الصمود الروحي، تزكية النفس، القراءة الرمزية للقرآن، التفكير النسقي القرآني، القيادة الأخلاقية
 - **Keywords (English):** Quranic consciousness, Surah Yusuf interpretation, Spiritual awakening, Inner transformation, Quranic psychology, Corruption and power in the Quran, Political symbolism in the Quran, Structural Quranic analysis, Joseph archetype, Crisis management in Islam, Patience and empowerment, Quranic semiotics, Deep interpretation (Tadabbur), Cognitive reform in Islam, Quran and governance ethics, Spiritual resilience, Inner purification, Symbolic reading of the Quran, Quranic systemic thinking, Moral leadership model
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1FX-dinmxySC5WSjS4C4U1Ml2_w0rmXpa/view) | [PDF](https://drive.google.com/file/d/1BZ37nOMsIoK6Zl3tHiyqVDWOlF5Odwyc/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1cmd4lEJBo_BuDwWLTnuwxyxriXaAMeps/view) | [PDF](https://drive.google.com/file/d/1BZ37nOMsIoK6Zl3tHiyqVDWOlF5Odwyc/view)
 - **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1rAICDVgHcbALzTf-jBeTIM_-G1h676sW/view) | [PDF](https://drive.google.com/file/d/1eYw4hM-AJDI3EqIj10TJAx68vuiK6Mz3/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/youssef/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/youssef/ar/41-youssef-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/youssef/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/youssef/en/41-youssef-en.txt)
@@ -1531,8 +1531,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الدين الخالص، الروح، التوجه، معمارية الدين
 - **Keywords (English):** Pure religion, Spirit, Orientation, Architecture of religion
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1ZUN_Th2V0bzipq2KAVziicSmiL-VURng/view) | [PDF](https://drive.google.com/file/d/1qVOu9cIJH4NR9YvVE8x87sOa5uPTxAfk/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1YPv0X4yTQvkC0iqbHhYQNQoUdxBvp1uF/view) | [PDF](https://drive.google.com/file/d/1z0HRIxbLaUJLVAvGdFX5weanNbdzxx4_/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1YroGd2i0eYPYxjxIUnWsQ5GBIiyooVhy/view) | [PDF](https://drive.google.com/file/d/1zwgSuWSr6-yLIhEPz32_v0UOpTL_R-gR/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1YPv0X4yTQvkC0iqbHhYQNQoUdxBvp1uF/view) | [PDF](https://drive.google.com/file/d/1shCU5tjuznjo-8HqC75i0taPq2GdoBb3/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/pure-religion/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/pure-religion/ar/70-pure-religion-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/pure-religion/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/pure-religion/en/70-pure-religion-en.txt)
 
@@ -1543,8 +1543,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الدين القيم، الوعي، الميزان، معمارية الدين
 - **Keywords (English):** Upright religion, Awareness, Balance, Architecture of religion
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1fhHw4tSCHj2TwV4reE9VlKm1hHJBnXQs/view) | [PDF](https://drive.google.com/file/d/1JgbUve8M-7zyY_gWO2bE8ExFvBYBQdHb/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1MmN9wcgHo4ni2uPJ74aM2q2T5fveWc-C/view) | [PDF](https://drive.google.com/file/d/1bOXg3_d3l0awVOjaGHQFefwp_TuckpIF/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Lsh2Z2SMk-lNnA3Ci3urw4b1pS0W2nzs/view) | [PDF](https://drive.google.com/file/d/1G8K78h8RXq05Amc-_iIv7zRUkARm4_kr/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1MmN9wcgHo4ni2uPJ74aM2q2T5fveWc-C/view) | [PDF](https://drive.google.com/file/d/19iWCfGj4uqlO88jLV9yhZ-J89ucuoCWZ/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/upright-religion/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/upright-religion/ar/71-upright-religion-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/upright-religion/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/upright-religion/en/71-upright-religion-en.txt)
 
@@ -1555,8 +1555,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** دين الحق، السنن، العمران، معمارية الدين
 - **Keywords (English):** Religion of truth, Divine laws, Civilization, Architecture of religion
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1QbFGYMFy3k6RaeelnjxarLigB1S0T_dY/view) | [PDF](https://drive.google.com/file/d/1B-HITrCU1_wL_ju_SBsA1V6O8JX0qJZb/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1MQ2ayCctPJ4WYmFF2MTrvXsSVQwtMIuw/view) | [PDF](https://drive.google.com/file/d/10HgSxAy1enWzKoK0EyzRAWWZ314VA7HG/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1qNzJx6zmVlEGrJR1rMcXdN0LcuAMgu51/view) | [PDF](https://drive.google.com/file/d/1wp4dygk23wFXHRuh4qKTbfnCRxEyjWgc/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1MQ2ayCctPJ4WYmFF2MTrvXsSVQwtMIuw/view) | [PDF](https://drive.google.com/file/d/1XtXE41b5ky-CQh2WhVmOFTEnFU6-wSUV/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/religion-of-truth/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/religion-of-truth/ar/72-religion-of-truth-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/religion-of-truth/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/religion-of-truth/en/72-religion-of-truth-en.txt)
 
@@ -1567,8 +1567,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الاستخلاف، الهدى، العمران، المنظومة الثلاثية
 - **Keywords (English):** Stewardship, Guidance, Civilization, Threefold system
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1ffNYlBbdgrZB99r2WET7Y0QV2Mii0ZFd/view) | [PDF](https://drive.google.com/file/d/1H2-phSl0udqZKMsOjUJWS8JKzMu7Phtn/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1Hl9GfHpiUpk-Y21YnuRdvTTGL-FagXmq/view) | [PDF](https://drive.google.com/file/d/1mbKoFFQwQS7lYGguq_EBJYl1iYg47L_O/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1LVWyzx4iDzY8PvLxphB17PFQeb4maYQ2/view) | [PDF](https://drive.google.com/file/d/1zLLEEjAaarjWMa1UNIqY5ZZMpjxiv60A/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1Hl9GfHpiUpk-Y21YnuRdvTTGL-FagXmq/view) | [PDF](https://drive.google.com/file/d/1OZkshCfkMTzoZsnoGHG01IgJyFd7tFap/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/quranic-stewardship-encyclopedia/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/quranic-stewardship-encyclopedia/ar/73-quranic-stewardship-encyclopedia-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/quranic-stewardship-encyclopedia/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/quranic-stewardship-encyclopedia/en/73-quranic-stewardship-encyclopedia-en.txt)
 
@@ -1579,8 +1579,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** سورة النساء، التعدد، القوامة، القراءة البنائية
 - **Keywords (English):** Surah An-Nisa, Polygamy, Qiwamah, Structural reading
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1trm90iTVd2l3IXjDh9suyD41cKhqNBYE/view) | [PDF](https://drive.google.com/file/d/1qdaOclYh_Me2TU2pAgAvmHoHiuoZsYMD/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1Kov4IuwOhDechR4lY5FKwVixb8SyhBKh/view) | [PDF](https://drive.google.com/file/d/1IwH8HG8Y6Ayhp04s3DyfwcAeioiv0wry/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1tZWdaYL3Xm-Q4cppyqQ0U7546MjcCiyZ/view) | [PDF](https://drive.google.com/file/d/1RLjd5y5xUdUq1an7JFifY3DfU6869NaM/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/12E77u7LPTUj5FpDDHEX94UnjIEUoJWfh/view) | [PDF](https://drive.google.com/file/d/16oHt3D_LsGFc3S0O8fcTn2qyeaIsYs4t/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/structural-reading-polygamy-qiwamah/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/structural-reading-polygamy-qiwamah/ar/74-structural-reading-polygamy-qiwamah-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/structural-reading-polygamy-qiwamah/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/structural-reading-polygamy-qiwamah/en/74-structural-reading-polygamy-qiwamah-en.txt)
 
@@ -1591,8 +1591,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الوعي، الوجود، السماء والأرض، فقه اللسان القرآني
 - **Keywords (English):** Engineering consciousness, Existence, Heaven and earth, Quranic linguistic jurisprudence
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Z6vnmjYXFglYMRxxGf1hcCmNGSfZwEwy/view) | [PDF](https://drive.google.com/file/d/1H6aDm-x1eLz09xYMp8jTc5vJVsf-xYyt/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1SCN-hnhRqnxeltDS9Jek5holUvyLtEYk/view) | [PDF](https://drive.google.com/file/d/1fh-wJquUeBaf32FuEs4ezjluL8VmHWtx/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1-nbWGhrh8X-1hmj4AjkwFQDFBka2VWj5/view) | [PDF](https://drive.google.com/file/d/1Z92jtYndwh1Wt32NTZ5awLVzsry-hQpW/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1dX6wL-mrxsFLpD09edw0GX_D2LcjE6rQ/view) | [PDF](https://drive.google.com/file/d/1-taPTbnuM55iAbz3QCRJb3nmMkfRA7ju/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-consciousness-existence/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-consciousness-existence/ar/75-engineering-consciousness-existence-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-consciousness-existence/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-consciousness-existence/en/75-engineering-consciousness-existence-en.txt)
 
@@ -1603,8 +1603,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الوعي، العمران، ثنائية السماء والأرض، فقه اللسان القرآني
 - **Keywords (English):** Engineering consciousness, Umran, Heaven and earth, Quranic linguistic jurisprudence
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1GshuZfZWK9qTbJSQ0LSxCg8w2a5io37A/view) | [PDF](https://drive.google.com/file/d/1lVZHiWnaeLKk1fLjXjNFkFIMgu9zu2KA/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1DksFjaOCQlMVrh3H4iA0hO0stzNK5a2j/view) | [PDF](https://drive.google.com/file/d/1-jlChe04fhEYhT-zLGRJRiZ20biPsVUT/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1cm0Sk7s4jbukDfWeyksTqYwphUTlbeN2/view) | [PDF](https://drive.google.com/file/d/1VH6uaueDG5ofEpdjnceJ2T8K__nwE-et/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1RQo330OyF7BgRi_vEJizGCAFELZTlp4d/view) | [PDF](https://drive.google.com/file/d/1zkSeds8koJI0v2KoYFcw57bc51wz0UUM/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-consciousness-umran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-consciousness-umran/ar/76-engineering-consciousness-umran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-consciousness-umran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-consciousness-umran/en/76-engineering-consciousness-umran-en.txt)
 
@@ -1615,8 +1615,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الوجود، الردع الكوني، الأشهر الحرم، المثاني
 - **Keywords (English):** Engineering existence, Cosmic restraint, Sacred months, Mathani
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1GQIpfKeKY2qUhvoHlyFt9yG86pGi1Mof/view) | [PDF](https://drive.google.com/file/d/156PTq4w2dJ8znaBeynvgq0o5UW3OM_EO/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1MPU3aLK_3ucyRx5QVpXQ1Csw2-r6RouN/view) | [PDF](https://drive.google.com/file/d/1K87CMZEyhzporJrplMQ76nDHlHYkKeDQ/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/19lvWvn2MvxTPlwi-V45CrAJs2Cz_HH5p/view) | [PDF](https://drive.google.com/file/d/1Y3VgNtQJ_SamFgffweiv_7raMZCrRd5L/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1Yk1Ksbv4lmC4WzW4G3ikjZyqDLIBRRGV/view) | [PDF](https://drive.google.com/file/d/1y2GCPCxWyzll5zlOH_lGo5sQIXKhIKj3/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-existence-cosmic-restraint/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-existence-cosmic-restraint/ar/77-engineering-existence-cosmic-restraint-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-existence-cosmic-restraint/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-existence-cosmic-restraint/en/77-engineering-existence-cosmic-restraint-en.txt)
 
@@ -1627,8 +1627,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الحضور، الحوكمة المعرفية، الحضور، المعرفة
 - **Keywords (English):** Engineering presence, Epistemic governance, Presence, Knowledge
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1pHe1V8WzVOTTiIv4OCQdKMsm-CAgsBLQ/view) | [PDF](https://drive.google.com/file/d/1PvU8SpvQf82YBECryBL7BqA41vGF-fuQ/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1JW898W1iKWe_unh3lNcWMeY6PP8zTMZY/view) | [PDF](https://drive.google.com/file/d/1GXZa5INCHqMgw8yC4FOLIZMsp11Aoz5C/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1em-ObcxMVS05-_c02N5RVcu2JPvQRS46/view) | [PDF](https://drive.google.com/file/d/1rWO-i6FHQCoQZxpFuH3lCOHhWXv8LckO/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1T6SVQ39l50L9Fj62yG5ED5ZsAwdJzacW/view) | [PDF](https://drive.google.com/file/d/1UsJP51FUHkAHzSB1PZ882c5bG1RtcJpK/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-presence-epistemic-governance/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-presence-epistemic-governance/ar/78-engineering-presence-epistemic-governance-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-presence-epistemic-governance/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-presence-epistemic-governance/en/78-engineering-presence-epistemic-governance-en.txt)
 
@@ -1639,8 +1639,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الوعي القرآني، الهداية، السلطة، النموذج المحمدي
 - **Keywords (English):** Quranic consciousness, Guidance, Authority, Muhammadan model
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1qOhf7vcwUdBeQ-7RZd8zahQb0b1AxKGu/view) | [PDF](https://drive.google.com/file/d/1B6mN66_MF8rtDJrsOc0jn_rNMKJBxWPZ/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/106gmIcmNjrZLFC-mdJMS1dKOyV_JQsh0/view) | [PDF](https://drive.google.com/file/d/1aZZVrIyc05DZN9D13RezADmfylb6qRF6/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1x8T4BRxOgC1aCRQcigJnrVYJoisDMHVI/view) | [PDF](https://drive.google.com/file/d/1z58kNYH-7FpyDKl_M3xDBBV5xxyJ8OAg/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1sIkd41mJJSAvQxhoPSmmbsyX0_Aqwhkh/view) | [PDF](https://drive.google.com/file/d/1v4Cf5RJrXGwjVoza-HpakxduKrncpGP1/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-quranic-consciousness/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-quranic-consciousness/ar/79-engineering-quranic-consciousness-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-quranic-consciousness/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-quranic-consciousness/en/79-engineering-quranic-consciousness-en.txt)
 
@@ -1651,8 +1651,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** فقه العلم، اللسان القرآني، الوعي المعرفي، هندسة الوعي
 - **Keywords (English):** Fiqh al-Ilm, Quranic language, Cognitive consciousness, Engineering consciousness
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1j2jjNAn1WJSiHfeeHE-lJiVmSUg6r0-L/view) | [PDF](https://drive.google.com/file/d/1q8XXBR5jdoWVrfS_ckTXBhyO2NHU6J4c/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1XmGwQo4YS2HA22EX8eJ8RsxATIzZrNRN/view) | [PDF](https://drive.google.com/file/d/1VtkaeHbI4JUMTAIMqIs-XP-Ujgf6kXBL/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1gVkMyRN678zb4CzyGgQvoWpIMX_cVWkB/view) | [PDF](https://drive.google.com/file/d/1Sxmi3eWbUiJJFGLySFltyBj6MkXgzCQP/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1g2NO_Y8lpzCvJyyoaxyePZl7rIir6xz2/view) | [PDF](https://drive.google.com/file/d/19ztv36SDN5UZXgpNPPoSQwrd5nV7xusa/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/fiqh-al-ilm-wal-lisan/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/fiqh-al-ilm-wal-lisan/ar/80-fiqh-al-ilm-wal-lisan-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/fiqh-al-ilm-wal-lisan/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/fiqh-al-ilm-wal-lisan/en/80-fiqh-al-ilm-wal-lisan-en.txt)
 
@@ -1663,8 +1663,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** QCROS، حوكمة المعرفة، إنتاج المعرفة القرآنية، الدستور المعياري
 - **Keywords (English):** QCROS, Knowledge governance, Quranic knowledge production, Normative framework
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1bwinh58NDkEfAI2x7wquof6tIzU8v5Hg/view) | [PDF](https://drive.google.com/file/d/1nU2UtC7zh7yOgJCyIejWk7jMAZa9kxjH/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1MfKiQ_PjEnSTPeiQW3-odynj26X4nLQh/view) | [PDF](https://drive.google.com/file/d/195moDVlTKyTEti6bmXnk1HaeaYyeeSSK/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1dkJf5kniYM_YPC-EmrhbJvLlzm_-7r38/view) | [PDF](https://drive.google.com/file/d/1vHQHboNgJZMkQZglzHl1_Abmj05srcbH/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/15i40LX-0EJq7VbibUYmyAdStadaEYTyk/view) | [PDF](https://drive.google.com/file/d/1jc34L-67ycAoWUgS4PxDQjdSHN75nEsf/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/governance-quranic-knowledge-production/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/governance-quranic-knowledge-production/ar/81-governance-quranic-knowledge-production-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/governance-quranic-knowledge-production/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/governance-quranic-knowledge-production/en/81-governance-quranic-knowledge-production-en.txt)
 
@@ -1675,8 +1675,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** معرفة الله، رحلة المعرفة، التدبر
 - **Keywords (English):** Knowing God, Journey of knowledge, Contemplation
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1_OEl03qrVX1wJLvBntajvDbsbpOPIptz/view) | [PDF](https://drive.google.com/file/d/1di3DfwNHy7ZWW_LdIRIcniI37-ZebbYL/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1m_NG6_CTHZK4W-bFR_wgJCeBMPmIRVzM/view) | [PDF](https://drive.google.com/file/d/1fx4zllgRva5EPU2QsxbBM6N-tcb2635c/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1BFvDFDzj1d4sKsr3xNby4_TlSi9gnGWJ/view) | [PDF](https://drive.google.com/file/d/1vRSsIs8NumUD1Fl0WooEc8xvM3cMXpgo/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1pWFaT53jU5XutYZrekOUh-jHIdLJdZHI/view) | [PDF](https://drive.google.com/file/d/1a-MaHxYQY_SyCVMGmJKe6HbR86oAk_I0/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/journey-to-knowing-god/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/journey-to-knowing-god/ar/82-journey-to-knowing-god-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/journey-to-knowing-god/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/journey-to-knowing-god/en/82-journey-to-knowing-god-en.txt)
 
@@ -1687,8 +1687,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** القبلة، القبلة في القرآن، التدبر
 - **Keywords (English):** Qiblah, Qiblah in the Quran, Contemplation
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1MZzn4zPJnTgW52Vi6H7QrFULh-DPP2lJ/view) | [PDF](https://drive.google.com/file/d/13Yi8Hq75S285zQACeT-5cKxc9wkPDXcG/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1E6xGhng4hOeY0-DMXyvCSejtRIQSpJzy/view) | [PDF](https://drive.google.com/file/d/1yGeEnVwDShpjn_e6z1LIKfpNrh-Ci41H/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/19g_gygzq7TJss8EO_0c0y50w9yov1A4n/view) | [PDF](https://drive.google.com/file/d/1Wf--UpWSBf-zMT_Nk_koBXUiiShSF50C/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1rPQ2jGkNvFCO8yv3NhxH9NpEOLkDf_x8/view) | [PDF](https://drive.google.com/file/d/1BgzTuVPDhXk40TxY_N2a9N-vbOhf9qVm/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/qiblah-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/qiblah-in-quran/ar/83-qiblah-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/qiblah-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/qiblah-in-quran/en/83-qiblah-in-quran-en.txt)
 
@@ -1699,8 +1699,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** كرامة المرأة، المرأة في القرآن، الكرامة
 - **Keywords (English):** Dignity of women, Women in the Quran, Dignity
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/15I3AcurCsBM0lIirp9XXZnL7E16_mITK/view) | [PDF](https://drive.google.com/file/d/1e-IceMBMx02N2lKA-4JslOSHO8LxVUWW/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/15nY5ObjRTuDNxd4D9ojDfpfzicA1Enty/view) | [PDF](https://drive.google.com/file/d/1kbXrDmBwyLy5WSDtqltFhF0c1rmkcIeF/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/15oHN90BBTy9c9ocdXtJvgaQxJGBiCvM0/view) | [PDF](https://drive.google.com/file/d/1461EOiUkd9f02ZZdHVNCm03Vinb2iHx4/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1kVDy2Cl4boWbSjrw99uE9yrZ-VFmmuzR/view) | [PDF](https://drive.google.com/file/d/1KY6cLCP3cL9kL_Ju_9x3PEDvnBM2rHZc/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/dignity-of-women-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/dignity-of-women-in-quran/ar/84-dignity-of-women-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/dignity-of-women-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/dignity-of-women-in-quran/en/84-dignity-of-women-in-quran-en.txt)
 
@@ -1711,8 +1711,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الحرام، الحرام في القرآن، التدبر
 - **Keywords (English):** The forbidden, The forbidden in the Quran, Contemplation
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1IwSEXE9au5l88ZnksyAygHrWcEAgNHzO/view) | [PDF](https://drive.google.com/file/d/1Ud07mlYkESRMhwOq0kIMQVrUrm6xXORi/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1OvjAIpqfI77gIteiZVygQjS6I2W5DFhx/view) | [PDF](https://drive.google.com/file/d/1Cl9-RhK77FUBQ-FR1Q2vUeeugHT_jd4S/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1nUvtPRr-Cpt2EIHsDxl-1UMb2aszEBjL/view) | [PDF](https://drive.google.com/file/d/1BY3Qdk88M-4LCXEA4cNzbGzh5bPvcT-F/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1VJkHci6xAv6nqctcJcgoEXEZnJy5BGg1/view) | [PDF](https://drive.google.com/file/d/1jmp8NORSFy0G9mIar3Obpg2OrLSmw7J3/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/forbidden-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/forbidden-in-quran/ar/85-forbidden-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/forbidden-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/forbidden-in-quran/en/85-forbidden-in-quran-en.txt)
 
@@ -1723,8 +1723,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** المعرفة، الظنون، بصر الحديد، الموسوعة المعرفية
 - **Keywords (English):** Knowledge, Conjecture, Sharp sight, Encyclopedia of knowledge
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/12AZlbIqgsuUqe75mkI_GBMtuLkvISIS9/view) | [PDF](https://drive.google.com/file/d/13RyqwbTFwOtcWsJFjkTu9suZwcng2HlR/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1dIxoEuaJrAstA2wT-M5_IcIX53g71LSe/view) | [PDF](https://drive.google.com/file/d/12ljL49PV8QeTcbQtGHpUnPpLqfwUfug2/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1ju0bqWKNmPMsdYosj95KwLf82EorEQKe/view) | [PDF](https://drive.google.com/file/d/1K_IcrMTaBcpILVKvpB-9gcYdJ2Wq4vUC/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1c1VNjr05ZRRONYRyQGeWLU0nBJXZocA7/view) | [PDF](https://drive.google.com/file/d/12ykWmisst4PM_5d1HtJQpr1WCNOF-_Xb/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/great-encyclopedia-of-knowledge/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/great-encyclopedia-of-knowledge/ar/86-great-encyclopedia-of-knowledge-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/great-encyclopedia-of-knowledge/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/great-encyclopedia-of-knowledge/en/86-great-encyclopedia-of-knowledge-en.txt)
 
@@ -1735,8 +1735,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، معجم الجزاء، المصطلح القرآني، الضبط المعجمي
 - **Keywords (English):** Recompense engineering, Lexicon of recompense, Quranic terminology, Lexical control
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1_HKrwYFo7s8896IXCxpCGuMPUEsAlF1c/view) | [PDF](https://drive.google.com/file/d/14ujdgr6Pd0paPI5rh6vGeQzyNM9qTn1X/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1fR2cb2hZWVWqJniPVl0vyPdrwttjusZO/view) | [PDF](https://drive.google.com/file/d/1PeQGSjJmHp4cPq2H-YGLRQQuY9kl-AUK/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Fh92kZrlhvbrpLjUWJUI2gRf1h_xokiB/view) | [PDF](https://drive.google.com/file/d/1fWW3Oy5uvBlK-QZNMGFXW3emytWxz98a/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1OCWQoOEzWCnc6hgjcN_6gjkAFkxbKMni/view) | [PDF](https://drive.google.com/file/d/1V2yHm7fOkR8M4rHrqyIrrtpl5q-iWhMP/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol1-lexicon/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol1-lexicon/ar/87-recompense-engineering-vol1-lexicon-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol1-lexicon/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol1-lexicon/en/87-recompense-engineering-vol1-lexicon-en.txt)
 
@@ -1747,8 +1747,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، هندسة الابتلاء، الإنسان القرآني، دليل المشغل
 - **Keywords (English):** Recompense engineering, Engineering of affliction, Quranic human, Operator's manual
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1hZNTrfJnzm-ZV7ldbNrWdBSqoOqnK-5M/view) | [PDF](https://drive.google.com/file/d/1VqDbJiZidhLW9-fXSPHqfsnF9Mxgaa6X/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1RlExz4G0CppuZTxCmn9ftyXyppEhfqEI/view) | [PDF](https://drive.google.com/file/d/1ieAo0oPlTBPptit6sZIcb03cmKux0fLD/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1gapWhXcY3wY87_Ty684WrAVjivr-oTve/view) | [PDF](https://drive.google.com/file/d/1pruf1tVT3BH1SnoQBoNvfIpOE05D2P7Q/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/12y8d4d6lRPxId_Zd3kPap7Puebzs1MEM/view) | [PDF](https://drive.google.com/file/d/1HeKfOf4YiDeqXuqpxL6Neuk-lfK12mb2/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol2-affliction/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol2-affliction/ar/88-recompense-engineering-vol2-affliction-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol2-affliction/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol2-affliction/en/88-recompense-engineering-vol2-affliction-en.txt)
 
@@ -1759,8 +1759,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، الأثر، السنن، هندسة الأثر
 - **Keywords (English):** Recompense engineering, Impact, Divine laws, Engineering of impact
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Wii01m0HjRUao8YzF5VpcncIHCQOk8Yb/view) | [PDF](https://drive.google.com/file/d/1y30ob3kjPSYF1fsvfgYUp_NiPjxO4Mfl/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1aaNzzMwnP7yYmEH-mI_sNoniTR64k_Aj/view) | [PDF](https://drive.google.com/file/d/1sTct0rJux_ZDipBLAAXud0q70yffUGMi/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/10P0emJZiyHABIlNHqvuyzPfXur5rTwVs/view) | [PDF](https://drive.google.com/file/d/1eLCN0LmbbscePmSPmEJZ4xSMRQCvidg7/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/13cSZfZ_gBGhgrt6wvnq9uQlolteXQFf8/view) | [PDF](https://drive.google.com/file/d/1dKNkgPkH-bWn3zgSW342eDX9Jx2TXOW6/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol3-impact-sunan/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol3-impact-sunan/ar/89-recompense-engineering-vol3-impact-sunan-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol3-impact-sunan/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol3-impact-sunan/en/89-recompense-engineering-vol3-impact-sunan-en.txt)
 
@@ -1771,8 +1771,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، ميزان الجزاء، الميزان
 - **Keywords (English):** Recompense engineering, Measure of recompense, Balance
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1V_fOSZCS77f7tJNkKvklMmc6J3UaUIO3/view) | [PDF](https://drive.google.com/file/d/1St1LGlBC0OzIX56qU0-Je4PE7nfeJYox/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1DqSz8zv9gJ9XrVzVnCPvFj03pLACg2me/view) | [PDF](https://drive.google.com/file/d/1wnLN09RfK9oa5vbkBF-gkukHyBlVMYWn/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/198ABNaryN4XBRWyfUJOKlH_3W2CYCn_F/view) | [PDF](https://drive.google.com/file/d/1Xgi15OU3I-dXT0aCQ1-2DH_Ya8Qa4l36/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1sUPh1QAWb2YmZESVBtof8R6DlSNaxSRw/view) | [PDF](https://drive.google.com/file/d/1i1V5gDsIUf47_9zAS9MGCQbpLm49-ylX/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol4-measure/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol4-measure/ar/90-recompense-engineering-vol4-measure-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol4-measure/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol4-measure/en/90-recompense-engineering-vol4-measure-en.txt)
 
@@ -1783,8 +1783,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، الحجب، العذاب، هندسة الحجب
 - **Keywords (English):** Recompense engineering, Veiling, Adhab, Engineering of veiling
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/15n2i9Y_er_FXJXfxFirO65NXsmF_2f2N/view) | [PDF](https://drive.google.com/file/d/1V2GedtUuLHSpJ16KP-qCweqlWSsOrXW7/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1RoPVw_Qv8JdUk0V6f18WifrphrkW6UzI/view) | [PDF](https://drive.google.com/file/d/1AIVblawY8u702cDpgjyvSPN9hm2IalCs/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1UpletP7iiF43AeXkdXPLH-uYCMpLoECs/view) | [PDF](https://drive.google.com/file/d/1Lj7PmF8HFt5-sLW97qfk5zoOltYDhFMk/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1-csfyczFKM_2JN5JrJh09XW2_jMY-zk_/view) | [PDF](https://drive.google.com/file/d/1lD-Q9Qjj4FmFhBAeY-5aAh-PojS-Hhlc/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol5-veiling-punishment/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol5-veiling-punishment/ar/91-recompense-engineering-vol5-veiling-punishment-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol5-veiling-punishment/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol5-veiling-punishment/en/91-recompense-engineering-vol5-veiling-punishment-en.txt)
 
@@ -1795,8 +1795,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، الجنة، النار، الحضور والمآل
 - **Keywords (English):** Recompense engineering, Paradise, Fire, Presence and outcome
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1b2-Jl7Clhy2KjcjPXtcjEDtkIBa-sy7n/view) | [PDF](https://drive.google.com/file/d/1PJfWhwf_tNf2mogRbzAsRCBFZ6PcT5QQ/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1iqVkrtYm-Yu6hu078_cOMMeTOjBIuiX6/view) | [PDF](https://drive.google.com/file/d/123awoiRt8SPK-PL5aso3whPetzOis0xk/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1kgE9DCwYHJkHv-nDbbNibkmE_KVkdoxw/view) | [PDF](https://drive.google.com/file/d/1NFS8N7jzGeugve049fQBmR1bH0TV8yBz/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1oNzPAiZWKL4aan8zb2aANZPfoB_zQEK0/view) | [PDF](https://drive.google.com/file/d/1pfYwDvBfPk6wjM1cYwLL3vu5TCOBK-0N/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol6-paradise-fire/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol6-paradise-fire/ar/92-recompense-engineering-vol6-paradise-fire-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol6-paradise-fire/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol6-paradise-fire/en/92-recompense-engineering-vol6-paradise-fire-en.txt)
 
@@ -1807,8 +1807,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، الرجوع، التوبة، استعادة الميزان
 - **Keywords (English):** Recompense engineering, Return, Repentance, Restoration of balance
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1OmBJgYbpOfrF-N3jHykPTnweYIU2i4lw/view) | [PDF](https://drive.google.com/file/d/1VaJpQEPoy4yyKB-bkNnKlUSOQoOwGbgb/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1vmdI5o5IEUBXzcln78jc6vknMLsWWGMl/view) | [PDF](https://drive.google.com/file/d/1V03r6kxZdLOZMObZqNLYhD4q00PwLgk9/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Slaf_3RDClTD1Shu83YUBLQmP_myaht4/view) | [PDF](https://drive.google.com/file/d/1_EA3tHwfv0azSRZMpcXSyT2_JSEaOdVZ/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1vmdI5o5IEUBXzcln78jc6vknMLsWWGMl/view) | [PDF](https://drive.google.com/file/d/1eD5PPgoACMXJ6s5we8HunjZJ2E70pJPa/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol7-return-repentance/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol7-return-repentance/ar/93-recompense-engineering-vol7-return-repentance-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol7-return-repentance/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol7-return-repentance/en/93-recompense-engineering-vol7-return-repentance-en.txt)
 
@@ -1819,8 +1819,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الجزاء، هندسة العلاقات، منظومة الجزاء
 - **Keywords (English):** Recompense engineering, Engineering of relations, System of recompense
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1ltwLyEt8HTaiZnvoI0sBJTzb9by8Ryjq/view) | [PDF](https://drive.google.com/file/d/1tuTGdtd-ydFqeGXa3BEBx51y5TkRNygy/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1c3A66WYEJhKga2r1yj-43_Z9bX7QwvAP/view) | [PDF](https://drive.google.com/file/d/1izsLL4UPVGN2Vha866e_QeUd5dgMo_EW/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1eASeZyl-fQC4e-ieqGv4kT8VdnkO0tLB/view) | [PDF](https://drive.google.com/file/d/1F7zrNO2HCiL6WQbkNaHz0w-DIZ6_Bnh7/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1c3A66WYEJhKga2r1yj-43_Z9bX7QwvAP/view) | [PDF](https://drive.google.com/file/d/1WT_B5BJyQfus1te-tfnVnz18fUVKHrXl/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol8-relations/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol8-relations/ar/94-recompense-engineering-vol8-relations-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol8-relations/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/recompense-engineering-vol8-relations/en/94-recompense-engineering-vol8-relations-en.txt)
 
@@ -1831,8 +1831,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الخمر، التحريم المادي، التغطية الإدراكية، الخمر في القرآن
 - **Keywords (English):** Wine, Material prohibition, Perceptual covering, Wine in the Quran
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1z0y_QNabhNui9mQQZMk9adEjXIQfOB3n/view) | [PDF](https://drive.google.com/file/d/1YhsgLby8AfqzsEj9NpcU_y-XlqPLsiAu/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1DWm6T95Ywze_K-wKh0xU5_t0tsbJnl28/view) | [PDF](https://drive.google.com/file/d/14pMrJA9mcphu9xD_ZHfsFoZPC4jdF-Lb/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1nLG5VPbogPQnD-1hNoORkRg2jPiKMwt9/view) | [PDF](https://drive.google.com/file/d/10JJGzVtAsfqg9WhGIAdFUDKIDiYPqggv/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/10-p6ji46x6HMKHu0ROQZU2HIdYGnUpJF/view) | [PDF](https://drive.google.com/file/d/1vBTbo-tX3mZj7_PoVEo2_l_BQQLHkBsb/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/wine-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/wine-in-quran/ar/95-wine-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/wine-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/wine-in-quran/en/95-wine-in-quran-en.txt)
 
@@ -1843,8 +1843,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الربا، النظام المصرفي، الربا في القرآن، المصارف المعاصرة
 - **Keywords (English):** Riba, Banking system, Riba in the Quran, Contemporary banking
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Gi5uLN_PD8mmMYzbxamYtabP1rCcNdu9/view) | [PDF](https://drive.google.com/file/d/1SJMS7VP4tNSu57wzht9jvAOoq1kFhaBH/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1FrBJOKfeiYL392sKLdOjVKpyIXE9gQyv/view) | [PDF](https://drive.google.com/file/d/1L3hpB-5Is0otj6GIKQQv0R_c4wGSHFES/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Xk4CmTE9MSmyAgjyfhFknMxaj1L28GEa/view) | [PDF](https://drive.google.com/file/d/1jDuERljSdrnEIt0Ueyg3qkYs5x28_wkm/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1RbJ4egAhSV-2feIow6OmsXMCjFD_kupn/view) | [PDF](https://drive.google.com/file/d/17jmHGIEeVX9E8ACKR7pAlk5V_YA0MVJW/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/riba-quran-banking-vol1/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/riba-quran-banking-vol1/ar/96-riba-quran-banking-vol1-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/riba-quran-banking-vol1/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/riba-quran-banking-vol1/en/96-riba-quran-banking-vol1-en.txt)
 
@@ -1855,8 +1855,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الربا، البنك التقليدي، البنك الإسلامي، النظام المصرفي
 - **Keywords (English):** Riba, Conventional banking, Islamic banking, Banking system
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/12YI54_6gavwl4ZFX1LTIBf2lZ51svkNv/view) | [PDF](https://drive.google.com/file/d/1NMIWBcjuVHy-6z5cj54o7_kcEtP9zQqB/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1l7ptXcjO04Ob_UsqbvGStqEo3WGKsMJv/view) | [PDF](https://drive.google.com/file/d/10UAacGlE6NWEFvYi_Wp3dLrKaOJhPyiv/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1LHwjtbKNChWvRTA2ivojDrBbdg1fGcMP/view) | [PDF](https://drive.google.com/file/d/1DqO4t-maRiWSXgWKM7JSJa6KmXzrfCfb/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1aNgN404zDRu0LtFO32ncLhbPwyDwVx93/view) | [PDF](https://drive.google.com/file/d/144Ra63YWq63jn_9HEpTThNuau1LR_A7p/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/riba-quran-banking-vol2/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/riba-quran-banking-vol2/ar/97-riba-quran-banking-vol2-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/riba-quran-banking-vol2/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/riba-quran-banking-vol2/en/97-riba-quran-banking-vol2-en.txt)
 
@@ -1867,8 +1867,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الظل، الظل في القرآن، التدبر
 - **Keywords (English):** Shadow, Shadow in the Quran, Contemplation
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1jp8Vh8ZpN1hlyDSYZUqNm3uz39EcSF4G/view) | [PDF](https://drive.google.com/file/d/10-AsTkEMbwiXTprJP975hGJFHsLjq3cq/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1aP4KIgyChFUC7KUeIXixo79VdXxPhqqQ/view) | [PDF](https://drive.google.com/file/d/1baEe4d-uznpxS1ZHskFjpcpeX5P5pvIG/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1XKQG4_1v_0H0RssWfnXRtXpOypjAfoZB/view) | [PDF](https://drive.google.com/file/d/1dbYLyxsoVp45yeUsl9i3tNb6hA42fLsq/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/17i3sAfNFVhauiwFBiI2JOpgyM1M51tEx/view) | [PDF](https://drive.google.com/file/d/1HEyHJ4qnU1gyKVQgVr6mK4GNf4WZY8Cw/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/shadow-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/shadow-in-quran/ar/98-shadow-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/shadow-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/shadow-in-quran/en/98-shadow-in-quran-en.txt)
 
@@ -1879,8 +1879,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** دورة الوعي، العذاب الأدنى، الوعي
 - **Keywords (English):** Cycle of awareness, Lesser punishment, Awareness
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1u0l-GB2IkTRa_UniY3y4PJ7GX2eu8niB/view) | [PDF](https://drive.google.com/file/d/1iNX3VBmwCPjjwkQdaHQflTUZ76gTljnr/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1S5iwichm5ttOuGCkyDXGu865McuzRXrd/view) | [PDF](https://drive.google.com/file/d/1U5BwwOH1WJoHhkZAG_MhsL2tc8xReuOy/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/16a0hvRNGsSCHVH5lStbQPdiXmwig6nRC/view) | [PDF](https://drive.google.com/file/d/1sulMIjUJvWBiP0vs4Ooirgd8x08-D8wE/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1nBCGcuuH-OHFyr-Wvg5V0Qk7Sz0Iyo4f/view) | [PDF](https://drive.google.com/file/d/1hay09s8kE6e-5eGMPRgSS9xbQndQ14SK/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/cycle-awareness-lesser-punishment/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/cycle-awareness-lesser-punishment/ar/99-cycle-awareness-lesser-punishment-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/cycle-awareness-lesser-punishment/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/cycle-awareness-lesser-punishment/en/99-cycle-awareness-lesser-punishment-en.txt)
 
@@ -1891,8 +1891,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** القلب، القلب في القرآن، التدبر
 - **Keywords (English):** Heart, Heart in the Quran, Contemplation
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Hu9Mv6fljdhjwR_-b6yl5t6cE_r7EmSo/view) | [PDF](https://drive.google.com/file/d/1OkKApogY5WjLa41q-DY0z3EQYd5ghHCQ/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1fytm1VeFIaZDzTI-2M4PTbsdYinb_xJK/view) | [PDF](https://drive.google.com/file/d/1wEDXea0kAIY3jO-BuAwJleMNJxh4-Wmd/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1t0wqp7yqdp83Q9raHyM3hBQdCnPGZvrX/view) | [PDF](https://drive.google.com/file/d/1tdLqW1bKd4X9R4Uyg15Jk-wrnm-acSVX/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/12pfJX6uBaStQV2VvMhv_IyfI7G5Dq-yw/view) | [PDF](https://drive.google.com/file/d/12TKJGlXgqH-whC9cX8mTsYX1awlGgheR/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/heart-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/heart-in-quran/ar/100-heart-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/heart-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/heart-in-quran/en/100-heart-in-quran-en.txt)
 
@@ -1903,8 +1903,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** معمارية الكرامة، الكرامة، الكرامة في القرآن
 - **Keywords (English):** Architecture of Karamah, Dignity, Karamah in the Quran
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1G8SJ-h4q4UC0YlEIseBwOb-YSprTPXjO/view) | [PDF](https://drive.google.com/file/d/1weNIK0T5iScaE10kyNulTUq-bAkDET0Z/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1dbE13hRsh3KsU8V6cpgbgrfMtwjqWQ1N/view) | [PDF](https://drive.google.com/file/d/15GveUD8-DDelxuTAr9R8BmZehfhOZbok/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1OKpg6bpMrYWZwkTKfu2gCFW1R4t4vHRB/view) | [PDF](https://drive.google.com/file/d/1H0SntgeRYMLWOxgaaGn26RreI3-2maL0/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1IuVWYbVnQrAzo1kYjLmlMwN4ITSWHuJI/view) | [PDF](https://drive.google.com/file/d/13hGwYabRjhGH4gc7aveeoy8nWBjprL_m/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-karamah/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-karamah/ar/101-architecture-of-karamah-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-karamah/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-karamah/en/101-architecture-of-karamah-en.txt)
 
@@ -1915,8 +1915,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة النصر، QCROS، حوكمة المعرفة، إنتاج المعرفة القرآنية
 - **Keywords (English):** Victory engineering, QCROS, Knowledge governance, Quranic knowledge production
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1UxotFk9eaQal-EWP8efJCF9xOurHJK8i/view) | [PDF](https://drive.google.com/file/d/1tXhaCv4cNy-SUQGWW9kdoSeTnUi0r84J/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1EftYX7ZOGP2gFfKTxsxevUZSiKm5tnVU/view) | [PDF](https://drive.google.com/file/d/1UMXDddymtOMRsGde9L-pm64eZ1N3_FvR/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1uh7eBnZFFRwpABWkirpdHLT3j5BKv8x_/view) | [PDF](https://drive.google.com/file/d/1YZ1uaNbQ5iP8uIvRAhWhPgg5pCQ4GnRK/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/17YCdE_b1gT97ExDtyXU63lUKIy0beV2m/view) | [PDF](https://drive.google.com/file/d/13EH5RL2oA3KAAWbKPmROjynBdu4pA1zY/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/victory-engineering-qcros/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/victory-engineering-qcros/ar/102-victory-engineering-qcros-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/victory-engineering-qcros/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/victory-engineering-qcros/en/102-victory-engineering-qcros-en.txt)
 
@@ -1927,8 +1927,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة النصر، هندسة النصرة، النصرة
 - **Keywords (English):** Victory engineering, Nusrah engineering, Nusrah
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1z_GNnr6XI9finCcsSSWZdsxeLbH5OMuo/view) | [PDF](https://drive.google.com/file/d/12S5Rz6Y3pYxkNc14pThNxUJjjtrjZyML/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1Fgn0DI3TFTBCgO7gt-HMOgZGL6QSqG0V/view) | [PDF](https://drive.google.com/file/d/10fZlUaza0ifyDKbg4sCkoopW2rcwAvBV/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/14cKtTtc4mgPxRwdBVTNWtkUA7a0L5VG8/view) | [PDF](https://drive.google.com/file/d/1NZeKsnIkIU9AJYn1TDRpHdfZZFv951H5/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1iJ5nUjjoGjaTnVBycbOyl1H4Nam14H2K/view) | [PDF](https://drive.google.com/file/d/1YLM2WJN0oh50VF_Fhp1PfSJmaTnpcxbc/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/nusrah-engineering/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/nusrah-engineering/ar/103-nusrah-engineering-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/nusrah-engineering/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/nusrah-engineering/en/103-nusrah-engineering-en.txt)
 
@@ -1939,8 +1939,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** النظام المحفوظ، النظام، الحفظ
 - **Keywords (English):** Preserved system, System, Preservation
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1L5AbJsiQ7gyWuXRU6iJbwvLDfDEI22Bj/view) | [PDF](https://drive.google.com/file/d/1T6luM70fUjrjKMnHvBY0yzg5vqthhHyM/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1m207C9shyPUOQGyS2EOgVt7lDRPNUlzE/view) | [PDF](https://drive.google.com/file/d/1hf5J66ubx-myti-ELDDiVMbIf-Ptamtq/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1yda5t1mhC5SIlwFEjJDHo_KCjRxloYgZ/view) | [PDF](https://drive.google.com/file/d/1KoN6-RvkskD1l6rM0fmp6Jn5H1THF-KQ/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1XpTWWDgFhysgolW3HX5EKIIgsqEqqjGL/view) | [PDF](https://drive.google.com/file/d/13wQo27an0CTo5FWhg4A9_xzgdKRJS0kb/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/preserved-system/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/preserved-system/ar/104-preserved-system-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/preserved-system/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/preserved-system/en/104-preserved-system-en.txt)
 
@@ -1951,8 +1951,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** سورة التكوير، هندسة الوعي، الكون، القراءة البنيوية
 - **Keywords (English):** Surah Al-Takwir, Engineering consciousness, Cosmos, Structural reading
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1RnzBVRbXEt8s5PU2tamDWqfRNjXqUMDe/view) | [PDF](https://drive.google.com/file/d/1-obb6OoJ2nLQDJd1wsWd0q7XZy_QphFk/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1TvJap4dt6y5RdXTX2E9Jd0T1XIQh-hDS/view) | [PDF](https://drive.google.com/file/d/1HQJTIFUVxBOZf78YXKM8kVC4n6O3GCwx/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1_KuRG4lSiTtMr1isQDtk8s4fptvqUe5I/view) | [PDF](https://drive.google.com/file/d/1g30hkgehJuulsyQIXZMJ2YPh7zDce8GB/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1rP9BiQMqA22cZj-U7UPQxHeskKToFdsr/view) | [PDF](https://drive.google.com/file/d/1LkCYQzMmHLZpreE6f8s6VHHUtKLR2XaH/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/surah-al-takwir/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/surah-al-takwir/ar/105-surah-al-takwir-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/surah-al-takwir/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/surah-al-takwir/en/105-surah-al-takwir-en.txt)
 
@@ -1963,8 +1963,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الموت، الميتة، الأموات، الموتى، المصطلح القرآني
 - **Keywords (English):** Death, Maytah, Amwat, Mawta, Quranic terminology
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1RPYXQFTBoO-uPCXUnPgCMQuTAdFxzqVW/view) | [PDF](https://drive.google.com/file/d/17KZyjEeAkHodomPFGE6Qy7ylRfafuGIm/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1Q-Xpz4RpzmEcKgA0AKAPGmcsVlzI92VW/view) | [PDF](https://drive.google.com/file/d/1yP9WYd1Pz2yUCVbxzTzj30MXK7ZaAurT/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1E_AIu8NFvO16LcLL9XqeS4AmuIZolp2U/view) | [PDF](https://drive.google.com/file/d/10UcPTFxesFcOyKznx_h2WAnGMOEm_rF2/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/132DdvZleSdKXdYDVmEVu2q4-UVvcbQmF/view) | [PDF](https://drive.google.com/file/d/1DiIUC7J8w-ReOPrPVdE7DJP20I2fxeBi/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/death-vocabulary-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/death-vocabulary-in-quran/ar/106-death-vocabulary-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/death-vocabulary-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/death-vocabulary-in-quran/en/106-death-vocabulary-in-quran-en.txt)
 
@@ -1975,8 +1975,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** معمارية الملكوت، الملكوت، الملكوت في القرآن
 - **Keywords (English):** Architecture of the kingdom, Malakoot, Malakoot in the Quran
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1sCaYXocabhhd76P3kHuX_Eo6a5i2HhBa/view) | [PDF](https://drive.google.com/file/d/1oi3JQf1eitPrPBB9-2nddYWhV4Wdb5MT/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1haqwSMMspgg4thrwJa6dRPn4WLLt5TYG/view) | [PDF](https://drive.google.com/file/d/1HhFjk-iOmpS0cbHrDsg8LXzDvhiyPxsI/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1Cdq7meaeXD7-Vam4Qmg8FZ06j69cJRnO/view) | [PDF](https://drive.google.com/file/d/1L-MgHLhvk8DJn-5dUkSjaaprzN8gI9GO/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/14ZzXLBTcfW1Vn2iZXhtWAMXq6b9KkrGM/view) | [PDF](https://drive.google.com/file/d/1a73msstkEivFeR5SxzfJcy6yfzB-xAG9/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-malakoot/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-malakoot/ar/107-architecture-of-malakoot-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-malakoot/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-malakoot/en/107-architecture-of-malakoot-en.txt)
 
@@ -1987,8 +1987,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** الإبل، معنى الإبل، الإبل في القرآن
 - **Keywords (English):** Ibil, Meaning of Ibil, Ibil in the Quran
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1DfpaPg-JFyxUkdbKxmiZ_AyJwuYCmwu5/view) | [PDF](https://drive.google.com/file/d/1bcYMZsk9dsRT64zvtvHvRm0-b7Qv5R7i/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/11o40mqpVtk1jBGHYU9f3Jra8D925zSUM/view) | [PDF](https://drive.google.com/file/d/1sWtCiSDM7RceiX9BxuKBXIUutp_UNElj/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1KxbHFsz2a0BgQAakCtxQlL_f5DIABEal/view) | [PDF](https://drive.google.com/file/d/162LXqiqYdCo_XDzfDqcovNS_I5dlW__E/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1UZVZ5G5BwgWSZE9q1qZaaQytuUlZpAmA/view) | [PDF](https://drive.google.com/file/d/13w96bB2eJiQeDpIK3WNIYbVd8uQ3wYjq/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/meaning-of-ibil-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/meaning-of-ibil-in-quran/ar/108-meaning-of-ibil-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/meaning-of-ibil-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/meaning-of-ibil-in-quran/en/108-meaning-of-ibil-in-quran-en.txt)
 
@@ -1999,8 +1999,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة التدبر، التدبر القرآني، آدم، النموذج الآدمي
 - **Keywords (English):** Engineering contemplation, Quranic contemplation, Adam, Adam as a case study
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1wvkDV5XPfe-peof5M_VcfI9BxgDwNjGS/view) | [PDF](https://drive.google.com/file/d/1vlzihJho9BQgSEG0is-crAXOAAlovPPA/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1Wdn3FXgcYDuBZty7NyetQXpc-lNttqjk/view) | [PDF](https://drive.google.com/file/d/1K1BT1l7eG_jhz1E4lDa4MqOBP5gl6jSg/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1CzWjf05akmuiLwlTWIf7m69ufDbrk4dw/view) | [PDF](https://drive.google.com/file/d/1x0d9ZX9wrlpXRnlyXovQ9Ox9iRmw1cMA/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1W1JWAoq-R85Kixv3hitJoVHaWMuJDaSw/view) | [PDF](https://drive.google.com/file/d/1ZLw6f7ixMl3De3d4ePajW04fc37M9vyp/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-quranic-contemplation/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-quranic-contemplation/ar/109-engineering-quranic-contemplation-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-quranic-contemplation/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-quranic-contemplation/en/109-engineering-quranic-contemplation-en.txt)
 
@@ -2011,8 +2011,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة السماوات، السماوات، السماوات في القرآن
 - **Keywords (English):** Architecture of the heavens, Heavens, Heavens in the Quran
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/19GQ72uL4GibrFSIK27ErdAo00QSkMI6m/view) | [PDF](https://drive.google.com/file/d/1HF4olChxaUTfM3IDvylexT5HUHytThYG/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1S-vocvhacsf6g0GELJOrP27Uslnp1GmW/view) | [PDF](https://drive.google.com/file/d/1m9PrCh_p1MBx-YpXYlzZmuoMYGfgv9KO/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/15Apfv3ctelL_NWGWH_H927foOQ-0iCZZ/view) | [PDF](https://drive.google.com/file/d/1uk_Sdmb8EOJAc9GBaRPiAFdCECxpEIDY/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1yChcSq6U8IEeIHby8B6GiA3zfecFAZNf/view) | [PDF](https://drive.google.com/file/d/1yAOUeEIu8BYYNF0acBYgox4Clhxsr7w1/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-heavens-in-quran/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-heavens-in-quran/ar/110-architecture-of-heavens-in-quran-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-heavens-in-quran/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/architecture-of-heavens-in-quran/en/110-architecture-of-heavens-in-quran-en.txt)
 
@@ -2023,8 +2023,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة المكر، المكر، سنن الإبادة الذاتية، النظام القرآني
 - **Keywords (English):** Engineering of deception, Deception, Self-eradication laws, Quranic system
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1UqqaLrMELvzcb9OVQgD5gBbyongdB4Ol/view) | [PDF](https://drive.google.com/file/d/1fHusTJp47lDm896QVXm7ZHGald1AB5z5/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/19lJM-YA2vRp1laRp45RrD2SEvxxjYpmd/view) | [PDF](https://drive.google.com/file/d/12TaSjQvTOvm6TSktO0Zcgx3v2zPYzydV/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1qnJ_Ayf-XBRyUJkyGmqnfSmpI7dCDk6P/view) | [PDF](https://drive.google.com/file/d/1MZfT1OYxrA-WsQhw1S6ig7KmeHG1dTBz/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1pniJnhD7PUyK7VhtU4LmIK7K6stmFNCy/view) | [PDF](https://drive.google.com/file/d/1UpYinbF8lhZjNeFNFvojAkRWgmVqa0du/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-deception-self-eradication/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-deception-self-eradication/ar/111-engineering-deception-self-eradication-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-deception-self-eradication/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/engineering-deception-self-eradication/en/111-engineering-deception-self-eradication-en.txt)
 
@@ -2035,8 +2035,8 @@
 - **Summary (English):** Text extracted from the author-supplied Word edition; consult the original source.
 - **الكلمات المفتاحية (عربي):** هندسة الوجود، الارتقاء، الدنيا، الآخرة، تحرير المصطلح
 - **Keywords (English):** Existence engineering, Ascent, Dunya, Akhirah, Terminological inquiry
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1XLZh2UU2_Wz_xklkyPmMmnpq1todCfoQ/view) | [PDF](https://drive.google.com/file/d/1ZFrSib0MP0sID6KvlrJljWMxOYXn7_GF/view)
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1IDG9WZNlzr1_7LJuWpU6bUdmOlxqqgxa/view) | [PDF](https://drive.google.com/file/d/1h2hQqW4_eEH3tNof-G0c5nvz80A49gin/view)
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1_pMxz8JX1jCAFlLtV7p8ayxMxQOx8yd0/view) | [PDF](https://drive.google.com/file/d/1brYDkPI9alD-46dNZLT4cwn8wv7lZ544/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1gR8aFDwN_cCFPeCx1rwZhglMBHjbOi_j/view) | [PDF](https://drive.google.com/file/d/1dFwhwAZEyA38c1jUoG6UJueJt5HMjaY3/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/existence-ascent-engineering/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/existence-ascent-engineering/ar/112-existence-ascent-engineering-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/existence-ascent-engineering/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/existence-ascent-engineering/en/112-existence-ascent-engineering-en.txt)
 
@@ -2299,8 +2299,8 @@
 - **Summary (English):** An ongoing study of structure, pairing, and function, distinguishing textual evidence, explanation, inference, hypotheses, and operational models.
 - **الكلمات المفتاحية (عربي):** اللسان القرآني، التدبر، الأسماء الحسنى، الأسماء الحسنى في القرآن، الاقتران والوظيفة
 - **Keywords (English):** Quranic language, Contemplation, Beautiful names, Beautiful names in the Quran, Pairing and function
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1PE1dcBOGvjFXQZ6o55ENIA1C0HF9uDgF/view) | [PDF]()
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1TY1Ej4qAO7-YZSLLC9HLxQALZwnq0KCC/view) | [PDF]()
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/1PE1dcBOGvjFXQZ6o55ENIA1C0HF9uDgF/view) | [PDF](https://drive.google.com/file/d/1S6m-bp8CuqdmuKGOnPGRyxWH2RfMcROu/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1TY1Ej4qAO7-YZSLLC9HLxQALZwnq0KCC/view) | [PDF](https://drive.google.com/file/d/1ETNknwDO1C0W_49wNlT7a0o8YhVPt5cT/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The-Beautiful-Names-in-Quranic-Part-II/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The-Beautiful-Names-in-Quranic-Part-II/ar/134-The-Beautiful-Names-in-Quranic-Part-II-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The-Beautiful-Names-in-Quranic-Part-II/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The-Beautiful-Names-in-Quranic-Part-II/en/134-The-Beautiful-Names-in-Quranic-Part-II-en.txt)
 
@@ -2371,8 +2371,8 @@
 - **Summary (English):** A structural, contemplative study of the disputants’ account in Surah Sad (38:21–26). It distinguishes the Qur’anic wording and the lexical sense of naʿjah (ewe) from the attested expression ard nāʿijah (productive land) and from an agrarian property-and-easement hypothesis, compares five interpretive approaches, and holds that complementary layers of understanding carry unequal evidential weight. Condensed English adaptation.
 - **الكلمات المفتاحية (عربي):** سورة ص، نبأ الخصم، النعجة، الأرض الناعجة، الاستخلاف، العدل، حقوق الارتفاق، فقه اللسان القرآني، QCROS
 - **Keywords (English):** Surah Sad, Disputants’ account, Naʿjah, Productive land, Stewardship, Justice, Easement, Qur’anic semantics, QCROS
-- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/12SOmgy3pw8SScK0Llwr6SsHTHv_C7yzV/view) | [PDF]()
-- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1flcS52T5tb1A0w7_B6PLComstIRK9g6A/view) | [PDF]()
+- **روابط Google Drive (العربية):** [Word (DOCX)](https://drive.google.com/file/d/12SOmgy3pw8SScK0Llwr6SsHTHv_C7yzV/view) | [PDF](https://drive.google.com/file/d/1dKJIDcTfi3AukS-BFOdM2gA8LSh9pI1D/view)
+- **روابط Google Drive (English):** [Word (DOCX)](https://drive.google.com/file/d/1flcS52T5tb1A0w7_B6PLComstIRK9g6A/view) | [PDF](https://drive.google.com/file/d/1oEha4cflxSric9_U2NQ22ohtuNLn4TdH/view)
 - **صفحة الكتاب والنص الكامل (عربي):** [صفحة الكتاب](https://nasserhabitat.github.io/nasser-books-v2/books/The_measure_of_stewardship_in_surah_sad/ar/) | [النص الكامل TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_measure_of_stewardship_in_surah_sad/ar/140-The_measure_of_stewardship_in_surah_sad-ar.txt)
 - **Book Page & Full Text (English):** [Book Page](https://nasserhabitat.github.io/nasser-books-v2/books/The_measure_of_stewardship_in_surah_sad/en/) | [Full Text TXT](https://nasserhabitat.github.io/nasser-books-v2/books/The_measure_of_stewardship_in_surah_sad/en/140-The_measure_of_stewardship_in_surah_sad-en.txt)
 
